@@ -435,6 +435,11 @@ WHERE g.issue_key NOT LIKE 'TEST\\_%' ESCAPE '\\'
 -- ----------------------------------------------------------------------------
 -- 조기경보 증거 계층 뷰 4: 검증 결과 요약
 -- 톤 분류 정확도와 분리해, 실제 경보의 오탐/미탐/근거 부족을 집계한다.
+--
+-- alert_precision_pct의 분모는 "실제 경보(alert_event_id)에 연결된 완료 판정"만 쓴다.
+-- 백테스트·톤검수처럼 경보 없이 들어온 행(advisory_history)은 §10.4.6 금지 항목
+-- ("tev1 10건을 Human acceptance로 보고")에 걸리지 않도록 카운트만 노출하고
+-- 정밀도 계산에서 제외한다. 화면은 official_kpi_eligible = 1인 행만 KPI로 쓴다.
 -- ----------------------------------------------------------------------------
 CREATE OR REPLACE VIEW v_alert_validation_summary AS
 SELECT
@@ -446,15 +451,63 @@ SELECT
     SUM(CASE WHEN v.verdict = 'missed_signal' THEN 1 ELSE 0 END) AS missed_signal_count,
     SUM(CASE WHEN v.verdict = 'insufficient_evidence' THEN 1 ELSE 0 END) AS insufficient_evidence_count,
     SUM(CASE WHEN v.reviewer IS NOT NULL THEN 1 ELSE 0 END) AS human_reviewed_count,
-    ROUND(100.0 * SUM(CASE WHEN v.verdict = 'confirmed' THEN 1 ELSE 0 END)
-          / NULLIF(SUM(CASE WHEN v.verdict IN ('confirmed', 'false_alarm') THEN 1 ELSE 0 END), 0), 1)
+    ROUND(100.0 * SUM(CASE WHEN v.alert_event_id IS NOT NULL AND v.verdict = 'confirmed' THEN 1 ELSE 0 END)
+          / NULLIF(SUM(CASE WHEN v.alert_event_id IS NOT NULL AND v.verdict IN ('confirmed', 'false_alarm') THEN 1 ELSE 0 END), 0), 1)
         AS alert_precision_pct,
-    MAX(v.reviewed_at) AS last_reviewed_at
+    MAX(v.reviewed_at) AS last_reviewed_at,
+    CASE WHEN v.alert_event_id IS NOT NULL THEN 'alert_linked' ELSE 'advisory_history' END AS audit_scope,
+    SUM(CASE WHEN v.verdict = 'pending_review' THEN 1 ELSE 0 END) AS pending_review_count,
+    SUM(CASE WHEN v.alert_event_id IS NOT NULL AND v.verdict IN ('confirmed', 'false_alarm') THEN 1 ELSE 0 END) AS scored_review_count,
+    MAX(CASE WHEN v.alert_event_id IS NOT NULL THEN 1 ELSE 0 END) AS official_kpi_eligible
 FROM alert_validation_audit v
 LEFT JOIN alert_events a ON a.id = v.alert_event_id
 WHERE v.issue_key NOT LIKE 'TEST\\_%' ESCAPE '\\'
   AND v.audit_type <> 'fixture_review'
-GROUP BY v.issue_key, COALESCE(a.alert_level, 'NO_ALERT');
+GROUP BY v.issue_key,
+         COALESCE(a.alert_level, 'NO_ALERT'),
+         CASE WHEN v.alert_event_id IS NOT NULL THEN 'alert_linked' ELSE 'advisory_history' END;
+
+-- ----------------------------------------------------------------------------
+-- TEST fixture 회귀 전용 뷰 (운영 대시보드 미사용)
+-- 공식 뷰 4개가 fixture를 제외하기 때문에, fixture가 아예 안 만들어지는 경우를
+-- 잡으려면 제외 조건이 '동작해서' 0건인지 '데이터가 없어서' 0건분을 구분해야 한다.
+-- manage_test_fixtures.py verify가 베이스 테이블 검사와 함께 이 뷰를 쓴다.
+-- ----------------------------------------------------------------------------
+CREATE OR REPLACE VIEW v_regression_test_fixture_alerts AS
+SELECT
+    a.id AS alert_event_id,
+    a.issue_key,
+    a.alert_level,
+    a.lifecycle_status AS alert_status,
+    a.triggered_at,
+    a.decision_rationale,
+    sr.run_key,
+    sr.scoring_version,
+    sr.executed_at AS scored_at
+FROM alert_events a
+JOIN scoring_runs sr ON sr.id = a.scoring_run_id
+WHERE sr.run_key LIKE 'TEST-%'
+   OR sr.scoring_version = 'test-fixture-v1'
+   OR a.issue_key LIKE 'TEST\\_%' ESCAPE '\\';
+
+CREATE OR REPLACE VIEW v_regression_test_fixture_evidence AS
+SELECT
+    a.id AS alert_event_id,
+    a.issue_key,
+    a.alert_level,
+    sr.run_key,
+    e.id AS evidence_id,
+    e.evidence_role,
+    e.source_table,
+    e.source_record_key,
+    e.source_url,
+    e.evidence_quote
+FROM alert_events a
+JOIN scoring_runs sr ON sr.id = a.scoring_run_id
+LEFT JOIN alert_event_evidence e ON e.alert_event_id = a.id
+WHERE sr.run_key LIKE 'TEST-%'
+   OR sr.scoring_version = 'test-fixture-v1'
+   OR a.issue_key LIKE 'TEST\\_%' ESCAPE '\\';
 
 
 -- ----------------------------------------------------------------------------

@@ -95,6 +95,7 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 | Status | Owner | Area | Files | Task | Last Updated |
 | --- | --- | --- | --- | --- | --- |
 | done | ANTIGRAVITY | db / docker-postgres-pgvector-migration | `docker-compose.yml`, `scripts/db/postgres_schema.sql`, `scripts/db/postgres_new_tables.sql`, `scripts/db/migrate_mysql_to_postgres.py`, `scripts/db/load_new_datasets_to_postgres.py` | Docker 기반 PostgreSQL 16 + `pgvector 0.8.0` 컨테이너 구축, 기존 MySQL 31개 테이블(12,592건)·14개 뷰 전체 이관 검증(불일치 0건) 및 신규 8개 데이터셋(반도체·블루스카이·5W1H 정형신호·연방관보·의회·GovInfo·공간신호, +937건, 총 39개 테이블 13,529건) JSONB+GIN 적재 완료 | 2026-11-25 |
+| done | Qwen Code / DB·검증 저장소 | db / evidence-contract-v1 | `docs/current/EVIDENCE_WRITER_CONTRACT.md`, `docs/current/DATABASE_SETUP.md`, `scripts/db/evidence_writer.py`, `scripts/db/load_validation_audit.py`, `scripts/db/check_evidence_layer.py`, `scripts/db/create_views.sql`, `scripts/db/build_database.py`, `tests/test_evidence_contract.py`, `tests/test_evidence_writer_e2e.py` | 증거 계층 입력 계약 확정: writer가 §5 근거 요건·§10.4.7 검수 완료 게이트를 DB 전에 강제, `local_key`/`source_key`로 오연결·재적재 차단, `v_alert_validation_summary` KPI 범위 분리, 읽기 전용 점검 CLI 신설 | 2026-11-23 |
 | done | ANTIGRAVITY | spatial / geopandas-risk-overlay | `config/spatial/supply_chain_assets.geojson`, `scripts/analysis/spatial_risk_overlay.py`, `AGENT_SYNC.md` | `geopandas 1.2.0` 설치 및 지적학·GIS 공간 리스크 중첩 프로토타입 구축 (5대 해협 Polygon + 6대 반도체·희토류 거점 Point, `EPSG:4326`→`EPSG:6933` 미터 투영 300km 버퍼·`gpd.sjoin` 교차·최단거리 산출, 실행 테스트 대기) | 2026-11-23 |
 | done | Qwen Code / 검증·QA | validation / tev1-review-and-cross-audit | `data/validation_backtest_log.csv`, `data/false_alarm_missed_signal_log.csv`, `AGENT_SYNC.md` | tev1 불일치 5건 검수 판정 append(revise 2·accept 3, 단일 검수자 잠정)·오탐/evidence_gap 7건 기록·ANTIGRAVITY 검증단 보강 역검수 전 항목 실측 통과·게이트 보고(Stage 1 잠금 0/7, KPI 분모 0) | 2026-11-23 |
 | in-progress | ANTIGRAVITY | validation / critic-ablation-and-rule-kpi | `scripts/validation/run_multi_judge_audit.py`, `scripts/validation/generate_expert_review_report.py`, `AGENT_SYNC.md` | [우선순위 2·3·4 코드 반영] NIM 외부 전송 한계 고지 추가, `rule_recommended_decision` 결정론적 롤업 KPI 및 `gemma2` 교차참조 NIM 저비용 필터 구현 (우선순위 1 `deepseek-r1:7b` 재설치 승인 및 실측 실행 대기) | 2026-11-23 |
@@ -166,6 +167,66 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 | done | ANTIGRAVITY | integration / notion-radar-live | `scripts/notion/push_radar_signal.py`, `.env` | 신규 생성된 실시간 글로벌 이상 징후 레이더 DB 스키마 주입 및 실시간 신호 전송 연동 완료 | 2026-10-29 |
 
 Status 값은 `open`, `in-progress`, `review-needed`, `done`, `blocked` 중 하나를 쓴다.
+
+2026-11-23 [Qwen Code / DB·검증 저장소 · 증거 계층 입력 계약 확정 (evidence-contract-v1) Handoff]
+- 한 일:
+  1. **입력 계약 확정** — `docs/current/EVIDENCE_WRITER_CONTRACT.md` 신설. LLM·산식 결과가
+     `evidence_writer` 한 트랜잭션(점수·경보·근거·판정)으로 들어오는 유일한 입구를 규격화:
+     JSON 엔벨로프 필드/어휘, 산식 표시→DB `alert_level` 매핑표(`관찰`·`확인 필요`는 경보 미생성),
+     신호 구성요소 `signal_family`/`metric_name` 구분, 생산자 매핑표, merge 체크리스트.
+  2. **계약 강제** — `evidence_writer.validate_payload()`가 DB에 닿기 전에 거부: 36자 초과
+     `run_key`(CHAR(36) 조용한 잘림), `sha256:` 접두사 `config_hash`(64칸 잘림),payload 밖을
+     가리키는 `risk_score_ref`/`alert_local_key`, 알 수 없는 필드명, 근거 0건 경보,
+     `source_url`·`evidence_quote` 없는 경보, **출처 2개 없는 CRITICAL**(§5·단일 출처 확정 금지).
+     같은 이슈에 `raised`+`level_changed`가 오면 검수 판정이 마지막 이벤트에 붙던 오연결을
+     `local_key`로 해소. `append_validation_audits`는 `source_key` UNIQUE로 재적재를 건너뛴다.
+     커밋 후 뷰 조회 실패는 쓰기 실패가 아니므로 `committed=true` + `views_error`로 분리.
+     CLI: `--validate-only`(DB 없이 검사, 분석 세션 CI용)·`--emit-sample`·`--ensure-schema`.
+  3. **검증 감사 연동** — `load_validation_audit.py`에 `pending` 소스 신설
+     (`data/pending_human_review.csv`, `data/validation/pending_blind_review_stage1.csv`) +
+     §10.4.7 완료 게이트(5항목·`reviewer_decision`·시점·`stage1_locked`) 구현, 소스별
+     입력 행 수/미충족/fixture를 보고. 원본 CSV는 비수정. LLM 검증단 출력(tev1·gemma2 등
+     직교 축)은 `alert_validation_audit`에 넣지 않는다고 못박음(다수결 오독 방지).
+  4. **공식 뷰 점검·개정** — `v_alert_validation_summary`가 백테스트성 advisory 행으로도
+     `alert_precision_pct=100.0`을 내놓던 함정 수정(라이브에서도 3건이 100%로 표시 중이었음):
+     `audit_scope`/`pending_review_count`/`scored_review_count`/`official_kpi_eligible` 추가하고
+     정밀도 분모를 alert_linked 완료 판정으로 제한. 회귀 뷰 2종(`v_regression_test_fixture_*`)을
+     `create_views.sql`에 편입(라이브에만 있던 드리프트), `build_database.py` DDL에
+     `alert_validation_audit.source_key` 추가(라이브엔 있었으나 DDL엔 없던 컬럼).
+     사용자 승인 후 라이브에 `create_views.sql` 적용(데이터 무변경, 행 수 1/6/1/5 동일 확인).
+  5. **점검 자동화** — `scripts/db/check_evidence_layer.py` 신설(읽기 전용): run 인벤토리·
+     뷰 행 수·신선도·fixture 누출·스키마/뷰 드리프트·근거 없는 경보·`issue_key` 표기 변형을
+     보고하고 경고 시 exit 1. 회귀: `tests/test_evidence_contract.py`(30 assertions, DB 불필요),
+     `tests/test_evidence_writer_e2e.py`(스크래치 DB에서 쓰기·롤백·멱등·뷰 검증 후 삭제).
+- 바꾼 파일: 위 항목의 스크립트·뷰·DDL, `docs/current/EVIDENCE_WRITER_CONTRACT.md`(신규),
+  `docs/current/DATABASE_SETUP.md` §5.0.1·§5.0.2, `AGENT_SYNC.md`.
+- 확인한 것: 계약 회귀 30/30 PASS, e2e 21/21 PASS(스크래치 DB 생성→검증→삭제, 운영 DB 미사용),
+  `manage_test_fixtures.py verify` ok·`ops_exclusion_ok` true, 뷰 적용 전후 공식 뷰 행 수 동일.
+  운영 데이터는 한 줄도 쓰지·삭제하지 않았음(CREATE OR REPLACE VIEW만 실행).
+- **실측 상태(2026-11-23 점검)**: 운영 `scoring_runs` **1건** = `RS-20261027143228-3f787bb6`
+  (이슈 1개 `RSS_RUSSIA`, CRITICAL, `held_for_review`, score 83.70, 근거 15, gap 85.0, evidence_coverage 73.3%).
+  공식 뷰 4개 모두 실제 운영 행 있음(v_dashboard_current_alerts 1행). 단 **실행 시각이 639시간 전**.
+  이 run을 만든 생산자 `scripts/analysis/run_risk_scoring.py`+`alert_level_map.py`는
+  브랜치 `cursor/llm-scoring-pipeline-c1e8`에만 있고 현 브랜치에 없어, 현재 브랜치로는
+  운영 run을 재생산할 수 없는 상태.
+- 다음 작업 (컨트롤타워 배분 필요):
+  1. **대시보드 세션 통보** — ①`v_dashboard_current_alerts`에 운영 행이 생김(이슈 1개·CRITICAL).
+     카드에 `scored_at`(2026-10-27 14:32 UTC)을 "데이터 기준 시각"으로 반드시 노출하고 639시간
+     경고를 표시할 것. ②`v_alert_validation_summary`를 쓰려면 `official_kpi_eligible=1` 행만
+     KPI로(백테스트·톤검수는 advisory_history, precision NULL). ③Alert Level은 뷰에서 재계산 금지.
+  2. **분석·LLM 세션** — `run_risk_scoring.py`가 본 계약 §8 매핑표에 맞는 payload를
+     생성하도록 연결하고 merge(§9 체크리스트). 산식·임계값은 LLM 세션 소유라 DB 세션에서 건드리지 않음.
+     `--validate-only`를 먼저 통과시킨 뒤 `--dry-run` → 커밋 순서로.
+  3. **검증 QA 세션** — `validation_backtest_log.csv`·`false_alarm_missed_signal_log.csv`가
+     **0행**인데 DB에는 `frozen_backtest` 4건이 남아 있어 출처가 재생산 불가(§12의 10건은
+     `scripts/validation/backtest_tev1.py`에 하드코딩). CSV에 재기록하거나 로더를 JSON
+     (`data/tev1_backtest_results.json`) 기준으로 이전 확정 필요. 사람 5항목 검수는
+     35+7건 중 완료 0건 → Stage 1 검수 진행이 선행.
+  4. **fixture** — 라이브 TEST fixture가 이 저장소 정의와 다름(점수 9 vs 4,
+     `config_hash='sha256:test-fixture-config'` — 비헥스라 계약 §2 위반). 사용자 판단으로
+     현행 유지·handoff 기록만 함. 재구성 시 `cleanup --execute → ensure → verify`(삭제성 DB 작업).
+  5. `issue_key` 표기 통일 — `Taiwan_Strait`/`taiwan_strait`, `RSS_RUSSIA`/권역명 `Russia`처럼
+     같은 주제 다른 키가 조인을 조용히 끊는다(점검 스크립트가 경고). 레지스트리 기준 표기 확정 필요.
 
 2026-11-22 [Qwen Code / 컨트롤타워 · 다중 세션 분업 → 컨트롤타워+서브세션 파견 운영모델 전환]
 - 한 일:

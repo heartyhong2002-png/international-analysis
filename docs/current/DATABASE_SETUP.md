@@ -120,18 +120,37 @@ verdict: confirmed | false_alarm | missed_signal | insufficient_evidence | pendi
 고정하지 않습니다. `REPLACE INTO`는 기존 행을 삭제 후 재삽입하므로 이 증거 계층에는
 사용하지 않습니다.
 
-**구현 (2026-10-28)**: 트랜잭션 writer는 `scripts/db/evidence_writer.py`다.
-같은 `run_key`가 있으면 실패하고 전체를 롤백한다. 검증 CSV 적재는
-`scripts/db/load_validation_audit.py`(원본 CSV 비수정). TEST fixture 생성·검증·정리는
-`scripts/db/manage_test_fixtures.py`이며, 삭제는 `--execute`와 `data_quality_audit` 기록
-뒤에만 수행한다.
+**구현 (2026-10-28, 계약 확정 2026-11-23)**: 트랜잭션 writer는 `scripts/db/evidence_writer.py`다.
+같은 `run_key`가 있으면 실패하고 전체를 롤백한다. 입력 필드·어휘·근거 요건의 규격은
+**`docs/current/EVIDENCE_WRITER_CONTRACT.md` (evidence-contract-v1)** 가 소유한다.
+검증 CSV 적재는 `scripts/db/load_validation_audit.py`(원본 CSV 비수정), TEST fixture
+생성·검증·정리는 `scripts/db/manage_test_fixtures.py`이며, 삭제는 `--execute`와
+`data_quality_audit` 기록 뒤에만 수행한다.
 
 ```bash
-python scripts/db/evidence_writer.py --payload path/to/run.json --dry-run
-python scripts/db/load_validation_audit.py --sources backtest,review,error --dry-run
+# payload 검사만 (DB 접속 없음 — 분석·LLM 세션 CI에서 먼저 돌린다)
+python scripts/db/evidence_writer.py --emit-sample > run.json
+python scripts/db/evidence_writer.py --payload run.json --validate-only
+python scripts/db/evidence_writer.py --payload run.json --dry-run
+# 사람 검수 완료 행(§10.4.7 게이트 통과분)까지 포함해 검수 이력 적재
+python scripts/db/load_validation_audit.py --sources backtest,review,pending,error --dry-run
+# fixture 관리 + 증거 계층 읽기 전용 점검(exit code로 경고 알림)
 python scripts/db/manage_test_fixtures.py status
 python scripts/db/manage_test_fixtures.py verify
+python scripts/db/check_evidence_layer.py --json
+# 회귀 테스트 (e2e는 스크래치 DB를 만들고 지운다 — 운영 DB 미사용)
+python tests/test_evidence_contract.py
+python tests/test_evidence_writer_e2e.py
 ```
+
+계약이 DB에 닿기 전에 거부하는 것: 36자를 넘는 `run_key`, `sha256:` 접두사가 붙은
+`config_hash`(CHAR(64)에서 잘림), payload에 없는 `risk_score_ref`/`alert_local_key` 참조,
+알 수 없는 필드명, 근거 행이 0개인 경보, `source_url`이나 `evidence_quote`가 없는 경보,
+**서로 다른 출처 2개 없는 `CRITICAL`**(단일 출처 확정 금지), payload 내 중복 `source_key`.
+멱등성은 `alert_validation_audit.source_key`(UNIQUE)로 보장하며 옛 스키마에서는
+`--ensure-schema`로 컬럼을 추가하고, 없으면 필드 비교로 강등된 뒤
+`idempotency=field_match`로 보고한다. 커밋 이후 공식 뷰 조회가 실패해도 쓰기는
+성공한 것이므로 결과는 `committed=true` + `views_error`로 돌아온다.
 
 공식 뷰 4개는 `TEST_*` 이슈·`test-fixture-v1`·`TEST-FIXTURE%` run·`fixture_review`를
 운영 성과 집계에서 제외한다. fixture 회귀는 베이스 테이블로 확인한다.
@@ -148,6 +167,20 @@ python scripts/db/manage_test_fixtures.py verify
 기존 `v_issue_geopolitical_risk_matrix`는 대중 관심도와 정부 발표의 **보조 진단**으로
 계속 유지합니다. 이 뷰는 임계값이 SQL에 고정되고 서로 다른 수집 시점의 값을 비교하므로,
 정식 Alert Level을 생성하는 용도로 쓰지 않습니다.
+
+`v_alert_validation_summary`는 2026-11-23부터 판정 범위를 분리 노출합니다.
+`audit_scope = 'alert_linked'`는 실제 경보에 연결된 판정, `'advisory_history'`는
+경보 없이 들어온 백테스트·톤검수 행입니다. `alert_precision_pct` 분모는
+**alert_linked 중 `confirmed`/`false_alarm` 완료 판정만** 사용하므로 백테스트 행으로
+100%가 만들어지지 않습니다. 화면 KPI는 `official_kpi_eligible = 1`인 행만 쓰세요
+(`VALIDATION_PLAN` §10.4.6의 "tev1 10건을 Human acceptance로 보고 금지" 대응).
+
+공식 뷰의 실제 운영 행 여부는 `python scripts/db/check_evidence_layer.py`가
+run 인벤토리·뷰 행 수·신선도·fixture 누출·스키마 드리프트·`issue_key` 표기 충돌까지
+한 번에 보고합니다(경고 있으면 exit 1). 2026-11-23 점검 결과: 운영 `scoring_runs` 1건
+(`RS-20261027143228-3f787bb6`, 이슈 1개 `RSS_RUSSIA` / CRITICAL / `held_for_review`),
+`v_dashboard_current_alerts` 1행 — **실행 시각이 639시간 전이라 대시보드는 반드시
+`scored_at`을 데이터 기준 시각으로 표시해야 합니다.**
 
 ### 5.1 기본 테이블 (10개)
 
