@@ -44,28 +44,64 @@ def scalar(cur, sql, params=None):
     return row[0] if row else None
 
 
-def setup_scratch():
-    build_database.MYSQL_DATABASE = SCRATCH_DB
-    evidence_writer.MYSQL_DATABASE = SCRATCH_DB
-    build_database.ensure_database_exists()
-    conn = build_database.get_connection()
-    build_database.create_schema(conn)
-    build_database.create_analytics_views(conn)
+def _pg_admin_conn(dbname: str = "postgres"):
+    import os
+
+    import psycopg
+
+    return psycopg.connect(
+        host=os.getenv("POSTGRES_HOST", "localhost"),
+        port=int(os.getenv("POSTGRES_PORT", "5432")),
+        user=os.getenv("POSTGRES_USER", "intl_admin"),
+        password=os.getenv("POSTGRES_PASSWORD", ""),
+        dbname=dbname,
+        autocommit=True,
+    )
+
+
+def setup_scratch(backend: str):
+    """스크래치 DB를 만들고 스키마+뷰를 적용한다. 운영 DB는 건드리지 않는다."""
+    import os
+
+    os.environ["DB_BACKEND"] = backend
+    if backend == "mysql":
+        os.environ["MYSQL_DATABASE"] = SCRATCH_DB
+        build_database.MYSQL_DATABASE = SCRATCH_DB
+        build_database.ensure_database_exists()
+        conn = build_database.get_connection()
+        build_database.create_schema(conn)
+        build_database.create_analytics_views(conn)
+        return conn
+    os.environ["POSTGRES_DATABASE"] = SCRATCH_DB
+    admin = _pg_admin_conn()
+    admin.execute(f'DROP DATABASE IF EXISTS "{SCRATCH_DB}" WITH (FORCE)')
+    admin.execute(f'CREATE DATABASE "{SCRATCH_DB}"')
+    admin.close()
+    conn = evidence_writer.get_connection("postgres")
+    cur = conn.cursor()
+    cur.execute((_ROOT / "scripts" / "db" / "postgres_schema.sql").read_text(encoding="utf-8"))
+    conn.commit()
+    cur.close()
     return conn
 
 
-def teardown_scratch():
-    conn = build_database.mysql.connector.connect(
-        host=build_database.MYSQL_HOST,
-        port=build_database.MYSQL_PORT,
-        user=build_database.MYSQL_USER,
-        password=build_database.MYSQL_PASSWORD,
-    )
-    cur = conn.cursor()
-    cur.execute(f"DROP DATABASE IF EXISTS `{SCRATCH_DB}`")
-    conn.commit()
-    cur.close()
-    conn.close()
+def teardown_scratch(backend: str):
+    if backend == "mysql":
+        conn = build_database.mysql.connector.connect(
+            host=build_database.MYSQL_HOST,
+            port=build_database.MYSQL_PORT,
+            user=build_database.MYSQL_USER,
+            password=build_database.MYSQL_PASSWORD,
+        )
+        cur = conn.cursor()
+        cur.execute(f"DROP DATABASE IF EXISTS `{SCRATCH_DB}`")
+        conn.commit()
+        cur.close()
+        conn.close()
+        return
+    admin = _pg_admin_conn()
+    admin.execute(f'DROP DATABASE IF EXISTS "{SCRATCH_DB}" WITH (FORCE)')
+    admin.close()
 
 
 def sample(level: str = "WARNING"):
@@ -249,15 +285,16 @@ def test_validation_summary_view(conn):
     cur.close()
 
 
-def main() -> int:
+def run_backend(backend: str) -> list[str]:
+    FAILURES.clear()
     print("=" * 68)
-    print(f"evidence_writer e2e — 스크래치 DB `{SCRATCH_DB}`")
+    print(f"evidence_writer e2e — backend={backend}, 스크래치 DB `{SCRATCH_DB}`")
     print("=" * 68)
     try:
-        conn = setup_scratch()
+        conn = setup_scratch(backend)
     except Exception as exc:
-        print(f"SKIP: MySQL 접속/스크래치 DB 생성 불가 ({type(exc).__name__}: {exc})")
-        return 0
+        print(f"SKIP: {backend} 접속/스크래치 DB 생성 불가 ({type(exc).__name__}: {exc})")
+        return []
     try:
         result = test_write_and_read(conn)
         test_duplicate_run_key(conn, result)
@@ -268,17 +305,25 @@ def main() -> int:
         conn.commit()
     finally:
         conn.close()
-        teardown_scratch()
-        print(f"\n스크래치 DB `{SCRATCH_DB}` 삭제 완료")
+        teardown_scratch(backend)
+        print(f"\n스크래치 DB `{SCRATCH_DB}` 삭제 완료 ({backend})")
+    return [f"{backend}: {f}" for f in FAILURES]
+
+
+def main(argv: list[str] | None = None) -> int:
+    backends = list(argv) if argv else ["postgres", "mysql"]
+    failures: list[str] = []
+    for backend in backends:
+        failures.extend(run_backend(backend))
     print("\n" + "=" * 68)
-    if FAILURES:
-        print(f"FAILED {len(FAILURES)}건")
-        for f in FAILURES:
+    if failures:
+        print(f"FAILED {len(failures)}건")
+        for f in failures:
             print(f"  - {f}")
         return 1
-    print("ALL PASS")
+    print(f"ALL PASS ({', '.join(backends)})")
     return 0
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(main(sys.argv[1:] or None))

@@ -47,6 +47,60 @@ MYSQL_USER = os.getenv("MYSQL_USER", "root")
 MYSQL_PASSWORD = os.getenv("MYSQL_PASSWORD", "")
 MYSQL_DATABASE = os.getenv("MYSQL_DATABASE", "international_analysis")
 
+# --- 백엔드 공용 접속 (2026-11-25부터 원천은 PostgreSQL, MySQL은 폴백) --------
+# 접속 대상은 scripts/db/db_conn.py의 DB_BACKEND가 결정한다(기본 postgres).
+# 이 파일은 두 백엔드에서 같은 계약을 강제하며, 방언 차이는 아래 헬퍼로만 흡수한다.
+from db_conn import get_backend as _db_backend  # noqa: E402
+from db_conn import get_connection as _unified_connection  # noqa: E402
+
+
+def get_connection(backend: Optional[str] = None):
+    """db_conn 경유 연결. 기존 호출부(인자 없음)와 호환된다."""
+    return _unified_connection(backend=backend)
+
+
+def backend_of(conn) -> str:
+    return str(getattr(conn, "backend", None) or _db_backend()).lower()
+
+
+def is_postgres(conn) -> bool:
+    return backend_of(conn) == "postgres"
+
+
+def database_name(conn) -> str:
+    raw = getattr(conn, "raw", conn)
+    if is_postgres(conn):
+        return raw.info.dbname
+    return getattr(raw, "database", None) or MYSQL_DATABASE
+
+
+def schema_filter(conn) -> str:
+    """information_schema 조회에서 현재 스키마만 고르는 조건식."""
+    return "table_schema = current_schema()" if is_postgres(conn) else "TABLE_SCHEMA = DATABASE()"
+
+
+def binary_collate(conn) -> str:
+    """대소문자·표기 변형을 구분하기 위한 이진 collation."""
+    return 'COLLATE "C"' if is_postgres(conn) else "COLLATE utf8mb4_bin"
+
+
+def json_cast(conn) -> str:
+    """JSONB 컬럼에 문자열을 넣을 때 PG에서만 필요한 캐스트."""
+    return "::jsonb" if is_postgres(conn) else ""
+
+
+def insert_returning_id(cur, conn, sql: str, params) -> int:
+    """INSERT 후 새 행 id를 반환한다 (PG는 RETURNING, MySQL은 lastrowid)."""
+    if is_postgres(conn):
+        cur.execute(sql.rstrip().rstrip(";") + " RETURNING id", params)
+        row = cur.fetchone()
+        if isinstance(row, dict):
+            return int(next(iter(row.values())))
+        return int(row[0])
+    cur.execute(sql, params)
+    return cur.lastrowid
+
+
 ALERT_LEVELS = frozenset({"WATCH", "WARNING", "CRITICAL"})
 LIFECYCLE_STATUSES = frozenset({"active", "resolved", "superseded", "held_for_review"})
 EVENT_TYPES = frozenset({"raised", "level_changed", "resolved", "superseded"})
@@ -97,26 +151,11 @@ def optional_dt(value: Any, field_name: str) -> Optional[datetime]:
     return parse_dt(value, field_name)
 
 
-def get_connection():
-    import mysql.connector
-
-    return mysql.connector.connect(
-        host=MYSQL_HOST,
-        port=MYSQL_PORT,
-        user=MYSQL_USER,
-        password=MYSQL_PASSWORD,
-        database=MYSQL_DATABASE,
-        charset="utf8mb4",
-        collation="utf8mb4_unicode_ci",
-        autocommit=False,
-    )
-
-
-def _has_column(cur, table: str, column: str) -> bool:
+def _has_column(cur, conn, table: str, column: str) -> bool:
     cur.execute(
-        """
+        f"""
         SELECT 1 FROM information_schema.COLUMNS
-        WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = %s AND COLUMN_NAME = %s
+        WHERE {schema_filter(conn)} AND TABLE_NAME = %s AND COLUMN_NAME = %s
         LIMIT 1
         """,
         (table, column),
@@ -127,24 +166,36 @@ def _has_column(cur, table: str, column: str) -> bool:
 def ensure_validation_source_key_column(connection=None) -> Dict[str, Any]:
     """alert_validation_audit.source_key(멱등 키)를 존재하지 않을 때만 추가한다.
 
-    라이브 DB에는 이미 있지만 `build_database.py` DDL에는 없던 컬럼이라,
-    새로 만든 DB에서 CSV 재적재 시 중복 방지가 조용히 꺼지는 것을 막는다.
+    계약 §6의 멱등 키 컬럼이다. PG 스키마(postgres_schema.sql)와 MySQL DDL
+    (build_database.py) 양쪽에 선언돼 있지만, 이관 이전에 만들어진 DB에서는
+    없을 수 있어 재적재 시 중복 방지가 조용히 꺼지는 것을 막는다.
     """
     own_conn = connection is None
     conn = connection or get_connection()
     cur = conn.cursor()
     try:
-        if _has_column(cur, "alert_validation_audit", "source_key"):
-            return {"added": False, "reason": "already present"}
-        cur.execute(
-            """
-            ALTER TABLE alert_validation_audit
-                ADD COLUMN source_key VARCHAR(191) NULL,
-                ADD UNIQUE KEY uq_alert_validation_source_key (source_key)
-            """
-        )
+        if _has_column(cur, conn, "alert_validation_audit", "source_key"):
+            return {"added": False, "reason": "already present", "backend": backend_of(conn)}
+        if is_postgres(conn):
+            cur.execute(
+                "ALTER TABLE alert_validation_audit ADD COLUMN source_key VARCHAR(191) DEFAULT NULL"
+            )
+            cur.execute(
+                """
+                ALTER TABLE alert_validation_audit
+                    ADD CONSTRAINT uq_alert_validation_source_key UNIQUE (source_key)
+                """
+            )
+        else:
+            cur.execute(
+                """
+                ALTER TABLE alert_validation_audit
+                    ADD COLUMN source_key VARCHAR(191) NULL,
+                    ADD UNIQUE KEY uq_alert_validation_source_key (source_key)
+                """
+            )
         conn.commit()
-        return {"added": True, "reason": "created source_key + unique key"}
+        return {"added": True, "reason": "created source_key + unique key", "backend": backend_of(conn)}
     except Exception:
         conn.rollback()
         raise
@@ -517,7 +568,9 @@ def save_scoring_run(
                 },
             }
 
-        cur.execute(
+        scoring_run_id = insert_returning_id(
+            cur,
+            conn,
             """
             INSERT INTO scoring_runs (
                 run_key, scoring_version, config_hash, window_start, window_end,
@@ -535,11 +588,12 @@ def save_scoring_run(
                 payload.notes,
             ),
         )
-        scoring_run_id = cur.lastrowid
 
         score_id_map: Dict[Tuple[str, str, str], int] = {}
         for s in payload.scores:
-            cur.execute(
+            score_id = insert_returning_id(
+                cur,
+                conn,
                 """
                 INSERT INTO risk_signal_scores (
                     scoring_run_id, issue_key, signal_family, metric_name, observed_at,
@@ -566,11 +620,13 @@ def save_scoring_run(
                     s.evidence_summary,
                 ),
             )
-            score_id_map[(s.issue_key, s.signal_family, s.metric_name)] = cur.lastrowid
+            score_id_map[(s.issue_key, s.signal_family, s.metric_name)] = score_id
 
         gap_id_map: Dict[str, int] = {}
         for g in payload.gaps:
-            cur.execute(
+            gap_id = insert_returning_id(
+                cur,
+                conn,
                 """
                 INSERT INTO signal_gap_snapshots (
                     scoring_run_id, issue_key, snapshot_at, official_score, independent_score,
@@ -593,13 +649,15 @@ def save_scoring_run(
                     g.narrative_summary,
                 ),
             )
-            gap_id_map[g.issue_key] = cur.lastrowid
+            gap_id_map[g.issue_key] = gap_id
 
         alert_id_map: Dict[str, int] = {}
-        alert_by_issue: Dict[str, int] = {}
+        alert_by_issue: Dict[str, Tuple[datetime, int]] = {}
         evidence_count = 0
         for a in payload.alerts:
-            cur.execute(
+            alert_event_id = insert_returning_id(
+                cur,
+                conn,
                 """
                 INSERT INTO alert_events (
                     scoring_run_id, signal_gap_snapshot_id, issue_key, event_type,
@@ -621,7 +679,6 @@ def save_scoring_run(
                     a.decision_rationale,
                 ),
             )
-            alert_event_id = cur.lastrowid
             alert_id_map[alert_ref_key(a)] = alert_event_id
             triggered = parse_dt(a.triggered_at, "alert.triggered_at")
             prev = alert_by_issue.get(a.issue_key)
@@ -655,7 +712,7 @@ def save_scoring_run(
                 )
                 evidence_count += 1
 
-        has_source_key = _has_column(cur, "alert_validation_audit", "source_key")
+        has_source_key = _has_column(cur, conn, "alert_validation_audit", "source_key")
         validation_ids: List[int] = []
         for v in payload.validations:
             if v.alert_local_key:
@@ -686,14 +743,17 @@ def save_scoring_run(
             if has_source_key:
                 columns += ", source_key"
                 params.append(derive_validation_source_key(v))
-            cur.execute(
-                f"""
+            validation_ids.append(
+                insert_returning_id(
+                    cur,
+                    conn,
+                    f"""
                 INSERT INTO alert_validation_audit ({columns})
                 VALUES ({",".join(["%s"] * len(params))})
                 """,
-                tuple(params),
+                    tuple(params),
+                )
             )
-            validation_ids.append(cur.lastrowid)
 
         conn.commit()
 
@@ -762,7 +822,7 @@ def append_validation_audits(
     unlinked = 0
     ids: List[int] = []
     try:
-        has_source_key = _has_column(cur, "alert_validation_audit", "source_key")
+        has_source_key = _has_column(cur, conn, "alert_validation_audit", "source_key")
         for v in rows:
             reviewed_at = parse_dt(v.reviewed_at, "validation.reviewed_at")
             source_key = derive_validation_source_key(v)
@@ -777,7 +837,7 @@ def append_validation_audits(
                         """
                         SELECT id FROM alert_validation_audit
                         WHERE issue_key = %s AND audit_type = %s AND verdict = %s
-                          AND reviewed_at = %s AND IFNULL(reviewer,'') = IFNULL(%s,'')
+                          AND reviewed_at = %s AND COALESCE(reviewer,'') = COALESCE(%s,'')
                           AND rationale = %s
                         LIMIT 1
                         """,
@@ -828,14 +888,17 @@ def append_validation_audits(
             if has_source_key:
                 columns += ", source_key"
                 params.append(source_key)
-            cur.execute(
-                f"""
+            ids.append(
+                insert_returning_id(
+                    cur,
+                    conn,
+                    f"""
                 INSERT INTO alert_validation_audit ({columns})
                 VALUES ({",".join(["%s"] * len(params))})
                 """,
-                tuple(params),
+                    tuple(params),
+                )
             )
-            ids.append(cur.lastrowid)
             inserted += 1
         if not dry_run:
             conn.commit()

@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from typing import Any, Dict, List, Optional
 
@@ -24,7 +25,9 @@ from evidence_writer import (
     ScoringRunPayload,
     SignalGapInput,
     ValidationInput,
+    backend_of,
     get_connection,
+    json_cast,
     save_scoring_run,
 )
 
@@ -252,14 +255,14 @@ def status_report() -> Dict[str, Any]:
             """
             SELECT id, issue_key, alert_level, lifecycle_status
             FROM alert_events
-            WHERE issue_key LIKE 'TEST\\_%' ESCAPE '\\\\'
+            WHERE issue_key LIKE 'TEST!_%' ESCAPE '!'
             """
         )
         alerts = cur.fetchall()
         cur.execute(
             """
             SELECT COUNT(*) FROM v_dashboard_current_alerts
-            WHERE issue_key LIKE 'TEST\\_%' ESCAPE '\\\\'
+            WHERE issue_key LIKE 'TEST!_%%' ESCAPE '!'
                OR scoring_version = %s
             """,
             (FIXTURE_VERSION,),
@@ -268,7 +271,7 @@ def status_report() -> Dict[str, Any]:
         cur.execute(
             """
             SELECT COUNT(*) FROM v_alert_validation_summary
-            WHERE issue_key LIKE 'TEST\\_%' ESCAPE '\\\\'
+            WHERE issue_key LIKE 'TEST!_%' ESCAPE '!'
             """
         )
         val_fixture = cur.fetchone()[0]
@@ -281,10 +284,12 @@ def status_report() -> Dict[str, Any]:
         )
         ops_runs = cur.fetchone()[0]
         return {
+            "backend": backend_of(conn),
             "fixture_runs": [
                 {
                     "id": r[0],
-                    "run_key": r[1],
+                    # PG의 CHAR(36)은 오른쪽 공백 패딩을 유지하므로 trim한다.
+                    "run_key": (r[1] or "").strip(),
                     "scoring_version": r[2],
                     "status": r[3],
                     "executed_at": str(r[4]),
@@ -333,7 +338,7 @@ def verify_fixture_base_tables() -> Dict[str, Any]:
         cur.execute(
             """
             SELECT COUNT(*) AS c FROM alert_validation_audit
-            WHERE audit_type = 'fixture_review' AND issue_key LIKE 'TEST\\_%' ESCAPE '\\\\'
+            WHERE audit_type = 'fixture_review' AND issue_key LIKE 'TEST!_%' ESCAPE '!'
             """
         )
         audits = cur.fetchone()["c"]
@@ -428,7 +433,7 @@ def cleanup_fixture(*, dry_run: bool = True, executed_by: str = "manage_test_fix
             """
             SELECT COUNT(*) FROM alert_validation_audit
             WHERE audit_type = 'fixture_review'
-              AND issue_key LIKE 'TEST\\_%' ESCAPE '\\\\'
+              AND issue_key LIKE 'TEST!_%' ESCAPE '!'
             """
         )
         counts["fixture_review_audits"] = cur.fetchone()[0]
@@ -438,11 +443,11 @@ def cleanup_fixture(*, dry_run: bool = True, executed_by: str = "manage_test_fix
             f"run_ids={run_ids}"
         )
         cur.execute(
-            """
+            f"""
             INSERT INTO data_quality_audit (
                 action_type, target_table, affected_record_ids, affected_row_count,
                 reason, backup_path, is_dry_run, executed_by
-            ) VALUES (%s,%s,%s,%s,%s,%s,%s,%s)
+            ) VALUES (%s,%s,%s{json_cast(conn)},%s,%s,%s,%s,%s)
             """,
             (
                 "cleanup_test_fixture",
@@ -475,7 +480,7 @@ def cleanup_fixture(*, dry_run: bool = True, executed_by: str = "manage_test_fix
             """
             DELETE FROM alert_validation_audit
             WHERE audit_type = 'fixture_review'
-              AND issue_key LIKE 'TEST\\_%' ESCAPE '\\\\'
+              AND issue_key LIKE 'TEST!_%' ESCAPE '!'
             """
         )
         cur.execute(
@@ -532,7 +537,17 @@ def main(argv: Optional[List[str]] = None) -> int:
         action="store_true",
         help="Actually delete fixture on cleanup (default is dry-run)",
     )
+    parser.add_argument(
+        "--backend",
+        choices=["postgres", "mysql"],
+        default=None,
+        help="대상 백엔드 (기본: .env의 DB_BACKEND)",
+    )
     args = parser.parse_args(argv)
+
+    if args.backend:
+        # db_conn은 접속 시점에 환경변수를 읽으므로 여기서 지정하면 모든 함수에 적용된다.
+        os.environ["DB_BACKEND"] = args.backend
 
     if args.command == "status":
         print(json.dumps(status_report(), ensure_ascii=False, indent=2))

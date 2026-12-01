@@ -94,6 +94,7 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 
 | Status | Owner | Area | Files | Task | Last Updated |
 | --- | --- | --- | --- | --- | --- |
+| done | Qwen Code / DB·검증 저장소 | db / evidence-layer-dual-backend | `scripts/db/evidence_writer.py`, `scripts/db/check_evidence_layer.py`, `scripts/db/manage_test_fixtures.py`, `tests/test_evidence_writer_e2e.py`, `docs/current/DATABASE_SETUP.md`, `docs/current/EVIDENCE_WRITER_CONTRACT.md` | 증거 계층 4종을 `db_conn.py` 경유 **PostgreSQL 우선·MySQL 폴백**으로 이관(방언 헬퍼 5종), `--backend` 플래그 신설, e2e를 양쪽 스크래치 DB에서 실행하도록 확장(각 21항목 ALL PASS), DATABASE_SETUP §3·§4를 PG 원천 기준으로 개편하고 방언 차이표 신설 | 2026-11-30 |
 | done | ANTIGRAVITY | db / docker-postgres-pgvector-migration | `docker-compose.yml`, `scripts/db/postgres_schema.sql`, `scripts/db/postgres_new_tables.sql`, `scripts/db/migrate_mysql_to_postgres.py`, `scripts/db/load_new_datasets_to_postgres.py` | Docker 기반 PostgreSQL 16 + `pgvector 0.8.0` 컨테이너 구축, 기존 MySQL 31개 테이블(12,592건)·14개 뷰 전체 이관 검증(불일치 0건) 및 신규 8개 데이터셋(반도체·블루스카이·5W1H 정형신호·연방관보·의회·GovInfo·공간신호, +937건, 총 39개 테이블 13,529건) JSONB+GIN 적재 완료 | 2026-11-25 |
 | done | Qwen Code / DB·검증 저장소 | db / evidence-contract-v1 | `docs/current/EVIDENCE_WRITER_CONTRACT.md`, `docs/current/DATABASE_SETUP.md`, `scripts/db/evidence_writer.py`, `scripts/db/load_validation_audit.py`, `scripts/db/check_evidence_layer.py`, `scripts/db/create_views.sql`, `scripts/db/build_database.py`, `tests/test_evidence_contract.py`, `tests/test_evidence_writer_e2e.py` | 증거 계층 입력 계약 확정: writer가 §5 근거 요건·§10.4.7 검수 완료 게이트를 DB 전에 강제, `local_key`/`source_key`로 오연결·재적재 차단, `v_alert_validation_summary` KPI 범위 분리, 읽기 전용 점검 CLI 신설 | 2026-11-23 |
 | done | ANTIGRAVITY | spatial / geopandas-risk-overlay | `config/spatial/supply_chain_assets.geojson`, `scripts/analysis/spatial_risk_overlay.py`, `AGENT_SYNC.md` | `geopandas 1.2.0` 설치 및 지적학·GIS 공간 리스크 중첩 프로토타입 구축 (5대 해협 Polygon + 6대 반도체·희토류 거점 Point, `EPSG:4326`→`EPSG:6933` 미터 투영 300km 버퍼·`gpd.sjoin` 교차·최단거리 산출, 실행 테스트 대기) | 2026-11-23 |
@@ -167,6 +168,71 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 | done | ANTIGRAVITY | integration / notion-radar-live | `scripts/notion/push_radar_signal.py`, `.env` | 신규 생성된 실시간 글로벌 이상 징후 레이더 DB 스키마 주입 및 실시간 신호 전송 연동 완료 | 2026-10-29 |
 
 Status 값은 `open`, `in-progress`, `review-needed`, `done`, `blocked` 중 하나를 쓴다.
+
+2026-11-30 [Qwen Code / DB·검증 저장소 · 증거 계층 PostgreSQL 이관 + evidence-contract-v1 브랜치 정리 Handoff]
+- 한 일:
+  1. **동기화·커밋**: worktree HEAD가 `b1a0250`(detached)에서 8커밋 뒤처져 있어, 11-23 작업분을
+     `qwen/db-evidence-contract-20261130` 브랜치에 커밋(`955994a`) 후 `0d809e1` 위로 rebase
+     → `2b797b8`. 충돌은 `AGENT_SYNC.md` 1건이었고 보드 행·handoff를 양쪽 모두 보존으로 해결.
+     AGENTS.md §4.3 규약(qwen/* 커밋 → 사용자 쪽 merge)에 따라 **merge·push는 하지 않음**.
+  2. **증거 계층 4종 PG 이관**: `evidence_writer.py`·`check_evidence_layer.py`·
+     `manage_test_fixtures.py`·`load_validation_audit.py`를 `scripts/db/db_conn.py` 경유
+     **PostgreSQL 우선·MySQL 폴백**으로 전환. 방언은 헬퍼로 흡수 —
+     `insert_returning_id`(PG `RETURNING id` / MySQL `lastrowid`), `json_cast`(`::jsonb`),
+     `schema_filter`(`current_schema()` / `DATABASE()`), `binary_collate`(`"C"` / `utf8mb4_bin`),
+     `IFNULL`→`COALESCE`, LIKE 이스케이프를 `'!'`로 통일(백슬래시 규칙 차이 제거).
+     `check_evidence_layer.py`·`manage_test_fixtures.py`에 `--backend postgres|mysql` 신설.
+  3. **e2e 양쪽 검증**: `tests/test_evidence_writer_e2e.py`를 백엔드 파라미터화 —
+     PG는 `postgres_schema.sql` 전체 실행, MySQL은 `build_database.create_schema`+`create_views.sql`로
+     스크래치 DB를 각각 만들고 쓰기·중복 run_key 거부·중간 실패 롤백·`local_key` 연결·
+     `source_key` 멱등·단일 출처 CRITICAL 거부·KPI 뷰 범위를 검증한 뒤 삭제.
+  4. **문서**: `DATABASE_SETUP.md` 제목·§3(PG 원천/MySQL 폴백/§3.3 방언 차이표)·§4(`.env` 11키,
+     폴백 경고, worktree `.env` 주의)·§5.0.1(커맨드·쓰기 대상 주의)·§5.0.2(양쪽 실측) 개편.
+     `EVIDENCE_WRITER_CONTRACT.md`에 백엔드 중립성 명시, §2 `issue_key` 바이트 일치 요구,
+     §9 merge 체크리스트 갱신(`db_conn` 통일·방언 교체·양쪽 DDL 쌍관리), §10에 대상 서버 명시 규칙.
+- 확인한 것: `py_compile` 6파일 OK / `tests/test_evidence_contract.py` ALL PASS(30) /
+  `tests/test_evidence_writer_e2e.py` **ALL PASS (postgres, mysql)** 각 21항목 /
+  `manage_test_fixtures.py verify` 양쪽 `ok:true`·`ops_exclusion_ok:true` /
+  `load_validation_audit.py --dry-run`(PG) 정상, `--ensure-schema`는 "already present"로 무변경.
+  스크래치 DB 2종은 모두 삭제 확인. **운영 데이터 쓰기·삭제 없음**(읽기 전용 점검만).
+- 실측 발견:
+  * PG 컨테이너 `intl_postgres`(pgvector 0.8.0-pg16) healthy, `PostgreSQL 16.10`, 39테이블·14뷰.
+    MySQL 8.0.46도 3306에서 병행(45테이블·14뷰). 두 서버 증거 계층 내용은 현재 동일.
+  * **`v_alert_validation_summary`가 PG 6행 / MySQL 5행** — PG는 대소문자를 구분해
+    `Taiwan_Strait`(톤검수)·`taiwan_strait`(백테스트)를 분리 집계. MySQL `utf8mb4_unicode_ci`는 합침.
+    → PG에서는 `issue_key`가 바이트 단위로 일치해야 조인·집계가 붙는다(계약 §2에 반영).
+  * PG `CHAR(36)`은 Python으로 가져올 때 오른쪽 패딩을 유지(`=` 비교는 패딩 무시라 SQL은 안전) →
+    표시·비교 지점에서 `strip()` 처리.
+  * **psycopg3는 파라미터가 있는 쿼리에서 리터럴 `%`를 `%%`로 요구** — `manage_test_fixtures.py`의
+    `v_dashboard_current_alerts` fixture 조회 1건이 이 때문에 PG에서 실패하던 것을 수정(실버그).
+  * 11-23에 라이브 MySQL에 적용했던 뷰 개정(`audit_scope`·`official_kpi_eligible`·분모 제한,
+    `v_regression_test_fixture_*`, `source_key`)이 `postgres_schema.sql`에도 이미 존재 →
+    이관 시 라이브 정의를 가져간 것으로 보임. 다만 **저장소 MySQL `create_views.sql` 쪽은
+    이번 브랜치에 커밋되기 전까지 유실 위험**이었음(이제 커밋됨). 앞으로 뷰 변경은 양쪽 동시.
+  * 증거 계층 상태(양쪽 동일): 운영 `scoring_runs` 1건 `RS-20261027143228-3f787bb6`
+    (`RSS_RUSSIA` CRITICAL `held_for_review`, score 83.70, 근거 15), **807시간(약 34일) 경과**,
+    fixture 공식뷰 노출 0, 근거 없는 경보 0, `source_key` 없는 검수 1/9.
+  * 미해결 유지: 운영 run 생산자(`run_risk_scoring.py`·`alert_level_map.py`)는 여전히 미병합
+    (`87a9bef`·`1f0afc0`·`d043c80` 모두 메인 미포함), `validation_backtest_log.csv`·
+    `false_alarm_missed_signal_log.csv` 0행(DB의 `frozen_backtest` 4건 재생산 불가),
+    라이브 TEST fixture 정의 차이(점수 9 vs 4, `config_hash` 비헥스).
+- 다음 작업:
+  1. **컨트롤타워**: `qwen/db-evidence-contract-20261130`(`2b797b8` + 이번 커밋)를
+     `git merge --no-ff` → `py_compile` → `origin` push. worktree의 `.env`는 메인에서 재복사했음
+     (`DB_BACKEND`·`POSTGRES_*` 6키 추가분 반영, git 추적 제외).
+  2. **보안**: `db_conn.py`의 `POSTGRES_PASSWORD` 평문 기본값을 빈 값으로 바꾸고 `.env` 필수화 권장
+     (`DATABASE_SETUP.md` §4에 기록).
+  3. **대시보드 세션**: ① PG를 읽고 있는지(폴백 여부) 확인, ② `scored_at` 807시간 경과를
+     데이터 기준 시각으로 노출, ③ KPI는 `official_kpi_eligible=1` 행만,
+     ④ `issue_key` 표기 통일 전까지 `v_alert_validation_summary` 행 수를 이슈 수로 해석 금지.
+  4. **분석·LLM 세션**: 계약 §8 매핑표로 payload 생산 → `--validate-only` → `--dry-run` →
+     쓰기(결과 `backend=postgres` 확인). merge 시 §9 체크리스트 6항목.
+  5. **검증 QA**: 백테스트 CSV 재기록 또는 로더의 JSON 기준 이전 확정, Stage 1 사람 검수 진행
+     (현재 완료 0/42 → `alert_validation_audit`에 넣을 행이 없음).
+  6. 정리거리: `stash@{0}`에 **남의 미커밋 수정**(`scripts/pipeline/bridge_preprocess_lanes.py`
+     stray-slash)을 보존해둠 — upstream `6ebf28d`가 이미 고친 내용이라 적용 불필요, 확인 후 drop.
+     `.git/worktrees/keen-fox-d128b0/rebase-merge` 잔여 디렉터리가 남아 있음(rebase는 정상 완료,
+     git 동작 영향 없음) — 삭제가 정책상 차단되어 `git rebase --quit` 또는 수동 삭제 필요.
 
 2026-11-23 [Qwen Code / DB·검증 저장소 · 증거 계층 입력 계약 확정 (evidence-contract-v1) Handoff]
 - 한 일:

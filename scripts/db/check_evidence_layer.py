@@ -25,10 +25,24 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-from evidence_writer import OFFICIAL_VIEWS, get_connection
+from evidence_writer import (  # noqa: E402
+    OFFICIAL_VIEWS,
+    backend_of,
+    binary_collate,
+    database_name,
+    get_connection,
+    is_postgres,
+    schema_filter,
+)
 
 _ROOT = Path(__file__).resolve().parents[2]
-_VIEWS_SQL = _ROOT / "scripts" / "db" / "create_views.sql"
+# 뷰 선언 원천은 백엔드별로 다르다 (MySQL: create_views.sql / PG: postgres_schema.sql)
+_MYSQL_VIEWS_SQL = _ROOT / "scripts" / "db" / "create_views.sql"
+_PG_VIEWS_SQL = _ROOT / "scripts" / "db" / "postgres_schema.sql"
+
+
+def _views_sql_path(conn) -> Path:
+    return _PG_VIEWS_SQL if is_postgres(conn) else _MYSQL_VIEWS_SQL
 
 FIXTURE_RUN_KEYS = ("TEST-FIXTURE-20261010-00000001",)
 FIXTURE_VERSIONS = ("test-fixture-v1",)
@@ -74,6 +88,11 @@ def _scalar_safe(cur, sql: str, params=None) -> Any:
         return None
 
 
+def _clean(value: Any) -> Any:
+    """PG의 CHAR(n)은 조회 시 오른쪽 공백 패딩을 유지하므로 문자열은 trim한다."""
+    return value.strip() if isinstance(value, str) else value
+
+
 def check_runs(cur, max_age_hours: float) -> Dict[str, Any]:
     runs = _fetch_all(
         cur,
@@ -92,7 +111,9 @@ def check_runs(cur, max_age_hours: float) -> Dict[str, Any]:
     return {
         "ops_runs": len(ops),
         "fixture_runs": len(runs) - len(ops),
-        "latest_ops_run": None if not ops else {"run_key": ops[0]["run_key"], "executed_at": str(latest)},
+        "latest_ops_run": None
+        if not ops
+        else {"run_key": _clean(ops[0]["run_key"]), "executed_at": str(latest)},
         "latest_ops_age_hours": age_hours,
         "stale": age_hours is not None and age_hours > max_age_hours,
         "issues_in_latest_ops_run": _scalar(
@@ -110,7 +131,7 @@ def check_runs(cur, max_age_hours: float) -> Dict[str, Any]:
     }
 
 
-def check_views(cur) -> Dict[str, Any]:
+def check_views(cur, conn) -> Dict[str, Any]:
     out: Dict[str, Any] = {}
     for view in OFFICIAL_VIEWS:
         out[view] = _scalar_safe(cur, f"SELECT COUNT(*) FROM {view}")
@@ -126,9 +147,9 @@ def check_views(cur) -> Dict[str, Any]:
         """,
     ) if _scalar_safe(
         cur,
-        """
+        f"""
         SELECT COUNT(*) FROM information_schema.VIEWS
-        WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = 'v_dashboard_current_alerts'
+        WHERE {schema_filter(conn)} AND TABLE_NAME = 'v_dashboard_current_alerts'
         """,
     ) else []
     return out
@@ -190,23 +211,24 @@ def _fixture_definition_mismatch(cur) -> Optional[Dict[str, Any]]:
         "config_hash": expected.config_hash,
     }
     diff = {
-        k: {"live": live[k], "repo": want[k]}
+        k: {"live": _clean(live[k]), "repo": want[k]}
         for k in want
-        if str(live.get(k)) != str(want[k])
+        if str(_clean(live.get(k))) != str(want[k])
     }
     return diff or None
 
 
-def check_drift(cur) -> Dict[str, Any]:
+def check_drift(cur, conn) -> Dict[str, Any]:
     missing_columns = {}
     for table, columns in REQUIRED_COLUMNS.items():
+        # 컬럼명 alias를 소문자로 고정한다 — PG는 information_schema 컬럼명이 소문자다.
         have = {
-            r["COLUMN_NAME"]
+            str(r["col_name"])
             for r in _fetch_all(
                 cur,
-                """
-                SELECT COLUMN_NAME FROM information_schema.COLUMNS
-                WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = %s
+                f"""
+                SELECT COLUMN_NAME AS col_name FROM information_schema.COLUMNS
+                WHERE {schema_filter(conn)} AND TABLE_NAME = %s
                 """,
                 (table,),
             )
@@ -216,30 +238,36 @@ def check_drift(cur) -> Dict[str, Any]:
             missing_columns[table] = gap
 
     live_views = {
-        r["TABLE_NAME"]
-        for r in _fetch_all(cur, "SELECT TABLE_NAME FROM information_schema.VIEWS WHERE TABLE_SCHEMA = DATABASE()")
+        str(r["view_name"])
+        for r in _fetch_all(
+            cur,
+            f"SELECT TABLE_NAME AS view_name FROM information_schema.VIEWS WHERE {schema_filter(conn)}",
+        )
     }
+    views_sql = _views_sql_path(conn)
     declared = set()
-    if _VIEWS_SQL.exists():
+    if views_sql.exists():
         declared = set(
-            re.findall(r"CREATE OR REPLACE VIEW\s+`?(\w+)`?", _VIEWS_SQL.read_text(encoding="utf-8"))
+            re.findall(r"CREATE OR REPLACE VIEW\s+`?(\w+)`?", views_sql.read_text(encoding="utf-8"))
         )
     return {
         "missing_contract_columns": missing_columns,
+        "views_declared_in": views_sql.name,
         "views_only_in_db": sorted(live_views - declared),
         "views_only_in_sql": sorted(declared - live_views),
         "ok": not missing_columns,
     }
 
 
-def check_integrity(cur) -> Dict[str, Any]:
-    # SQL 리터럴 안의 이스케이프는 create_views.sql과 동일하게 '\\_' + ESCAPE '\\' 를 쓴다.
+def check_integrity(cur, conn) -> Dict[str, Any]:
+    # LIKE 이스케이프 문자로 '!'를 쓴다 — 백슬래시는 MySQL/PG의 리터럴 규칙이 달라
+    # '!'로 통일하면 양쪽에서 같은 SQL이 동작한다.
     alerts_without_evidence = _scalar_safe(
         cur,
-        r"""
+        """
         SELECT COUNT(*) FROM alert_events a
         LEFT JOIN alert_event_evidence e ON e.alert_event_id = a.id
-        WHERE e.id IS NULL AND a.issue_key NOT LIKE 'TEST\\_%' ESCAPE '\\'
+        WHERE e.id IS NULL AND a.issue_key NOT LIKE 'TEST!_%' ESCAPE '!'
         """,
     )
     source_key_null = _scalar_safe(
@@ -249,18 +277,18 @@ def check_integrity(cur) -> Dict[str, Any]:
     source_key_total = _scalar_safe(cur, "SELECT COUNT(*) FROM alert_validation_audit")
     open_human_review = _scalar_safe(
         cur,
-        r"""
+        """
         SELECT COUNT(*) FROM alert_events
-        WHERE requires_human_review = 1 AND lifecycle_status IN ('active','held_for_review')
-          AND issue_key NOT LIKE 'TEST\\_%' ESCAPE '\\'
+        WHERE requires_human_review IS TRUE AND lifecycle_status IN ('active','held_for_review')
+          AND issue_key NOT LIKE 'TEST!_%' ESCAPE '!'
         """,
     )
     # DB collation이 case-insensitive라 대소문자 변형은 JOIN에서 우연히 맞지만,
     # RSS_RUSSIA / Russia 처럼 표기 체계가 다르면 경보↔검수 연결이 조용히 끊긴다.
     keys = _fetch_all(
         cur,
-        """
-        SELECT DISTINCT issue_key COLLATE utf8mb4_bin AS issue_key FROM (
+        f"""
+        SELECT DISTINCT issue_key {binary_collate(conn)} AS issue_key FROM (
             SELECT issue_key FROM alert_events
             UNION ALL SELECT issue_key FROM risk_signal_scores
             UNION ALL SELECT issue_key FROM alert_validation_audit
@@ -296,19 +324,20 @@ def check_integrity(cur) -> Dict[str, Any]:
     }
 
 
-def run_check(max_age_hours: float) -> Dict[str, Any]:
+def run_check(max_age_hours: float, backend: Optional[str] = None) -> Dict[str, Any]:
     _QUERY_ERRORS.clear()
-    conn = get_connection()
+    conn = get_connection(backend)
     cur = conn.cursor()
     try:
         report = {
             "checked_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            "database": conn.database,
+            "backend": backend_of(conn),
+            "database": database_name(conn),
             "runs": check_runs(cur, max_age_hours),
-            "official_views": check_views(cur),
+            "official_views": check_views(cur, conn),
             "fixture_regression": check_fixture_regression(cur),
-            "drift": check_drift(cur),
-            "integrity": check_integrity(cur),
+            "drift": check_drift(cur, conn),
+            "integrity": check_integrity(cur, conn),
         }
     finally:
         cur.close()
@@ -339,7 +368,9 @@ def run_check(max_age_hours: float) -> Dict[str, Any]:
     if report["drift"]["missing_contract_columns"]:
         warnings.append(f"계약 필수 컬럼 누락: {report['drift']['missing_contract_columns']}")
     if report["drift"]["views_only_in_db"] or report["drift"]["views_only_in_sql"]:
-        warnings.append("create_views.sql과 라이브 뷰 정의가 어긋남 (드리프트)")
+        warnings.append(
+            f"{report['drift']['views_declared_in']}과 라이브 뷰 정의가 어긋남 (드리프트)"
+        )
     if report["integrity"]["alerts_without_evidence"]:
         warnings.append(
             f"근거가 0건인 경보 {report['integrity']['alerts_without_evidence']}건 (VALIDATION_PLAN §5 위반)"
@@ -354,7 +385,10 @@ def run_check(max_age_hours: float) -> Dict[str, Any]:
 
 
 def _print_human(report: Dict[str, Any]) -> None:
-    print(f"# 증거 계층 점검 @ {report['checked_at']} ({report['database']})")
+    print(
+        f"# 증거 계층 점검 @ {report['checked_at']} "
+        f"(backend={report['backend']}, db={report['database']})"
+    )
     runs = report["runs"]
     print(
         f"- 운영 run {runs['ops_runs']}건 / fixture run {runs['fixture_runs']}건 / "
@@ -405,9 +439,15 @@ def main(argv: Optional[List[str]] = None) -> int:
         default=72.0,
         help="최신 운영 run이 이보다 오래되면 stale 경고",
     )
+    parser.add_argument(
+        "--backend",
+        choices=["postgres", "mysql"],
+        default=None,
+        help="점검할 백엔드 (기본: .env의 DB_BACKEND, 실패 시 MySQL 폴백)",
+    )
     args = parser.parse_args(argv)
 
-    report = run_check(args.max_age_hours)
+    report = run_check(args.max_age_hours, backend=args.backend)
     if args.json:
         print(json.dumps(report, ensure_ascii=False, indent=2, default=str))
     else:

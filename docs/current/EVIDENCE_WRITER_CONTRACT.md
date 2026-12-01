@@ -3,10 +3,16 @@
 > 소유: DB·검증 저장소 세션. 구현: `scripts/db/evidence_writer.py`
 > 상수: `EVIDENCE_CONTRACT_VERSION = "evidence-contract-v1"`
 > 검증: `python scripts/db/evidence_writer.py --payload run.json --validate-only` (DB 접속 없음)
-> 회귀: `python tests/test_evidence_contract.py`, `python tests/test_evidence_writer_e2e.py`
+> 회귀: `python tests/test_evidence_contract.py` (DB 불필요),
+> `python tests/test_evidence_writer_e2e.py` (PostgreSQL·MySQL 스크래치 DB 각각)
 >
-> 이 문서는 LLM·산식 결과와 사람 검수 판정이 MySQL 증거 계층으로 들어오는 **유일한
-> 입구**를 정의한다. 수집기·분석·대시보드는 이 스키마를 직접 구현하지 않는다.
+> 이 문서는 LLM·산식 결과와 사람 검수 판정이 증거 계층으로 들어오는 **유일한 입구**를
+> 정의한다. 수집기·분석·대시보드는 이 스키마를 직접 구현하지 않는다.
+>
+> **저장소 대상(2026-11-30~)**: 원천은 Docker **PostgreSQL 16 + pgvector**
+> (`DB_BACKEND=postgres`)이고 로컬 MySQL 8.0은 폴백/레거시다. 이 계약은 두 백엔드에서
+> 동일하게 적용되며, 방언 차이는 `evidence_writer`의 헬퍼가 흡수한다
+> (`DATABASE_SETUP.md` §3.3). 계약 자체는 백엔드에 중립적이다.
 
 ## 1. 범위와 불변 원칙
 
@@ -52,8 +58,12 @@ validations[]`이며, **미등록 필드는 조용히 버려지지 않고 오류
 | 같은 `run_key` 재실행 | **실패**(`EvidenceWriteError`). 이력은 append-only이므로 새 `run_key`를 쓴다. |
 
 `issue_key`는 `^[A-Za-z0-9][A-Za-z0-9_.:-]{0,99}$`를 따르고, **같은 주제를 서로 다른
-표기로 쓰지 않는다** (§8). DB collation이 case-insensitive라 대소문자 차이는 우연히
-조인되지만, `RSS_RUSSIA` / `Russia`처럼 표기 체계가 다르면 경보↔검수 연결이 조용히 끊긴다.
+표기로 쓰지 않는다** (§8). 원천이 PostgreSQL로 바뀌면서 이 규칙은 권고가 아니라
+요구가 됐다: PG의 기본 collation은 **대소문자를 구분**하므로 `Taiwan_Strait`와
+`taiwan_strait`는 다른 이슈로 집계·조인된다(2026-11-30 실측: 같은 데이터가
+`v_alert_validation_summary`에서 PG 6행 / MySQL 5행). `RSS_RUSSIA` / `Russia`처럼
+표기 체계가 다른 경우도 마찬가지로 경보↔검수 연결이 조용히 끊긴다.
+`check_evidence_layer.py`가 두 유형(대소문자 변형, 접두사 변형)을 모두 경고한다.
 
 ## 3. `scores[]` — 신호 구성요소 (`risk_signal_scores`)
 
@@ -190,11 +200,16 @@ writer가 §5~§7 규칙(근거 요건, `local_key`, `source_key`, 36/64자 길�
    커넥션 주입이 필요하면 `save_scoring_run(payload, connection=conn)`을 쓴다(이미 지원).
 2. `load_validation_history.py`와 `load_validation_audit.py`는 한쪽으로 합친다
    (§7 완료 게이트는 `load_validation_audit.py`에 구현됨).
-3. `db_connection.py`를 공용 접속 모듈로 쓸지 결정한다(현재 각자 `get_connection`).
-4. `ensure_validation_source_key_column`의 DDL이 `build_database.py`에 들어 있으므로
-   런타임 ALTER는 필요 없다.
-5. merge 후 `tests/test_evidence_contract.py` + `tests/test_evidence_writer_e2e.py` +
-   `scripts/db/check_evidence_layer.py` 3종이 녹색인지 확인.
+3. 접속은 **`scripts/db/db_conn.py`로 통일한다** (2026-11-25 upstream이 추가한 공용 커넥터,
+   `DB_BACKEND` 기본 postgres + MySQL 폴백). 미병합 브랜치의 `db_connection.py`는 폐기하고
+   증거 계층 4종은 이미 `db_conn` 경유로 전환됐다(2026-11-30).
+4. `source_key` 컬럼은 `build_database.py`(MySQL)와 `postgres_schema.sql`(PG) 양쪽 DDL에
+   선언돼 있으므로 런타임 ALTER는 필요 없다. 옛 DB에서만 `--ensure-schema`를 쓴다.
+5. 그 브랜치의 SQL이 MySQL 전용 방언(`IFNULL`, `cur.lastrowid`, `LIKE ... ESCAPE '\\'`,
+   `information_schema ... DATABASE()`)을 쓰면 §3.3 표의 헬퍼로 교체한다.
+6. merge 후 `tests/test_evidence_contract.py` + `tests/test_evidence_writer_e2e.py`
+   (postgres·mysql 둘 다) + `scripts/db/check_evidence_layer.py --backend postgres`가
+   녹색인지 확인.
 
 ## 10. 소비 규칙 (대시보드·Notion)
 
@@ -208,3 +223,10 @@ writer가 §5~§7 규칙(근거 요건, `local_key`, `source_key`, 36/64자 길�
   `alert_precision_pct` 분모에서 제외되며, `confirmed_count`만 보고하고 정밀도라 부르지 않는다.
 - 뷰에 실제 운영 행이 있는지, fixture가 새는지, 스키마가 드리프트됐는지는
   `python scripts/db/check_evidence_layer.py` (--json) 가 출력하고 exit code로 알려준다.
+- **어느 서버를 읽는지 명시한다.** 대시보드·Notion 동기화는 `DB_BACKEND`(기본 postgres)가
+  가리키는 쪽을 읽어야 하고, 컨테이너가 꺼져 있으면 `db_conn`이 MySQL로 폴백하므로
+  출력의 `backend=` 헤더로 실제 대상을 확인한다. 두 서버는 2026-11-25 이관 시점까지는
+  같았지만 그 뒤로는 **각각 따로 쓰면 갈라진다.**
+- 뷰 정의를 바꿀 때는 `scripts/db/create_views.sql`(MySQL)과
+  `scripts/db/postgres_schema.sql`(PG) **양쪽을 함께** 고친다. 한쪽만 바꾸면
+  `check_evidence_layer.py`가 드리프트로 경고한다.
