@@ -1,10 +1,23 @@
-# MySQL 데이터베이스 통합 및 조기경보 증거 계층 — 작업 요약
+# 데이터베이스(PostgreSQL 16 + pgvector / MySQL) 통합 및 조기경보 증거 계층 — 작업 요약
 
-> **현재 역할 (2026-09-23 업데이트)**: MySQL은 단순 CSV 통합 저장소가 아니라,
-> 조기경보의 근거·점수 산출·경보 이력·사람 검수 결과를 보존하는 증거 계층입니다.
-> 대시보드는 원천 테이블을 임의로 조합해 경보를 만들지 않고, 아래의 조기경보 뷰를
-> 읽습니다. 이 문서의 초기 "포트폴리오" 설명은 배경 기록이며 현재 방향은
-> `PROJECT_CONTEXT.md`와 `docs/current/VALIDATION_PLAN.md`를 우선합니다.
+> **현재 원천 (2026-11-30 업데이트)**: 증거 계층의 운영 원천은 **Docker PostgreSQL 16 +
+> `pgvector 0.8.0`** (`localhost:5432`, 컨테이너 `intl_postgres`, DB `international_analysis`,
+> 39테이블·14뷰)입니다. 2026-11-25에 MySQL 31테이블(12,592건)·14뷰가 전량 이관됐고
+> (불일치 0건), 신규 8개 데이터셋(+937건)이 JSONB+GIN으로 추가 적재됐습니다.
+> 로컬 MySQL 8.0.46(`localhost:3306`)은 **폴백/레거시**로 남아 있으며 같은 이름의 스키마를
+> 갖고 있으므로, 어느 쪽을 보는지 명시하지 않으면 결과가 달라집니다.
+>
+> 접속은 `scripts/db/db_conn.py`가 담당하고 `.env`의 `DB_BACKEND`(기본 `postgres`)로
+> 선택합니다. 증거 계층 스크립트(`evidence_writer.py`, `load_validation_audit.py`,
+> `manage_test_fixtures.py`, `check_evidence_layer.py`)는 이 커넥터를 경유하며
+> `--backend postgres|mysql`로 대상을 강제할 수 있습니다.
+>
+> **역할**: 이 DB는 단순 CSV 통합 저장소가 아니라, 조기경보의 근거·점수 산출·경보 이력·
+> 사람 검수 결과를 보존하는 증거 계층입니다. 대시보드는 원천 테이블을 임의로 조합해
+> 경보를 만들지 않고 아래의 조기경보 뷰만 읽습니다. 입력 규격은
+> `docs/current/EVIDENCE_WRITER_CONTRACT.md`(evidence-contract-v1)가 소유합니다.
+> 이 문서의 초기 "포트폴리오" 설명은 배경 기록이며 현재 방향은 `PROJECT_CONTEXT.md`와
+> `docs/current/VALIDATION_PLAN.md`를 우선합니다.
 
 다른 채팅으로 이어서 작업할 때 참고용 문서. "국제정세 분석" 프로젝트에서 흩어진 CSV/JSON
 수집 결과를 MySQL로 통합한 작업 전체를 정리했습니다.
@@ -34,45 +47,91 @@ python scripts\run_pipeline.py --skip-gov      # 정부 발표 재수집 생략
 python scripts\run_pipeline.py --only-db       # 수집 생략, build_database.py만 실행
 ```
 
-## 3. MySQL 설치 상태
+## 3. 서버 설치 상태 (PostgreSQL 원천 / MySQL 폴백)
+
+### 3.1 PostgreSQL 16 + pgvector (원천, 2026-11-25~)
+
+- Docker 컨테이너 `intl_postgres` (이미지 `pgvector/pgvector:0.8.0-pg16`), `0.0.0.0:5432->5432`.
+  실측 버전 `PostgreSQL 16.10 (Debian 16.10-1.pgdg12+1)`, 접속 사용자 `intl_admin`.
+- 기동: `docker compose up -d postgres` (`docker-compose.yml`). **Docker Desktop이 꺼져 있으면
+  5432 리스너 자체가 없어 접속 실패**하는데, 이는 스크립트 결함이 아니라 컨테이너 미기동이다.
+  작업 전 `docker ps`와 `netstat -ano | findstr :5432`로 먼저 확인한다.
+- 스키마/뷰 정의: `scripts/db/postgres_schema.sql` (테이블+뷰+`set_updated_at()` 등 헬퍼 함수).
+  `$$ ... $$` 함수 본문을 담고 있으므로 **`;`로 잘라 실행하면 안 되고 파일 전체를 한 번에**
+  실행해야 한다. 신규 테이블은 `scripts/db/postgres_new_tables.sql`.
+- 이관/적재: `scripts/db/migrate_mysql_to_postgres.py`, `scripts/db/load_new_datasets_to_postgres.py`.
+
+### 3.2 MySQL 8.0 (폴백/레거시)
 
 - 로컬 컴퓨터(Windows)에 **MySQL Server 8.0과 8.4가 둘 다 설치**되어 있음 (`C:\Program Files\MySQL\`
-  아래 두 폴더 다 존재). `services.msc`에서 어느 쪽이 실제로 3306 포트에서 돌고 있는지 확인 가능.
-  지금까지는 이 중 하나가 3306에서 정상적으로 응답해서 문제없이 접속됨.
+  아래 두 폴더 다 존재). 2026-11-30 실측으로 **3306에서 응답하는 것은 8.0.46**
+  (`datadir = C:\ProgramData\MySQL\MySQL Server 8.0\Data\`, hostname `DESKTOP-SVFBH30`,
+  `root@localhost`, 45테이블·14뷰)이다.
 - `mysql.exe` (CLI 클라이언트)가 PATH에 등록 안 되어 있었음 → 사용자가 직접 시스템
   환경변수에 추가함. PowerShell/CMD를 새로 열어야 반영됨 (VS Code는 완전히 껐다 켜야 함).
 - MySQL Workbench도 설치되어 있음. **스키마 목록이 자동 새로고침 안 되니, 새 DB 만들고 나면
   Workbench의 새로고침 아이콘을 눌러야 보임.**
+- MySQL 전용 부트스트랩은 `scripts/db/build_database.py` + `scripts/db/create_views.sql`이다.
+  PG 쪽 정의(`postgres_schema.sql`)와 **쌍으로 관리**해야 하며, 한쪽만 바꾸면 드리프트가
+  생긴다(`check_evidence_layer.py`가 백엔드별 선언 파일과 라이브 뷰를 비교해 경고한다).
+
+### 3.3 두 백엔드의 방언 차이 (증거 계층 코드에서 흡수함)
+
+| 항목 | MySQL | PostgreSQL | 대응 |
+| --- | --- | --- | --- |
+| `CHAR(n)` 조회 값 | 후행 공백 제거 | **패딩 유지** | Python 쪽에서 `.strip()` (`check_evidence_layer._clean`, `status_report`) |
+| collation | `utf8mb4_unicode_ci`(대소문자 무시) | 기본 collation은 **대소문자 구분** | `issue_key`는 바이트 단위로 동일해야 조인된다. 표기 변형은 `check_evidence_layer.py`가 경고 |
+| 리터럴 `%` | 파라미터 있을 때 `%%` | 파라미터 있을 때 `%%` (없으면 `%`) | 양쪽 동일 규칙 준수 |
+| `LIKE` 이스케이프 | `'TEST\\_%' ESCAPE '\\'` | `'TEST\_%' ESCAPE '\'` | **`'TEST!_%' ESCAPE '!'`로 통일** (백엔드 무관) |
+| INSERT 후 id | `cursor.lastrowid` | `RETURNING id` | `evidence_writer.insert_returning_id()` |
+| JSON 컬럼 | 문자열 그대로 | `jsonb`은 `::jsonb` 캐스트 | `evidence_writer.json_cast()` |
+| `IFNULL` | 지원 | 미지원 | `COALESCE` 사용 |
+| `information_schema` 스키마 조건 | `TABLE_SCHEMA = DATABASE()` | `table_schema = current_schema()` | `evidence_writer.schema_filter()` |
+| 이진 비교 collation | `COLLATE utf8mb4_bin` | `COLLATE "C"` | `evidence_writer.binary_collate()` |
+| `GROUP BY` 엄격도 | `ONLY_FULL_GROUP_BY` | 항상 엄격 | 집계 뷰는 비집계 컬럼을 `GROUP BY`에 포함하거나 `MAX()`로 감싼다 |
 
 ## 4. `.env` 설정
 
-`build_database.py`는 `python-dotenv`로 프로젝트 루트의 `.env`를 읽습니다. MySQL 관련
-변수는 이제 `.env`에 명시적으로 들어가 있습니다 (2026-09-08 업데이트). 로컬 root 계정에
-비밀번호가 걸려 있어서, 예전처럼 빈 비밀번호로는 `Access denied for user 'root'@'localhost'`가
-납니다. `.env`에 아래 5개 변수가 있어야 접속됩니다:
+`scripts/db/db_conn.py`와 `build_database.py`는 `python-dotenv`로 프로젝트 루트의 `.env`를
+읽습니다. 2026-11-25 PG 전환으로 키가 11개로 늘었습니다:
 
 ```
+DB_BACKEND=postgres                  # postgres(기본) | mysql — db_conn이 접속 시점에 읽음
+POSTGRES_HOST=localhost
+POSTGRES_PORT=5432
+POSTGRES_USER=intl_admin
+POSTGRES_PASSWORD=<컨테이너 비밀번호>  # 실제 값은 .env 파일에만 (git 추적 안 됨)
+POSTGRES_DATABASE=international_analysis
 MYSQL_HOST=localhost
 MYSQL_PORT=3306
 MYSQL_USER=root
-MYSQL_PASSWORD=<로컬 root 비밀번호>   # 실제 값은 .env 파일에만 (git 추적 안 됨)
+MYSQL_PASSWORD=<로컬 root 비밀번호>
 MYSQL_DATABASE=international_analysis
 ```
 
 - 실제 비밀번호 문자열은 이 문서에 적지 않습니다 — `DATABASE_SETUP.md`는 커밋 대상이라
   평문 비밀번호가 git 이력에 남기 때문입니다. 값은 `.env`에만 두고, `.env`는 `.gitignore`에
   등록되어 있습니다 (추적 안 됨 확인 완료).
-- 코드 기본값은 여전히 `MYSQL_PASSWORD=""`(빈 문자열)이라, `.env`가 없거나 해당 줄이 빠지면
-  접속 실패합니다.
-- Claude Desktop MCP 연동 시에도 같은 5개 값을
+- **주의**: `db_conn.py`의 `_connect_postgres()`는 `POSTGRES_PASSWORD` 기본값으로 평문
+  비밀번호를 코드에 갖고 있습니다. `.env`가 없는 환경에서도 접속되는 대신 비밀이 git에
+  남으므로, 기본값을 빈 문자열로 바꾸고 `.env` 필수로 만드는 정리가 필요합니다.
+- `DB_BACKEND=postgres`인데 컨테이너가 꺼져 있으면 `db_conn.get_connection()`은
+  **자동으로 MySQL로 폴백**합니다(`fallback=True`). 폴백된 상태에서 쓰면 MySQL에만
+  기록되므로, 증거 계층 스크립트는 결과를 출력할 때 `backend`를 함께 찍습니다.
+  의도한 대상을 강제하려면 `--backend postgres`를 쓰세요.
+- **git worktree 체크아웃에는 `.env`가 없습니다.** worktree에서 DB 스크립트를 돌리려면
+  메인 저장소의 `.env`를 worktree 루트로 복사해야 하고, 메인 쪽이 갱신되면 사본도
+  다시 복사해야 합니다(추적 파일이 아니라 조용히 낡습니다).
+- Claude Desktop MCP 연동 시에도 같은 값들을
   `%APPDATA%\Claude\claude_desktop_config.json`의 `international-analysis-mysql` 서버
   `env` 블록에 넣습니다.
 
-(DB 자체는 없어도 `build_database.py`가 `CREATE DATABASE IF NOT EXISTS`로 자동 생성함)
+(MySQL DB 자체는 없어도 `build_database.py`가 `CREATE DATABASE IF NOT EXISTS`로 자동 생성함.
+PG는 `docker compose up -d postgres`가 볼륨과 함께 DB를 만듦)
 
 필요 패키지 (프로젝트가 실제로 쓰는 파이썬 인터프리터 기준으로 설치 필요):
 ```
-pip install mysql-connector-python python-dotenv
+pip install mysql-connector-python psycopg python-dotenv
 ```
 
 ## 5. DB 스키마 (`international_analysis`)
@@ -120,18 +179,47 @@ verdict: confirmed | false_alarm | missed_signal | insufficient_evidence | pendi
 고정하지 않습니다. `REPLACE INTO`는 기존 행을 삭제 후 재삽입하므로 이 증거 계층에는
 사용하지 않습니다.
 
-**구현 (2026-10-28)**: 트랜잭션 writer는 `scripts/db/evidence_writer.py`다.
-같은 `run_key`가 있으면 실패하고 전체를 롤백한다. 검증 CSV 적재는
-`scripts/db/load_validation_audit.py`(원본 CSV 비수정). TEST fixture 생성·검증·정리는
-`scripts/db/manage_test_fixtures.py`이며, 삭제는 `--execute`와 `data_quality_audit` 기록
-뒤에만 수행한다.
+**구현 (2026-10-28, 계약 확정 2026-11-23, PG/MySQL 이중 백엔드 2026-11-30)**: 트랜잭션
+writer는 `scripts/db/evidence_writer.py`다. 같은 `run_key`가 있으면 실패하고 전체를
+롤백한다. 입력 필드·어휘·근거 요건의 규격은
+**`docs/current/EVIDENCE_WRITER_CONTRACT.md` (evidence-contract-v1)** 가 소유한다.
+검증 CSV 적재는 `scripts/db/load_validation_audit.py`(원본 CSV 비수정), TEST fixture
+생성·검증·정리는 `scripts/db/manage_test_fixtures.py`이며, 삭제는 `--execute`와
+`data_quality_audit` 기록 뒤에만 수행한다. 네 스크립트 모두 `scripts/db/db_conn.py`
+경유로 접속하므로 `.env`의 `DB_BACKEND`(기본 `postgres`)를 따르고, 방언 차이는
+`evidence_writer`의 헬퍼(`insert_returning_id`, `json_cast`, `schema_filter`,
+`binary_collate`)가 흡수한다(§3.3 표 참조).
 
 ```bash
-python scripts/db/evidence_writer.py --payload path/to/run.json --dry-run
-python scripts/db/load_validation_audit.py --sources backtest,review,error --dry-run
-python scripts/db/manage_test_fixtures.py status
-python scripts/db/manage_test_fixtures.py verify
+# payload 검사만 (DB 접속 없음 — 분석·LLM 세션 CI에서 먼저 돌린다)
+python scripts/db/evidence_writer.py --emit-sample > run.json
+python scripts/db/evidence_writer.py --payload run.json --validate-only
+python scripts/db/evidence_writer.py --payload run.json --dry-run
+# 사람 검수 완료 행(§10.4.7 게이트 통과분)까지 포함해 검수 이력 적재
+python scripts/db/load_validation_audit.py --sources backtest,review,pending,error --dry-run
+# fixture 관리 + 증거 계층 읽기 전용 점검(exit code로 경고 알림)
+python scripts/db/manage_test_fixtures.py status --backend postgres
+python scripts/db/manage_test_fixtures.py verify --backend postgres
+python scripts/db/check_evidence_layer.py --backend postgres --json
+python scripts/db/check_evidence_layer.py --backend mysql --json   # 양쪽 드리프트 비교
+# 회귀 테스트 (e2e는 백엔드별 스크래치 DB를 만들고 지운다 — 운영 DB 미사용)
+python tests/test_evidence_contract.py
+python tests/test_evidence_writer_e2e.py                 # postgres + mysql 둘 다
+python tests/test_evidence_writer_e2e.py postgres        # 한쪽만
 ```
+
+**쓰기 대상 주의**: `DB_BACKEND=postgres`여도 컨테이너가 꺼져 있으면 MySQL로 폴백된다.
+폴백 상태에서 쓴 증거는 PG로 흘러가지 않으므로, 쓰기 후에는 출력의 `backend` 필드와
+`check_evidence_layer.py`의 `backend=` 헤더로 실제 대상을 확인한다.
+
+계약이 DB에 닿기 전에 거부하는 것: 36자를 넘는 `run_key`, `sha256:` 접두사가 붙은
+`config_hash`(CHAR(64)에서 잘림), payload에 없는 `risk_score_ref`/`alert_local_key` 참조,
+알 수 없는 필드명, 근거 행이 0개인 경보, `source_url`이나 `evidence_quote`가 없는 경보,
+**서로 다른 출처 2개 없는 `CRITICAL`**(단일 출처 확정 금지), payload 내 중복 `source_key`.
+멱등성은 `alert_validation_audit.source_key`(UNIQUE)로 보장하며 옛 스키마에서는
+`--ensure-schema`로 컬럼을 추가하고, 없으면 필드 비교로 강등된 뒤
+`idempotency=field_match`로 보고한다. 커밋 이후 공식 뷰 조회가 실패해도 쓰기는
+성공한 것이므로 결과는 `committed=true` + `views_error`로 돌아온다.
 
 공식 뷰 4개는 `TEST_*` 이슈·`test-fixture-v1`·`TEST-FIXTURE%` run·`fixture_review`를
 운영 성과 집계에서 제외한다. fixture 회귀는 베이스 테이블로 확인한다.
@@ -148,6 +236,31 @@ python scripts/db/manage_test_fixtures.py verify
 기존 `v_issue_geopolitical_risk_matrix`는 대중 관심도와 정부 발표의 **보조 진단**으로
 계속 유지합니다. 이 뷰는 임계값이 SQL에 고정되고 서로 다른 수집 시점의 값을 비교하므로,
 정식 Alert Level을 생성하는 용도로 쓰지 않습니다.
+
+`v_alert_validation_summary`는 2026-11-23부터 판정 범위를 분리 노출합니다.
+`audit_scope = 'alert_linked'`는 실제 경보에 연결된 판정, `'advisory_history'`는
+경보 없이 들어온 백테스트·톤검수 행입니다. `alert_precision_pct` 분모는
+**alert_linked 중 `confirmed`/`false_alarm` 완료 판정만** 사용하므로 백테스트 행으로
+100%가 만들어지지 않습니다. 화면 KPI는 `official_kpi_eligible = 1`인 행만 쓰세요
+(`VALIDATION_PLAN` §10.4.6의 "tev1 10건을 Human acceptance로 보고 금지" 대응).
+
+공식 뷰의 실제 운영 행 여부는 `python scripts/db/check_evidence_layer.py`가
+run 인벤토리·뷰 행 수·신선도·fixture 누출·스키마 드리프트·`issue_key` 표기 충돌까지
+한 번에 보고합니다(경고 있으면 exit 1). `--backend`로 대상을 고를 수 있고, 출력 헤더의
+`backend=`로 실제로 어디를 봤는지 확인하세요.
+
+**2026-11-30 양쪽 백엔드 실측**: 두 서버 모두 운영 `scoring_runs` 1건
+(`RS-20261027143228-3f787bb6`, 이슈 1개 `RSS_RUSSIA` / CRITICAL / `held_for_review`),
+`v_dashboard_current_alerts` 1행, `v_alert_evidence_trace` 6행, `v_signal_gap_trend` 1행.
+**실행 시각이 807시간(약 34일) 전**이라 대시보드는 Alert Level보다 먼저 `scored_at`을
+데이터 기준 시각으로 표시해야 합니다.
+
+차이 한 가지: `v_alert_validation_summary`는 **PG 6행 / MySQL 5행**입니다. PG는 collation이
+대소문자를 구분해 `Taiwan_Strait`(톤검수)와 `taiwan_strait`(백테스트)를 다른 그룹으로
+세는 반면, MySQL의 `utf8mb4_unicode_ci`는 하나로 합칩니다. 즉 **PG에서는 `issue_key`가
+바이트 단위로 일치해야 조인·집계가 붙습니다.** 표기 통일이 되기 전까지 대시보드는
+이 뷰의 행 수를 이슈 개수로 해석하지 마세요(`check_evidence_layer.py`가
+`issue_key 표기 변형` 경고로 이 쌍을 보고합니다).
 
 ### 5.1 기본 테이블 (10개)
 
