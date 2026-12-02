@@ -10,11 +10,14 @@
 - 반도체 시장/장비주/DRAM: `c:\dev\international-analysis\.venv\Scripts\python.exe scripts/collection/fetch_semiconductor_market.py`
 - 블루스카이 테크/규제 속보: `c:\dev\international-analysis\.venv\Scripts\python.exe scripts/collection/fetch_bluesky_public.py`
 - 조기경보 신호 전처리: `c:\dev\international-analysis\.venv\Scripts\python.exe scripts/automation/preprocess_signals.py`
+- DB 컨테이너 기동(PostgreSQL 16 + pgvector): `docker compose up -d` — 미기동 시 증거 계층은 MySQL(localhost:3306)로 폴백
 - 노션 전체 동기화: `c:\dev\international-analysis\.venv\Scripts\python.exe scripts/notion/notion_manager.py --all`
 
-## 3. MySQL MCP (`international_analysis` DB)
-- **Tools**: `mcp_mysql_execute_sql`, `mcp_mysql_get_schema_info`, `mcp_mysql_get_table_sample`
+## 3. Database & MCP (`international_analysis` DB)
+- **주 백엔드**: PostgreSQL 16 + pgvector (Docker `docker-compose.yml`) — 증거 계층은 `scripts/db/db_conn.py` 경유 **PG 우선·MySQL 폴백**(`--backend` 플래그). 권위 근거: `docs/current/DATABASE_SETUP.md` §3·§4, `docs/current/EVIDENCE_WRITER_CONTRACT.md`
+- **MCP Tools (MySQL)**: `mcp_mysql_execute_sql`, `mcp_mysql_get_schema_info`, `mcp_mysql_get_table_sample` — MCP의 PG 전환은 미결정(검토 필요)
 - **Key Tables**: `alert_events`, `rss_signal_gap`, `maritime_chokepoint_signals`, `cross_verified_events`, `financial_proxy`
+- **주의**: Docker Desktop 미기동 시 PG 접속 시도가 오래 블록될 수 있음(2026-12-02 실측) — DB 작업 전 `docker ps` 확인, 필요 시 `DB_BACKEND=mysql` 지정
 
 ## 4. Antigravity ↔ Qwen Code 병행 연동 규칙 (충돌 방지)
 1. **Worktree / 브랜치 격리**:
