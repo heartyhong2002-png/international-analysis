@@ -244,7 +244,8 @@ def _build_news_digest(news_df: pd.DataFrame, max_items: int = 6) -> str:
 
 
 def call_ollama(model_name: str, prompt: str, keep_alive: str = "15s") -> dict:
-    """16GB RAM 환경을 고려해 컨텍스트를 4096으로 제한하고 순차 실행 후 빠르게 메모리를 반환한다."""
+    """16GB RAM 환경을 고려해 컨텍스트를 2048로 제한하고 순차 실행 후 빠르게 메모리를 반환한다."""
+    import time
     print(f"    🤖 LLM 호출 중 ({model_name})...")
     payload = {
         "model": model_name,
@@ -253,26 +254,32 @@ def call_ollama(model_name: str, prompt: str, keep_alive: str = "15s") -> dict:
         "format": "json",
         "keep_alive": keep_alive,
         "options": {
-            "num_ctx": 4096,
+            "num_ctx": 2048,
             "temperature": 0.2,
         },
     }
-    try:
-        response = requests.post(OLLAMA_URL, json=payload, timeout=240)
-        if response.status_code == 200:
-            result = response.json().get("response", "")
-            return json.loads(result)
-        elif response.status_code == 404:
-            print(f"    ⚠️ '{model_name}' 모델이 설치되지 않았습니다. 기본 모델({MULTILINGUAL_EXTRACTOR_MODEL})로 우회합니다...")
-            payload["model"] = MULTILINGUAL_EXTRACTOR_MODEL
-            fallback_response = requests.post(OLLAMA_URL, json=payload, timeout=180)
-            if fallback_response.status_code == 200:
-                result = fallback_response.json().get("response", "")
+    for attempt in range(2):
+        try:
+            response = requests.post(OLLAMA_URL, json=payload, timeout=240)
+            if response.status_code == 200:
+                result = response.json().get("response", "")
                 return json.loads(result)
-        else:
-            print(f"    ⚠️ Ollama 에러: {response.status_code} - {response.text}")
-    except Exception as e:
-        print(f"    ⚠️ LLM 통신 실패 (Ollama가 실행 중인지 확인하세요): {e}")
+            elif response.status_code == 404:
+                print(f"    ⚠️ '{model_name}' 모델이 설치되지 않았습니다. 기본 모델({MULTILINGUAL_EXTRACTOR_MODEL})로 우회합니다...")
+                payload["model"] = MULTILINGUAL_EXTRACTOR_MODEL
+                fallback_response = requests.post(OLLAMA_URL, json=payload, timeout=180)
+                if fallback_response.status_code == 200:
+                    result = fallback_response.json().get("response", "")
+                    return json.loads(result)
+            elif response.status_code == 500 and attempt == 0:
+                print(f"    ⚠️ Ollama 500 (메모리 확보 대기 4초 후 재시도)...")
+                time.sleep(4)
+                continue
+            else:
+                print(f"    ⚠️ Ollama 에러: {response.status_code} - {response.text}")
+        except Exception as e:
+            print(f"    ⚠️ LLM 통신 실패 (Ollama가 실행 중인지 확인하세요): {e}")
+        break
 
     return {}
 
