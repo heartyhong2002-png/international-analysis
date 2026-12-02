@@ -45,8 +45,17 @@ INPUT_CSV = DATA_DIR / "rss_signal_gap_latest.csv"
 OUTPUT_JSON = DATA_DIR / "signal_gap_analysis.json"
 
 # 산식 버전을 결과에 함께 남겨 백테스트와 사람 검수 때 기준 변경을 추적한다.
-SCORING_VERSION = "early-warning-v1"
+SCORING_VERSION = "early-warning-v2"
 PIPELINE_VERSION = "3-tier-canonical-pivot-v1"
+
+# 안 B(2026-12-02 사용자 승인, VAL-20261123-02·03 후속): 검증 상태별 괴리 계수.
+# VALIDATION_PLAN §5 '괴리=탐색적 서술 차이' 원칙에 따라 미교차검증 괴리의
+# 경보 상향 기여를 제한한다. 계수값은 QA recheck(2026-12-07)에서 조정될 수 있다.
+VERIFICATION_GAP_FACTORS = {
+    "CROSS_VERIFIED": 1.0,
+    "PARTIALLY_CONFIRMED": 0.75,
+    "UNVERIFIED": 0.5,
+}
 
 
 def _clamp(value, low=0.0, high=100.0) -> float:
@@ -57,6 +66,17 @@ def _clamp(value, low=0.0, high=100.0) -> float:
         return low
 
 
+def _provisional_verification_state(official_count: int, independent_count: int, evidence_count: int) -> str:
+    """교차검증 계층 미연동 구간의 잠정 검증 상태(안 B, 2026-12-02 사용자 승인).
+
+    공식·독립 양측 신호와 근거 문장 2건 이상이면 PARTIALLY_CONFIRMED, 그 외
+    UNVERIFIED. CROSS_VERIFIED는 cross_verify_events 연동 후만 부여한다(후속 과제).
+    """
+    if official_count >= 1 and independent_count >= 1 and evidence_count >= 2:
+        return "PARTIALLY_CONFIRMED"
+    return "UNVERIFIED"
+
+
 def calculate_alert_assessment(
     discrepancy_score,
     official_count: int,
@@ -64,6 +84,7 @@ def calculate_alert_assessment(
     public_count: int = 0,
     consensus_agreement=None,
     evidence_count: int = 0,
+    verification_state=None,
 ) -> dict:
     """관측 신호를 0~100 위험 신호 점수와 단계화된 경보로 변환한다.
 
@@ -71,6 +92,10 @@ def calculate_alert_assessment(
     ``consensus_agreement``가 없다면 합의 점수는 0점으로 둔다. 즉, 미측정
     합의를 높은 신뢰도로 간주하지 않는다. 공식/독립 두 흐름이 모두 없거나
     근거가 충분하지 않으면 어떤 점수도 경보 승격의 근거가 될 수 없다.
+
+    ``verification_state``가 주어지면 괴리 점수에 검증 상태 계수를 곱한다(안 B).
+    미지정(None)은 기존 호출 호환을 위해 계수 1.0, 알 수 없는 상태값은
+    UNVERIFIED(0.5)로 취급해 미검증 괴리가 상향 입력으로 과대 반영되지 않게 한다.
     """
     official_count = max(0, int(official_count or 0))
     independent_count = max(0, int(independent_count or 0))
@@ -82,6 +107,13 @@ def calculate_alert_assessment(
     # 비교할 양쪽 신호가 모두 있을수록 LLM이 낸 괴리 수치를 신뢰할 수 있다.
     comparability = min(1.0, min(official_count, independent_count) / 3.0)
     signal_gap_score = round(_clamp(discrepancy_score) * (0.5 + 0.5 * comparability), 1)
+    if verification_state is None:
+        gap_factor = 1.0
+    else:
+        gap_factor = VERIFICATION_GAP_FACTORS.get(
+            verification_state, VERIFICATION_GAP_FACTORS["UNVERIFIED"]
+        )
+    signal_gap_score = round(signal_gap_score * gap_factor, 1)
     volume_score = min(100.0, total_items / 15.0 * 100.0)
     coverage_score = min(100.0, source_groups / 3.0 * 60.0 + min(evidence_count, 6) / 6.0 * 40.0)
     agreement_score = _clamp(consensus_agreement) if consensus_agreement is not None else 0.0
@@ -116,6 +148,8 @@ def calculate_alert_assessment(
         "scoring_version": SCORING_VERSION,
         "risk_signal_score": risk_signal_score,
         "signal_gap_score": signal_gap_score,
+        "verification_state": verification_state,
+        "gap_verification_factor": gap_factor,
         "evidence_coverage": round(coverage_score, 1),
         "source_diversity": source_groups,
         "source_item_count": total_items,
@@ -317,6 +351,9 @@ def analyze_signal_gap():
                 official_count=len(official_news),
                 independent_count=len(independent_news),
                 evidence_count=0,
+                verification_state=_provisional_verification_state(
+                    len(official_news), len(independent_news), 0
+                ),
             )
             print(f"    ⚠️ {region}: 비교 자료가 부족함 — {assessment['alert_level']}")
             results[region] = {
@@ -354,6 +391,9 @@ def analyze_signal_gap():
             official_count=len(official_news),
             independent_count=len(independent_news),
             evidence_count=len(evidence_phrases),
+            verification_state=_provisional_verification_state(
+                len(official_news), len(independent_news), len(evidence_phrases)
+            ),
         )
         narrative_en = analysis_s1.get("narrative_differences") or "LLM Analysis Failed"
         print(f"    ✅ 1단계 완료! 신호 괴리: {assessment['signal_gap_score']}/100 · 경보: {assessment['alert_level']}")

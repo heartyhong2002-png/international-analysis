@@ -363,6 +363,7 @@ def compute_formula(case: dict) -> tuple[dict, str]:
         public_count=case["public_count"],
         consensus_agreement=case["consensus_agreement"],
         evidence_count=case["evidence_count"],
+        verification_state=case["verification_state"],
     )
     formula_en = KO_TO_EN_ALERT.get(formula["alert_level"], "INSUFFICIENT_EVIDENCE")
     return formula, formula_en
