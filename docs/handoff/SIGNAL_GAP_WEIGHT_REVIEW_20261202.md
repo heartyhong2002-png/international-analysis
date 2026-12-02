@@ -51,3 +51,12 @@
 - 동결 10건은 합성 벤치마크(VAL-20261123-04·05·06: placeholder URL·날짜 불일치·섹션 레벨 URL 다수)로, 실데이터 기반 검증이 아님.
 - 사람 라벨 5건 모두 단일 검수자 잠정(`single_reviewer_provisional`)·open review(눈가림 미적용).
 - 안 B의 계수(0.75/0.5)는 임의 선정값이며 민감도 분석 미실시.
+
+## 7. 실행 결과 (2026-12-02 사용자 승인 — 안 B 구현)
+
+- **구현 완료**: `calculate_alert_assessment`에 `verification_state` 선택 인자 + `VERIFICATION_GAP_FACTORS`(CROSS_VERIFIED 1.0 / PARTIALLY_CONFIRMED 0.75 / UNVERIFIED 0.5) 적용. `SCORING_VERSION` → **`early-warning-v2`**. 미지정(None)은 계수 1.0으로 하위 호환(`analyze_signals.py` 등 기존 호출 무영향), 미등록 상태값은 UNVERIFIED(0.5) 처리.
+- **생산 경로 잠정 매핑**: `_provisional_verification_state` — 공식·독립 양측 신호 + 근거 문장 ≥2 → PARTIALLY_CONFIRMED, 그 외 UNVERIFIED. CROSS_VERIFIED는 `cross_verify_events` 연동 후만 부여(후속 과제). 11-30 실행 입력 재현 시 4권역 '경보' 단계 유지, 점수만 하향(69.7→63.9).
+- **백테스트 연결**: `backtest_tev1.compute_formula`가 동결 사례의 `verification_state`를 전달. 오프라인 검증 전 건 통과 — UKR-02·TWN-01 고경보→경보(QA revise 부합), accept 3건·CROSS_VERIFIED 고경보 3건 무손상, **TWN-02 경보→주의(부작용 확정)**.
+- **TWN-02 처리**: 기존 v1 큐(`data/validation/pending_backtest_review_stage1.csv`)에 FORMULA_REVIEW로 이미 포함 — QA가 recheck(2026-12-07)에서 검토한다. v2 산식으로는 주의(T8 표본)로 내려가므로 **QA 검토 전까지 v1 큐를 재생성하지 않는다**.
+- **라이브 tev1 재감사 보류**: 자유 RAM 2.2GB < tev1 로딩 요구 ~4.5GB. 메모리 확보 후 `backtest_tev1.py` 재실행 필요(쓰기 가드가 11-13 검증 이력을 보호). 재감사 전까지 v2 수치는 동결 입력에 대한 산식 실측이며 advisory — 게이트 G4 미충족 상태의 성능 주장 금지 유지.
+- 계수값(0.75/0.5)은 사용자 승인 하 구현된 **잠정값** — QA recheck 2026-12-07에서 조정 가능. 조정 시 `SCORING_VERSION` 재상향 및 재감사 필수.
