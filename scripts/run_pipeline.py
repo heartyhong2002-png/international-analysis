@@ -128,6 +128,8 @@ def main():
                          help="미국 의회(Congress.gov API v3) 법안·CRS 보고서 수집 (기본값: 실행하지 않음)")
     parser.add_argument("--with-govinfo", action="store_true",
                          help="미국 정부 공식 간행물(GovInfo API) 청문회·법률·보고서 수집 (기본값: 실행하지 않음)")
+    parser.add_argument("--with-sec-edgar", action="store_true",
+                         help="SEC EDGAR 핵심 반도체·AI 기업 분기/연간 실적 공시 수집 (기본값: 실행하지 않음)")
     parser.add_argument("--with-x", action="store_true",
                          help="공식 X API recent search 1페이지 수집 (유료·종량제, 기본값: 실행하지 않음)")
     parser.add_argument("--sync-notion", action="store_true",
@@ -200,6 +202,8 @@ def main():
             steps.append(("미국 의회(Congress.gov API v3) 법안·CRS 보고서 수집", "collection/fetch_congress_gov.py", []))
         if args.with_govinfo:
             steps.append(("미국 정부 공식 간행물(GovInfo API) 수집", "collection/fetch_govinfo.py", []))
+        if args.with_sec_edgar:
+            steps.append(("SEC EDGAR 반도체·AI 기업 실적 공시 수집", "collection/fetch_sec_edgar.py", []))
         if args.with_x:
             steps.append(("X 공개 정보환경 신호 (공식 API, 1페이지)", "collection/fetch_x_public.py", []))
         if not args.skip_cross_verification:

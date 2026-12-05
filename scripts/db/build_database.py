@@ -1219,6 +1219,10 @@ def load_us_gov_apis(conn):
             "GovInfo_API",
             os.path.join(_PROJECT_ROOT, "data", "govinfo", "govinfo_latest.json"),
         ),
+        (
+            "SEC_EDGAR_API",
+            os.path.join(_PROJECT_ROOT, "data", "sec_edgar", "sec_edgar_latest.json"),
+        ),
     ]
 
     for source_label, json_path in sources:

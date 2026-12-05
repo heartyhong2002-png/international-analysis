@@ -242,6 +242,141 @@ def fetch_congress_documents(limit: int = 20) -> tuple[list[dict[str, Any]], dic
             print(f"  ✓ [/crsreport] {added}건 수집 완료")
             endpoint_receipts.append({"endpoint": "/v3/crsreport", "http_status": 200, "status": "SUCCESS", "items": added, "error": None})
 
+        time.sleep(0.25)
+
+        # 3. 의회 청문회 (/v3/hearing) — 상위 10건은 상세 엔드포인트로 제목 보강
+        data, err, status_code = _fetch_endpoint(
+            session,
+            "hearing",
+            api_key,
+            {"format": "json", "limit": min(limit, 10)},
+        )
+        if err:
+            print(f"  ⚠️ [/hearing] 수집 실패: {err}")
+            endpoint_receipts.append({"endpoint": "/v3/hearing", "http_status": status_code, "status": "FAILED", "items": 0, "error": err[:160]})
+        else:
+            hearings = data.get("hearings", []) if isinstance(data, dict) else []
+            added = 0
+            for h in hearings:
+                congress = str(h.get("congress") or "")
+                chamber = (h.get("chamber") or "").strip()
+                jacket = str(h.get("jacketNumber") or "")
+                h_num = str(h.get("number") or "")
+                doc_id = f"HRG-{congress}-{chamber}-{jacket or h_num}"
+                if doc_id in seen_ids:
+                    continue
+                seen_ids.add(doc_id)
+
+                update_date = (h.get("updateDate") or "")[:10]
+                api_url = h.get("url") or ""
+                title = f"{chamber} Hearing {congress}-{h_num or jacket}".strip()
+                pub_date = update_date
+                if api_url:
+                    try:
+                        det_resp = session.get(api_url, params={"format": "json"}, headers={"X-Api-Key": api_key, "Accept": "application/json"}, timeout=15)
+                        if det_resp.status_code == 200:
+                            det = det_resp.json().get("hearing", {})
+                            title = (det.get("title") or title).strip()
+                            dates = det.get("dates") or []
+                            if dates and isinstance(dates[0], dict) and dates[0].get("date"):
+                                pub_date = str(dates[0]["date"])[:10]
+                    except Exception:
+                        pass
+                    time.sleep(0.15)
+
+                source_url = f"https://www.govinfo.gov/app/details/CHRG-{congress}{chamber[:1].lower()}hrg{jacket}" if (congress and chamber and jacket) else api_url
+                summary = f"[{chamber} Hearing | Congress {congress}] {title}".strip()
+                content_hash = hashlib.sha256(f"{doc_id}|{pub_date}|{title}".encode("utf-8", errors="ignore")).hexdigest()[:16]
+                documents.append({
+                    "source_id": SOURCE_ID,
+                    "relationship_role": RELATIONSHIP_ROLE,
+                    "packet": PACKET,
+                    "document_id": doc_id,
+                    "doc_type": "congressional_hearing",
+                    "congress": congress,
+                    "chamber": chamber,
+                    "title": title,
+                    "publication_date": pub_date,
+                    "latest_action": f"Updated {update_date}",
+                    "summary": summary,
+                    "source_url": source_url,
+                    "api_url": api_url,
+                    "issue_tags": ";".join(tag_issue(title, summary)),
+                    "content_hash": content_hash,
+                    "observed_at": observed_at,
+                    "license_access_note": LICENSE_NOTE,
+                })
+                added += 1
+            print(f"  ✓ [/hearing] {added}건 수집 완료")
+            endpoint_receipts.append({"endpoint": "/v3/hearing", "http_status": 200, "status": "SUCCESS", "items": added, "error": None})
+
+        time.sleep(0.25)
+
+        # 4. 의회 위원회 보고서 (/v3/committee-report)
+        data, err, status_code = _fetch_endpoint(
+            session,
+            "committee-report",
+            api_key,
+            {"format": "json", "limit": min(limit, 15)},
+        )
+        if err:
+            print(f"  ⚠️ [/committee-report] 수집 실패: {err}")
+            endpoint_receipts.append({"endpoint": "/v3/committee-report", "http_status": status_code, "status": "FAILED", "items": 0, "error": err[:160]})
+        else:
+            cmte_reports = data.get("reports", []) if isinstance(data, dict) else []
+            added = 0
+            for cr in cmte_reports:
+                congress = str(cr.get("congress") or "")
+                rtype = (cr.get("type") or "").upper()
+                rnum = str(cr.get("number") or "")
+                citation = (cr.get("citation") or f"{rtype} {congress}-{rnum}").strip()
+                doc_id = f"CRPT-{congress}-{rtype}-{rnum}"
+                if doc_id in seen_ids:
+                    continue
+                seen_ids.add(doc_id)
+
+                chamber = cr.get("chamber") or ""
+                update_date = (cr.get("updateDate") or "")[:10]
+                api_url = cr.get("url") or ""
+                title = f"Committee Report {citation}".strip()
+                if api_url:
+                    try:
+                        det_resp = session.get(api_url, params={"format": "json"}, headers={"X-Api-Key": api_key, "Accept": "application/json"}, timeout=15)
+                        if det_resp.status_code == 200:
+                            det_list = det_resp.json().get("committeeReports", [])
+                            if det_list and isinstance(det_list[0], dict):
+                                title = (det_list[0].get("title") or title).strip()
+                    except Exception:
+                        pass
+                    time.sleep(0.15)
+
+                slug = "house-report" if rtype.startswith("H") else "senate-report"
+                source_url = f"https://www.congress.gov/congressional-report/{congress}th-congress/{slug}/{rnum}" if (congress and rnum) else api_url
+                summary = f"[{chamber} {citation}] {title}".strip()
+                content_hash = hashlib.sha256(f"{doc_id}|{update_date}|{title}".encode("utf-8", errors="ignore")).hexdigest()[:16]
+                documents.append({
+                    "source_id": SOURCE_ID,
+                    "relationship_role": RELATIONSHIP_ROLE,
+                    "packet": PACKET,
+                    "document_id": doc_id,
+                    "doc_type": "committee_report",
+                    "congress": congress,
+                    "chamber": chamber,
+                    "title": title,
+                    "publication_date": update_date,
+                    "latest_action": citation,
+                    "summary": summary,
+                    "source_url": source_url,
+                    "api_url": api_url,
+                    "issue_tags": ";".join(tag_issue(title, summary)),
+                    "content_hash": content_hash,
+                    "observed_at": observed_at,
+                    "license_access_note": LICENSE_NOTE,
+                })
+                added += 1
+            print(f"  ✓ [/committee-report] {added}건 수집 완료")
+            endpoint_receipts.append({"endpoint": "/v3/committee-report", "http_status": 200, "status": "SUCCESS", "items": added, "error": None})
+
     any_ok = any(ep["status"] == "SUCCESS" for ep in endpoint_receipts)
     overall_status = "SUCCESS" if (any_ok and all(ep["status"] == "SUCCESS" for ep in endpoint_receipts)) else ("PARTIAL" if any_ok else "FAILED")
     return documents, {"status": overall_status, "endpoints": endpoint_receipts, "error": None}
