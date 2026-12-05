@@ -94,6 +94,7 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 
 | Status | Owner | Area | Files | Task | Last Updated |
 | --- | --- | --- | --- | --- | --- |
+| done | ANTIGRAVITY | portfolio / narrative-sync | `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md`, `docs/current/PORTFOLIO_AND_REPORT_GUIDE.md`, `AGENT_SYNC.md` | 2026-12-03 기준 포트폴리오·발표 서사 최신화(피벗 서사, 로컬 4모델+550B Ultra+블라인드 HITL, PG16+pgvector 듀얼 백엔드 `evidence-contract-v1`, `EPSG:6933` 300km 버퍼 GIS 프로토타입 반영; `prof_kang_project/` 분리 유지 및 미완료 수치 과장 금지) | 2026-12-03 |
 | done | Qwen Code / DB·검증 저장소 | db / evidence-layer-dual-backend | `scripts/db/evidence_writer.py`, `scripts/db/check_evidence_layer.py`, `scripts/db/manage_test_fixtures.py`, `tests/test_evidence_writer_e2e.py`, `docs/current/DATABASE_SETUP.md`, `docs/current/EVIDENCE_WRITER_CONTRACT.md` | 증거 계층 4종을 `db_conn.py` 경유 **PostgreSQL 우선·MySQL 폴백**으로 이관(방언 헬퍼 5종), `--backend` 플래그 신설, e2e를 양쪽 스크래치 DB에서 실행하도록 확장(각 21항목 ALL PASS), DATABASE_SETUP §3·§4를 PG 원천 기준으로 개편하고 방언 차이표 신설 | 2026-11-30 |
 | done | ANTIGRAVITY | db / docker-postgres-pgvector-migration | `docker-compose.yml`, `scripts/db/postgres_schema.sql`, `scripts/db/postgres_new_tables.sql`, `scripts/db/migrate_mysql_to_postgres.py`, `scripts/db/load_new_datasets_to_postgres.py` | Docker 기반 PostgreSQL 16 + `pgvector 0.8.0` 컨테이너 구축, 기존 MySQL 31개 테이블(12,592건)·14개 뷰 전체 이관 검증(불일치 0건) 및 신규 8개 데이터셋(반도체·블루스카이·5W1H 정형신호·연방관보·의회·GovInfo·공간신호, +937건, 총 39개 테이블 13,529건) JSONB+GIN 적재 완료 | 2026-11-25 |
 | done | Qwen Code / DB·검증 저장소 | db / evidence-contract-v1 | `docs/current/EVIDENCE_WRITER_CONTRACT.md`, `docs/current/DATABASE_SETUP.md`, `scripts/db/evidence_writer.py`, `scripts/db/load_validation_audit.py`, `scripts/db/check_evidence_layer.py`, `scripts/db/create_views.sql`, `scripts/db/build_database.py`, `tests/test_evidence_contract.py`, `tests/test_evidence_writer_e2e.py` | 증거 계층 입력 계약 확정: writer가 §5 근거 요건·§10.4.7 검수 완료 게이트를 DB 전에 강제, `local_key`/`source_key`로 오연결·재적재 차단, `v_alert_validation_summary` KPI 범위 분리, 읽기 전용 점검 CLI 신설 | 2026-11-23 |
@@ -1275,3 +1276,13 @@ un_pipeline.py에 --skip-chokepoints, --skip-cross-verification 등 플래그 �
   - 2. Airflow 내부 DB(PostgreSQL)는 스케줄러 관리용으로 격리되고, 비즈니스 공급망 데이터는 기존 MySQL 및 `data/` 로컬 파일로 정상 적재됨을 검증.
 - 다음 작업: Airflow 웹 콘솔에서 전체 DAG 트리거 실행 테스트 및 모니터링.
 - 주의할 점: 프로덕션 배포 시 추가 pip 패키지는 커스텀 이미지 빌드로 이관 권장.
+
+## 2026-12-03 [ANTIGRAVITY / 포트폴리오 · 발표 정리 세션]
+
+- 한 일: `PROJECT_CONTEXT.md`, `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md`, `docs/current/LLM_SYSTEM_SUMMARY.md`, `AGENT_SYNC.md` 상단, `docs/current/DATABASE_SETUP.md`, `scripts/analysis/spatial_risk_overlay.py`를 점검하고 개인 포트폴리오·발표 문서를 최신 자산 기준으로 업데이트함.
+- 바꾼 파일: `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md`, `docs/current/PORTFOLIO_AND_REPORT_GUIDE.md`, `AGENT_SYNC.md`.
+- 확인한 것:
+  - 예측 폐기 → 조기경보 피벗 서사, 로컬 4모델(`tev1`·`gemma2`·`nemotron-3-nano`·`mistral`) + `550B Ultra` 2차 감사 + 블라인드 HITL 검수(`§10.4.3`), Docker PostgreSQL 16 + `pgvector 0.8.0` 듀얼 백엔드(`evidence-contract-v1`), `geopandas` `EPSG:6933` 300km 버퍼 GIS 프로토타입(`spatial_risk_overlay.py`)을 개인 포트폴리오 서사·슬라이드·가이드에 반영함.
+  - `prof_kang_project/` 파일은 일절 수정·혼합하지 않았으며, 미완료/대기 상태인 Stage 1 잠금 KPI·`deepseek-r1` 비교 실측·GIS 운영 검증을 완성 수치처럼 과장하지 않도록 주의 문구를 명시함.
+- 다음 작업: Stage 1 블라인드 검수 완료 및 `spatial_risk_overlay.py` 실측 실행 결과가 확정되면 해당 수치만 발표 자료에 추가 반영.
+- 주의할 점: `docs/advisor_meeting/EXPERT_VALIDATION_REPORT.md`·`.docx` 및 `공부용/`의 기존 dirty/untracked 상태는 본 세션에서 건드리지 않음.
