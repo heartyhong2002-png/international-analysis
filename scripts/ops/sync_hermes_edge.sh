@@ -10,7 +10,7 @@ HERMES_HOME="${HOME}/.hermes"
 
 echo "[1/3] Git 저장소 최신 설정 가져오는 중..."
 cd "$REPO_ROOT"
-git pull --ff-only origin cursor/actions-light-collection || git pull origin cursor/actions-light-collection || true
+git pull --ff-only origin main || git pull origin main || true
 
 echo "[2/3] config.yaml 반영 중 (.env는 보존됨)..."
 mkdir -p "$HERMES_HOME"

@@ -253,9 +253,9 @@ def sync_to_git(branch: str | None = None) -> bool:
 
         if not branch:
             br_proc = _git(["rev-parse", "--abbrev-ref", "HEAD"], timeout=15)
-            branch = (br_proc.stdout or "").strip() or "cursor/actions-light-collection"
+            branch = (br_proc.stdout or "").strip() or "main"
         if branch == "HEAD":
-            print("  ⚠️ detached HEAD 상태입니다. --branch cursor/actions-light-collection 을 지정하세요.")
+            print("  ⚠️ detached HEAD 상태입니다. --branch main 을 지정하세요.")
             return False
 
         # data/ 파일은 방금 수집한 최신 스냅샷이므로 rebase 시 -X theirs(리베이스에서 재적용되는 현재 커밋 우선)로 자동 해결

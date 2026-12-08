@@ -29,7 +29,7 @@ MD 보드와 handoff 문서로 조율 → "자기 담당 파일 건드리지 말
    목적·배경·필독 파일·파일 스코프·금지사항·검증 명령·출력 형식을 모두 프롬프트에 담는다.
    "알아서 조사해서 고쳐와" 식의 이해 위임(no delegation of understanding)은 금지.
 3. **서브세션은 커밋·보드 수정 금지.** 커밋은 컨트롤타워가 전용 `qwen/*` 브랜치
-   (`.qwen/worktrees/*`)에서만 한다. 메인 브랜치(`cursor/actions-light-collection`)
+   (`.qwen/worktrees/*`)에서만 한다. 메인 브랜치(`main`)
    병합·`origin` 푸시와 `AGENT_SYNC.md` 보드 발행은 **통합 시점에 사용자**가 수행한다
    (`AGENTS.md` §4 Antigravity ↔ Qwen Code 병행 연동 규칙, 2026-11-27). 충돌 가능성이
    구조적으로 사라진다.
@@ -97,7 +97,7 @@ canonical_signals_high_purity_latest.json의 who 미상률 수치 변화 확인(
 
 ## 7. 컨트롤타워 소비 루프
 
-0. 기준선 동기화: `git fetch origin` 후 `qwen/*` 브랜치를 `origin/cursor/actions-light-collection`
+0. 기준선 동기화: `git fetch origin` 후 `qwen/*` 브랜치를 `origin/main`
    tip에 `--ff-only`로 정렬한다. 그 다음 `git status -sb`(메인)와 `AGENT_SYNC.md` 보드 상단의
    `in-progress` 줄로 Antigravity 점유 파일을 확인한다 (`AGENTS.md` §4).
 1. 과제 분해: 파일 스코프가 겹치지 않게 쪼갠다. Antigravity `in-progress` 레인은 파견 대상에서 배제.

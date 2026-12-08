@@ -7,7 +7,7 @@ set -uo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR"
 
-BRANCH="${EDGE_GIT_BRANCH:-cursor/actions-light-collection}"
+BRANCH="${EDGE_GIT_BRANCH:-main}"
 
 echo "=========================================================="
 echo "Galaxy S20 Ultra 24/7 Edge Collection Node Starter"
