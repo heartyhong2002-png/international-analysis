@@ -3,8 +3,8 @@
   "source_id": "us_congress_gov_api",
   "relationship_role": "domestic_us",
   "packet": "A",
-  "observed_at": "2026-11-17T15:04:30.722927+00:00",
-  "total_items_collected": 40,
+  "observed_at": "2026-12-05T11:56:49.079474+00:00",
+  "total_items_collected": 65,
   "status": "SUCCESS",
   "endpoints": [
     {
@@ -19,6 +19,20 @@
       "http_status": 200,
       "status": "SUCCESS",
       "items": 20,
+      "error": null
+    },
+    {
+      "endpoint": "/v3/hearing",
+      "http_status": 200,
+      "status": "SUCCESS",
+      "items": 10,
+      "error": null
+    },
+    {
+      "endpoint": "/v3/committee-report",
+      "http_status": 200,
+      "status": "SUCCESS",
+      "items": 15,
       "error": null
     }
   ],

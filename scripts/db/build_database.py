@@ -432,9 +432,11 @@ def create_schema(conn):
             evidence_sufficiency  VARCHAR(30) NULL,
             rationale             TEXT NOT NULL,
             reference_url         TEXT NULL,
+            source_key            VARCHAR(191) NULL,
             created_at            DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
             INDEX idx_alert_validation_issue_time (issue_key, reviewed_at),
             INDEX idx_alert_validation_verdict (verdict),
+            UNIQUE KEY uq_alert_validation_source_key (source_key),
             FOREIGN KEY (alert_event_id) REFERENCES alert_events(id)
                 ON DELETE SET NULL
         ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4
@@ -1216,6 +1218,10 @@ def load_us_gov_apis(conn):
         (
             "GovInfo_API",
             os.path.join(_PROJECT_ROOT, "data", "govinfo", "govinfo_latest.json"),
+        ),
+        (
+            "SEC_EDGAR_API",
+            os.path.join(_PROJECT_ROOT, "data", "sec_edgar", "sec_edgar_latest.json"),
         ),
     ]
 

@@ -59,6 +59,7 @@ LICENSE_NOTE = "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US
 COLLECTIONS = [
     ("GAOREPORTS", "gao_report", "미국 회계감사원(GAO) 공식 보고서"),
     ("CHRG", "congressional_hearing", "미국 의회 청문회"),
+    ("CRPT", "committee_report", "미국 의회 위원회 보고서"),
     ("CREC", "congressional_record", "미국 의회 기록"),
     ("PLAW", "public_law", "미국 공법·법률"),
     ("CPD", "presidential_document", "미국 대통령 공식 문서"),
@@ -190,6 +191,68 @@ def fetch_govinfo_documents(days: int = 14, page_size: int = 15) -> tuple[list[d
                 })
 
             time.sleep(0.3)  # Rate limit 준수
+
+        # 타겟 검색 레인: 엔비디아·젠슨 황·반도체·수출통제 관련 의회 청문회·보고서
+        try:
+            s_resp = session.post(
+                f"{BASE_URL}/search",
+                params={"api_key": api_key},
+                json={
+                    "query": '("Jensen Huang" OR NVIDIA OR semiconductor OR "export control") AND collection:(CHRG OR CRPT OR GAOREPORTS) AND publishdate:range(2024-01-01,)',
+                    "pageSize": min(page_size, 15),
+                    "offsetMark": "*",
+                },
+                headers={"Accept": "application/json", "User-Agent": "InternationalAnalysisBot/1.0 (OSINT Research)"},
+                timeout=25,
+            )
+            if s_resp.status_code == 200:
+                s_results = s_resp.json().get("results", [])
+                s_added = 0
+                for pkg in s_results:
+                    pkg_id = str(pkg.get("packageId") or "").strip()
+                    if not pkg_id or pkg_id in seen_pkg_ids:
+                        continue
+                    seen_pkg_ids.add(pkg_id)
+
+                    title = (pkg.get("title") or "").strip()
+                    col_code = str(pkg.get("collectionCode") or "CHRG")
+                    date_issued = (pkg.get("dateIssued") or pkg.get("lastModified") or "")[:10]
+                    last_mod = pkg.get("lastModified") or ""
+                    source_url = f"https://www.govinfo.gov/app/details/{pkg_id}"
+                    pdf_url = f"https://www.govinfo.gov/content/pkg/{pkg_id}/pdf/{pkg_id}.pdf"
+                    doc_type = "targeted_semiconductor_hearing_report"
+                    summary = f"[GovInfo Search | {col_code}] Issued: {date_issued} | Package: {pkg_id}".strip()
+                    content_hash = hashlib.sha256(f"{pkg_id}|{last_mod}|{title}".encode("utf-8", errors="ignore")).hexdigest()[:16]
+                    documents.append({
+                        "source_id": SOURCE_ID,
+                        "relationship_role": RELATIONSHIP_ROLE,
+                        "packet": PACKET,
+                        "package_id": pkg_id,
+                        "collection_code": col_code,
+                        "doc_type": doc_type,
+                        "doc_class": col_code,
+                        "congress": str(pkg.get("congress") or ""),
+                        "title": title,
+                        "publication_date": date_issued,
+                        "last_modified": last_mod,
+                        "summary": summary,
+                        "source_url": source_url,
+                        "pdf_url": pdf_url,
+                        "api_url": pkg.get("packageLink") or "",
+                        "issue_tags": ";".join(tag_issue(title, doc_type)),
+                        "content_hash": content_hash,
+                        "observed_at": observed_at,
+                        "license_access_note": LICENSE_NOTE,
+                    })
+                    s_added += 1
+                print(f"  ✓ [SEARCH: NVIDIA/Semiconductor] {s_added}건 수집 완료")
+                collection_receipts.append({"collection": "SEARCH_NVIDIA_SEMICONDUCTOR", "http_status": 200, "status": "SUCCESS", "items": s_added, "error": None})
+            else:
+                print(f"  ⚠️ [SEARCH] HTTP {s_resp.status_code}: {s_resp.text[:120]}")
+                collection_receipts.append({"collection": "SEARCH_NVIDIA_SEMICONDUCTOR", "http_status": s_resp.status_code, "status": "FAILED", "items": 0, "error": s_resp.text[:160]})
+        except Exception as exc:
+            print(f"  ⚠️ [SEARCH] 예외: {exc}")
+            collection_receipts.append({"collection": "SEARCH_NVIDIA_SEMICONDUCTOR", "http_status": None, "status": "FAILED", "items": 0, "error": str(exc)[:160]})
 
     any_ok = any(c["status"] == "SUCCESS" for c in collection_receipts)
     overall_status = "SUCCESS" if (any_ok and all(c["status"] == "SUCCESS" for c in collection_receipts)) else ("PARTIAL" if any_ok else "FAILED")

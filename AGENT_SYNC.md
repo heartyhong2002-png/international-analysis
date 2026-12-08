@@ -34,6 +34,15 @@ ANTIGRAVITY는 주로 다음 작업을 맡긴다.
 
 두 도구가 같은 파일을 동시에 고치지 않는 것이 원칙이다.
 
+### Qwen Code (컨트롤타워 + 서브세션 파견, 2026-11-22~)
+
+Qwen Code는 독립 챗세션을 여러 개 여는 분업 대신, 컨트롤타워 세션 하나가 트랙 작업을
+서브세션으로 파견(`create_sub_session`)하고 결과를 수신해 diff 리뷰·검증·커밋·보드 반영까지
+단일 수행한다. 프로토콜: `docs/current/CONTROL_TOWER_ORCHESTRATION.md`.
+
+- 서브세션은 커밋·push·`AGENT_SYNC.md` 수정 금지 — 보드 발행 권한은 컨트롤타워에 단일화.
+- 외부 도구(Cursor/ANTIGRAVITY) 세션이 병존하는 기간엔 기존 §A/§B 규약이 그대로 유효하다.
+
 ## Synchronization Protocol
 
 Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction → `C:\dev\international-analysis`)를 쓰더라도, **대화 컨텍스트·미커밋·fetch 시점**이 다르면 “최신”이 어긋나 보인다. 아래 두 모드를 구분한다.
@@ -85,6 +94,15 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 
 | Status | Owner | Area | Files | Task | Last Updated |
 | --- | --- | --- | --- | --- | --- |
+| done | ANTIGRAVITY | portfolio / narrative-sync | `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md`, `docs/current/PORTFOLIO_AND_REPORT_GUIDE.md`, `AGENT_SYNC.md` | 2026-12-03 기준 포트폴리오·발표 서사 최신화(피벗 서사, 로컬 4모델+550B Ultra+블라인드 HITL, PG16+pgvector 듀얼 백엔드 `evidence-contract-v1`, `EPSG:6933` 300km 버퍼 GIS 프로토타입 반영; `prof_kang_project/` 분리 유지 및 미완료 수치 과장 금지) | 2026-12-03 |
+| done | Qwen Code / DB·검증 저장소 | db / evidence-layer-dual-backend | `scripts/db/evidence_writer.py`, `scripts/db/check_evidence_layer.py`, `scripts/db/manage_test_fixtures.py`, `tests/test_evidence_writer_e2e.py`, `docs/current/DATABASE_SETUP.md`, `docs/current/EVIDENCE_WRITER_CONTRACT.md` | 증거 계층 4종을 `db_conn.py` 경유 **PostgreSQL 우선·MySQL 폴백**으로 이관(방언 헬퍼 5종), `--backend` 플래그 신설, e2e를 양쪽 스크래치 DB에서 실행하도록 확장(각 21항목 ALL PASS), DATABASE_SETUP §3·§4를 PG 원천 기준으로 개편하고 방언 차이표 신설 | 2026-11-30 |
+| done | ANTIGRAVITY | db / docker-postgres-pgvector-migration | `docker-compose.yml`, `scripts/db/postgres_schema.sql`, `scripts/db/postgres_new_tables.sql`, `scripts/db/migrate_mysql_to_postgres.py`, `scripts/db/load_new_datasets_to_postgres.py` | Docker 기반 PostgreSQL 16 + `pgvector 0.8.0` 컨테이너 구축, 기존 MySQL 31개 테이블(12,592건)·14개 뷰 전체 이관 검증(불일치 0건) 및 신규 8개 데이터셋(반도체·블루스카이·5W1H 정형신호·연방관보·의회·GovInfo·공간신호, +937건, 총 39개 테이블 13,529건) JSONB+GIN 적재 완료 | 2026-11-25 |
+| done | Qwen Code / DB·검증 저장소 | db / evidence-contract-v1 | `docs/current/EVIDENCE_WRITER_CONTRACT.md`, `docs/current/DATABASE_SETUP.md`, `scripts/db/evidence_writer.py`, `scripts/db/load_validation_audit.py`, `scripts/db/check_evidence_layer.py`, `scripts/db/create_views.sql`, `scripts/db/build_database.py`, `tests/test_evidence_contract.py`, `tests/test_evidence_writer_e2e.py` | 증거 계층 입력 계약 확정: writer가 §5 근거 요건·§10.4.7 검수 완료 게이트를 DB 전에 강제, `local_key`/`source_key`로 오연결·재적재 차단, `v_alert_validation_summary` KPI 범위 분리, 읽기 전용 점검 CLI 신설 | 2026-11-23 |
+| done | ANTIGRAVITY | spatial / geopandas-risk-overlay | `config/spatial/supply_chain_assets.geojson`, `scripts/analysis/spatial_risk_overlay.py`, `AGENT_SYNC.md` | `geopandas 1.2.0` 설치 및 지적학·GIS 공간 리스크 중첩 프로토타입 구축 (5대 해협 Polygon + 6대 반도체·희토류 거점 Point, `EPSG:4326`→`EPSG:6933` 미터 투영 300km 버퍼·`gpd.sjoin` 교차·최단거리 산출, 실행 테스트 대기) | 2026-11-23 |
+| done | Qwen Code / 검증·QA | validation / tev1-review-and-cross-audit | `data/validation_backtest_log.csv`, `data/false_alarm_missed_signal_log.csv`, `AGENT_SYNC.md` | tev1 불일치 5건 검수 판정 append(revise 2·accept 3, 단일 검수자 잠정)·오탐/evidence_gap 7건 기록·ANTIGRAVITY 검증단 보강 역검수 전 항목 실측 통과·게이트 보고(Stage 1 잠금 0/7, KPI 분모 0) | 2026-11-23 |
+| in-progress | ANTIGRAVITY | validation / critic-ablation-and-rule-kpi | `scripts/validation/run_multi_judge_audit.py`, `scripts/validation/generate_expert_review_report.py`, `AGENT_SYNC.md` | [우선순위 2·3·4 코드 반영] NIM 외부 전송 한계 고지 추가, `rule_recommended_decision` 결정론적 롤업 KPI 및 `gemma2` 교차참조 NIM 저비용 필터 구현 — 컨트롤타워 정정: 코드 반영은 `2cfcaf5`(11-27) 커밋 실측 확인, 잔여는 우선순위 1(`deepseek-r1:7b` 재설치 승인+실측)과 보고서 재생성만 | 2026-12-02 |
+| done | Qwen Code / Control Tower | prototype+validation+docs / first-dispatch-batch | `scripts/dashboard/prototype_data.py`, `scripts/dashboard/generate_dashboard_v2.py`, `scripts/dashboard/streamlit_dashboard.py`, `docs/advisor_meeting/STAGE1_BLIND_REVIEW_PROCEDURE.md`, `docs/SESSION_PROMPTS.md` | 서브세션 첫 병렬 파견(D1·D2·D3) 수신·diff 리뷰·py_compile 검증·커밋: 대시보드에 11-20 전처리 세밀화 반영(5W1H 커버리지 타일·High-Purity 근거 표·결측 '확인 필요' 가드레일, 산식 미연결), Stage 1 블라인드 검수 1장 절차서 신설, SESSION_PROMPTS 우선순위를 11-22 라이브 기준 갱신 | 2026-11-23 |
+| done | Qwen Code / Control Tower | orchestration / control-tower-subsession-model | `docs/current/CONTROL_TOWER_ORCHESTRATION.md`, `docs/SESSION_PROMPTS.md`, `AGENT_SYNC.md`, `PROJECT_CONTEXT.md` | 다중 세션 분업+MD 보드 조율을 대체: 컨트롤타워 1세션이 서브세션으로 트랙 작업 파견, 보드 발행·커밋 권한 단일화 프로토콜 도입 | 2026-11-22 |
 | done | ANTIGRAVITY | preprocessing / fine-grained-nlp-refinement | `scripts/automation/preprocess_signals.py`, `data/automation/canonical_signals*.json` | 전처리 세밀화 고도화: 바이라인·제어문자 제거(`clean_text_fine`), 페르시아어(`fa`) 분리·다국어 5W1H 추출(High-Purity `who` 미상률 22.7%→6.3%), 토픽 드리프트·중복 클러스터 병합, 시점 ISO-8601 통일 및 정량 수치(`extracted_metrics`) 추출 완료 | 2026-11-20 |
 | done | ANTIGRAVITY | validation / mistral-presiding-judge-and-expert-report | `scripts/validation/run_multi_judge_audit.py`, `scripts/validation/human_blind_review.py`, `scripts/validation/generate_expert_review_report.py`, `data/validation/multi_judge_audit_latest.json`, `docs/advisor_meeting/EXPERT_VALIDATION_REPORT.md`, `docs/advisor_meeting/EXPERT_VALIDATION_REPORT_A4.docx` | `mistral:7b` 재판관(Presiding Judge) 도입·7개 권역 전수 감사(오류 0건), Stage 2 블라인드 검수 CLI 연동 및 연구실(교수님·대학원생)·Bluesky 이중 검증 보고서(MD/DOCX) 생성 완료 | 2026-11-18 |
 | done | ANTIGRAVITY | prototype / integrated-e2e-and-notion-redesign | `scripts/dashboard/prototype_data.py`, `scripts/dashboard/generate_dashboard_v2.py`, `scripts/dashboard/streamlit_dashboard.py`, `scripts/run_pipeline.py`, `output/dashboard/index.html`, `docs/current/*` | 통합 프로토타입 구축: E2E 오케스트레이터(`--with-early-warning`, `--prototype-refresh`, `--nim-escalate`), 정적 HTML + Streamlit 통합 관제 뷰 연결, Notion 허브 3열 카드·Mermaid 그래프·요약표 개편 및 핵심 MD 문서 최신화 | 2026-11-16 |
@@ -126,7 +144,7 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 | done | ANTIGRAVITY | db / pipeline / cross-verification | `scripts/run_pipeline.py`, `scripts/db/load_cross_verification_to_db.py`, `scripts/db/create_views.sql` | 해협 센서·공급망 사건 교차검증의 DB 적재와 대시보드 뷰 연동 | 2026-10-02 |
 | done | ANTIGRAVITY | data-collection / supply-chain-sensors | `scripts/collection/fetch_maritime_chokepoints.py`, `scripts/analysis/cross_verify_events.py`, `data/maritime_chokepoints/`, `data/event_cross_verification/` | 해협·시장 센서 수집 및 복수 계통 교차검증 | 2026-10-02 |
 | done | ANTIGRAVITY | data-collection / public-opinion | `scripts/collection/fetch_local_opinions.py`, `scripts/collection/fetch_google_trends.py`, `data/local_opinions/`, `data/google_trends/` | 대안 로컬 여론·검색 트렌드 센서 구축 | 2026-09-29 |
-| in-progress | ANTIGRAVITY | dashboard / ui | `scripts/dashboard/streamlit_dashboard.py` | Streamlit 대시보드 유지보수 및 고도화 | 2026-09-28 |
+| review-needed | ANTIGRAVITY | dashboard / ui | `scripts/dashboard/streamlit_dashboard.py` | Streamlit 대시보드 유지보수 및 고도화 — 컨트롤타워 정정: 마지막 커밋 `2cfcaf5`(11-27)로 코드는 반영된 상태, 현재 미커밋 변경 없음. 클로즈 여부는 소유 세션 확인 필요 | 2026-12-02 |
 | done | Cursor / dashboard-report | dashboard / html-ui | `scripts/dashboard/generate_dashboard_v2.py`, `output/dashboard/` | Information 축 과장 표현 교정(국민 여론·하드코딩 Critical·WATCH 후보 제거) 후 HTML 재생성 | 2026-10-28 |
 | done | ANTIGRAVITY | llm-pipeline / 3-tier-canonical-pivot | `scripts/analysis/analyze_signal_gap.py`, `scripts/analysis/analyze_middle_east_osint.py`, `scripts/analysis/analyze_ib_insights.py`, `scripts/validation/verify_model_consensus.py`, `data/signal_gap/signal_gap_analysis.json` | 16GB 갤북5 프로 최적화 3단계 순차 파이프라인(Qwen2.5:7b 다국어 추출 → EXAONE 3.5 한국어 브리핑 & Llama3.1:8b 영어 브리핑) 구축 및 실증 완료 | 2026-11-02 |
 | done | ANTIGRAVITY | llm-analysis / alert-scoring | `scripts/validation/backtest_tev1.py`, `scripts/analysis/analyze_signal_gap.py`, `data/tev1_backtest_results.json`, `scripts/dashboard/generate_dashboard_v2.py` | tev1 10건 동결 사례 시운전 10/10 호출 완결(일치 5/불일치 5 감사 트리거), 대시보드 결측치 가드레일 보강 | 2026-11-02 |
@@ -151,6 +169,190 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 | done | ANTIGRAVITY | integration / notion-radar-live | `scripts/notion/push_radar_signal.py`, `.env` | 신규 생성된 실시간 글로벌 이상 징후 레이더 DB 스키마 주입 및 실시간 신호 전송 연동 완료 | 2026-10-29 |
 
 Status 값은 `open`, `in-progress`, `review-needed`, `done`, `blocked` 중 하나를 쓴다.
+
+2026-12-02 [Qwen Code / 컨트롤타워 · A 배치(정리·통합 큐) 실행: QA 산출물 커밋 확보 + 메인 dirty 조사 + 보드 stale 정정]
+- 한 일:
+  1. **quick-elm QA 산출물 커밋 확보**: 9일간 미커밋이던 검수 append를 `qwen/qa-review-20261123` 브랜치( worktree `.qwen/worktrees/quick-elm-eb96ff`)에 커밋 `59698bb` — `data/validation_backtest_log.csv` 5행(revise 2·accept 3, `single_reviewer_provisional`·open review 명시) + `data/false_alarm_missed_signal_log.csv` 7행(VAL-20261123-01~07, false_alarm 3·evidence_gap 4, recheck 2026-12-07). 12행 원문은 보드 11-23 QA 블록의 주장과 1:1 일치 실측 확인.
+  2. **메인 미커밋 6파일 조사(읽기 전용)**: `scripts/analysis/analyze_signal_gap.py`(+24/−17, Ollama 컨텍스트 4096→2048·`import time` 등 LLM 메모리 최적화) + `data/us_signals/*` 4종·`signal_gap_analysis.json` — `data/us_signals` 최종 커밋이 11-13(`3df4468`)이므로 12-01 이후 어딘가가 LLM 레인을 실행·수정한 것으로 추정. **소유 세션 확인 전까지 비접촉·미커밋 유지.**
+  3. **보드 정정 2건**: `dashboard/ui in-progress(09-28)` → `review-needed`(마지막 커밋 11-27 실측, 미커밋 없음), `critic-ablation` 줄 → 코드 반영 `2cfcaf5` 실측 근거 보충. 모두 ANTIGRAVITY 소유 행은 닫지 않고 사실만 갱신.
+- 바꾼 파일: `quick-elm-eb96ff`의 CSV 2종(위 브랜치), `AGENT_SYNC.md`(본 블록+줄 2, `qwen/orchestration-20261122` @ ee1fd5e 위).
+- 확인한 것: 두 QA CSV는 `0f70658..origin tip` 사이 상류 변경 0건 → 통합 병합 충돌 없음. quick-elm의 `bridge_preprocess_lanes.py` 미커밋은 `6ebf28d`로 이미 상류 반영된 중복이라 커밋에서 의도적 제외(해당 worktree에만 잔존, 버려도 됨).
+- 통합 큐(사용자): `git merge --no-ff qwen/qa-review-20261123`(QA 데이터) + `qwen/orchestration-20261122`의 신규 커밋(보드 정정·handoff — `cb5ec88`까지의 문서 분은 11-27 통합 `0d809e1`로 이미 반영됨) → push.
+- 다음 작업(B 잔여): Stage 1 사람 검수 7/7 착수(사용자·랩) → deepseek-r1 재설치 승인 → 보고서·감사 재갱신(11-20 전처리+11-30 증거계층 후 최신화) → AGENTS.md §3 PostgreSQL 반영 → Bluesky/Mastodon·Manifold 연계.
+
+2026-11-30 [Qwen Code / DB·검증 저장소 · 증거 계층 PostgreSQL 이관 + evidence-contract-v1 브랜치 정리 Handoff]
+- 한 일:
+  1. **동기화·커밋**: worktree HEAD가 `b1a0250`(detached)에서 8커밋 뒤처져 있어, 11-23 작업분을
+     `qwen/db-evidence-contract-20261130` 브랜치에 커밋(`955994a`) 후 `0d809e1` 위로 rebase
+     → `2b797b8`. 충돌은 `AGENT_SYNC.md` 1건이었고 보드 행·handoff를 양쪽 모두 보존으로 해결.
+     AGENTS.md §4.3 규약(qwen/* 커밋 → 사용자 쪽 merge)에 따라 **merge·push는 하지 않음**.
+  2. **증거 계층 4종 PG 이관**: `evidence_writer.py`·`check_evidence_layer.py`·
+     `manage_test_fixtures.py`·`load_validation_audit.py`를 `scripts/db/db_conn.py` 경유
+     **PostgreSQL 우선·MySQL 폴백**으로 전환. 방언은 헬퍼로 흡수 —
+     `insert_returning_id`(PG `RETURNING id` / MySQL `lastrowid`), `json_cast`(`::jsonb`),
+     `schema_filter`(`current_schema()` / `DATABASE()`), `binary_collate`(`"C"` / `utf8mb4_bin`),
+     `IFNULL`→`COALESCE`, LIKE 이스케이프를 `'!'`로 통일(백슬래시 규칙 차이 제거).
+     `check_evidence_layer.py`·`manage_test_fixtures.py`에 `--backend postgres|mysql` 신설.
+  3. **e2e 양쪽 검증**: `tests/test_evidence_writer_e2e.py`를 백엔드 파라미터화 —
+     PG는 `postgres_schema.sql` 전체 실행, MySQL은 `build_database.create_schema`+`create_views.sql`로
+     스크래치 DB를 각각 만들고 쓰기·중복 run_key 거부·중간 실패 롤백·`local_key` 연결·
+     `source_key` 멱등·단일 출처 CRITICAL 거부·KPI 뷰 범위를 검증한 뒤 삭제.
+  4. **문서**: `DATABASE_SETUP.md` 제목·§3(PG 원천/MySQL 폴백/§3.3 방언 차이표)·§4(`.env` 11키,
+     폴백 경고, worktree `.env` 주의)·§5.0.1(커맨드·쓰기 대상 주의)·§5.0.2(양쪽 실측) 개편.
+     `EVIDENCE_WRITER_CONTRACT.md`에 백엔드 중립성 명시, §2 `issue_key` 바이트 일치 요구,
+     §9 merge 체크리스트 갱신(`db_conn` 통일·방언 교체·양쪽 DDL 쌍관리), §10에 대상 서버 명시 규칙.
+- 확인한 것: `py_compile` 6파일 OK / `tests/test_evidence_contract.py` ALL PASS(30) /
+  `tests/test_evidence_writer_e2e.py` **ALL PASS (postgres, mysql)** 각 21항목 /
+  `manage_test_fixtures.py verify` 양쪽 `ok:true`·`ops_exclusion_ok:true` /
+  `load_validation_audit.py --dry-run`(PG) 정상, `--ensure-schema`는 "already present"로 무변경.
+  스크래치 DB 2종은 모두 삭제 확인. **운영 데이터 쓰기·삭제 없음**(읽기 전용 점검만).
+- 실측 발견:
+  * PG 컨테이너 `intl_postgres`(pgvector 0.8.0-pg16) healthy, `PostgreSQL 16.10`, 39테이블·14뷰.
+    MySQL 8.0.46도 3306에서 병행(45테이블·14뷰). 두 서버 증거 계층 내용은 현재 동일.
+  * **`v_alert_validation_summary`가 PG 6행 / MySQL 5행** — PG는 대소문자를 구분해
+    `Taiwan_Strait`(톤검수)·`taiwan_strait`(백테스트)를 분리 집계. MySQL `utf8mb4_unicode_ci`는 합침.
+    → PG에서는 `issue_key`가 바이트 단위로 일치해야 조인·집계가 붙는다(계약 §2에 반영).
+  * PG `CHAR(36)`은 Python으로 가져올 때 오른쪽 패딩을 유지(`=` 비교는 패딩 무시라 SQL은 안전) →
+    표시·비교 지점에서 `strip()` 처리.
+  * **psycopg3는 파라미터가 있는 쿼리에서 리터럴 `%`를 `%%`로 요구** — `manage_test_fixtures.py`의
+    `v_dashboard_current_alerts` fixture 조회 1건이 이 때문에 PG에서 실패하던 것을 수정(실버그).
+  * 11-23에 라이브 MySQL에 적용했던 뷰 개정(`audit_scope`·`official_kpi_eligible`·분모 제한,
+    `v_regression_test_fixture_*`, `source_key`)이 `postgres_schema.sql`에도 이미 존재 →
+    이관 시 라이브 정의를 가져간 것으로 보임. 다만 **저장소 MySQL `create_views.sql` 쪽은
+    이번 브랜치에 커밋되기 전까지 유실 위험**이었음(이제 커밋됨). 앞으로 뷰 변경은 양쪽 동시.
+  * 증거 계층 상태(양쪽 동일): 운영 `scoring_runs` 1건 `RS-20261027143228-3f787bb6`
+    (`RSS_RUSSIA` CRITICAL `held_for_review`, score 83.70, 근거 15), **807시간(약 34일) 경과**,
+    fixture 공식뷰 노출 0, 근거 없는 경보 0, `source_key` 없는 검수 1/9.
+  * 미해결 유지: 운영 run 생산자(`run_risk_scoring.py`·`alert_level_map.py`)는 여전히 미병합
+    (`87a9bef`·`1f0afc0`·`d043c80` 모두 메인 미포함), `validation_backtest_log.csv`·
+    `false_alarm_missed_signal_log.csv` 0행(DB의 `frozen_backtest` 4건 재생산 불가),
+    라이브 TEST fixture 정의 차이(점수 9 vs 4, `config_hash` 비헥스).
+- 다음 작업:
+  1. **컨트롤타워**: `qwen/db-evidence-contract-20261130`(`2b797b8` + 이번 커밋)를
+     `git merge --no-ff` → `py_compile` → `origin` push. worktree의 `.env`는 메인에서 재복사했음
+     (`DB_BACKEND`·`POSTGRES_*` 6키 추가분 반영, git 추적 제외).
+  2. **보안**: `db_conn.py`의 `POSTGRES_PASSWORD` 평문 기본값을 빈 값으로 바꾸고 `.env` 필수화 권장
+     (`DATABASE_SETUP.md` §4에 기록).
+  3. **대시보드 세션**: ① PG를 읽고 있는지(폴백 여부) 확인, ② `scored_at` 807시간 경과를
+     데이터 기준 시각으로 노출, ③ KPI는 `official_kpi_eligible=1` 행만,
+     ④ `issue_key` 표기 통일 전까지 `v_alert_validation_summary` 행 수를 이슈 수로 해석 금지.
+  4. **분석·LLM 세션**: 계약 §8 매핑표로 payload 생산 → `--validate-only` → `--dry-run` →
+     쓰기(결과 `backend=postgres` 확인). merge 시 §9 체크리스트 6항목.
+  5. **검증 QA**: 백테스트 CSV 재기록 또는 로더의 JSON 기준 이전 확정, Stage 1 사람 검수 진행
+     (현재 완료 0/42 → `alert_validation_audit`에 넣을 행이 없음).
+  6. 정리거리: `stash@{0}`에 **남의 미커밋 수정**(`scripts/pipeline/bridge_preprocess_lanes.py`
+     stray-slash)을 보존해둠 — upstream `6ebf28d`가 이미 고친 내용이라 적용 불필요, 확인 후 drop.
+     `.git/worktrees/keen-fox-d128b0/rebase-merge` 잔여 디렉터리가 남아 있음(rebase는 정상 완료,
+     git 동작 영향 없음) — 삭제가 정책상 차단되어 `git rebase --quit` 또는 수동 삭제 필요.
+
+2026-11-23 [Qwen Code / DB·검증 저장소 · 증거 계층 입력 계약 확정 (evidence-contract-v1) Handoff]
+- 한 일:
+  1. **입력 계약 확정** — `docs/current/EVIDENCE_WRITER_CONTRACT.md` 신설. LLM·산식 결과가
+     `evidence_writer` 한 트랜잭션(점수·경보·근거·판정)으로 들어오는 유일한 입구를 규격화:
+     JSON 엔벨로프 필드/어휘, 산식 표시→DB `alert_level` 매핑표(`관찰`·`확인 필요`는 경보 미생성),
+     신호 구성요소 `signal_family`/`metric_name` 구분, 생산자 매핑표, merge 체크리스트.
+  2. **계약 강제** — `evidence_writer.validate_payload()`가 DB에 닿기 전에 거부: 36자 초과
+     `run_key`(CHAR(36) 조용한 잘림), `sha256:` 접두사 `config_hash`(64칸 잘림),payload 밖을
+     가리키는 `risk_score_ref`/`alert_local_key`, 알 수 없는 필드명, 근거 0건 경보,
+     `source_url`·`evidence_quote` 없는 경보, **출처 2개 없는 CRITICAL**(§5·단일 출처 확정 금지).
+     같은 이슈에 `raised`+`level_changed`가 오면 검수 판정이 마지막 이벤트에 붙던 오연결을
+     `local_key`로 해소. `append_validation_audits`는 `source_key` UNIQUE로 재적재를 건너뛴다.
+     커밋 후 뷰 조회 실패는 쓰기 실패가 아니므로 `committed=true` + `views_error`로 분리.
+     CLI: `--validate-only`(DB 없이 검사, 분석 세션 CI용)·`--emit-sample`·`--ensure-schema`.
+  3. **검증 감사 연동** — `load_validation_audit.py`에 `pending` 소스 신설
+     (`data/pending_human_review.csv`, `data/validation/pending_blind_review_stage1.csv`) +
+     §10.4.7 완료 게이트(5항목·`reviewer_decision`·시점·`stage1_locked`) 구현, 소스별
+     입력 행 수/미충족/fixture를 보고. 원본 CSV는 비수정. LLM 검증단 출력(tev1·gemma2 등
+     직교 축)은 `alert_validation_audit`에 넣지 않는다고 못박음(다수결 오독 방지).
+  4. **공식 뷰 점검·개정** — `v_alert_validation_summary`가 백테스트성 advisory 행으로도
+     `alert_precision_pct=100.0`을 내놓던 함정 수정(라이브에서도 3건이 100%로 표시 중이었음):
+     `audit_scope`/`pending_review_count`/`scored_review_count`/`official_kpi_eligible` 추가하고
+     정밀도 분모를 alert_linked 완료 판정으로 제한. 회귀 뷰 2종(`v_regression_test_fixture_*`)을
+     `create_views.sql`에 편입(라이브에만 있던 드리프트), `build_database.py` DDL에
+     `alert_validation_audit.source_key` 추가(라이브엔 있었으나 DDL엔 없던 컬럼).
+     사용자 승인 후 라이브에 `create_views.sql` 적용(데이터 무변경, 행 수 1/6/1/5 동일 확인).
+  5. **점검 자동화** — `scripts/db/check_evidence_layer.py` 신설(읽기 전용): run 인벤토리·
+     뷰 행 수·신선도·fixture 누출·스키마/뷰 드리프트·근거 없는 경보·`issue_key` 표기 변형을
+     보고하고 경고 시 exit 1. 회귀: `tests/test_evidence_contract.py`(30 assertions, DB 불필요),
+     `tests/test_evidence_writer_e2e.py`(스크래치 DB에서 쓰기·롤백·멱등·뷰 검증 후 삭제).
+- 바꾼 파일: 위 항목의 스크립트·뷰·DDL, `docs/current/EVIDENCE_WRITER_CONTRACT.md`(신규),
+  `docs/current/DATABASE_SETUP.md` §5.0.1·§5.0.2, `AGENT_SYNC.md`.
+- 확인한 것: 계약 회귀 30/30 PASS, e2e 21/21 PASS(스크래치 DB 생성→검증→삭제, 운영 DB 미사용),
+  `manage_test_fixtures.py verify` ok·`ops_exclusion_ok` true, 뷰 적용 전후 공식 뷰 행 수 동일.
+  운영 데이터는 한 줄도 쓰지·삭제하지 않았음(CREATE OR REPLACE VIEW만 실행).
+- **실측 상태(2026-11-23 점검)**: 운영 `scoring_runs` **1건** = `RS-20261027143228-3f787bb6`
+  (이슈 1개 `RSS_RUSSIA`, CRITICAL, `held_for_review`, score 83.70, 근거 15, gap 85.0, evidence_coverage 73.3%).
+  공식 뷰 4개 모두 실제 운영 행 있음(v_dashboard_current_alerts 1행). 단 **실행 시각이 639시간 전**.
+  이 run을 만든 생산자 `scripts/analysis/run_risk_scoring.py`+`alert_level_map.py`는
+  브랜치 `cursor/llm-scoring-pipeline-c1e8`에만 있고 현 브랜치에 없어, 현재 브랜치로는
+  운영 run을 재생산할 수 없는 상태.
+- 다음 작업 (컨트롤타워 배분 필요):
+  1. **대시보드 세션 통보** — ①`v_dashboard_current_alerts`에 운영 행이 생김(이슈 1개·CRITICAL).
+     카드에 `scored_at`(2026-10-27 14:32 UTC)을 "데이터 기준 시각"으로 반드시 노출하고 639시간
+     경고를 표시할 것. ②`v_alert_validation_summary`를 쓰려면 `official_kpi_eligible=1` 행만
+     KPI로(백테스트·톤검수는 advisory_history, precision NULL). ③Alert Level은 뷰에서 재계산 금지.
+  2. **분석·LLM 세션** — `run_risk_scoring.py`가 본 계약 §8 매핑표에 맞는 payload를
+     생성하도록 연결하고 merge(§9 체크리스트). 산식·임계값은 LLM 세션 소유라 DB 세션에서 건드리지 않음.
+     `--validate-only`를 먼저 통과시킨 뒤 `--dry-run` → 커밋 순서로.
+  3. **검증 QA 세션** — `validation_backtest_log.csv`·`false_alarm_missed_signal_log.csv`가
+     **0행**인데 DB에는 `frozen_backtest` 4건이 남아 있어 출처가 재생산 불가(§12의 10건은
+     `scripts/validation/backtest_tev1.py`에 하드코딩). CSV에 재기록하거나 로더를 JSON
+     (`data/tev1_backtest_results.json`) 기준으로 이전 확정 필요. 사람 5항목 검수는
+     35+7건 중 완료 0건 → Stage 1 검수 진행이 선행.
+  4. **fixture** — 라이브 TEST fixture가 이 저장소 정의와 다름(점수 9 vs 4,
+     `config_hash='sha256:test-fixture-config'` — 비헥스라 계약 §2 위반). 사용자 판단으로
+     현행 유지·handoff 기록만 함. 재구성 시 `cleanup --execute → ensure → verify`(삭제성 DB 작업).
+  5. `issue_key` 표기 통일 — `Taiwan_Strait`/`taiwan_strait`, `RSS_RUSSIA`/권역명 `Russia`처럼
+     같은 주제 다른 키가 조인을 조용히 끊는다(점검 스크립트가 경고). 레지스트리 기준 표기 확정 필요.
+
+2026-11-22 [Qwen Code / 컨트롤타워 · 다중 세션 분업 → 컨트롤타워+서브세션 파견 운영모델 전환]
+- 한 일:
+  1. `docs/current/CONTROL_TOWER_ORCHESTRATION.md` 신규 작성 — 독립 챗세션+MD 보드 조율의 실제 비용(보드 썩임·파일 충돌 사후 발견·handoff 전파 지연)을 진단하고, 컨트롤타워 1세션이 `create_sub_session`으로 트랙 작업을 파견하는 프로토콜(파견 단위 선택표, 7블록 파견 프롬프트 계약, 동시 파견/스코프 규칙, 소비 루프 8단계) 정립.
+  2. 보드 성격 전환: `AGENT_SYNC.md`는 세션 간 실시간 조율판이 아니라 **컨트롤타워만 발행하는 결과 기록**이 됨. 서브세션은 커밋·보드 수정 금지.
+  3. `docs/SESSION_PROMPTS.md`의 역할 1~10은 유지하되, 사람이 복사해 새 세션을 여는 용도에서 **파견 프롬프트의 원본 재료**로 재정의(헤더에 전환 안내 추가).
+  4. `PROJECT_CONTEXT.md` Recommended Reading Order·Current Planning Documents에 신 프로토콜 등록.
+- 바꾼 파일: `docs/current/CONTROL_TOWER_ORCHESTRATION.md`(신규), `docs/SESSION_PROMPTS.md`, `AGENT_SYNC.md`, `PROJECT_CONTEXT.md`.
+- 확인한 것: 문서 전용 변경, 코드·데이터 미수정. 외부 도구(Cursor/ANTIGRAVITY) 세션 병존 기간엔 §A/§B 규약 그대로 유효.
+- 다음 작업: 실제 트랙 작업부터 컨트롤타워 파견 체제로 운영 → 잘 맞으면 SESSION_PROMPTS 공통 규칙에 기본화 반영 → 희망 시 `agent_tasks` MySQL 큐로 보드 기계화(후속).
+
+2026-11-23 [ANTIGRAVITY / Validation·QA · LLM 검증단 보강(규칙 롤업 KPI·NIM 저비용 필터·외부 전송 고지) Handoff]
+- 한 일:
+  1. **[우선순위 2]** `scripts/validation/generate_expert_review_report.py`에 `--nim-escalate` 실행 시 프롬프트가 외부 API(NVIDIA NIM)로 전송된다는 한계 고지 콜아웃 추가.
+  2. **[우선순위 3]** `scripts/validation/run_multi_judge_audit.py`에 `derive_rule_recommended_decision()` 추가 — `T1~T8` 트리거 기반 `rule_recommended_decision`을 결정론적으로 유도하고 `rule_vs_judge_kpi`(일치/불일치 건수)를 출력 JSON에 기록 (`auto_accept=false` 유지).
+  3. **[우선순위 4]** `should_escalate_to_nim()` 저비용 필터 추가 — `gemma2`가 이미 `unsupported` 또는 `unverifiable_source_missing`으로 판정한 건(`SCHEMA_OR_CALL_ERROR` 제외)은 외부 NIM 호출을 생략(`skipped_by_gemma_filter`)해 에스컬레이션 빈도를 절감.
+- 미수행 / 승인·환경 확인 필요:
+  - **[우선순위 1]** `deepseek-r1:7b`(~4.7 GB) 재설치 및 `nemotron-3-nano:4b` vs `deepseek-r1:7b` 7개 권역 대조 실험 미실행 (규칙상 대량 다운로드 전 사용자 승인 필요 + 현재 `c:\Users\홍준기\Desktop\international-analysis` 디렉터리 부재로 `run_command` 쉘 실행 차단 상태).
+  - 보고서 재생성(`generate_expert_review_report.py`) 및 `py_compile`/실측 재실행도 정션 복구 후 실행 필요.
+- QA 관할 이관 사항 (본 세션 미수정):
+  - `calculate_alert_assessment` 산식의 `signal_gap` 가중치 검토 제안 및 `TEST` fixture 분리 처리는 QA 관할로 이관.
+
+2026-11-23 [Qwen Code / 검증·QA · tev1 불일치 검수 + 검증단 보강 역검수(상호 검증 방향 A 첫 기록) Handoff]
+- 한 일:
+  1. **tev1 불일치 5건 검수 판정**을 `data/validation_backtest_log.csv`에 append — revise 2건(`BT-2026-UKR-02`·`BT-2024-TWN-01`: PARTIALLY_CONFIRMED 상태에서 고경보 과배정), accept 3건(`BT-2024-REDSEA-01`·`BT-2026-USCN-02`: 판단 보류 가드레일 작동 확인, `BT-2026-ALLY-02`: 산식 NORMAL 수용). 전부 `single_reviewer_provisional`·open review(모델 출력 열람 후 판정, 눈가림 미적용) 명시 — §10.4.3 블라인드 절차의 대체물이 아니며 랩 검수의 참고 감사 기록.
+  2. **오탐 후보 3건 + evidence_gap 4건**(`VAL-20261123-01~07`)을 `data/false_alarm_missed_signal_log.csv`에 append-only 기록(open, recheck 2026-12-07). 핵심: tev1 CROSS_VERIFIED 과민, 산식 gap 과배정 후보 2건, placeholder URL(`t.me/s/osint_sample`), frozen_date↔URL 날짜 불일치(`BT-2022-UKR-01`), 섹션 레벨 URL 6/10건, 검수 로그 TEST-FIXTURE 혼입. 미탐 후보는 사후 공개 정보만으로 판정 불가하여 이번 배치에 없음(§6 준수).
+  3. **ANTIGRAVITY 검증단 보강 역검수 — 전 항목 실측 통과**:
+     - 비판관 대조(우선 1): git 히스토리 `e77c31e`의 deepseek 실행본(generated_at 2026-11-13T19:42Z) vs 11-18 nemotron 실행본을 권역별 `input_snapshot_id` 동일성 확인 후 대조 — 전체 일치 4/7, WARNING 4권역 일치 4/4, 불일치 3건 전부 근거 공백 보류 권역(deepseek overstated 2+schema_error 1 vs nemotron supported 3). 보고 수치와 완전 일치. 재설치 없이 히스토리 데이터로 수행한 방식 인정.
+     - NIM 고지(우선 2): `generate_expert_review_report.py:88` 문구 존재 확인. 산출물(MD/DOCX) 재생성은 미수행(정션 환경 이슈) — **부분 완료**로 기록.
+     - 규칙 롤업(우선 3): `derive_rule_recommended_decision` 로직 검토 + 11-18 감사 JSON 대조 — 일치 4/불일치 3, 권역별 상세(Latin_Am rule=revise vs judge=reject, Middle_East·US_Policy_Tech rule=reject vs judge=revise) 보고와 동일.
+     - gemma 필터(우선 4): `should_escalate_to_nim` 실제 함수 호출 대조 — NIM 대상 2건(Russia·China), 생략 5건(unverifiable_source_missing 3+unsupported 2) 보고와 동일.
+     - `py_compile` 2종 통과, QA 소유 CSV 5종 메인 체크아웃 미수정 확인(git status).
+- 검증 메모(비차단):
+  1. 규칙 롤업이 T1 단독 불일치를 `accept_candidate`로 분류 — T1은 §10.4.4 사람 검수 강제 트리거이므로 KPI 보고 시 `needs_human_review=true`와 반드시 병기(오독 방지).
+  2. ANTIGRAVITY 역제안(근거 공백 시 LLM 호출 없이 결정론적 `insufficient`)은 방향 동의 — 구현 시 모델 판정과 규칙 판정의 provenance 필드 구분 필수.
+  3. 보드 정정 제안: ANTIGRAVITY 행(`critic-ablation-and-rule-kpi`)의 "우선 1 실측 실행 대기" 표현은 stale — 대조는 히스토리 데이터로 완료, 재설치만 보류 상태이므로 행 설명 갱신 권장.
+- 게이트 충족 보고: Stage 1 잠금 **0/7**, §10.5 스키마 완료 검수 **0건**(fixture 제외) → §7 KPI 분모 0. tev1 10건·검증단 일치율을 Human acceptance로 보고 금지 유지. `sample_backtest_01`(review_log, 헤더 컬럼 수 불일치)·`sample_pending_01`(pending_human_review) fixture 행은 삭제 승인 대기 — 미실행.
+- 바꾼 파일: (worktree `quick-elm-eb96ff`) `data/validation_backtest_log.csv`·`data/false_alarm_missed_signal_log.csv` / (메인 체크아웃) `AGENT_SYNC.md` 본 블록+보드 행.
+- 다음 작업(컨트롤타워): 두 트리 변경 통합 커밋(메인=검증 스크립트 2종+보드, worktree=QA CSV 2종) → 정션 복구 후 보고서 재생성·감사 재실행 → Stage 1 7/7 잠금(랩, 절차서 따름) → fixture 분리 승인 → 산식 gap 가중치 검토는 산식 소유 세션으로 이관(QA·LLM 세션 변경 금지).
+
+2026-11-23 [Qwen Code / 컨트롤타워 · 첫 병렬 파견 배치(D1·D2·D3) 소비 완결]
+- 한 일:
+  1. **D2 대시보드 갱신**: `prototype_data.py`에 전처리 세밀화 소비 로더(`load_canonical_refinement`·`build_event_tuple_evidence`·`format_event_metrics`) 신설, HTML·Streamlit에 5W1H 커버리지 타일(who/when-ISO-8601/extracted_metrics)과 High-Purity 근거 표 추가. 표시 전용이며 Risk Signal Score·Alert Level 산식 미연결, 결측은 '확인 필요' 처리(VALIDATION_PLAN §8 준수).
+  2. **D1 검수 절차서**: `docs/advisor_meeting/STAGE1_BLIND_REVIEW_PROCEDURE.md` 1장 — Stage 1 5항목 작성→잠금→Stage 2 개방 절차와 경로 A(`--export`/`--reveal`)·B(`--interactive`) 선택 트레이드오프 명문화. 현재 Stage 1 잠금 0/7.
+  3. **D3 문서 정합**: SESSION_PROMPTS 기준일/스냅샷·역할 1 우선순위·권장 병렬을 11-22 라이브 상태 기준으로 갱신(보드 handoff 근거 매핑 확인).
+- 바꾼 파일: `scripts/dashboard/prototype_data.py`, `scripts/dashboard/generate_dashboard_v2.py`, `scripts/dashboard/streamlit_dashboard.py`, `docs/advisor_meeting/STAGE1_BLIND_REVIEW_PROCEDURE.md`(신규), `docs/SESSION_PROMPTS.md`, `AGENT_SYNC.md`. 커밋 4종(`7b7830f`·`9d78ff9`·`8662e2f` + 보드).
+- 확인한 것: 서브세션 산출 diff 전량 리뷰, `py_compile` 3종 통과, `output/dashboard/index.html` 11-22 21:06 재생본 산출 확인(산출물은 gitignore 대상). `human_blind_review.py --status`는 읽기 전용.
+- 다음 작업: Stage 1 사람 검수 7/7 잠금(사용자·랩, 절차서 따름) → D2 스트리프트 실기동 확인 → Bluesky/Mastodon·Manifold 외부 피드백 연계 → 원하면 stale 보드 줄(`in-progress dashboard/ui 09-28`) 정리.
+- 주의: `git fetch`가 고아 worktree 관리 디렉터리(`.git/worktrees/keen-pine-df1a27`) 삭제를 물어보며 멈춤 — 메인 체크아웃에서 `git worktree prune` 직접 실행 필요(자동 모드에서는 차단됨).
 
 2026-11-20 [ANTIGRAVITY / preprocessing · 전처리 세밀화 고도화 (텍스트 정제·페르시아어 분리·수치 추출·중복 병합) Handoff]
 - 한 일:
@@ -1082,3 +1284,13 @@ un_pipeline.py에 --skip-chokepoints, --skip-cross-verification 등 플래그 �
   - 2. Airflow 내부 DB(PostgreSQL)는 스케줄러 관리용으로 격리되고, 비즈니스 공급망 데이터는 기존 MySQL 및 `data/` 로컬 파일로 정상 적재됨을 검증.
 - 다음 작업: Airflow 웹 콘솔에서 전체 DAG 트리거 실행 테스트 및 모니터링.
 - 주의할 점: 프로덕션 배포 시 추가 pip 패키지는 커스텀 이미지 빌드로 이관 권장.
+
+## 2026-12-03 [ANTIGRAVITY / 포트폴리오 · 발표 정리 세션]
+
+- 한 일: `PROJECT_CONTEXT.md`, `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md`, `docs/current/LLM_SYSTEM_SUMMARY.md`, `AGENT_SYNC.md` 상단, `docs/current/DATABASE_SETUP.md`, `scripts/analysis/spatial_risk_overlay.py`를 점검하고 개인 포트폴리오·발표 문서를 최신 자산 기준으로 업데이트함.
+- 바꾼 파일: `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md`, `docs/current/PORTFOLIO_AND_REPORT_GUIDE.md`, `AGENT_SYNC.md`.
+- 확인한 것:
+  - 예측 폐기 → 조기경보 피벗 서사, 로컬 4모델(`tev1`·`gemma2`·`nemotron-3-nano`·`mistral`) + `550B Ultra` 2차 감사 + 블라인드 HITL 검수(`§10.4.3`), Docker PostgreSQL 16 + `pgvector 0.8.0` 듀얼 백엔드(`evidence-contract-v1`), `geopandas` `EPSG:6933` 300km 버퍼 GIS 프로토타입(`spatial_risk_overlay.py`)을 개인 포트폴리오 서사·슬라이드·가이드에 반영함.
+  - `prof_kang_project/` 파일은 일절 수정·혼합하지 않았으며, 미완료/대기 상태인 Stage 1 잠금 KPI·`deepseek-r1` 비교 실측·GIS 운영 검증을 완성 수치처럼 과장하지 않도록 주의 문구를 명시함.
+- 다음 작업: Stage 1 블라인드 검수 완료 및 `spatial_risk_overlay.py` 실측 실행 결과가 확정되면 해당 수치만 발표 자료에 추가 반영.
+- 주의할 점: `docs/advisor_meeting/EXPERT_VALIDATION_REPORT.md`·`.docx` 및 `공부용/`의 기존 dirty/untracked 상태는 본 세션에서 건드리지 않음.

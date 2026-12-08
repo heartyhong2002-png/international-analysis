@@ -1,0 +1,66 @@
+_config_version: 33
+agent:
+  coding_context: 'off'
+  disabled_toolsets:
+    - computer_use
+    - browser
+    - vision
+    - video
+    - image_gen
+    - video_gen
+    - tts
+    - delegation
+    - session_search
+    - skills
+    - todo
+    - clarify
+    - code_execution
+    - kanban
+    - desktop_ui
+    - connections
+    - catalog
+    - onboarding
+    - project
+    - web
+    - search
+    - x_search
+    - memory
+    - cronjob
+    - discord
+    - discord_admin
+    - feishu_doc
+    - feishu_drive
+  environment_probe: false
+  execution_guidance: false
+  parallel_tool_call_guidance: false
+  task_completion_guidance: false
+  tool_use_enforcement: false
+auxiliary:
+  compression:
+    context_length: 1048576
+    model: gemini-3.5-flash-lite
+    provider: gemini
+fallback_providers:
+  - model: gemini-3.5-flash
+    provider: gemini
+  - model: gemini-3.5-flash-lite
+    provider: gemini
+memory:
+  memory_enabled: false
+  user_profile_enabled: false
+model:
+  default: gemini-3.6-flash
+  provider: gemini
+platform_toolsets:
+  cli:
+    - terminal
+    - file
+  discord:
+    - terminal
+    - file
+terminal:
+  cwd: /root/international-analysis
+  working_dir: /root/international-analysis
+toolsets:
+  - terminal
+  - file

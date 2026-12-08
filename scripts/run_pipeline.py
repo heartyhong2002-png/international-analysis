@@ -128,6 +128,8 @@ def main():
                          help="미국 의회(Congress.gov API v3) 법안·CRS 보고서 수집 (기본값: 실행하지 않음)")
     parser.add_argument("--with-govinfo", action="store_true",
                          help="미국 정부 공식 간행물(GovInfo API) 청문회·법률·보고서 수집 (기본값: 실행하지 않음)")
+    parser.add_argument("--with-sec-edgar", action="store_true",
+                         help="SEC EDGAR 핵심 반도체·AI 기업 분기/연간 실적 공시 수집 (기본값: 실행하지 않음)")
     parser.add_argument("--with-x", action="store_true",
                          help="공식 X API recent search 1페이지 수집 (유료·종량제, 기본값: 실행하지 않음)")
     parser.add_argument("--sync-notion", action="store_true",
@@ -151,6 +153,9 @@ def main():
         steps.append(("§10.4 멀티저지 직교 검증단 실행", "validation/run_multi_judge_audit.py", audit_args))
         if not args.skip_db:
             steps.append(("MySQL DB로 통합", "db/build_database.py", []))
+            if os.getenv("DB_BACKEND", "postgres").strip().lower() == "postgres":
+                steps.append(("MySQL -> PostgreSQL 이관 동기화", "db/migrate_mysql_to_postgres.py", []))
+                steps.append(("PostgreSQL 신규 데이터셋 동기화", "db/load_new_datasets_to_postgres.py", []))
         if not args.skip_dashboard:
             steps.append(("인터랙티브 HTML 대시보드 생성", "dashboard/generate_dashboard_v2.py", []))
     elif not args.only_db:
@@ -197,6 +202,8 @@ def main():
             steps.append(("미국 의회(Congress.gov API v3) 법안·CRS 보고서 수집", "collection/fetch_congress_gov.py", []))
         if args.with_govinfo:
             steps.append(("미국 정부 공식 간행물(GovInfo API) 수집", "collection/fetch_govinfo.py", []))
+        if args.with_sec_edgar:
+            steps.append(("SEC EDGAR 반도체·AI 기업 실적 공시 수집", "collection/fetch_sec_edgar.py", []))
         if args.with_x:
             steps.append(("X 공개 정보환경 신호 (공식 API, 1페이지)", "collection/fetch_x_public.py", []))
         if not args.skip_cross_verification:
@@ -213,6 +220,9 @@ def main():
         if not args.skip_db:
             steps.append(("MySQL DB로 통합", "db/build_database.py", []))
             steps.append(("해협 센서 및 교차검증 MySQL DB 동기화", "db/load_cross_verification_to_db.py", []))
+            if os.getenv("DB_BACKEND", "postgres").strip().lower() == "postgres":
+                steps.append(("MySQL -> PostgreSQL 이관 동기화", "db/migrate_mysql_to_postgres.py", []))
+                steps.append(("PostgreSQL 신규 데이터셋 동기화", "db/load_new_datasets_to_postgres.py", []))
         if not args.skip_dashboard:
             steps.append(("인터랙티브 HTML 대시보드 생성", "dashboard/generate_dashboard_v2.py", []))
         if args.sync_notion:
