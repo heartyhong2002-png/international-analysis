@@ -343,8 +343,9 @@ with tab_spatial:
                         )
                     )
 
-            # 2) 300km 영향 반경 (ScatterplotLayer in meters)
-            if show_buffers and signal_clusters:
+            # 2) 300km 영향 반경 (정밀 지오코딩 기준, ScatterplotLayer in meters)
+            precise_clusters = [c for c in signal_clusters if c.get("geo_method") == "title_gazetteer"]
+            if show_buffers and precise_clusters:
                 buf_df = pd.DataFrame([
                     {
                         "lon": c["lon"],
@@ -355,7 +356,7 @@ with tab_spatial:
                         "tooltip_title": f"⭕ {int(buffer_km)}km 영향 반경 · {c['place_name']}",
                         "tooltip_detail": f"지오코딩 신호 {c['signal_count']}건 (Tier-1: {c['tier1_count']}건)",
                     }
-                    for c in signal_clusters
+                    for c in precise_clusters
                 ])
                 layers.append(
                     pdk.Layer(

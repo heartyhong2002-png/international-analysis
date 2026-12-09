@@ -1849,21 +1849,23 @@ def generate_dashboard_html(data):
         }}
       }});
 
-      // 2) 300km 영향 반경 & OSINT 신호 클러스터
+      // 2) 300km 영향 반경(정밀 지오코딩 기준) & OSINT 신호 클러스터
       signalClusters.forEach(c => {{
         const hasT1 = (c.tier1_count || 0) > 0;
         const ringColor = hasT1 ? '#f43f5e' : '#38bdf8';
 
-        // 300km metric buffer ring
-        L.circle([c.lat, c.lon], {{
-          radius: bufferMeters,
-          color: ringColor,
-          weight: 1.2,
-          dashArray: '5 5',
-          fillColor: ringColor,
-          fillOpacity: hasT1 ? 0.08 : 0.04,
-          interactive: false,
-        }}).addTo(bufferLayer);
+        // 300km metric buffer ring (title_gazetteer 정밀 좌표만 자산 중첩 대상과 일치시킴)
+        if (c.geo_method === 'title_gazetteer') {{
+          L.circle([c.lat, c.lon], {{
+            radius: bufferMeters,
+            color: ringColor,
+            weight: 1.2,
+            dashArray: '5 5',
+            fillColor: ringColor,
+            fillOpacity: hasT1 ? 0.08 : 0.04,
+            interactive: false,
+          }}).addTo(bufferLayer);
+        }}
 
         // Signal cluster marker
         const r = Math.max(5, Math.min(16, 4 + Math.sqrt(c.signal_count || 1) * 1.9));

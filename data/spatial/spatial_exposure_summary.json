@@ -1,49 +1,21 @@
 {
-  "generated_at": "2026-11-23T14:43:10.732672+00:00",
+  "generated_at": "2026-12-09T14:45:58.485189+00:00",
   "geopandas_version": "1.2.0",
   "crs_input": "EPSG:4326",
   "crs_metric_analysis": "EPSG:6933",
   "buffer_km": 300.0,
   "total_canonical_signals": 419,
   "geocoded_signals": 308,
+  "geocoded_signals_precise": 174,
+  "geocoded_signals_centroid": 134,
   "assets": [
     {
       "asset_id": "CHK-REDSEA",
       "name": "Bab el-Mandeb & Suez Corridor (홍해·수에즈)",
       "asset_type": "maritime_chokepoint",
       "sector": "Container_Energy",
-      "overlapping_signals": 39,
-      "tier1_overlapping": 6,
-      "nearest_signal_km": 0.0,
-      "spatial_exposure_level": "HIGH"
-    },
-    {
-      "asset_id": "SEMI-US-ARIZONA",
-      "name": "US Semiconductor Fab Hub (미국 애리조나 피닉스)",
-      "asset_type": "semiconductor_hub",
-      "sector": "Foundry_CHIPS_Act",
-      "overlapping_signals": 33,
-      "tier1_overlapping": 5,
-      "nearest_signal_km": 0.0,
-      "spatial_exposure_level": "HIGH"
-    },
-    {
-      "asset_id": "CHK-PANAMA",
-      "name": "Panama Canal (파나마 운하)",
-      "asset_type": "maritime_chokepoint",
-      "sector": "Global_Container_LNG",
-      "overlapping_signals": 15,
-      "tier1_overlapping": 1,
-      "nearest_signal_km": 0.0,
-      "spatial_exposure_level": "HIGH"
-    },
-    {
-      "asset_id": "SEMI-ASML-VELDHOVEN",
-      "name": "ASML Veldhoven EUV HQ (네덜란드)",
-      "asset_type": "semiconductor_hub",
-      "sector": "Lithography_Equipment",
-      "overlapping_signals": 14,
-      "tier1_overlapping": 1,
+      "overlapping_signals": 20,
+      "tier1_overlapping": 3,
       "nearest_signal_km": 0.0,
       "spatial_exposure_level": "HIGH"
     },
@@ -78,6 +50,16 @@
       "spatial_exposure_level": "HIGH"
     },
     {
+      "asset_id": "SEMI-ASML-VELDHOVEN",
+      "name": "ASML Veldhoven EUV HQ (네덜란드)",
+      "asset_type": "semiconductor_hub",
+      "sector": "Lithography_Equipment",
+      "overlapping_signals": 5,
+      "tier1_overlapping": 1,
+      "nearest_signal_km": 111.8,
+      "spatial_exposure_level": "MODERATE"
+    },
+    {
       "asset_id": "SEMI-KR-PYEONGTAEK",
       "name": "Samsung Pyeongtaek & SK hynix Icheon (한국 반도체 클러스터)",
       "asset_type": "semiconductor_hub",
@@ -93,6 +75,26 @@
       "asset_type": "maritime_chokepoint",
       "sector": "Global_Trade_Energy",
       "overlapping_signals": 2,
+      "tier1_overlapping": 0,
+      "nearest_signal_km": 0.0,
+      "spatial_exposure_level": "LOW"
+    },
+    {
+      "asset_id": "CHK-PANAMA",
+      "name": "Panama Canal (파나마 운하)",
+      "asset_type": "maritime_chokepoint",
+      "sector": "Global_Container_LNG",
+      "overlapping_signals": 2,
+      "tier1_overlapping": 1,
+      "nearest_signal_km": 0.0,
+      "spatial_exposure_level": "LOW"
+    },
+    {
+      "asset_id": "SEMI-US-ARIZONA",
+      "name": "US Semiconductor Fab Hub (미국 애리조나 피닉스)",
+      "asset_type": "semiconductor_hub",
+      "sector": "Foundry_CHIPS_Act",
+      "overlapping_signals": 1,
       "tier1_overlapping": 0,
       "nearest_signal_km": 0.0,
       "spatial_exposure_level": "LOW"

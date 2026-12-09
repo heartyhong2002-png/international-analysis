@@ -46,9 +46,11 @@ PLACE_GAZETTEER: list[tuple[str, str, float, float]] = [
     (r"\bkorea\b|\bseoul\b|\bpyongyang\b|\bsamsung\b|\bhynix\b|한국|북한", "Korean Peninsula", 127.00, 37.55),
     (r"\bjapan\b|\btokyo\b|\bkumamoto\b|일본", "Japan", 139.69, 35.69),
     (r"\bchina\b|\bbeijing\b|\bshanghai\b|중국", "Beijing, China", 116.40, 39.90),
-    (r"\basml\b|\bnetherlands\b|\beurope\b|\beu\b|네덜란드|유럽", "Veldhoven, Netherlands", 5.41, 51.41),
+    (r"\basml\b|\bnetherlands\b|\bveldhoven\b|네덜란드", "Veldhoven, Netherlands", 5.41, 51.41),
+    (r"\beurope\b|\beu\b|\bbrussels\b|유럽", "Brussels, EU", 4.35, 50.85),
     (r"\bmexico\b|\bvenezuela\b|\bbrazil\b|멕시코", "Mexico City", -99.13, 19.43),
-    (r"\bunited states\b|\bu\.s\.\b|\bus\b|\bwashington\b|\bnvidia\b|\bchips act\b|미국", "Washington / US Tech", -112.07, 33.45),
+    (r"\barizona\b|\bphoenix\b|\bchips act\b|애리조나|피닉스", "Phoenix / Arizona Fab Hub", -112.07, 33.45),
+    (r"\bunited states\b|\bu\.s\.\b|\bus\b|\bwashington\b|\bnvidia\b|미국|워싱턴", "Washington, D.C.", -77.04, 38.91),
 ]
 
 MACRO_REGION_CENTROIDS: dict[str, tuple[str, float, float]] = {
@@ -108,8 +110,12 @@ def run_spatial_overlay(buffer_km: float = 300.0) -> dict[str, Any]:
     assets_m = assets_gdf.to_crs("EPSG:6933")
     signals_m = signals_gdf.to_crs("EPSG:6933")
 
-    buffers_m = signals_m.copy()
-    buffers_m["geometry"] = signals_m.geometry.buffer(buffer_km * 1000.0)
+    # Exclude coarse macro_region_centroid points from asset buffer/distance scoring to avoid false overlap
+    precise_mask = signals_m["geo_method"] == "title_gazetteer"
+    precise_signals_m = signals_m[precise_mask] if precise_mask.any() else signals_m
+
+    buffers_m = precise_signals_m.copy()
+    buffers_m["geometry"] = precise_signals_m.geometry.buffer(buffer_km * 1000.0)
 
     joined = gpd.sjoin(assets_m, buffers_m, how="left", predicate="intersects")
 
@@ -120,8 +126,8 @@ def run_spatial_overlay(buffer_km: float = 300.0) -> dict[str, Any]:
         overlap_cnt = len(sub)
         tier1_cnt = int((sub["purity_tier"] == "TIER_1_CORROBORATED").sum()) if overlap_cnt else 0
 
-        # Exact metric nearest distance (km) in EPSG:6933
-        nearest_km = round(float(signals_m.geometry.distance(asset_row.geometry).min()) / 1000.0, 1)
+        # Exact metric nearest distance (km) in EPSG:6933 using precise geocoded signals
+        nearest_km = round(float(precise_signals_m.geometry.distance(asset_row.geometry).min()) / 1000.0, 1)
 
         if tier1_cnt >= 3 or overlap_cnt >= 10:
             exposure = "HIGH"
@@ -163,6 +169,8 @@ def run_spatial_overlay(buffer_km: float = 300.0) -> dict[str, Any]:
         "buffer_km": buffer_km,
         "total_canonical_signals": len(signals),
         "geocoded_signals": len(signals_gdf),
+        "geocoded_signals_precise": int((signals_gdf["geo_method"] == "title_gazetteer").sum()),
+        "geocoded_signals_centroid": int((signals_gdf["geo_method"] == "macro_region_centroid").sum()),
         "assets": sorted(asset_summaries, key=lambda x: (-x["overlapping_signals"], x["nearest_signal_km"])),
     }
     summary_out.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")

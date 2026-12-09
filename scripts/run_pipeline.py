@@ -149,6 +149,7 @@ def main():
     steps = []
     if args.prototype_refresh:
         steps.append(("다중 레인 전처리 브릿지 동기화", "pipeline/bridge_preprocess_lanes.py", []))
+        steps.append(("GIS 공간 리스크 중첩 산출 (보조 지표)", "analysis/spatial_risk_overlay.py", []))
         audit_args = ["--nim-escalate"] if args.nim_escalate else []
         steps.append(("§10.4 멀티저지 직교 검증단 실행", "validation/run_multi_judge_audit.py", audit_args))
         if not args.skip_db:
@@ -214,6 +215,7 @@ def main():
         if args.with_early_warning:
             steps.append(("신호 전처리 (5W1H · 노이즈 필터)", "automation/preprocess_signals.py", []))
             steps.append(("다중 레인 전처리 브릿지 동기화", "pipeline/bridge_preprocess_lanes.py", []))
+            steps.append(("GIS 공간 리스크 중첩 산출 (보조 지표)", "analysis/spatial_risk_overlay.py", []))
             steps.append(("3-Tier LLM 조기경보 분석", "analysis/analyze_signal_gap.py", []))
             audit_args = ["--nim-escalate"] if args.nim_escalate else []
             steps.append(("§10.4 멀티저지 직교 검증단 실행", "validation/run_multi_judge_audit.py", audit_args))
