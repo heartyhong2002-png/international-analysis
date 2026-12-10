@@ -1,6 +1,6 @@
 # 국제정세 조기경보 시스템 전문가·커뮤니티 이중 검증 보고서
 
-- **작성일**: 2026-12-03
+- **작성일**: 2026-12-10
 - **대상**: 지도교수님 · 연구실 대학원생 (1차 내부 전문가 검수) 및 Bluesky 공개 전문가/커뮤니티 (2차 외부 피드백)
 - **검증 원칙 (`VALIDATION_PLAN.md`)**: 본 시스템은 미래 사건 발생 여부를 예측하는 도구가 아니라, **특정 시점 공개 원문을 과장·왜곡 없이 출처·근거 문장·경보 수위에 연결했는지**를 감사하는 조기경보 프로토타입입니다. AI 다수결·자동 승인(`auto_accept`)은 전면 금지되며 최종 권위는 결정론적 산식 가드레일과 사람 검수에 있습니다.
 
@@ -193,15 +193,15 @@
 
 ## [부록 · Stage 2] AI 독립 검증단 실측 감사 결과 (Stage 1 검수 완료 후 대조용)
 
-- **감사 생성 시각**: `2026-11-18T10:07:56.224357+00:00`
+- **감사 생성 시각**: `2026-12-10T04:54:31.655323+00:00`
 - **주의**: 아래 표는 사람 검수 Stage 1을 먼저 마친 뒤 대조용으로만 확인합니다.
 
 | 권역 | 산식 | `tev1` (단계) | `gemma2` (근거) | Critic (논리) | Judge (권고) | Trigger Flags |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `Latin_America_Mexico` | `INSUFFICIENT_EVIDENCE` | `INSUFFICIENT_EVIDENCE` | `unverifiable_source_missing` | `supported` | `reject_candidate` | `T2, T6` |
+| `Latin_America_Mexico` | `INSUFFICIENT_EVIDENCE` | `INSUFFICIENT_EVIDENCE` | `unverifiable_source_missing` | `supported` | `revise_candidate` | `T2, T6` |
 | `Japan_EastAsia` | `INSUFFICIENT_EVIDENCE` | `INSUFFICIENT_EVIDENCE` | `unverifiable_source_missing` | `supported` | `revise_candidate` | `T2, T6` |
 | `Global_Trade_Investigative` | `INSUFFICIENT_EVIDENCE` | `INSUFFICIENT_EVIDENCE` | `unverifiable_source_missing` | `supported` | `revise_candidate` | `T2, T6` |
 | `Russia` | `WARNING` | `WARNING` | `supported` | `overstated` | `revise_candidate` | `T4` |
-| `China` | `WARNING` | `WARNING` | `partial` | `overstated` | `revise_candidate` | `T3, T4, T5` |
-| `Middle_East` | `WARNING` | `WARNING` | `unsupported` | `overstated` | `revise_candidate` | `T2, T5` |
-| `United_States_Policy_Tech` | `WARNING` | `WARNING` | `unsupported` | `overstated` | `revise_candidate` | `T2, T5` |
+| `China` | `WARNING` | `WARNING` | `supported` | `overstated` | `revise_candidate` | `T4` |
+| `Middle_East` | `WARNING` | `WARNING` | `supported` | `supported` | `revise_candidate` | `T8` |
+| `United_States_Policy_Tech` | `WARNING` | `WARNING` | `supported` | `supported` | `revise_candidate` | `` |
