@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "max_age_hours": 72,
+  "physical_market_channels": ["maritime_chokepoint", "freight_market"],
+  "regions": {
+    "Middle_East": {
+      "countries": ["iran", "yemen", "saudi arabia"],
+      "keywords": ["hormuz", "red sea", "bab al-mandab", "houthi", "iran", "yemen"]
+    },
+    "China": {
+      "countries": ["china", "taiwan"],
+      "keywords": ["taiwan", "tsmc", "taiwan strait"]
+    }
+  },
+  "_note": "2026-12-07 설계안 P1~P6 기준. 미등재 권역(Russia·United_States_Policy_Tech·Latin_America_Mexico·Japan_EastAsia·Global_Trade_Investigative)은 승격 불가 — cross_verify_events matcher 커버리지 확장은 수집·분석 레인 협의 후속 과제. 매핑은 geo_country 단독이 아니라 텍스트 키워드 병용(Belgium CROSS_VERIFIED 사례 실측 근거)."
+}
