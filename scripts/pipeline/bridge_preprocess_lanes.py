@@ -46,7 +46,8 @@ if sys.platform == "win32":
 
 
 def load_fast_lane() -> List[Dict[str, Any]]:
-    """FAST 레인: 백악관 공식 RSS, 연방관보(Federal Register), 주요국 외교부 발표문 로드."""
+    """FAST 레인: 백악관 공식 RSS, 연방관보(Federal Register), 주요국 외교부 발표문,
+    Congress.gov 의회 문서, GovInfo(GAO 보고서·청문 PDF), SEC EDGAR 기업 공시 로드."""
     records: List[Dict[str, Any]] = []
 
     # 1. White House Official
@@ -119,6 +120,79 @@ def load_fast_lane() -> List[Dict[str, Any]]:
                         })
             except Exception as e:
                 print(f"  [WARN] Gov Announcements 로드 실패: {e}")
+
+    # 4. Congress.gov (미국 의회 법안·청문 — 2026-12-05 신규 원천)
+    cg_path = DATA_DIR / "congress_gov" / "congress_gov_latest.json"
+    if cg_path.exists():
+        try:
+            cg_list = json.loads(cg_path.read_text(encoding="utf-8"))
+            if isinstance(cg_list, list):
+                for item in cg_list:
+                    records.append({
+                        "title": item.get("title", ""),
+                        "summary": item.get("summary") or item.get("latest_action") or "",
+                        "url": item.get("source_url") or item.get("api_url") or "",
+                        "doc_type": f"Congress {item.get('doc_type') or 'bill'} ({item.get('chamber') or ''} {item.get('congress') or ''})".strip(),
+                        "source": "US Congress (congress.gov)",
+                        "source_type": item.get("doc_type") or "congress_bill",
+                        "lane": "FAST",
+                        "language": "en",
+                        "published_at": item.get("publication_date") or item.get("observed_at") or "",
+                        "country_or_region": "US",
+                        "raw_ref": "data/congress_gov/congress_gov_latest.json",
+                    })
+        except Exception as e:
+            print(f"  [WARN] Congress.gov 로드 실패: {e}")
+
+    # 5. GovInfo (GAO 보고서·의회 청문 원문 PDF — NVIDIA/반도체 SEARCH 쿼리 포함, 2026-12-05 신규 원천)
+    gi_path = DATA_DIR / "govinfo" / "govinfo_latest.json"
+    if gi_path.exists():
+        try:
+            gi_list = json.loads(gi_path.read_text(encoding="utf-8"))
+            if isinstance(gi_list, list):
+                for item in gi_list:
+                    rec = {
+                        "title": item.get("title", ""),
+                        "summary": item.get("summary") or "",
+                        "url": item.get("source_url") or item.get("api_url") or "",
+                        "doc_type": f"GovInfo {item.get('collection_code') or ''} {item.get('doc_type') or ''} ({item.get('congress') or ''})".strip(),
+                        "source": "GovInfo (govinfo.gov)",
+                        "source_type": item.get("doc_type") or "government_report",
+                        "lane": "FAST",
+                        "language": "en",
+                        "published_at": item.get("publication_date") or item.get("observed_at") or "",
+                        "country_or_region": "US",
+                        "raw_ref": "data/govinfo/govinfo_latest.json",
+                    }
+                    if item.get("pdf_url"):
+                        rec["pdf_url"] = item["pdf_url"]
+                    records.append(rec)
+        except Exception as e:
+            print(f"  [WARN] GovInfo 로드 실패: {e}")
+
+    # 6. SEC EDGAR (NVDA 등 핵심 공급망 기업 8-K 공시 — 시장·규제 신호, 2026-12-05 신규 원천)
+    se_path = DATA_DIR / "sec_edgar" / "sec_edgar_latest.json"
+    if se_path.exists():
+        try:
+            se_list = json.loads(se_path.read_text(encoding="utf-8"))
+            if isinstance(se_list, list):
+                for item in se_list:
+                    company = item.get("company_name") or item.get("ticker") or "Filer"
+                    records.append({
+                        "title": item.get("title", ""),
+                        "summary": item.get("summary") or f"{company} {item.get('form_type') or ''} filing (period {item.get('report_period') or 'n/a'})".strip(),
+                        "url": item.get("source_url") or item.get("api_url") or "",
+                        "doc_type": f"SEC {item.get('form_type') or 'filing'} ({item.get('accession_number') or ''})".strip(),
+                        "source": f"SEC EDGAR {item.get('ticker') or ''} ({company})".strip(),
+                        "source_type": item.get("doc_type") or "sec_filing",
+                        "lane": "FAST",
+                        "language": "en",
+                        "published_at": item.get("publication_date") or item.get("observed_at") or "",
+                        "country_or_region": "US",
+                        "raw_ref": "data/sec_edgar/sec_edgar_latest.json",
+                    })
+        except Exception as e:
+            print(f"  [WARN] SEC EDGAR 로드 실패: {e}")
 
     return records
 
