@@ -1,25 +1,25 @@
 {
   "schema_version": "canonical_signals_v1.2_nlp_structured",
-  "generated_at": "2026-11-18T10:36:37.225204+00:00",
+  "generated_at": "2026-12-07T08:16:38.619190+00:00",
   "purity_mode": "high",
   "verification_policy": "Single-source and visual metadata signals remain UNVERIFIED; Alert Level is never determined in preprocessing.",
   "alert_level_set": false,
   "input_counts": {
-    "total_raw": 933,
-    "FAST": 346,
-    "CONTEXT": 441,
+    "total_raw": 1226,
+    "FAST": 539,
+    "CONTEXT": 541,
     "OPINION": 146,
     "BASELINE_SENSORS": 18
   },
   "output_counts": {
-    "canonical_clusters": 63,
-    "rejected_noise": 709,
-    "tier_1_corroborated": 20,
-    "tier_2_verified_entity": 43,
-    "multi_source_clusters": 17,
-    "cross_lingual_clusters": 7,
-    "clusters_with_visual_media": 33,
-    "total_media_attachments": 58
+    "canonical_clusters": 87,
+    "rejected_noise": 974,
+    "tier_1_corroborated": 34,
+    "tier_2_verified_entity": 53,
+    "multi_source_clusters": 21,
+    "cross_lingual_clusters": 6,
+    "clusters_with_visual_media": 38,
+    "total_media_attachments": 60
   },
   "baseline_market_sensors": [
     {
@@ -187,184 +187,15 @@
   ],
   "signals": [
     {
-      "cluster_id": "CLUST-0028",
-      "signal_id": "SIG-20261118-0028",
-      "representative_title": "China says US ‘fabricating’ Nvidia spy claims to justify tech ‘blockade’",
-      "canonical_title": "China says US ‘fabricating’ Nvidia spy claims to justify tech ‘blockade’",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHRhV0VIQkdQd1RkaW90cV92Q0xxbl9UbEY0bnNlSmR6bkJtMW9veE91N2VZcmFkZ0hIN1AycXg2RHhZUFhTNEJteGZoenZHaUNRenRvTXNpeS1qYnVSMUxtVDNMaldzRFVkTDljQUMweUU4UHV6MC1Zck1HeWFFd20taWJNaFZhdHpBcVJnMS1jX202b0VhWWVmZmJmdDRHbXhoSnIyLVJXY0draTVZ0gG0AUFVX3lxTE9Wb0ZyUHA3N1lMbEloeFMxMEktRVlvWVJ1ZDNSbi1ORDk5T1ZuV1hTZGcwZXo0eFN4Nmw3T0x5S3FFY19hS0cxc1pQMUg2Uk5USnQ5Vk8xNFBqeVpBeVBCRnFuQjR3TmpPdTljU3MwY3U5THBFRDhmTlJnWVdzMTQ4VE5aM050SGxxcnk2WDhQTURPc3JuVHBROVJFc0dOLV9LbW9FZThGcTI0RnNhb3ZrWl8xcg?oc=5",
-      "cluster_size": 24,
-      "unique_sources_count": 14,
-      "sources": [
-        "mx_el_universal_rss",
-        "ar_clarin_rss",
-        "al_jazeera_all",
-        "us_commerce_bis",
-        "us_thehill_tech",
-        "us_chips_supplychain_osint",
-        "Bluesky_Social",
-        "Bluesky_@osint-mirrors.bsky.social",
-        "Bluesky_@ramshankarshri121.bsky.social",
-        "Bluesky_@cbdeiparine.bsky.social",
-        "Bluesky_@killbait-uk.bsky.social",
-        "Bluesky_@kill-bait.bsky.social",
-        "Bluesky_@handle.invalid",
-        "Bluesky_@evmanforever.bsky.social"
-      ],
-      "source_types": [
-        "independent_media",
-        "state_media",
-        "public_opinion_forum",
-        "online_information_environment_signal"
-      ],
-      "observed_lanes": [
-        "CONTEXT",
-        "OPINION"
-      ],
-      "primary_language": "en",
-      "detected_languages": [
-        "en",
-        "es"
-      ],
-      "is_cross_lingual": true,
-      "purity_tier": "TIER_1_CORROBORATED",
-      "relevance_score": 1.0,
-      "event_tuple": {
-        "who": "미국 정부 / 군 (US Gov / Military)",
-        "who_code": "US_GOV_OR_MILITARY",
-        "action": "선박 나포 / 통항 봉쇄 (Seizure / Maritime Blockade)",
-        "action_code": "SEIZURE_OR_BLOCKADE",
-        "target": "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)",
-        "target_code": "SEMICONDUCTOR_SUPPLY_ASSET",
-        "where": "EAST_ASIA, WESTERN_EUROPE, NORTH_AMERICA",
-        "when": "2026-11-12T14:23:18Z",
-        "when_raw": "Thu, 12 Nov 2026 08:23:18 -0600",
-        "extracted_metrics": [
-          {
-            "type": "currency_price",
-            "value": "$600bn"
-          },
-          {
-            "type": "currency_price",
-            "value": "$160"
-          },
-          {
-            "type": "currency_price",
-            "value": "$7.5 Billion"
-          }
-        ],
-        "supply_impact_tags": [
-          "SEMICONDUCTOR"
-        ],
-        "threat_severity": "HIGH_DISRUPTION",
-        "threat_description": "⚠️ 고위험 교전·나포·봉쇄 (해상 통항 및 공급망 심각한 지연)"
-      },
-      "chokepoints": [],
-      "supply_chain_tags": [
-        "SEMICONDUCTOR"
-      ],
-      "event_types": [
-        "SANCTIONS_EXPORT_CONTROL",
-        "INFRA_LOGISTICS_DISRUPTION",
-        "ELECTION_GOVERNMENT"
-      ],
-      "hotspot_regions": [
-        "EAST_ASIA",
-        "WESTERN_EUROPE",
-        "NORTH_AMERICA"
-      ],
-      "has_visual_media": true,
-      "visual_modalities": [],
-      "media_attachments": [
-        {
-          "type": "image",
-          "url": "https://www.eluniversal.com.mx/resizer/v2/W2G5JNRWBZF2LEYCE2C7LMYAHI.jpg?auth=6aae8daa61b27a70cfc45bbf625eac9a619a599fc685b98f5acf8fed85f52e73&smart=true&width=500",
-          "alt_text": "Renuncia CEO de Nvidia, Jensen Huang; nombran a Colette Kress directora ejecutiva interina",
-          "source": "mx_el_universal_rss"
-        },
-        {
-          "type": "image",
-          "url": "https://www.clarin.com/img/2026/08/27/ulrSZN4Sn_1200x630__1.jpg",
-          "alt_text": "Dimite con efecto inmediato el CEO de Nvidia, Jensen Huang, tras escándalo",
-          "source": "ar_clarin_rss"
-        },
-        {
-          "type": "image",
-          "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26210716468930-e1794492379471.jpg?w=900",
-          "alt_text": "Live updates: Huang exits Nvidia; Democrats look to Alaska, with Colom elected in Mississippi",
-          "source": "us_thehill_tech"
-        },
-        {
-          "type": "image",
-          "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/huang_jensen_10142026_AP26288329066065-2.jpg?w=900",
-          "alt_text": "Nvidia CEO Jensen Huang resigns amid affair scandals",
-          "source": "us_thehill_tech"
-        },
-        {
-          "type": "image",
-          "url": "https://thehill.com/wp-content/uploads/sites/2/2025/08/cramerkevin_072425gn01_w.jpg?w=900",
-          "alt_text": "GOP senator feels",
-          "source": "us_thehill_tech"
-        },
-        {
-          "type": "image",
-          "url": "https://thehill.com/wp-content/uploads/sites/2/2026/06/6a31d615188665.55605695-e1785164164264.jpeg?w=900",
-          "alt_text": "Nvidia stock tanks after report of second Jensen Huang affair",
-          "source": "us_thehill_tech"
-        },
-        {
-          "type": "image",
-          "url": "https://thehill.com/wp-content/uploads/sites/2/2025/09/trump_donald_huang_jensen_nvidia_04302025_AP25120806136069-1.jpg?w=900",
-          "alt_text": "Trump embraces Huang as espionage scandal shakes Nvidia",
-          "source": "us_thehill_tech"
-        },
-        {
-          "type": "image",
-          "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26238747371061-e1790621169206.jpg?w=900",
-          "alt_text": "Kudlow calls on Nvidia CEO to step down",
-          "source": "us_thehill_tech"
-        },
-        {
-          "type": "image",
-          "url": "https://thehill.com/wp-content/uploads/sites/2/2026/09/Huang_Nazzaro-Shapero_AP_JonathanBrady.jpg?w=900",
-          "alt_text": "Nvidia CEO",
-          "source": "us_thehill_tech"
-        },
-        {
-          "type": "external_card",
-          "url": "https://theprint.in/opinion/jensen-huang-affair-the-spy-the-seductress-and-the-story-we-keep-falling-for/3095758/",
-          "alt_text": "Jensen Huang affair — The spy, the seductress and the story we keep falling for",
-          "source": "Bluesky_@ramshankarshri121.bsky.social"
-        }
-      ],
-      "visual_alt_texts": [
-        "Renuncia CEO de Nvidia, Jensen Huang; nombran a Colette Kress directora ejecutiva interina",
-        "Dimite con efecto inmediato el CEO de Nvidia, Jensen Huang, tras escándalo",
-        "Live updates: Huang exits Nvidia; Democrats look to Alaska, with Colom elected in Mississippi",
-        "Nvidia CEO Jensen Huang resigns amid affair scandals",
-        "GOP senator feels",
-        "Nvidia stock tanks after report of second Jensen Huang affair",
-        "Trump embraces Huang as espionage scandal shakes Nvidia",
-        "Kudlow calls on Nvidia CEO to step down",
-        "Nvidia CEO",
-        "Jensen Huang affair — The spy, the seductress and the story we keep falling for"
-      ],
-      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Thu, 12 Nov 2026 08:23:18 -0600",
-      "verification_state": "UNVERIFIED",
-      "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
-    },
-    {
       "cluster_id": "CLUST-0016",
-      "signal_id": "SIG-20261118-0016",
+      "signal_id": "SIG-20261207-0016",
       "representative_title": "Security Council LIVE: Fragile Gulf calm tested as threats to Hormuz shipping mount",
       "canonical_title": "Security Council LIVE: Fragile Gulf calm tested as threats to Hormuz shipping mount",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168804",
-      "cluster_size": 7,
-      "unique_sources_count": 7,
+      "cluster_size": 6,
+      "unique_sources_count": 6,
       "sources": [
         "UN News (유엔 공식 뉴스)",
-        "ir_tehran_times_rss",
         "Bluesky_@umlegacypress.com",
         "Bluesky_@arcstrike.bsky.social",
         "Bluesky_@radioproletario.bsky.social",
@@ -373,12 +204,10 @@
       ],
       "source_types": [
         "official_statement",
-        "state_media",
         "online_information_environment_signal"
       ],
       "observed_lanes": [
         "FAST",
-        "CONTEXT",
         "OPINION"
       ],
       "primary_language": "en",
@@ -440,12 +269,6 @@
           "source": "UN News (유엔 공식 뉴스)"
         },
         {
-          "type": "image",
-          "url": "https://media.mehrnews.com/d/2026/11/11/4/6258062.jpg",
-          "alt_text": "Mines strike two tankers in Strait of Hormuz: IRGC Navy",
-          "source": "ir_tehran_times_rss"
-        },
-        {
           "type": "external_card",
           "url": "https://umlegacypressqsefc.com/iran-escalates-in-hormuz-claims-strike-on-omani-island-it-says-enemy-uses-for-us-military-ops/?utm_source=bluesky&utm_medium=jetpack_social",
           "alt_text": "Iran escalates in Hormuz, claims strike on Omani island it says ‘enemy’ uses for US military ops",
@@ -466,7 +289,6 @@
       ],
       "visual_alt_texts": [
         "Security Council LIVE: Fragile Gulf calm tested as threats to Hormuz shipping mount",
-        "Mines strike two tankers in Strait of Hormuz: IRGC Navy",
         "Iran escalates in Hormuz, claims strike on Omani island it says ‘enemy’ uses for US military ops",
         "Iran claims it struck a small Omani island in the Strait of Hormuz, targeting oil tanker navigation infrastructure as CENTCOM maintains its blockade of Iranian ports and protects commercial shipping from Iranian attacks along the southern r",
         "IRGC Navy says two more oil tankers ablaze in Strait of Hormuz after hitting mines",
@@ -478,36 +300,35 @@
       "published_at": "Fri, 13 Nov 2026 12:00:00 +0000",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0050",
-      "signal_id": "SIG-20261118-0050",
-      "representative_title": "Export control against China for NVIDIA chips was a bad idea. (Yeah, yeah, I know, Jensen Huang should not have cheated on his wife.)",
-      "canonical_title": "Export control against China for NVIDIA chips was a bad idea. (Yeah, yeah, I know, Jensen Huang should not have cheated on his wife.)",
-      "url": "https://bsky.app/profile/manlycoffee.techhub.social.ap.brid.gy/post/3n23l6hmhp772",
-      "cluster_size": 4,
-      "unique_sources_count": 4,
+      "cluster_id": "CLUST-0119",
+      "signal_id": "SIG-20261207-0119",
+      "representative_title": "Jensen Huang affair — The spy, the seductress and the story we keep falling for",
+      "canonical_title": "Jensen Huang affair — The spy, the seductress and the story we keep falling for",
+      "url": "https://bsky.app/profile/ramshankarshri121.bsky.social/post/3n23vaz3hhc2y",
+      "cluster_size": 6,
+      "unique_sources_count": 6,
       "sources": [
-        "us_chips_supplychain_osint",
+        "Bluesky_@ramshankarshri121.bsky.social",
         "Bluesky_@zambianobserver.bsky.social",
+        "Bluesky_@kill-bait.bsky.social",
+        "Bluesky_@evmanforever.bsky.social",
         "Bluesky_@manlycoffee.techhub.social.ap.brid.gy",
         "Bluesky_@ajsdecepida.bsky.social"
       ],
       "source_types": [
-        "independent_media",
         "online_information_environment_signal"
       ],
       "observed_lanes": [
-        "CONTEXT",
         "OPINION"
       ],
       "primary_language": "en",
       "detected_languages": [
-        "en",
-        "pt"
+        "en"
       ],
-      "is_cross_lingual": true,
+      "is_cross_lingual": false,
       "purity_tier": "TIER_1_CORROBORATED",
       "relevance_score": 1.0,
       "event_tuple": {
@@ -518,9 +339,14 @@
         "target": "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)",
         "target_code": "SEMICONDUCTOR_SUPPLY_ASSET",
         "where": "EAST_ASIA, NORTH_AMERICA",
-        "when": "2026-11-12T12:40:07Z",
-        "when_raw": "Thu, 12 Nov 2026 12:40:07 GMT",
-        "extracted_metrics": [],
+        "when": "2026-11-12T06:56:01Z",
+        "when_raw": "2026-11-12T06:56:01.165Z",
+        "extracted_metrics": [
+          {
+            "type": "currency_price",
+            "value": "$7.5 Billion"
+          }
+        ],
         "supply_impact_tags": [
           "SEMICONDUCTOR"
         ],
@@ -543,24 +369,224 @@
       "media_attachments": [
         {
           "type": "external_card",
+          "url": "https://theprint.in/opinion/jensen-huang-affair-the-spy-the-seductress-and-the-story-we-keep-falling-for/3095758/",
+          "alt_text": "Jensen Huang affair — The spy, the seductress and the story we keep falling for",
+          "source": "Bluesky_@ramshankarshri121.bsky.social"
+        },
+        {
+          "type": "external_card",
           "url": "https://zambianobserver.com/nvidia-ceo-jensen-huang-allegedly-had-a-second-affair/",
           "alt_text": "Nvidia CEO Jensen Huang allegedly had a second affair - The Zambian Observer",
           "source": "Bluesky_@zambianobserver.bsky.social"
+        },
+        {
+          "type": "external_card",
+          "url": "https://en.killbait.com/senators-challenge-trump-administration-over-alleged-nvidia-ceo-espionage-concerns.html?utm_source=bluesky&utm_medium=social&utm_campaign=kill-bait.bsky.social",
+          "alt_text": "Senators Challenge Trump Administration Over Alleged Nvidia CEO Espionage Concerns",
+          "source": "Bluesky_@kill-bait.bsky.social"
+        },
+        {
+          "type": "external_card",
+          "url": "https://share.google/DqeTPsvE0xu6bmY8G",
+          "alt_text": "Nvidia Chinese Spy Story Is Getting Worse: Huang’s Affair Helped Move $7.5 Billion in Chips to China",
+          "source": "Bluesky_@evmanforever.bsky.social"
         }
       ],
       "visual_alt_texts": [
+        "Jensen Huang affair — The spy, the seductress and the story we keep falling for",
+        "Just three of the 224 cases of Chinese espionage against the United States between 2000 and 2024 involved sex.",
         "Nvidia CEO Jensen Huang allegedly had a second affair - The Zambian Observer",
-        "Nvidia CEO Jensen Huang allegedly had a second affair | NewsNovember 11, 2026 — Days after Nvidia CEO Jensen Huang admitted to having an extramarital affair with an alleged Chinese spy (China denies any espionage), The New York Times has re"
+        "Nvidia CEO Jensen Huang allegedly had a second affair | NewsNovember 11, 2026 — Days after Nvidia CEO Jensen Huang admitted to having an extramarital affair with an alleged Chinese spy (China denies any espionage), The New York Times has re",
+        "Senators Challenge Trump Administration Over Alleged Nvidia CEO Espionage Concerns",
+        "The article discusses a recent development in U.S. politics involving senators taking action against Trump administration officials regarding concerns about the Nvidia CEO's potential involvement in espionage activities. According to the Wa",
+        "Nvidia Chinese Spy Story Is Getting Worse: Huang’s Affair Helped Move $7.5 Billion in Chips to China",
+        "A personal scandal at the top of Nvidia just became a federal export-control problem, and the company's own China numbers don't add up. With earnings days away, investors are asking what the board kne..."
       ],
       "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Thu, 12 Nov 2026 12:40:07 GMT",
+      "published_at": "2026-11-12T06:56:01.165Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0082",
-      "signal_id": "SIG-20261118-0082",
+      "cluster_id": "CLUST-0030",
+      "signal_id": "SIG-20261207-0030",
+      "representative_title": "Houthis attack oil refinery in Saudi city of Jizan — coalition",
+      "canonical_title": "Houthis attack oil refinery in Saudi city of Jizan — coalition",
+      "url": "https://tass.com/world/2225459",
+      "cluster_size": 5,
+      "unique_sources_count": 4,
+      "sources": [
+        "ru_tass_en_rss",
+        "ir_tehran_times_rss",
+        "me_middle_east_eye_rss",
+        "us_propublica_rss"
+      ],
+      "source_types": [
+        "state_media",
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 1.0,
+      "event_tuple": {
+        "who": "이란 혁명수비대 / 정부 (IRGC / Iran)",
+        "who_code": "IRAN_MILITARY_OR_GOV",
+        "action": "물리적 공격 / 공습 (Physical Strike / Attack)",
+        "action_code": "PHYSICAL_STRIKE",
+        "target": "원유 수송 유조선 (Crude Oil Tanker)",
+        "target_code": "CRUDE_OIL_TANKER",
+        "where": "호르무즈 해협 (Strait of Hormuz)",
+        "when": "2026-11-26T15:42:48Z",
+        "when_raw": "Thu, 26 Nov 2026 18:42:48 +0300",
+        "extracted_metrics": [
+          {
+            "type": "currency_price",
+            "value": "$16bn"
+          }
+        ],
+        "supply_impact_tags": [
+          "CRUDE_OIL"
+        ],
+        "threat_severity": "CRITICAL_DISRUPTION",
+        "threat_description": "🚨 치명적 물리 공격 (실제 해운/에너지 인프라 파괴·피격)"
+      },
+      "chokepoints": [
+        {
+          "code": "CHOKEPOINT_HORMUZ",
+          "name": "호르무즈 해협 (Strait of Hormuz)",
+          "region": "Middle East / Persian Gulf",
+          "primary_supply": [
+            "CRUDE_OIL",
+            "NATURAL_GAS_LNG"
+          ]
+        }
+      ],
+      "supply_chain_tags": [
+        "CRUDE_OIL"
+      ],
+      "event_types": [
+        "MILITARY_CONFLICT",
+        "PROTEST_STRIKE"
+      ],
+      "hotspot_regions": [
+        "MIDDLE_EAST"
+      ],
+      "has_visual_media": true,
+      "visual_modalities": [],
+      "media_attachments": [
+        {
+          "type": "image",
+          "url": "https://media.mehrnews.com/d/2026/07/15/4/6100938.jpg",
+          "alt_text": "Iran reports naval mine strikes on two tankers, downs US drones in Strait of Hormuz",
+          "source": "ir_tehran_times_rss"
+        },
+        {
+          "type": "image",
+          "url": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/iraq-basra-grand-faw-port-project-october-2022-afp.jpg.jpg?itok=OJrvyfkS",
+          "alt_text": "An aerial photo taken in October 2022 shows the Grand Faw Port project, which is under construction in the southern Iraqi city of Basra (AFP)",
+          "source": "me_middle_east_eye_rss"
+        },
+        {
+          "type": "image",
+          "url": "https://www.propublica.org/wp-content/uploads/2026/11/20261123-cop31-shame-3x2-1.jpg?w=1149",
+          "alt_text": "A group of climate protesters with pieces of tape reading “act” placed over their mouths hold up handwritten signs reading “shame,” “shame!” and “step up” during an indoor demonstration.",
+          "source": "us_propublica_rss"
+        }
+      ],
+      "visual_alt_texts": [
+        "Iran reports naval mine strikes on two tankers, downs US drones in Strait of Hormuz",
+        "An aerial photo taken in October 2022 shows the Grand Faw Port project, which is under construction in the southern Iraqi city of Basra (AFP)",
+        "A group of climate protesters with pieces of tape reading “act” placed over their mouths hold up handwritten signs reading “shame,” “shame!” and “step up” during an indoor demonstration."
+      ],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Thu, 26 Nov 2026 18:42:48 +0300",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0061",
+      "signal_id": "SIG-20261207-0061",
+      "representative_title": "US adds Megaspeed to trade blacklist as Nvidia’s Huang returns as CEO",
+      "canonical_title": "US adds Megaspeed to trade blacklist as Nvidia’s Huang returns as CEO",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUzQzaW8ybWpocDRMUXdIRU1XWXk5TmZEa0F4VG10U19qamdObWdpMDFKeFNsdWMtRlI2RDRxUDllUm9WaTEyVlc3MllMZWZueVRIWGtVTTZJdVhyQm1DbnVaNU1YMkRhbHdKQUxRT3FOQ2dXOXR4LXlnNXBNVkpKeE9hQlRzbHhLbWJHdlMydHllMGJMamNCVm04TWwxUUtRTXhhQUZoY3ZONURYVHFpdDliWWRONGR1NHfSAb8BQVVfeXFMTUtjTm5TTXAxUTFsSERQWTlKQ1c2NDd0NVJDa1dBTm1fSEJyZ2hGZTRJX29YamI4TFB1TUJiY0hoTjQtWk41aUpObzFGX0E5QVBCNFZUNzFyNHh6c2JkcU90MWxXZVE3WnpZOFdlR2VCU1MwemJvTGVOZTJLLXZUY201N0hVc0RhYjUyejluZ0U5UDhZZ2MyeU1MbXh6RkpJSUx5dmtub2F5bW9GZFF1Z0JJQTVOeGNvLXk0cHhMam8?oc=5",
+      "cluster_size": 6,
+      "unique_sources_count": 3,
+      "sources": [
+        "us_commerce_bis",
+        "us_thehill_tech",
+        "us_chips_supplychain_osint"
+      ],
+      "source_types": [
+        "state_media",
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en",
+        "pt"
+      ],
+      "is_cross_lingual": true,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 1.0,
+      "event_tuple": {
+        "who": "미국 정부 / 군 (US Gov / Military)",
+        "who_code": "US_GOV_OR_MILITARY",
+        "action": "사고 수습 / 운영 정상화 (Recovery / Reopening)",
+        "action_code": "RECOVERY_OR_REOPENING",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-24T10:49:39Z",
+        "when_raw": "Tue, 24 Nov 2026 10:49:39 GMT",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING_DEESCALATION",
+        "threat_description": "🕊️ 긴장 완화 / 복구·증설 (외교 합의·통항 재개·설비 투자)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [
+        "SANCTIONS_EXPORT_CONTROL"
+      ],
+      "hotspot_regions": [],
+      "has_visual_media": true,
+      "visual_modalities": [],
+      "media_attachments": [
+        {
+          "type": "image",
+          "url": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26294365742048-e1795702021365.jpg?w=900",
+          "alt_text": "Denny’s celebrates Jensen Huang return to Nvidia: ‘Your booth is waiting’",
+          "source": "us_thehill_tech"
+        }
+      ],
+      "visual_alt_texts": [
+        "Denny’s celebrates Jensen Huang return to Nvidia: ‘Your booth is waiting’"
+      ],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Tue, 24 Nov 2026 10:49:39 GMT",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0109",
+      "signal_id": "SIG-20261207-0109",
       "representative_title": "Panama canal traffic facing further cuts as drought from El Niño worsens",
       "canonical_title": "Panama canal traffic facing further cuts as drought from El Niño worsens",
       "url": "https://bsky.app/profile/anna26458.bsky.social/post/3mwqbdiqfps25",
@@ -736,11 +762,11 @@
       "published_at": "2026-09-30T11:44:37.860Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0061",
-      "signal_id": "SIG-20261118-0061",
+      "cluster_id": "CLUST-0087",
+      "signal_id": "SIG-20261207-0087",
       "representative_title": "Somalia: Somaliland's Red Sea Security Role Highlighted At Washington Conference",
       "canonical_title": "Somalia: Somaliland's Red Sea Security Role Highlighted At Washington Conference",
       "url": "https://bsky.app/profile/no-niin.bsky.social/post/3mzxd7b7orc2d",
@@ -821,11 +847,82 @@
       "published_at": "2026-11-12",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0087",
-      "signal_id": "SIG-20261118-0087",
+      "cluster_id": "CLUST-0062",
+      "signal_id": "SIG-20261207-0062",
+      "representative_title": "Congress to Investigate Jensen Huang, Tighten Chip Controls -",
+      "canonical_title": "Congress to Investigate Jensen Huang, Tighten Chip Controls -",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd19jLXJ0alg2MEpGakI5Q1F1ZVVRbUFZelBWdUxDSFB3d0RhMVZIcjBGcm1rdVVLY2NhYUNtbHE3MktFZzdtQ3UwT0EwTXVlVG9rTThWUkFUS3BQVTV0eE9HS29vWVpHeEtqSUdzczRZc0ZpUTBwNzFqbXZJZEZ6SVk0SE9qWExSVzNoMA?oc=5",
+      "cluster_size": 4,
+      "unique_sources_count": 3,
+      "sources": [
+        "us_commerce_bis",
+        "us_politico_congress",
+        "us_chips_supplychain_osint"
+      ],
+      "source_types": [
+        "state_media",
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 1.0,
+      "event_tuple": {
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "수출통제 / 무역제재 (Export Control / Sanctions)",
+        "action_code": "REGULATORY_SANCTION",
+        "target": "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)",
+        "target_code": "SEMICONDUCTOR_SUPPLY_ASSET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-24T22:16:58Z",
+        "when_raw": "Tue, 24 Nov 2026 22:16:58 GMT",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "HIGH_REGULATORY_DISRUPTION",
+        "threat_description": "📋 구조적 공급망 타격 (수출통제·생산중단·운하 통항 감축)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [
+        "ELECTION_GOVERNMENT"
+      ],
+      "hotspot_regions": [],
+      "has_visual_media": true,
+      "visual_modalities": [],
+      "media_attachments": [
+        {
+          "type": "image",
+          "url": "https://static.politico.com/35/e8/e0d99ac045698f0d9207fc97b5c8/u-s-congress-9561.jpg",
+          "alt_text": "Jeffries slams Jensen Huang’s ‘indefensible’ return, calls for ‘ironclad’ chip controls",
+          "source": "us_politico_congress"
+        }
+      ],
+      "visual_alt_texts": [
+        "Jeffries slams Jensen Huang’s ‘indefensible’ return, calls for ‘ironclad’ chip controls"
+      ],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Tue, 24 Nov 2026 22:16:58 GMT",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0114",
+      "signal_id": "SIG-20261207-0114",
       "representative_title": "UK Eases Curbs on Russian Oil-Products as OFAC Targets Hamas, Iran",
       "canonical_title": "UK Eases Curbs on Russian Oil-Products as OFAC Targets Hamas, Iran",
       "url": "https://bsky.app/profile/certainrisk.bsky.social/post/3mmc4rg4wsk26",
@@ -911,89 +1008,166 @@
       "published_at": "2026-05-22T21:02:17.746Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0019",
-      "signal_id": "SIG-20261118-0019",
-      "representative_title": "Трамп объявил, что ФБР проверяет главу Nvidia Дженсена Хуанга, признавшего роман с предполагаемой китайской шпионкой",
-      "canonical_title": "Трамп объявил, что ФБР проверяет главу Nvidia Дженсена Хуанга, признавшего роман с предполагаемой китайской шпионкой",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBYYV9jN21JczFPZWo2T28xTkJYX09GU2RDLXE1Y0JJVHZSZXpucXhMNEtiSDNEVVpKeHI1WUNaa2RsdTQ?oc=5",
+      "cluster_id": "CLUST-0120",
+      "signal_id": "SIG-20261207-0120",
+      "representative_title": "Taiwan Says It Would Have Barred Woman Linked to Nvidia CEO if Officials Had Known She Was a Spy",
+      "canonical_title": "Taiwan Says It Would Have Barred Woman Linked to Nvidia CEO if Officials Had Known She Was a Spy",
+      "url": "https://bsky.app/profile/cbdeiparine.bsky.social/post/3n23sfhkdpc2l",
       "cluster_size": 3,
       "unique_sources_count": 3,
       "sources": [
-        "ru_meduza_rss",
-        "ru_insider_rss",
-        "Telegram_@rybar"
+        "Bluesky_@cbdeiparine.bsky.social",
+        "Bluesky_@killbait-uk.bsky.social",
+        "Bluesky_@handle.invalid"
       ],
       "source_types": [
-        "independent_media",
-        "telegram_osint"
+        "online_information_environment_signal"
       ],
       "observed_lanes": [
-        "CONTEXT"
+        "OPINION"
       ],
-      "primary_language": "ru",
+      "primary_language": "en",
       "detected_languages": [
-        "ru"
+        "en"
       ],
       "is_cross_lingual": false,
       "purity_tier": "TIER_1_CORROBORATED",
-      "relevance_score": 0.5,
+      "relevance_score": 1.0,
       "event_tuple": {
         "who": "미국 정부 / 군 (US Gov / Military)",
         "who_code": "US_GOV_OR_MILITARY",
-        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
-        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "action": "규제 조사 / 법적 리스크 (Regulatory / Compliance Probe)",
+        "action_code": "LEGAL_OR_COMPLIANCE_PROBE",
         "target": "특정 대상 미상 (Unspecified Target)",
         "target_code": "UNSPECIFIED_TARGET",
-        "where": "EAST_ASIA, NORTH_AMERICA",
-        "when": "2026-11-12T13:56:21Z",
-        "when_raw": "Thu, 12 Nov 2026 16:56:21 +0300",
+        "where": "EAST_ASIA, WESTERN_EUROPE",
+        "when": "2026-11-12T06:04:49Z",
+        "when_raw": "2026-11-12T06:04:49.337Z",
         "extracted_metrics": [],
         "supply_impact_tags": [
           "SEMICONDUCTOR"
         ],
-        "threat_severity": "MONITORING",
-        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+        "threat_severity": "ELEVATED_TENSION",
+        "threat_description": "⚡ 긴장 고조 / 정책·규제 변동 (무력시위·보조금·법적리스크)"
       },
       "chokepoints": [],
       "supply_chain_tags": [
         "SEMICONDUCTOR"
       ],
-      "event_types": [],
+      "event_types": [
+        "SANCTIONS_EXPORT_CONTROL"
+      ],
       "hotspot_regions": [
         "EAST_ASIA",
-        "NORTH_AMERICA"
+        "WESTERN_EUROPE"
       ],
       "has_visual_media": true,
       "visual_modalities": [],
       "media_attachments": [
         {
-          "type": "image",
-          "url": "https://meduza.io/imgly/share/1794494458/news/2026/11/12/dzhensen-huang-podal-v-otstavku-s-posta-glavy-nvidia",
-          "alt_text": "Nvidia объявила о немедленной отставке Дженсена Хуанга со всех постов в компании. Его уличили в двух внебрачных связях —",
-          "source": "ru_meduza_rss"
+          "type": "external_card",
+          "url": "https://www.ibtimes.co.uk/taiwan-alice-huang-alleged-spy-entry-permit-1831666",
+          "alt_text": "Taiwan Says It Would Have Barred Woman Linked to Nvidia CEO if Officials Had Known She Was a Spy",
+          "source": "Bluesky_@cbdeiparine.bsky.social"
         },
         {
-          "type": "image",
-          "url": "https://cdn4.telesco.pe/file/jerh97CCjkR1cDW4ZaNz0P0whuaJpv-KICX-W-S_TR_VC3_GGUQroJ8EhZL3sHhOk8TghZQAKjZYt_0Wfp821NJT2FxiBMg3iUH35LV9cm56VTB63_BVOcl2WZ6wV7KHf580r3vexzhPgoWaLHC1TB1ioOpqgTXmogg99Kq2C9tcl7r9F9YY76Fv-DUPV5iVsxP9__ZyobgUuqneemdwRfVnaEJLoDEITiPFo8ByH-vLeF3hPO4wJxlsGBP3_niuZ1WHdqo1b5EE_oisM4yeDXPIfUk7TdN4mtk9pqAToxnS_cmioG6DjJyDtQXo464F6SsKbZ4kExYr_mUDBOlBRg.jpg",
-          "alt_text": "",
-          "source": "Telegram_@rybar"
+          "type": "external_card",
+          "url": "https://en.killbait.com/nvidia-ceo-s-relationship-under-scrutiny-amid-us-intelligence-claims-of-chinese-espionage.html?utm_source=bluesky&utm_medium=social&utm_campaign=killbait-uk.bsky.social",
+          "alt_text": "Nvidia CEO's relationship under scrutiny amid US intelligence claims of Chinese espionage",
+          "source": "Bluesky_@killbait-uk.bsky.social"
+        },
+        {
+          "type": "external_card",
+          "url": "https://news.netasgard.com/a/67acb81e4251b08d?s=bluesky",
+          "alt_text": "Nvidia Considers Removing CEO Over Spy Allegations",
+          "source": "Bluesky_@handle.invalid"
         }
       ],
       "visual_alt_texts": [
-        "Nvidia объявила о немедленной отставке Дженсена Хуанга со всех постов в компании. Его уличили в двух внебрачных связях —"
+        "Taiwan Says It Would Have Barred Woman Linked to Nvidia CEO if Officials Had Known She Was a Spy",
+        "Taiwan says it would have denied entry to Alice Huang if officials had known of the espionage allegation, as authorities investigate her travel and links to Megaspeed.",
+        "Nvidia CEO's relationship under scrutiny amid US intelligence claims of Chinese espionage",
+        "The global technology editor Dan Milmo discusses a developing scandal involving Nvidia, one of the world's leading AI technology companies. According to reports, US intelligence services believe that Jensen Huang, Nvidia's chief executive o",
+        "Nvidia Considers Removing CEO Over Spy Allegations",
+        "Nvidia's board is reportedly considering removing CEO Jensen Huang following allegations that he had a relationship with a woman suspected of ties to Chinese intelligence. The controversy stems from r… · Photo : Agencia de Noticias ANDES ·"
       ],
       "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Thu, 12 Nov 2026 16:56:21 +0300",
+      "published_at": "2026-11-12T06:04:49.337Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0063",
+      "signal_id": "SIG-20261207-0063",
+      "representative_title": "US Commerce Department Adds 7 Megaspeed-Linked Firms to Export Control List Over Concerns of Nvidia Chip Diversion to China",
+      "canonical_title": "US Commerce Department Adds 7 Megaspeed-Linked Firms to Export Control List Over Concerns of Nvidia Chip Diversion to China",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56UUJpdkVvTWV3aUhwT1VNVnlacE9OTjl3d0tJdzR0TlB2dkNoT2w1Vm51WU1CV05jRzJicDFVOHdsejFaVnp6dDJIaVdZbk9JcGNLNVpOVFJRZGlIdExTbEpRNGxrWVpNN25HMlN6eU40a3c0ZUE?oc=5",
+      "cluster_size": 6,
+      "unique_sources_count": 2,
+      "sources": [
+        "us_commerce_bis",
+        "us_chips_supplychain_osint"
+      ],
+      "source_types": [
+        "state_media",
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en",
+        "pt"
+      ],
+      "is_cross_lingual": true,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 1.0,
+      "event_tuple": {
+        "who": "미국 정부 / 군 (US Gov / Military)",
+        "who_code": "US_GOV_OR_MILITARY",
+        "action": "수출통제 / 무역제재 (Export Control / Sanctions)",
+        "action_code": "REGULATORY_SANCTION",
+        "target": "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)",
+        "target_code": "SEMICONDUCTOR_SUPPLY_ASSET",
+        "where": "EAST_ASIA, NORTH_AMERICA",
+        "when": "2026-11-26T12:39:34Z",
+        "when_raw": "Thu, 26 Nov 2026 12:39:34 GMT",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "HIGH_REGULATORY_DISRUPTION",
+        "threat_description": "📋 구조적 공급망 타격 (수출통제·생산중단·운하 통항 감축)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [
+        "SANCTIONS_EXPORT_CONTROL"
+      ],
+      "hotspot_regions": [
+        "EAST_ASIA",
+        "NORTH_AMERICA"
+      ],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Thu, 26 Nov 2026 12:39:34 GMT",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
       "cluster_id": "CLUST-0008",
-      "signal_id": "SIG-20261118-0008",
+      "signal_id": "SIG-20261207-0008",
       "representative_title": "Third tanker hits naval mine in eastern Strait of Hormuz",
       "canonical_title": "Third tanker hits naval mine in eastern Strait of Hormuz",
       "url": "https://en.irna.ir/news/86325178/Third-tanker-hits-naval-mine-in-eastern-Strait-of-Hormuz",
@@ -1091,83 +1265,205 @@
       "published_at": "Tue, 17 Nov 2026 21:47:48 GMT",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0031",
-      "signal_id": "SIG-20261118-0031",
-      "representative_title": "EXCLUSIVE: Chinese AI firms rush to secure Nvidia chip capacity as spy scandal stirs fear of US curbs",
-      "canonical_title": "EXCLUSIVE: Chinese AI firms rush to secure Nvidia chip capacity as spy scandal stirs fear of US curbs",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc1EtU18tWjZNZTZtOFBZNzdqZkRFMk1nbm9MTm9VWUQwUHlLc1dTdDNLWmNCcllESHVVYjFnXzlKcFJrSWpHUkY2S1lhcTFtWWdPVG9WdkcyTkFSaEpLanVzeWctM1hCTkdxUEJ6VnBrLXFYVnBsalpKUkJVUGQyUE5DOEJtaTctZlFEaV9VR1loQ1JrVlhyRmRxR25UMkI2MVgtZnBFU1pVaXhBcmw0ZV9jb0RPYlduY1ppbnpCTlc?oc=5",
-      "cluster_size": 5,
+      "cluster_id": "CLUST-0022",
+      "signal_id": "SIG-20261207-0022",
+      "representative_title": "NVDA] NVIDIA Corp — Form 8-K (2026-11-12)",
+      "canonical_title": "NVDA] NVIDIA Corp — Form 8-K (2026-11-12)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "cluster_size": 4,
       "unique_sources_count": 2,
       "sources": [
-        "jp_japan_times_rss",
-        "us_chips_supplychain_osint"
+        "SEC EDGAR NVDA (NVIDIA Corp)",
+        "SEC EDGAR TSM (TSMC (ADR))"
       ],
       "source_types": [
-        "independent_media"
+        "sec_8k",
+        "sec_6k"
       ],
       "observed_lanes": [
-        "CONTEXT"
+        "FAST"
       ],
       "primary_language": "en",
       "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 0.8,
+      "event_tuple": {
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-12T00:00:00Z",
+        "when_raw": "2026-11-12",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2026-11-12",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0052",
+      "signal_id": "SIG-20261207-0052",
+      "representative_title": "Greve não é contra Lula, mas contra intransigentes da gestão da Petrobras’, diz diretor da FUP",
+      "canonical_title": "Greve não é contra Lula, mas contra intransigentes da gestão da Petrobras’, diz diretor da FUP",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRFFnYXBFd2QzRUZpeV9JbXptd2tPVEhQSnBzZGpJbVRpZXgzbHVfUlNtRlgwcDVUVFB5X2hnV2Q3SXNfVHBYSUpBZFV5dldGUDhXNEpQVWp3YmJvM3dtY1VhVHdVbXYyVjA1QXZDd2w2TV9BU21IRUNyWllvbjdDVXZ2VWRYYnB3VFRNcGVCdmVGdFNOUkNpeGk2aVI3d2xmSlo1cTJaRWNld0VsUnRhN1k2LXo0ZndiNzhBUWY5N28ySzRlam90SHJMaEk4eVp6?oc=5",
+      "cluster_size": 3,
+      "unique_sources_count": 2,
+      "sources": [
+        "mx_el_universal_rss",
+        "GoogleNews_BR"
+      ],
+      "source_types": [
+        "independent_media",
+        "public_opinion_forum"
+      ],
+      "observed_lanes": [
+        "CONTEXT",
+        "OPINION"
+      ],
+      "primary_language": "es",
+      "detected_languages": [
         "en",
+        "es",
         "pt"
       ],
       "is_cross_lingual": true,
       "purity_tier": "TIER_1_CORROBORATED",
       "relevance_score": 1.0,
       "event_tuple": {
-        "who": "미국 정부 / 군 (US Gov / Military)",
-        "who_code": "US_GOV_OR_MILITARY",
-        "action": "규제 조사 / 법적 리스크 (Regulatory / Compliance Probe)",
-        "action_code": "LEGAL_OR_COMPLIANCE_PROBE",
-        "target": "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)",
-        "target_code": "SEMICONDUCTOR_SUPPLY_ASSET",
-        "where": "NORTH_AMERICA",
-        "when": "2026-11-12T07:27:00Z",
-        "when_raw": "Thu, 12 Nov 2026 16:27:00 +0900",
+        "who": "브라질 정부 / 에너지 국영기업 (Brazil Gov / Petrobras)",
+        "who_code": "BRAZIL_GOV_OR_ENERGY",
+        "action": "생산 중단 / 공급망 차질 (Production Disruption)",
+        "action_code": "PRODUCTION_DISRUPTION",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "LATIN_AMERICA",
+        "when": "2026-11-26T16:14:24Z",
+        "when_raw": "Thu, 26 Nov 2026 10:14:24 -0600",
         "extracted_metrics": [],
         "supply_impact_tags": [
-          "SEMICONDUCTOR"
+          "CRUDE_OIL"
         ],
-        "threat_severity": "ELEVATED_TENSION",
-        "threat_description": "⚡ 긴장 고조 / 정책·규제 변동 (무력시위·보조금·법적리스크)"
+        "threat_severity": "HIGH_REGULATORY_DISRUPTION",
+        "threat_description": "📋 구조적 공급망 타격 (수출통제·생산중단·운하 통항 감축)"
       },
       "chokepoints": [],
       "supply_chain_tags": [
-        "SEMICONDUCTOR"
+        "CRUDE_OIL"
       ],
       "event_types": [
-        "SANCTIONS_EXPORT_CONTROL"
+        "PROTEST_STRIKE",
+        "ELECTION_GOVERNMENT"
       ],
       "hotspot_regions": [
-        "NORTH_AMERICA"
+        "LATIN_AMERICA"
       ],
       "has_visual_media": true,
       "visual_modalities": [],
       "media_attachments": [
         {
           "type": "image",
-          "url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/12/573665.JPG",
-          "alt_text": "Chinese AI firms rush to secure Nvidia chip capacity as scandal stirs fear of curbs",
-          "source": "jp_japan_times_rss"
+          "url": "https://www.eluniversal.com.mx/resizer/v2/FM2HICYSDBDUJLYPTNJVG6M2RM.jpg?auth=336ec1a42e870723ddd379b00c24968b83e29660c5564ae72a8cd71984d29fff&smart=true&width=500",
+          "alt_text": "Sheinbaum destaca avances en plan de colaboración Pemex-Petrobras; sigue revisión de fecha para reunirse con Lula",
+          "source": "mx_el_universal_rss"
         }
       ],
       "visual_alt_texts": [
-        "Chinese AI firms rush to secure Nvidia chip capacity as scandal stirs fear of curbs"
+        "Sheinbaum destaca avances en plan de colaboración Pemex-Petrobras; sigue revisión de fecha para reunirse con Lula"
       ],
       "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Thu, 12 Nov 2026 16:27:00 +0900",
+      "published_at": "Thu, 26 Nov 2026 10:14:24 -0600",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0020",
+      "signal_id": "SIG-20261207-0020",
+      "representative_title": "NVDA] NVIDIA Corp — Form 8-K (2026-11-23)",
+      "canonical_title": "NVDA] NVIDIA Corp — Form 8-K (2026-11-23)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "cluster_size": 3,
+      "unique_sources_count": 2,
+      "sources": [
+        "SEC EDGAR NVDA (NVIDIA Corp)",
+        "SEC EDGAR TSM (TSMC (ADR))"
+      ],
+      "source_types": [
+        "sec_8k",
+        "sec_6k"
+      ],
+      "observed_lanes": [
+        "FAST"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 0.8,
+      "event_tuple": {
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-23T00:00:00Z",
+        "when_raw": "2026-11-23",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2026-11-23",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
       "cluster_id": "CLUST-0006",
-      "signal_id": "SIG-20261118-0006",
+      "signal_id": "SIG-20261207-0006",
       "representative_title": "U.S. Sanctions Cripple Financial Networks Sustaining the Iranian Regime",
       "canonical_title": "U.S. Sanctions Cripple Financial Networks Sustaining the Iranian Regime",
       "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/u-s-sanctions-cripple-financial-networks-sustaining-the-iranian-regime/",
@@ -1221,11 +1517,11 @@
       "published_at": "Fri, 06 Nov 2026 21:00:53 +0000",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0081",
-      "signal_id": "SIG-20261118-0081",
+      "cluster_id": "CLUST-0108",
+      "signal_id": "SIG-20261207-0108",
       "representative_title": "Tanker transits (AIS-visible) fell further this week: Hormuz down to 0.6 ships/day, 99% below baseline, as many sail dark. Bosporus -36%, Bab el-Mandeb -29%, Pa...",
       "canonical_title": "Tanker transits (AIS-visible) fell further this week: Hormuz down to 0.6 ships/day, 99% below baseline, as many sail dark. Bosporus -36%, Bab el-Mandeb -29%, Pa...",
       "url": "https://bsky.app/profile/strategicenergymap.org/post/3mxx6ebno6t2u",
@@ -1382,11 +1678,11 @@
       "published_at": "2026-10-17T00:45:13.616Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0075",
-      "signal_id": "SIG-20261118-0075",
+      "cluster_id": "CLUST-0102",
+      "signal_id": "SIG-20261207-0102",
       "representative_title": "Failures by the Dump in this China trip make one wonder if China's/Xi's Strait of Hormuz is Taiwan Semiconductor (TSMC)?!",
       "canonical_title": "Failures by the Dump in this China trip make one wonder if China's/Xi's Strait of Hormuz is Taiwan Semiconductor (TSMC)?!",
       "url": "https://bsky.app/profile/electricdonkey.me/post/3mm3qthhr5k2u",
@@ -1463,11 +1759,72 @@
       "published_at": "2026-05-18T01:44:08.742Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0072",
-      "signal_id": "SIG-20261118-0072",
+      "cluster_id": "CLUST-0090",
+      "signal_id": "SIG-20261207-0090",
+      "representative_title": "Nvidia Board Meets As Jensen Huang Fallout Widens “Bloomberg: The China Show” is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech a",
+      "canonical_title": "Nvidia Board Meets As Jensen Huang Fallout Widens “Bloomberg: The China Show” is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech a",
+      "url": "https://bsky.app/profile/wiki-vu.vublox.com/post/5a25uupvm5kjy",
+      "cluster_size": 2,
+      "unique_sources_count": 2,
+      "sources": [
+        "Bluesky_Social",
+        "Bluesky_@osint-mirrors.bsky.social"
+      ],
+      "source_types": [
+        "public_opinion_forum",
+        "online_information_environment_signal"
+      ],
+      "observed_lanes": [
+        "OPINION"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 1.0,
+      "event_tuple": {
+        "who": "중국 인민해방군 / 정부 (China PLA / Gov)",
+        "who_code": "CHINA_PLA_OR_GOV",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "EAST_ASIA",
+        "when": "2026-11-12T00:00:00Z",
+        "when_raw": "2026-11-12",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [
+        "EAST_ASIA"
+      ],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2026-11-12",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0099",
+      "signal_id": "SIG-20261207-0099",
       "representative_title": "To Cross the Red Sea, Shippers Email Houthi Rebels. Read Their Inbox.",
       "canonical_title": "To Cross the Red Sea, Shippers Email Houthi Rebels. Read Their Inbox.",
       "url": "https://bsky.app/profile/ahmadalgohbary.bsky.social/post/3mzqajlwk6k26",
@@ -1548,11 +1905,11 @@
       "published_at": "2026-11-07T15:45:43.671Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0088",
-      "signal_id": "SIG-20261118-0088",
+      "cluster_id": "CLUST-0115",
+      "signal_id": "SIG-20261207-0115",
       "representative_title": "Sanctions Expert Michael Parker On Russia, Iran, And Whether Waivers Work",
       "canonical_title": "Sanctions Expert Michael Parker On Russia, Iran, And Whether Waivers Work",
       "url": "https://bsky.app/profile/longtail-news.bsky.social/post/3mm7ooewqej27",
@@ -1622,161 +1979,24 @@
       "published_at": "2026-05-19T15:16:08.636084+00:00",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0018",
-      "signal_id": "SIG-20261118-0018",
-      "representative_title": "Nvidia announces change in leadership, Huang resigns",
-      "canonical_title": "Nvidia announces change in leadership, Huang resigns",
-      "url": "https://tass.com/economy/2217263",
+      "cluster_id": "CLUST-0051",
+      "signal_id": "SIG-20261207-0051",
+      "representative_title": "Kuwait says two killed from intercepted Iranian drone shrapnel",
+      "canonical_title": "Kuwait says two killed from intercepted Iranian drone shrapnel",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/kuwait-says-two-killed-intercepted-iranian-drone-shrapnel",
       "cluster_size": 2,
       "unique_sources_count": 2,
       "sources": [
-        "ru_tass_en_rss",
-        "jp_japan_times_rss"
+        "me_middle_east_eye_rss",
+        "al_jazeera_all"
       ],
       "source_types": [
-        "state_media",
         "independent_media"
       ],
       "observed_lanes": [
-        "CONTEXT"
-      ],
-      "primary_language": "en",
-      "detected_languages": [
-        "en"
-      ],
-      "is_cross_lingual": false,
-      "purity_tier": "TIER_1_CORROBORATED",
-      "relevance_score": 0.8,
-      "event_tuple": {
-        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
-        "who_code": "SEMICONDUCTOR_CHIPMAKER",
-        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
-        "action_code": "MONITORING_OR_GENERAL_EVENT",
-        "target": "공급망·산업 정책 체계 (Supply Chain Policy)",
-        "target_code": "SUPPLY_CHAIN_POLICY_FRAMEWORK",
-        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
-        "when": "2026-11-12T14:56:41Z",
-        "when_raw": "Thu, 12 Nov 2026 17:56:41 +0300",
-        "extracted_metrics": [],
-        "supply_impact_tags": [
-          "SEMICONDUCTOR"
-        ],
-        "threat_severity": "MONITORING",
-        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
-      },
-      "chokepoints": [],
-      "supply_chain_tags": [
-        "SEMICONDUCTOR"
-      ],
-      "event_types": [
-        "ELECTION_GOVERNMENT"
-      ],
-      "hotspot_regions": [],
-      "has_visual_media": true,
-      "visual_modalities": [],
-      "media_attachments": [
-        {
-          "type": "image",
-          "url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/12/573714.jpg",
-          "alt_text": "Nvidia’s Asian supply chain prepares for life after Huang",
-          "source": "jp_japan_times_rss"
-        }
-      ],
-      "visual_alt_texts": [
-        "Nvidia’s Asian supply chain prepares for life after Huang"
-      ],
-      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Thu, 12 Nov 2026 17:56:41 +0300",
-      "verification_state": "UNVERIFIED",
-      "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
-    },
-    {
-      "cluster_id": "CLUST-0020",
-      "signal_id": "SIG-20261118-0020",
-      "representative_title": "Россия нарастила продажу дизеля в два раза из-за отмены санкций США",
-      "canonical_title": "Россия нарастила продажу дизеля в два раза из-за отмены санкций США",
-      "url": "https://istories.media/news/2026/11/12/rossiya-narastila-prodazhu-dizelya-v-dva-raza-iz-za-otmeni-sanktsii-ssha/",
-      "cluster_size": 2,
-      "unique_sources_count": 2,
-      "sources": [
-        "ru_istories_rss",
-        "GoogleNews_RU"
-      ],
-      "source_types": [
-        "independent_media",
-        "public_opinion_forum"
-      ],
-      "observed_lanes": [
-        "CONTEXT",
-        "OPINION"
-      ],
-      "primary_language": "ru",
-      "detected_languages": [
-        "ru"
-      ],
-      "is_cross_lingual": false,
-      "purity_tier": "TIER_1_CORROBORATED",
-      "relevance_score": 0.8,
-      "event_tuple": {
-        "who": "미국 정부 / 군 (US Gov / Military)",
-        "who_code": "US_GOV_OR_MILITARY",
-        "action": "수출통제 / 무역제재 (Export Control / Sanctions)",
-        "action_code": "REGULATORY_SANCTION",
-        "target": "특정 대상 미상 (Unspecified Target)",
-        "target_code": "UNSPECIFIED_TARGET",
-        "where": "EASTERN_EUROPE, NORTH_AMERICA",
-        "when": "2026-11-12T06:15:42Z",
-        "when_raw": "Thu, 12 Nov 2026 06:15:42 GMT",
-        "extracted_metrics": [],
-        "supply_impact_tags": [
-          "CRUDE_OIL"
-        ],
-        "threat_severity": "HIGH_REGULATORY_DISRUPTION",
-        "threat_description": "📋 구조적 공급망 타격 (수출통제·생산중단·운하 통항 감축)"
-      },
-      "chokepoints": [],
-      "supply_chain_tags": [
-        "CRUDE_OIL"
-      ],
-      "event_types": [
-        "SANCTIONS_EXPORT_CONTROL"
-      ],
-      "hotspot_regions": [
-        "EASTERN_EUROPE",
-        "NORTH_AMERICA"
-      ],
-      "has_visual_media": false,
-      "visual_modalities": [],
-      "media_attachments": [],
-      "visual_alt_texts": [],
-      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Thu, 12 Nov 2026 06:15:42 GMT",
-      "verification_state": "UNVERIFIED",
-      "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
-    },
-    {
-      "cluster_id": "CLUST-0017",
-      "signal_id": "SIG-20261118-0017",
-      "representative_title": "Six killed in Israeli airstrike on Gaza’s Nasser Hospital",
-      "canonical_title": "Six killed in Israeli airstrike on Gaza’s Nasser Hospital",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168796",
-      "cluster_size": 2,
-      "unique_sources_count": 2,
-      "sources": [
-        "UN News (유엔 공식 뉴스)",
-        "me_middle_east_eye_rss"
-      ],
-      "source_types": [
-        "official_statement",
-        "independent_media"
-      ],
-      "observed_lanes": [
-        "FAST",
         "CONTEXT"
       ],
       "primary_language": "en",
@@ -1793,9 +2013,9 @@
         "action_code": "PHYSICAL_STRIKE",
         "target": "특정 대상 미상 (Unspecified Target)",
         "target_code": "UNSPECIFIED_TARGET",
-        "where": "MIDDLE_EAST",
-        "when": "2026-11-12T12:00:00Z",
-        "when_raw": "Thu, 12 Nov 2026 12:00:00 +0000",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-26T14:36:18Z",
+        "when_raw": "Thu, 26 Nov 2026 14:36:18 +0000",
         "extracted_metrics": [],
         "supply_impact_tags": [],
         "threat_severity": "HIGH_DISRUPTION",
@@ -1804,34 +2024,83 @@
       "chokepoints": [],
       "supply_chain_tags": [],
       "event_types": [
-        "MILITARY_CONFLICT",
-        "PROTEST_STRIKE"
+        "MILITARY_CONFLICT"
       ],
-      "hotspot_regions": [
-        "MIDDLE_EAST"
-      ],
-      "has_visual_media": true,
+      "hotspot_regions": [],
+      "has_visual_media": false,
       "visual_modalities": [],
-      "media_attachments": [
-        {
-          "type": "image",
-          "url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/07-11-2026-UNNews-Gaza-Winer-Building.jpg/image560x340cropped.jpg",
-          "alt_text": "Six killed in Israeli airstrike on Gaza’s Nasser Hospital",
-          "source": "UN News (유엔 공식 뉴스)"
-        }
-      ],
-      "visual_alt_texts": [
-        "Six killed in Israeli airstrike on Gaza’s Nasser Hospital"
-      ],
+      "media_attachments": [],
+      "visual_alt_texts": [],
       "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Thu, 12 Nov 2026 12:00:00 +0000",
+      "published_at": "Thu, 26 Nov 2026 14:36:18 +0000",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0018",
+      "signal_id": "SIG-20261207-0018",
+      "representative_title": "PROVIDING FOR CONSIDERATION OF THE JOINT RESOLUTION (H.J. RES. 20) PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE DEPARTMENT OF ENERGY RELATING TO \"ENERGY CONSERVATION PROGRAM: ENERGY CONSERVATION STANDARDS FOR CONSUMER GAS FIRED INSTANTANEOUS WATER HEATERS\"; PROVIDING FOR CONSIDERATION OF THE JOINT RESOLUTION (H.J. RES. 35) PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO \"WASTE EMISSIONS CHARGE FOR PETROLEUM AND NATURAL GAS SYSTEMS: PROCEDURES FOR FACILITATING COMPLIANCE, INCLUDING NETTING AND EXEMPTIONS\"; AND PROVIDING FOR CONSIDERATION OF THE CONCURRENT RESOLUTION (H. CON. RES. 14) ESTABLISHING THE CONGRESSIONAL BUDGET FOR THE UNITED STATES GOVERNMENT FOR FISCAL YEAR 2025 AND SETTING FORTH THE APPROPRIATE BUDGETARY LEVELS FOR FISCAL YEARS 2026 THROUGH 2034.",
+      "canonical_title": "PROVIDING FOR CONSIDERATION OF THE JOINT RESOLUTION (H.J. RES. 20) PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE DEPARTMENT OF ENERGY RELATING TO \"ENERGY CONSERVATION PROGRAM: ENERGY CONSERVATION STANDARDS FOR CONSUMER GAS FIRED INSTANTANEOUS WATER HEATERS\"; PROVIDING FOR CONSIDERATION OF THE JOINT RESOLUTION (H.J. RES. 35) PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE ENVIRONMENTAL PROTECTION AGENCY RELATING TO \"WASTE EMISSIONS CHARGE FOR PETROLEUM AND NATURAL GAS SYSTEMS: PROCEDURES FOR FACILITATING COMPLIANCE, INCLUDING NETTING AND EXEMPTIONS\"; AND PROVIDING FOR CONSIDERATION OF THE CONCURRENT RESOLUTION (H. CON. RES. 14) ESTABLISHING THE CONGRESSIONAL BUDGET FOR THE UNITED STATES GOVERNMENT FOR FISCAL YEAR 2025 AND SETTING FORTH THE APPROPRIATE BUDGETARY LEVELS FOR FISCAL YEARS 2026 THROUGH 2034.",
+      "url": "https://www.congress.gov/congressional-report/119th-congress/house-report/5",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "US Congress (congress.gov)"
+      ],
+      "source_types": [
+        "committee_report"
+      ],
+      "observed_lanes": [
+        "FAST"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 0.8,
+      "event_tuple": {
+        "who": "미국 정부 / 군 (US Gov / Military)",
+        "who_code": "US_GOV_OR_MILITARY",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "NORTH_AMERICA",
+        "when": "2025-05-27T00:00:00Z",
+        "when_raw": "2025-05-27",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "CRUDE_OIL",
+          "NATURAL_GAS_LNG"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "CRUDE_OIL",
+        "NATURAL_GAS_LNG"
+      ],
+      "event_types": [],
+      "hotspot_regions": [
+        "NORTH_AMERICA"
+      ],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2025-05-27",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
       "cluster_id": "CLUST-0011",
-      "signal_id": "SIG-20261118-0011",
+      "signal_id": "SIG-20261207-0011",
       "representative_title": "Nvidia dismisses calls to reinstate Jensen Huang amid blockbuster earnings",
       "canonical_title": "Nvidia dismisses calls to reinstate Jensen Huang amid blockbuster earnings",
       "url": "https://www.aljazeera.com/economy/2026/11/18/nvidia-shoots-down-calls-for-jensen-huangs-return-amid-strong-earnings?traffic_source=rss",
@@ -1889,11 +2158,11 @@
       "published_at": "Wed, 18 Nov 2026 03:00:22 +0000",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
       "cluster_id": "CLUST-0004",
-      "signal_id": "SIG-20261118-0004",
+      "signal_id": "SIG-20261207-0004",
       "representative_title": "Certain Oil Country Tubular Goods From the United Arab Emirates: Postponement of Final Determination of Sales at Less Than Fair Value Investigation and Extension of Provisional Measures",
       "canonical_title": "Certain Oil Country Tubular Goods From the United Arab Emirates: Postponement of Final Determination of Sales at Less Than Fair Value Investigation and Extension of Provisional Measures",
       "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23276/certain-oil-country-tubular-goods-from-the-united-arab-emirates-postponement-of-final-determination",
@@ -1959,11 +2228,11 @@
       "published_at": "2026-11-16",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
       "cluster_id": "CLUST-0005",
-      "signal_id": "SIG-20261118-0005",
+      "signal_id": "SIG-20261207-0005",
       "representative_title": "Presidential Determination Pursuant to Section 303 of the Defense Production Act of 1950, as Amended, on Domestic Petroleum Production, Refining, and Logistics Capacity",
       "canonical_title": "Presidential Determination Pursuant to Section 303 of the Defense Production Act of 1950, as Amended, on Domestic Petroleum Production, Refining, and Logistics Capacity",
       "url": "https://www.federalregister.gov/documents/2026/10/28/2026-22052/presidential-determination-pursuant-to-section-303-of-the-defense-production-act-of-1950-as-amended",
@@ -2029,11 +2298,535 @@
       "published_at": "2026-10-28",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0064",
-      "signal_id": "SIG-20261118-0064",
+      "cluster_id": "CLUST-0019",
+      "signal_id": "SIG-20261207-0019",
+      "representative_title": "SECURING SEMICONDUCTOR SUPPLY CHAINS ACT",
+      "canonical_title": "SECURING SEMICONDUCTOR SUPPLY CHAINS ACT",
+      "url": "https://www.govinfo.gov/app/details/CRPT-119srpt18",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "GovInfo (govinfo.gov)"
+      ],
+      "source_types": [
+        "targeted_semiconductor_hearing_report"
+      ],
+      "observed_lanes": [
+        "FAST"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 0.5,
+      "event_tuple": {
+        "who": "미상 / 민간 다국적 출처 (Unspecified / Multiple Sources)",
+        "who_code": "UNKNOWN_OR_UNSPECIFIED",
+        "action": "전략·정책 분석 보고 (Policy / Think Tank Analysis)",
+        "action_code": "THINK_TANK_POLICY_ANALYSIS",
+        "target": "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)",
+        "target_code": "SEMICONDUCTOR_SUPPLY_ASSET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2025-05-06T00:00:00Z",
+        "when_raw": "2025-05-06",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": true,
+      "visual_modalities": [
+        "OFFICIAL_DOCUMENT_PDF"
+      ],
+      "media_attachments": [
+        {
+          "type": "document_pdf",
+          "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt18/pdf/CRPT-119srpt18.pdf",
+          "alt_text": "GovInfo CRPT targeted_semiconductor_hearing_report ()",
+          "source": "GovInfo (govinfo.gov)"
+        }
+      ],
+      "visual_alt_texts": [
+        "GovInfo CRPT targeted_semiconductor_hearing_report ()"
+      ],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2025-05-06",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0021",
+      "signal_id": "SIG-20261207-0021",
+      "representative_title": "NVDA] NVIDIA Corp — Form 8-K (2026-11-17)",
+      "canonical_title": "NVDA] NVIDIA Corp — Form 8-K (2026-11-17)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "SEC EDGAR NVDA (NVIDIA Corp)"
+      ],
+      "source_types": [
+        "sec_8k"
+      ],
+      "observed_lanes": [
+        "FAST"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 0.5,
+      "event_tuple": {
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-17T00:00:00Z",
+        "when_raw": "2026-11-17",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2026-11-17",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0023",
+      "signal_id": "SIG-20261207-0023",
+      "representative_title": "NVDA] NVIDIA Corp — Form 8-K (2026-09-03)",
+      "canonical_title": "NVDA] NVIDIA Corp — Form 8-K (2026-09-03)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "SEC EDGAR NVDA (NVIDIA Corp)"
+      ],
+      "source_types": [
+        "sec_8k"
+      ],
+      "observed_lanes": [
+        "FAST"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 0.5,
+      "event_tuple": {
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-09-03T00:00:00Z",
+        "when_raw": "2026-09-03",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2026-09-03",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0024",
+      "signal_id": "SIG-20261207-0024",
+      "representative_title": "NVDA] NVIDIA Corp — Form 10-Q (2026-08-26)",
+      "canonical_title": "NVDA] NVIDIA Corp — Form 10-Q (2026-08-26)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "SEC EDGAR NVDA (NVIDIA Corp)"
+      ],
+      "source_types": [
+        "sec_10q"
+      ],
+      "observed_lanes": [
+        "FAST"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 0.5,
+      "event_tuple": {
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-08-26T00:00:00Z",
+        "when_raw": "2026-08-26",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2026-08-26",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0025",
+      "signal_id": "SIG-20261207-0025",
+      "representative_title": "ASML] ASML Holding (ADR) — Form 6-K (2026-10-14)",
+      "canonical_title": "ASML] ASML Holding (ADR) — Form 6-K (2026-10-14)",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "SEC EDGAR ASML (ASML Holding (ADR))"
+      ],
+      "source_types": [
+        "sec_6k"
+      ],
+      "observed_lanes": [
+        "FAST"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 0.2,
+      "event_tuple": {
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-10-14T00:00:00Z",
+        "when_raw": "2026-10-14",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2026-10-14",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0026",
+      "signal_id": "SIG-20261207-0026",
+      "representative_title": "ASML] ASML Holding (ADR) — Form 6-K (2026-07-15)",
+      "canonical_title": "ASML] ASML Holding (ADR) — Form 6-K (2026-07-15)",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "SEC EDGAR ASML (ASML Holding (ADR))"
+      ],
+      "source_types": [
+        "sec_6k"
+      ],
+      "observed_lanes": [
+        "FAST"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 0.2,
+      "event_tuple": {
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-07-15T00:00:00Z",
+        "when_raw": "2026-07-15",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2026-07-15",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0027",
+      "signal_id": "SIG-20261207-0027",
+      "representative_title": "ASML] ASML Holding (ADR) — Form 6-K (2026-04-23)",
+      "canonical_title": "ASML] ASML Holding (ADR) — Form 6-K (2026-04-23)",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026026703/form6-kagmdisclosureofagmr.htm",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "SEC EDGAR ASML (ASML Holding (ADR))"
+      ],
+      "source_types": [
+        "sec_6k"
+      ],
+      "observed_lanes": [
+        "FAST"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 0.2,
+      "event_tuple": {
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-04-23T00:00:00Z",
+        "when_raw": "2026-04-23",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2026-04-23",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0028",
+      "signal_id": "SIG-20261207-0028",
+      "representative_title": "ASML] ASML Holding (ADR) — Form 6-K (2026-04-15)",
+      "canonical_title": "ASML] ASML Holding (ADR) — Form 6-K (2026-04-15)",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "SEC EDGAR ASML (ASML Holding (ADR))"
+      ],
+      "source_types": [
+        "sec_6k"
+      ],
+      "observed_lanes": [
+        "FAST"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 0.2,
+      "event_tuple": {
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-04-15T00:00:00Z",
+        "when_raw": "2026-04-15",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2026-04-15",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0029",
+      "signal_id": "SIG-20261207-0029",
+      "representative_title": "ASML] ASML Holding (ADR) — Form 6-K (2026-03-11)",
+      "canonical_title": "ASML] ASML Holding (ADR) — Form 6-K (2026-03-11)",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026016671/form6-kagm.htm",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "SEC EDGAR ASML (ASML Holding (ADR))"
+      ],
+      "source_types": [
+        "sec_6k"
+      ],
+      "observed_lanes": [
+        "FAST"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_1_CORROBORATED",
+      "relevance_score": 0.2,
+      "event_tuple": {
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-03-11T00:00:00Z",
+        "when_raw": "2026-03-11",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2026-03-11",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0091",
+      "signal_id": "SIG-20261207-0091",
       "representative_title": "中國逼降台灣免動武？美兵推想定「台積電警鈴響」 學者：台海危機不一定始於飛彈| 李瑋萱 | 新聞 - 風傳媒",
       "canonical_title": "中國逼降台灣免動武？美兵推想定「台積電警鈴響」 學者：台海危機不一定始於飛彈| 李瑋萱 | 新聞 - 風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qN3JPRE95WUh6bXFncEo5XzF3SXhxZkhMYlpObXFQeUxNZTNRZGRzMFpOc0NrTGo0dGFTUmhmX1U1MTY2U2VibVY4QVFJUQ?oc=5",
@@ -2101,11 +2894,11 @@
       "published_at": "Sat, 15 Aug 2026",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0071",
-      "signal_id": "SIG-20261118-0071",
+      "cluster_id": "CLUST-0098",
+      "signal_id": "SIG-20261207-0098",
       "representative_title": "إيران تعلن احتراق ناقلة نفط في هرمز",
       "canonical_title": "إيران تعلن احتراق ناقلة نفط في هرمز",
       "url": "https://bsky.app/profile/intlnewsen.eurosky.social/post/3n23fmvc2rw2m",
@@ -2180,11 +2973,11 @@
       "published_at": "2026-11-12T02:16:11.590Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0066",
-      "signal_id": "SIG-20261118-0066",
+      "cluster_id": "CLUST-0093",
+      "signal_id": "SIG-20261207-0093",
       "representative_title": "台灣不能再讓南韓漁翁得利！從羞辱式斷交到三星告密重創面板業...台海若有事，誰最想搶台積電訂單？ - 今周刊",
       "canonical_title": "台灣不能再讓南韓漁翁得利！從羞辱式斷交到三星告密重創面板業...台海若有事，誰最想搶台積電訂單？ - 今周刊",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZGtNM1FwdEQwbFE2OURzZEs5SjdRN3BZVDBhZU10eWcyMTJhUlhhQlM2RHhDU2VkblhIZTk4dnMyUnJ0eV9HRTZaZjE3R3JYS1FjX3ZDTnhxVVEyVlhPcXhXUFZhUlh2SHlNbFV5VUV6Vl9mS0wyT003TUF2R3dBLQ?oc=5",
@@ -2249,11 +3042,86 @@
       "published_at": "Tue, 23 Jun 2026",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0062",
-      "signal_id": "SIG-20261118-0062",
+      "cluster_id": "CLUST-0056",
+      "signal_id": "SIG-20261207-0056",
+      "representative_title": "Oil Smuggling Crackdown Sets Up Collision Between Baghdad and Kurdistan Region",
+      "canonical_title": "Oil Smuggling Crackdown Sets Up Collision Between Baghdad and Kurdistan Region",
+      "url": "https://www.occrp.org/en/news/oil-smuggling-crackdown-sets-up-collision-between-baghdad-and-kurdistan-region",
+      "cluster_size": 2,
+      "unique_sources_count": 1,
+      "sources": [
+        "global_occrp_rss"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 1.0,
+      "event_tuple": {
+        "who": "이란 혁명수비대 / 정부 (IRGC / Iran)",
+        "who_code": "IRAN_MILITARY_OR_GOV",
+        "action": "선박 나포 / 통항 봉쇄 (Seizure / Maritime Blockade)",
+        "action_code": "SEIZURE_OR_BLOCKADE",
+        "target": "항만 / 정유 / 연안 인프라 (Port & Coastal Infra)",
+        "target_code": "PORT_ENERGY_INFRA",
+        "where": "MIDDLE_EAST",
+        "when": "2026-11-25T18:45:00Z",
+        "when_raw": "Wed, 25 Nov 2026 19:45:00 +0100",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "CRUDE_OIL"
+        ],
+        "threat_severity": "HIGH_DISRUPTION",
+        "threat_description": "⚠️ 고위험 교전·나포·봉쇄 (해상 통항 및 공급망 심각한 지연)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "CRUDE_OIL"
+      ],
+      "event_types": [],
+      "hotspot_regions": [
+        "MIDDLE_EAST"
+      ],
+      "has_visual_media": true,
+      "visual_modalities": [],
+      "media_attachments": [
+        {
+          "type": "image",
+          "url": "https://www.occrp.org/processed/containers/assets/iraq-prime-minister.jpg/c3069428889a3a91bda354220a15dbf3/iraq-prime-minister.jpg",
+          "alt_text": "Oil Smuggling Crackdown Sets Up Collision Between Baghdad and Kurdistan Region",
+          "source": "global_occrp_rss"
+        },
+        {
+          "type": "image",
+          "url": "https://www.occrp.org/processed/containers/assets/iraq-oil.jpeg/5d1d71d657cd4b4d5c7ac2a34b3c37b9/iraq-oil.jpeg",
+          "alt_text": "Iraq’s Oil Minister Denies Ouster Rumors as Najaf Smuggling Scandal Widens",
+          "source": "global_occrp_rss"
+        }
+      ],
+      "visual_alt_texts": [
+        "Oil Smuggling Crackdown Sets Up Collision Between Baghdad and Kurdistan Region",
+        "Iraq’s Oil Minister Denies Ouster Rumors as Najaf Smuggling Scandal Widens"
+      ],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Wed, 25 Nov 2026 19:45:00 +0100",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0088",
+      "signal_id": "SIG-20261207-0088",
       "representative_title": "Houthis claim new strike on Saudi Arabia's East-West oil pipeline Yemen's Houthi movement says it has carried out a new attack on Saudi Arabia's East-West oil pipeline, the kingdom's key route for mo",
       "canonical_title": "Houthis claim new strike on Saudi Arabia's East-West oil pipeline Yemen's Houthi movement says it has carried out a new attack on Saudi Arabia's East-West oil pipeline, the kingdom's key route for mo",
       "url": "https://bsky.app/profile/russland.bsky.social/post/3n23uta3ek223",
@@ -2311,11 +3179,11 @@
       "published_at": "2026-11-12",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0069",
-      "signal_id": "SIG-20261118-0069",
+      "cluster_id": "CLUST-0097",
+      "signal_id": "SIG-20261207-0097",
       "representative_title": "Governo deve prorrogar subsídio ao diesel para conter inflação e greve",
       "canonical_title": "Governo deve prorrogar subsídio ao diesel para conter inflação e greve",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMm5mY2RyelNfQlllQ1pzTXpVamtOZDVLQnVoVGswMk9BdkU1RG5WQnU2bk9tdGw3VEV0VjlwdlVlZ1VZeVA0M3FuTEZPVGxsTUNjRC04eWxOTUFVWHlwXzZfZ0lkaWdRUVM4eTI2RzNRSWhYV1JNMWQ1akRZNGhuX0JYWWdxNWJLQW1aaHBuV3VuR2tCVDVRa3lOQU5xTF9NUGl0azNmcmRNWlJ2eDVnTm9tQzhzWEtlU1NwWQ?oc=5",
@@ -2372,74 +3240,11 @@
       "published_at": "Sun, 08 Nov 2026",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0070",
-      "signal_id": "SIG-20261118-0070",
-      "representative_title": "Greve não é contra Lula, mas contra intransigentes da gestão da Petrobras’, diz diretor da FUP",
-      "canonical_title": "Greve não é contra Lula, mas contra intransigentes da gestão da Petrobras’, diz diretor da FUP",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRFFnYXBFd2QzRUZpeV9JbXptd2tPVEhQSnBzZGpJbVRpZXgzbHVfUlNtRlgwcDVUVFB5X2hnV2Q3SXNfVHBYSUpBZFV5dldGUDhXNEpQVWp3YmJvM3dtY1VhVHdVbXYyVjA1QXZDd2w2TV9BU21IRUNyWllvbjdDVXZ2VWRYYnB3VFRNcGVCdmVGdFNOUkNpeGk2aVI3d2xmSlo1cTJaRWNld0VsUnRhN1k2LXo0ZndiNzhBUWY5N28ySzRlam90SHJMaEk4eVp6?oc=5",
-      "cluster_size": 2,
-      "unique_sources_count": 1,
-      "sources": [
-        "GoogleNews_BR"
-      ],
-      "source_types": [
-        "public_opinion_forum"
-      ],
-      "observed_lanes": [
-        "OPINION"
-      ],
-      "primary_language": "pt",
-      "detected_languages": [
-        "en",
-        "pt"
-      ],
-      "is_cross_lingual": true,
-      "purity_tier": "TIER_2_VERIFIED_ENTITY",
-      "relevance_score": 1.0,
-      "event_tuple": {
-        "who": "브라질 정부 / 에너지 국영기업 (Brazil Gov / Petrobras)",
-        "who_code": "BRAZIL_GOV_OR_ENERGY",
-        "action": "생산 중단 / 공급망 차질 (Production Disruption)",
-        "action_code": "PRODUCTION_DISRUPTION",
-        "target": "특정 대상 미상 (Unspecified Target)",
-        "target_code": "UNSPECIFIED_TARGET",
-        "where": "LATIN_AMERICA",
-        "when": "Mon, 15 Dec 2025",
-        "when_raw": "Mon, 15 Dec 2025",
-        "extracted_metrics": [],
-        "supply_impact_tags": [
-          "CRUDE_OIL"
-        ],
-        "threat_severity": "HIGH_REGULATORY_DISRUPTION",
-        "threat_description": "📋 구조적 공급망 타격 (수출통제·생산중단·운하 통항 감축)"
-      },
-      "chokepoints": [],
-      "supply_chain_tags": [
-        "CRUDE_OIL"
-      ],
-      "event_types": [
-        "PROTEST_STRIKE",
-        "ELECTION_GOVERNMENT"
-      ],
-      "hotspot_regions": [
-        "LATIN_AMERICA"
-      ],
-      "has_visual_media": false,
-      "visual_modalities": [],
-      "media_attachments": [],
-      "visual_alt_texts": [],
-      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Mon, 15 Dec 2025",
-      "verification_state": "UNVERIFIED",
-      "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
-    },
-    {
-      "cluster_id": "CLUST-0059",
-      "signal_id": "SIG-20261118-0059",
+      "cluster_id": "CLUST-0085",
+      "signal_id": "SIG-20261207-0085",
       "representative_title": "11月11日のTaiwan Semiconductor Manufacturing Co Ltd (TSM) 始値は3.15%上昇：値動きの背後にある要因 台湾積体電路製造（TSMC）は本日、先端ノードの稼働率に対する機関投資家の継続的な信認や、人工知能（AI）および高性能計算（HPC）分野における底堅い需要に支えられ、",
       "canonical_title": "11月11日のTaiwan Semiconductor Manufacturing Co Ltd (TSM) 始値は3.15%上昇：値動きの背後にある要因 台湾積体電路製造（TSMC）は本日、先端ノードの稼働率に対する機関投資家の継続的な信認や、人工知能（AI）および高性能計算（HPC）分野における底堅い需要に支えられ、",
       "url": "https://bsky.app/profile/cocanews.bsky.social/post/3n23tu3gikg2h",
@@ -2497,11 +3302,11 @@
       "published_at": "2026-11-12",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0053",
-      "signal_id": "SIG-20261118-0053",
+      "cluster_id": "CLUST-0079",
+      "signal_id": "SIG-20261207-0079",
       "representative_title": "انفجار دو نفتکش سرکش و مجرم در تنگه هرمز روابط عمومی نیروی دریایی سپاه پاسداران: شب گذشته دو فروند نفتکش متخلف، علی رغم هشدار و اخطار مکرر مرکز کنترل تردد تن...",
       "canonical_title": "انفجار دو نفتکش سرکش و مجرم در تنگه هرمز روابط عمومی نیروی دریایی سپاه پاسداران: شب گذشته دو فروند نفتکش متخلف، علی رغم هشدار و اخطار مکرر مرکز کنترل تردد تن...",
       "url": "https://t.me/sepah_pasdaran/215794",
@@ -2571,11 +3376,11 @@
       "published_at": "2026-11-12T08:55:30.444897+00:00",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0077",
-      "signal_id": "SIG-20261118-0077",
+      "cluster_id": "CLUST-0104",
+      "signal_id": "SIG-20261207-0104",
       "representative_title": "台湾のLNG備蓄はわずか11日しかなかった TSMCが依存する電力の足元を、カタール爆撃と米イラン戦争が初めて公然と引きずり出した ヘリウム・ラスラファン・ホルムズ海峡・TSIA・Apple 台湾のLNG戦略備蓄は、わずか11日分。ヘリウムは国家備蓄ゼロです。 4月8日、TSIAが政府に戦略備蓄を要請しました。 ...",
       "canonical_title": "台湾のLNG備蓄はわずか11日しかなかった TSMCが依存する電力の足元を、カタール爆撃と米イラン戦争が初めて公然と引きずり出した ヘリウム・ラスラファン・ホルムズ海峡・TSIA・Apple 台湾のLNG戦略備蓄は、わずか11日分。ヘリウムは国家備蓄ゼロです。 4月8日、TSIAが政府に戦略備蓄を要請しました。 ...",
       "url": "https://bsky.app/profile/johonotodai.bsky.social/post/3mj53eu73p22c",
@@ -2655,11 +3460,11 @@
       "published_at": "2026-04-10T10:09:54.788Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0080",
-      "signal_id": "SIG-20261118-0080",
+      "cluster_id": "CLUST-0107",
+      "signal_id": "SIG-20261207-0107",
       "representative_title": "Houthi attacks in the Red Sea, U.S.-Iran tensions around the Strait of Hormuz, and drought-related restrictions on the Panama Canal have disrupted global ship...",
       "canonical_title": "Houthi attacks in the Red Sea, U.S.-Iran tensions around the Strait of Hormuz, and drought-related restrictions on the Panama Canal have disrupted global ship...",
       "url": "https://bsky.app/profile/english.nv.ua/post/3myr6r4bpgc25",
@@ -2747,18 +3552,18 @@
       "published_at": "2026-10-26T07:21:36.323Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0032",
-      "signal_id": "SIG-20261118-0032",
-      "representative_title": "A Natural Gas Project Off Alaska’s Coast May Be a Russian Ploy for Intel on the Arctic",
-      "canonical_title": "A Natural Gas Project Off Alaska’s Coast May Be a Russian Ploy for Intel on the Arctic",
-      "url": "https://www.propublica.org/article/alaska-prudhoe-lng-polar-novatek",
+      "cluster_id": "CLUST-0046",
+      "signal_id": "SIG-20261207-0046",
+      "representative_title": "AI熱潮全球貿易洗牌！半導體出口金額首度超越石油與天然氣- 國際 - 工商時報",
+      "canonical_title": "AI熱潮全球貿易洗牌！半導體出口金額首度超越石油與天然氣- 國際 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CZENfZndVak5pdGxRQ1hzN051MHRkbG1JREFIZW0yQXJOdVVIY3ZKMmZ3eFhqMVgwd2pqUEdTN1BUekFrYklodWdiTGs1dWZ2U2JMMDFaQjg4N3hlTUZF?oc=5",
       "cluster_size": 1,
       "unique_sources_count": 1,
       "sources": [
-        "us_propublica_rss"
+        "tw_gnews_strait_zh_rss"
       ],
       "source_types": [
         "independent_media"
@@ -2766,27 +3571,28 @@
       "observed_lanes": [
         "CONTEXT"
       ],
-      "primary_language": "en",
+      "primary_language": "zh",
       "detected_languages": [
-        "en"
+        "zh"
       ],
       "is_cross_lingual": false,
       "purity_tier": "TIER_2_VERIFIED_ENTITY",
-      "relevance_score": 1.0,
+      "relevance_score": 0.8,
       "event_tuple": {
-        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
-        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "who": "미상 / 민간 다국적 출처 (Unspecified / Multiple Sources)",
+        "who_code": "UNKNOWN_OR_UNSPECIFIED",
         "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
         "action_code": "MONITORING_OR_GENERAL_EVENT",
-        "target": "항만 / 정유 / 연안 인프라 (Port & Coastal Infra)",
-        "target_code": "PORT_ENERGY_INFRA",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
         "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
-        "when": "2026-11-10T19:00:00Z",
-        "when_raw": "Tue, 10 Nov 2026 19:00:00 +0000",
+        "when": "2026-11-26T14:19:00Z",
+        "when_raw": "Thu, 26 Nov 2026 14:19:00 GMT",
         "extracted_metrics": [],
         "supply_impact_tags": [
           "CRUDE_OIL",
-          "NATURAL_GAS_LNG"
+          "NATURAL_GAS_LNG",
+          "SEMICONDUCTOR"
         ],
         "threat_severity": "MONITORING",
         "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
@@ -2794,32 +3600,24 @@
       "chokepoints": [],
       "supply_chain_tags": [
         "CRUDE_OIL",
-        "NATURAL_GAS_LNG"
+        "NATURAL_GAS_LNG",
+        "SEMICONDUCTOR"
       ],
       "event_types": [],
       "hotspot_regions": [],
-      "has_visual_media": true,
+      "has_visual_media": false,
       "visual_modalities": [],
-      "media_attachments": [
-        {
-          "type": "image",
-          "url": "https://www.propublica.org/wp-content/uploads/2026/11/20261109-alaska-afk-collage-final.jpg?w=1149",
-          "alt_text": "A collage depicting a schematic map on the left, an aerial and on-ground view of an oil pipeline in a snow-covered and mountainous landscape, framing a submarine surfaced through polar ice with personnel walking along the snow.",
-          "source": "us_propublica_rss"
-        }
-      ],
-      "visual_alt_texts": [
-        "A collage depicting a schematic map on the left, an aerial and on-ground view of an oil pipeline in a snow-covered and mountainous landscape, framing a submarine surfaced through polar ice with personnel walking along the snow."
-      ],
+      "media_attachments": [],
+      "visual_alt_texts": [],
       "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Tue, 10 Nov 2026 19:00:00 +0000",
+      "published_at": "Thu, 26 Nov 2026 14:19:00 GMT",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0073",
-      "signal_id": "SIG-20261118-0073",
+      "cluster_id": "CLUST-0100",
+      "signal_id": "SIG-20261207-0100",
       "representative_title": "10 Ways the U.S. Can Strengthen Deterrence in the Taiwan Strait",
       "canonical_title": "10 Ways the U.S. Can Strengthen Deterrence in the Taiwan Strait",
       "url": "https://bsky.app/profile/michaelturton.bsky.social/post/3mvrhwdykls2i",
@@ -2894,11 +3692,11 @@
       "published_at": "2026-09-18T05:50:00.980Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0091",
-      "signal_id": "SIG-20261118-0091",
+      "cluster_id": "CLUST-0118",
+      "signal_id": "SIG-20261207-0118",
       "representative_title": "US-China Rare Earths and AI Talks Could Shift ETF Holdings This Week",
       "canonical_title": "US-China Rare Earths and AI Talks Could Shift ETF Holdings This Week",
       "url": "https://bsky.app/profile/vaultlynews.bsky.social/post/3mvtfp5swyk23",
@@ -2965,11 +3763,11 @@
       "published_at": "2026-09-19T00:15:31.405Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0067",
-      "signal_id": "SIG-20261118-0067",
+      "cluster_id": "CLUST-0094",
+      "signal_id": "SIG-20261207-0094",
       "representative_title": "台海危機｜美國最高情報總監警告：若陸攻台令台積電停產 全球經濟每年損失高達1萬億美元 - Yahoo 財經",
       "canonical_title": "台海危機｜美國最高情報總監警告：若陸攻台令台積電停產 全球經濟每年損失高達1萬億美元 - Yahoo 財經",
       "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxOTDVEcFpkWDUwWURzUkREQzFsZWRwbFkyX19xd25HSWZCRmlncWFEeDF5amkwWTQySVpiZzE0YWZpVmE4aXIzT3JERE83V01sZHFQTEJ4b002NjlNLV9pei1uRDJpX3FFTGgxamNHSlgwZzF2MHBmUmlzT2lwTkdpZG1RbHRrbmEwZVA5eGU4d3RKQUFweXNaX3czSFZ6cGJKcEpVQjlMSlJnaVE2eUtYSzhKQ2J3OF9XNzJ0dWpxQ0pKSlRnMGQwSHhFMjFSOWlYNTdiQVBWd0tfbVhhcS1EcW8tcnJZdllWdlVQcFJ3QUtxTHZxZGZzTDIxcU1NQW5IdkNKUDVrd2xUNnpnWG5SMmszczdHOEMtTzFxYmxsQmZ2S191MUlKOWRZZmY0Mjd6azVBazI0U1JCQ201ckx0Y0ZIaVBfTmY5NndPRlN0YXVRc1MyYXNHN1VhUVlrVXo3QnhzN1h0RGhlS3JHMFFQWU1Ibi1XYXNGTDZaYmxtS1BEb21nVXVEbk5HZEFMWnI1V2lRM0YtZ2x6SExaUUNSRm9CTm1PdGFFN2ZKSEt0Z2p0Qy1odnZLZTJmWW16S0ViZjI0U3VNWkg2a3BqNE1qTVFpV3NIeEp0czVITTIyaTlqaXpockI5MDFqekZ6ekptVndTN3Y1OTMtM25pSEVjREM3UDhkVkYtRnkwM1ZNUkpsUXQ2T3JPMEZsNXBqcGotUWd4MVVPNXZxWDQ?oc=5",
@@ -3034,18 +3832,18 @@
       "published_at": "Fri, 05 May 2023",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0024",
-      "signal_id": "SIG-20261118-0024",
-      "representative_title": "Fault Lines – China’s navy mobilises, Marines in Manila, PNG’s LNG",
-      "canonical_title": "Fault Lines – China’s navy mobilises, Marines in Manila, PNG’s LNG",
-      "url": "https://www.aspistrategist.org.au/fault-lines-chinas-navy-mobilises-marines-in-manila-pngs-lng/",
+      "cluster_id": "CLUST-0055",
+      "signal_id": "SIG-20261207-0055",
+      "representative_title": "Australia delays final vote on gas reservation law for LNG exporters to February",
+      "canonical_title": "Australia delays final vote on gas reservation law for LNG exporters to February",
+      "url": "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/australia-lng-exporters-curb/",
       "cluster_size": 1,
       "unique_sources_count": 1,
       "sources": [
-        "aspi_strategist"
+        "jp_japan_times_rss"
       ],
       "source_types": [
         "independent_media"
@@ -3061,15 +3859,15 @@
       "purity_tier": "TIER_2_VERIFIED_ENTITY",
       "relevance_score": 1.0,
       "event_tuple": {
-        "who": "중국 인민해방군 / 정부 (China PLA / Gov)",
-        "who_code": "CHINA_PLA_OR_GOV",
+        "who": "이란 혁명수비대 / 정부 (IRGC / Iran)",
+        "who_code": "IRAN_MILITARY_OR_GOV",
         "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
         "action_code": "MONITORING_OR_GENERAL_EVENT",
         "target": "특정 대상 미상 (Unspecified Target)",
         "target_code": "UNSPECIFIED_TARGET",
-        "where": "EAST_ASIA",
-        "when": "2026-11-12T00:00:02Z",
-        "when_raw": "Thu, 12 Nov 2026 00:00:02 +0000",
+        "where": "MIDDLE_EAST",
+        "when": "2026-11-26T08:49:00Z",
+        "when_raw": "Thu, 26 Nov 2026 17:49:00 +0900",
         "extracted_metrics": [],
         "supply_impact_tags": [
           "NATURAL_GAS_LNG"
@@ -3081,23 +3879,34 @@
       "supply_chain_tags": [
         "NATURAL_GAS_LNG"
       ],
-      "event_types": [],
-      "hotspot_regions": [
-        "EAST_ASIA"
+      "event_types": [
+        "ELECTION_GOVERNMENT"
       ],
-      "has_visual_media": false,
+      "hotspot_regions": [
+        "MIDDLE_EAST"
+      ],
+      "has_visual_media": true,
       "visual_modalities": [],
-      "media_attachments": [],
-      "visual_alt_texts": [],
+      "media_attachments": [
+        {
+          "type": "image",
+          "url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576204.jpg",
+          "alt_text": "Australia delays final vote on gas reservation law for LNG exporters to February",
+          "source": "jp_japan_times_rss"
+        }
+      ],
+      "visual_alt_texts": [
+        "Australia delays final vote on gas reservation law for LNG exporters to February"
+      ],
       "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Thu, 12 Nov 2026 00:00:02 +0000",
+      "published_at": "Thu, 26 Nov 2026 17:49:00 +0900",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0046",
-      "signal_id": "SIG-20261118-0046",
+      "cluster_id": "CLUST-0074",
+      "signal_id": "SIG-20261207-0074",
       "representative_title": "Taiwan’s Semiconductor Dominance: Implications for Cross-Strait Relations and the Prospect of Forceful Unification",
       "canonical_title": "Taiwan’s Semiconductor Dominance: Implications for Cross-Strait Relations and the Prospect of Forceful Unification",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWGtCb0dral9fSmxkOTluT3dQQkJhYUxEMWNCYWFjc3JVdGp4TVJuMFhRNDJDV0hfMmszYmNtLVlyUEwwLU5JMnVJeFN2UVJSbnJLd0JQZGdqdUlmR25SaXU3VVpBUnotNmotU1RNelpwSnR1MUVMRWNncVdjekFCSG5SYzFrYjFKd1BDak4xeDhXRnFiblFpRnp1dlM4NjNlMEhOZ2NoaU9pRjZHTG5nZ1dpenJVcElpZUE?oc=5",
@@ -3152,11 +3961,11 @@
       "published_at": "Tue, 22 Mar 2022 07:00:00 GMT",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0060",
-      "signal_id": "SIG-20261118-0060",
+      "cluster_id": "CLUST-0086",
+      "signal_id": "SIG-20261207-0086",
       "representative_title": "Sexpionage #美人計 is a common tactic used by China to target semiconductor talents from Taiwan's science parks. Rival Chinese firms employ young saleswomen to convince senior project developers and mid",
       "canonical_title": "Sexpionage #美人計 is a common tactic used by China to target semiconductor talents from Taiwan's science parks. Rival Chinese firms employ young saleswomen to convince senior project developers and mid",
       "url": "https://bsky.app/profile/wordsfromtaiwan.bsky.social/post/3n23sxy4rkk2n",
@@ -3211,11 +4020,11 @@
       "published_at": "2026-11-12",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0074",
-      "signal_id": "SIG-20261118-0074",
+      "cluster_id": "CLUST-0101",
+      "signal_id": "SIG-20261207-0101",
       "representative_title": "In a Cross-Strait Scenario, Taiwan’s Semiconductors are Irrelevant",
       "canonical_title": "In a Cross-Strait Scenario, Taiwan’s Semiconductors are Irrelevant",
       "url": "https://bsky.app/profile/michaelturton.bsky.social/post/3mmuhekr5vk2s",
@@ -3280,11 +4089,11 @@
       "published_at": "2026-05-27T21:31:18.663Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0076",
-      "signal_id": "SIG-20261118-0076",
+      "cluster_id": "CLUST-0103",
+      "signal_id": "SIG-20261207-0103",
       "representative_title": "From the Archives | Taiwan’s Semiconductor Industry, the US-China Tech Fight, and Cross Strait Stability",
       "canonical_title": "From the Archives | Taiwan’s Semiconductor Industry, the US-China Tech Fight, and Cross Strait Stability",
       "url": "https://bsky.app/profile/fpriorbis.bsky.social/post/3mltfbaegjl2g",
@@ -3349,11 +4158,11 @@
       "published_at": "2026-05-14T17:55:48.245Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0078",
-      "signal_id": "SIG-20261118-0078",
+      "cluster_id": "CLUST-0105",
+      "signal_id": "SIG-20261207-0105",
       "representative_title": "Iran standoff puts Taiwan chips at risk",
       "canonical_title": "Iran standoff puts Taiwan chips at risk",
       "url": "https://bsky.app/profile/phelimkine.bsky.social/post/3mhtgkh6gik27",
@@ -3419,11 +4228,11 @@
       "published_at": "2026-03-24T20:38:04.610Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0079",
-      "signal_id": "SIG-20261118-0079",
+      "cluster_id": "CLUST-0106",
+      "signal_id": "SIG-20261207-0106",
       "representative_title": "Global shipping has been a mess this year - the Panama Canal has had drought issues so it's not been at 100% this year, on top of the Iran war and the fighting ...",
       "canonical_title": "Global shipping has been a mess this year - the Panama Canal has had drought issues so it's not been at 100% this year, on top of the Iran war and the fighting ...",
       "url": "https://bsky.app/profile/cyneheard.bsky.social/post/3mzzxdmvdu22n",
@@ -3490,11 +4299,11 @@
       "published_at": "2026-11-11T12:27:57.064Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0083",
-      "signal_id": "SIG-20261118-0083",
+      "cluster_id": "CLUST-0110",
+      "signal_id": "SIG-20261207-0110",
       "representative_title": "Tanker with Iranian crude heading towards India’s east coast, shipping data shows; could mark first import of Tehran’s oil in 7 years: Jaya, a Curacao-flagged v...",
       "canonical_title": "Tanker with Iranian crude heading towards India’s east coast, shipping data shows; could mark first import of Tehran’s oil in 7 years: Jaya, a Curacao-flagged v...",
       "url": "https://bsky.app/profile/rankednews.bsky.social/post/3miziwlu3gj2i",
@@ -3556,11 +4365,11 @@
       "published_at": "2026-04-09T00:01:48.720Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0084",
-      "signal_id": "SIG-20261118-0084",
+      "cluster_id": "CLUST-0111",
+      "signal_id": "SIG-20261207-0111",
       "representative_title": "BIS Fines German Firm Over Unlicensed Transfers to SMIC - Washington Trade & Tariff Letter",
       "canonical_title": "BIS Fines German Firm Over Unlicensed Transfers to SMIC - Washington Trade & Tariff Letter",
       "url": "https://bsky.app/profile/sensehofstede.nl/post/3mcywuifync25",
@@ -3634,11 +4443,11 @@
       "published_at": "2026-01-22T10:07:21.873Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0086",
-      "signal_id": "SIG-20261118-0086",
+      "cluster_id": "CLUST-0113",
+      "signal_id": "SIG-20261207-0113",
       "representative_title": "May 28, 2026: OFAC Update, Part 1: Iran-related Designations",
       "canonical_title": "May 28, 2026: OFAC Update, Part 1: Iran-related Designations",
       "url": "https://bsky.app/profile/mrsanctions.bsky.social/post/3mn6wpumdab23",
@@ -3706,11 +4515,11 @@
       "published_at": "2026-06-01T01:32:40Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0090",
-      "signal_id": "SIG-20261118-0090",
+      "cluster_id": "CLUST-0117",
+      "signal_id": "SIG-20261207-0117",
       "representative_title": "China's Rare Earth Export Curbs Could Pressure Robot Production, REalloys Gains Traction",
       "canonical_title": "China's Rare Earth Export Curbs Could Pressure Robot Production, REalloys Gains Traction",
       "url": "https://bsky.app/profile/vaultlynews.bsky.social/post/3mybku2f6ju2g",
@@ -3775,11 +4584,11 @@
       "published_at": "2026-10-20T02:15:24.041Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0092",
-      "signal_id": "SIG-20261118-0092",
+      "cluster_id": "CLUST-0121",
+      "signal_id": "SIG-20261207-0121",
       "representative_title": "Biden sharply hikes US tariffs on an array of Chinese imports",
       "canonical_title": "Biden sharply hikes US tariffs on an array of Chinese imports",
       "url": "https://bsky.app/profile/supastevo.bsky.social/post/3l5mbzeac4o2l",
@@ -3857,18 +4666,141 @@
       "published_at": "2024-10-03T12:50:10.741Z",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0035",
-      "signal_id": "SIG-20261118-0035",
-      "representative_title": "Senior U.S. Republican Demands Sanctions on China's CXMT; Samsung, SK Hynix Seen as Beneficiaries",
-      "canonical_title": "Senior U.S. Republican Demands Sanctions on China's CXMT; Samsung, SK Hynix Seen as Beneficiaries",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02OUN3Sl9SOGdYLVlDN1BWZVA2RlBxSjFJeVJjX0NZbmhDX0JOODdUcUoxSUlYUUZaRDdlMGVaaWY1cXFzZmt1enJlVjE3cTFTaC1xemJ6ZE5wT3U2a1hEa3ZvWnlueFotWkE4MTlQTWZ1bkF0elE?oc=5",
+      "cluster_id": "CLUST-0032",
+      "signal_id": "SIG-20261207-0032",
+      "representative_title": "На НПЗ в Краснодарском крае после удара ВСУ произошел разлив нефти",
+      "canonical_title": "На НПЗ в Краснодарском крае после удара ВСУ произошел разлив нефти",
+      "url": "https://istories.media/news/2026/11/26/na-npz-v-krasnodarskom-krae-posle-udara-vsu-proizoshel-razliv-nefti/",
       "cluster_size": 1,
       "unique_sources_count": 1,
       "sources": [
-        "us_commerce_bis"
+        "ru_istories_rss"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "ru",
+      "detected_languages": [
+        "ru"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 0.8,
+      "event_tuple": {
+        "who": "우크라이나 정부 / 군 (Ukraine Gov / Military)",
+        "who_code": "UKRAINE_GOV_OR_MILITARY",
+        "action": "물리적 공격 / 공습 (Physical Strike / Attack)",
+        "action_code": "PHYSICAL_STRIKE",
+        "target": "항만 / 정유 / 연안 인프라 (Port & Coastal Infra)",
+        "target_code": "PORT_ENERGY_INFRA",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-26T16:17:00Z",
+        "when_raw": "Thu, 26 Nov 2026 16:17:00 GMT",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "CRUDE_OIL"
+        ],
+        "threat_severity": "CRITICAL_DISRUPTION",
+        "threat_description": "🚨 치명적 물리 공격 (실제 해운/에너지 인프라 파괴·피격)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "CRUDE_OIL"
+      ],
+      "event_types": [
+        "MILITARY_CONFLICT"
+      ],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Thu, 26 Nov 2026 16:17:00 GMT",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0036",
+      "signal_id": "SIG-20261207-0036",
+      "representative_title": "Have Ukrainian Drones Really Knocked Out 38% of Russia’s Oil Refining Capacity? - Carnegie Endowment for International Peace",
+      "canonical_title": "Have Ukrainian Drones Really Knocked Out 38% of Russia’s Oil Refining Capacity? - Carnegie Endowment for International Peace",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbW5PSVA4YkhkUFFaTHpOMVA2RFhjclNrdVgxT3RXamRtdnRHbWJHR0tjcDBXUlROd1gxS1RkTndVb3ZBN29FUWZVMzVfVG5Ya2xSZlh3N2tINFUyRG9RZnBvS2RkeHV3V1A4SXpyeWNOMUpmOWRpa19vODBhM0pyMnV4QlZEV05yYi1PeUJ3?oc=5",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "carnegie_russia_eurasia"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 0.8,
+      "event_tuple": {
+        "who": "러시아 정부 / 군 (Russia Gov / Military)",
+        "who_code": "RUSSIA_MILITARY_OR_GOV",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "EASTERN_EUROPE",
+        "when": "2025-10-03T07:00:00Z",
+        "when_raw": "Fri, 03 Oct 2025 07:00:00 GMT",
+        "extracted_metrics": [
+          {
+            "type": "percentage",
+            "value": "38%"
+          }
+        ],
+        "supply_impact_tags": [
+          "CRUDE_OIL"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "CRUDE_OIL"
+      ],
+      "event_types": [],
+      "hotspot_regions": [
+        "EASTERN_EUROPE"
+      ],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Fri, 03 Oct 2025 07:00:00 GMT",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0037",
+      "signal_id": "SIG-20261207-0037",
+      "representative_title": "商务部：中方对合规稀土出口许可申请将予以批准",
+      "canonical_title": "商务部：中方对合规稀土出口许可申请将予以批准",
+      "url": "http://world.people.com.cn/n1/2025/0605/c1002-40494861.html",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "cn_people_daily_zh_world_rss"
       ],
       "source_types": [
         "state_media"
@@ -3876,9 +4808,9 @@
       "observed_lanes": [
         "CONTEXT"
       ],
-      "primary_language": "pt",
+      "primary_language": "zh",
       "detected_languages": [
-        "pt"
+        "zh"
       ],
       "is_cross_lingual": false,
       "purity_tier": "TIER_2_VERIFIED_ENTITY",
@@ -3886,23 +4818,23 @@
       "event_tuple": {
         "who": "중국 인민해방군 / 정부 (China PLA / Gov)",
         "who_code": "CHINA_PLA_OR_GOV",
-        "action": "수출통제 / 무역제재 (Export Control / Sanctions)",
-        "action_code": "REGULATORY_SANCTION",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
         "target": "특정 대상 미상 (Unspecified Target)",
         "target_code": "UNSPECIFIED_TARGET",
         "where": "EAST_ASIA",
-        "when": "2026-11-12T11:55:00Z",
-        "when_raw": "Thu, 12 Nov 2026 11:55:00 GMT",
+        "when": "2025-06-05T00:00:00Z",
+        "when_raw": "2025-06-05",
         "extracted_metrics": [],
         "supply_impact_tags": [
-          "SEMICONDUCTOR"
+          "RARE_EARTHS"
         ],
-        "threat_severity": "HIGH_REGULATORY_DISRUPTION",
-        "threat_description": "📋 구조적 공급망 타격 (수출통제·생산중단·운하 통항 감축)"
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
       },
       "chokepoints": [],
       "supply_chain_tags": [
-        "SEMICONDUCTOR"
+        "RARE_EARTHS"
       ],
       "event_types": [
         "SANCTIONS_EXPORT_CONTROL"
@@ -3915,17 +4847,207 @@
       "media_attachments": [],
       "visual_alt_texts": [],
       "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Thu, 12 Nov 2026 11:55:00 GMT",
+      "published_at": "2025-06-05",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0038",
-      "signal_id": "SIG-20261118-0038",
-      "representative_title": "NVIDIA Customer Megaspeed Confirms BIS Factory Inspection, Hires U.S. Law Firm for Full GPU Inventory",
-      "canonical_title": "NVIDIA Customer Megaspeed Confirms BIS Factory Inspection, Hires U.S. Law Firm for Full GPU Inventory",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWNndzUl9SazlvMDJmbkFTLW1PdE9UNEQ5NXRfR0lmVnI1WkhLTzY5SEhOcXRKZEkyX1ZvOE11TEtsYWMtZVdzRVJNVmtnZXFCV2hVOVRPRW1NZGlUd2NaTk9ldExhLWVTTzNoMW96aER6YkJxU0E?oc=5",
+      "cluster_id": "CLUST-0045",
+      "signal_id": "SIG-20261207-0045",
+      "representative_title": "川普政府再出手！美國301關稅出爐，台灣列最低級別、半導體享232配額內0%，14國稅率總整理｜股市話題 - 永豐金證券",
+      "canonical_title": "川普政府再出手！美國301關稅出爐，台灣列最低級別、半導體享232配額內0%，14國稅率總整理｜股市話題 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxPNkxtM01kRWJYLUl1OUFzd1lhS0tnYUdlNkdGbnRxSERJU0FSZjJWaWREb2JWLXZBcVpJdGtvdkdjUDVwUUptU0hPcmYwZGx6M2hYM0dTbUxES0YzRl9OWTRfZkVXekpLT1F1NWJVdHY2bkp0eW5KVUVQOFlmTFViZkNLZXpBeTlhV0gzMmRtNjUwU09jYlp0azRuNXB3THJZR1pvWlpESGhCRHpyR1pMZU1JR29BOHdoQUIzdVB2UTUtdmh2UmtYZWcxU0lWTVBjZENqdTFGU0FSVU4ycEFWWVhKbTczd2FJWTRjMmpXNzlRQi1KdVdxX3BPbXluY0J6WlpuXzdWTDdmS25icnNRaDZPLXo4SFFCWERFTUU2NFkwY2p4WXdvZzhVd1hfcjlGWFRqam9LWU1jcEowN3BsN1JqaDQ2MmtDd1hiUVBUeUtucnBfNG1WTnFJZDR5UlVSZTk2QXhERGxDV29SSjQ1Q2E1LXpsa0NtbzdpaFFocV9kUjQzLV9TQzhUSzZxWHM4X3g5S3ExMHNraUlrMWZnNXE5Ym9rMU1EY2U5eEFXSUMtZUQ3ZnVQNGY0M1lYcGktMzJodzE0a2lSQlg5b1NBODFrbjRjcjB3T0I3dkJGOUJoY1RaOTZ6TUhGTk9ETUQ4bm5fWWpHMFNvM1FubjN0ZE9lblVYZlNhQU5SM3ByR1Y0WXBZQ01rOGpzNDFmWUs4bzN6M1dTWDZJQjFYSlljeVJvS1djNFdSbFMxc2FqMXRMc3hwNjNLeEo0VEE?oc=5",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "tw_gnews_strait_zh_rss"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "zh",
+      "detected_languages": [
+        "zh"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 0.8,
+      "event_tuple": {
+        "who": "대만 국방부 / 당국 (Taiwan Authority)",
+        "who_code": "TAIWAN_AUTHORITY",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "EAST_ASIA, NORTH_AMERICA",
+        "when": "2026-11-26T12:02:28Z",
+        "when_raw": "Thu, 26 Nov 2026 12:02:28 GMT",
+        "extracted_metrics": [
+          {
+            "type": "percentage",
+            "value": "0%"
+          }
+        ],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [
+        "SANCTIONS_EXPORT_CONTROL"
+      ],
+      "hotspot_regions": [
+        "EAST_ASIA",
+        "NORTH_AMERICA"
+      ],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Thu, 26 Nov 2026 12:02:28 GMT",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0053",
+      "signal_id": "SIG-20261207-0053",
+      "representative_title": "Nine hurt in huge explosion at Bangkok oil facility",
+      "canonical_title": "Nine hurt in huge explosion at Bangkok oil facility",
+      "url": "https://www.japantimes.co.jp/news/2026/11/26/asia-pacific/bangkok-oil-facility-explosion/",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "jp_japan_times_rss"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 0.8,
+      "event_tuple": {
+        "who": "미상 / 민간 다국적 출처 (Unspecified / Multiple Sources)",
+        "who_code": "UNKNOWN_OR_UNSPECIFIED",
+        "action": "기뢰 폭발 / 선박 화재 (Explosion / Mine Strike)",
+        "action_code": "EXPLOSION_OR_FIRE",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-26T11:53:00Z",
+        "when_raw": "Thu, 26 Nov 2026 20:53:00 +0900",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "CRUDE_OIL"
+        ],
+        "threat_severity": "HIGH_DISRUPTION",
+        "threat_description": "⚠️ 고위험 교전·나포·봉쇄 (해상 통항 및 공급망 심각한 지연)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "CRUDE_OIL"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": true,
+      "visual_modalities": [],
+      "media_attachments": [
+        {
+          "type": "image",
+          "url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576228.JPG",
+          "alt_text": "Nine hurt in huge explosion at Bangkok oil facility",
+          "source": "jp_japan_times_rss"
+        }
+      ],
+      "visual_alt_texts": [
+        "Nine hurt in huge explosion at Bangkok oil facility"
+      ],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Thu, 26 Nov 2026 20:53:00 +0900",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0060",
+      "signal_id": "SIG-20261207-0060",
+      "representative_title": "Diesel tanker capsizes near Ibiza, killing crew member",
+      "canonical_title": "Diesel tanker capsizes near Ibiza, killing crew member",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/aje-onl-nf_loaded-diesel-tanker-capsizes-off-ibiza-killing-one-261126?traffic_source=rss",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "al_jazeera_all"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 0.8,
+      "event_tuple": {
+        "who": "미상 / 민간 다국적 출처 (Unspecified / Multiple Sources)",
+        "who_code": "UNKNOWN_OR_UNSPECIFIED",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "원유 수송 유조선 (Crude Oil Tanker)",
+        "target_code": "CRUDE_OIL_TANKER",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-26T15:56:39Z",
+        "when_raw": "Thu, 26 Nov 2026 15:56:39 +0000",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "CRUDE_OIL"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "CRUDE_OIL"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Thu, 26 Nov 2026 15:56:39 +0000",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0065",
+      "signal_id": "SIG-20261207-0065",
+      "representative_title": "Bessent says no further restrictions are needed for Nvidia chip exports to China",
+      "canonical_title": "Bessent says no further restrictions are needed for Nvidia chip exports to China",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGhFLVdNQVNlbl9tSXFrRmI4LS1VQmhxamhUS0F0WjhFMmoydGtBbG5Lc1AzbklUekQ0NDdvWDM0Q2Nfd2dOUTZEdE9MVnZCUVJtc1p3M0R4M2VjVS1zNUdXWWF1R2ZnNmpQU2lJSXNQQlM5WUk3cF92bDB3c3F5N3d6ZEEySktWeVRmSkE4SXR3R3JUaXhObmhjdmgzSEgxNTV6d3N0M2k5UU9uSDBsRXZiNzIxRWJsQmfSAb8BQVVfeXFMUElMcEVVRXcweUZhTloxWGJFdlN0UWx2ZDBBSm5DRzhiejNJZlgtWWV2eUpiQ0diajZlZ3BrbmZEMTJRZnU2eVBJWkwxdGNzTkprSElzTk05VXhKREVDcnYwN0t4aXl2V2VFbHZ4SWNuWEVvUXA5bEE1dm94UWU3aTBQT0phSEEydHdEMWYzSkNvbWtlbHVlajJRblRfUUc3eFBXTFZmd2VYQWh2RjMwZzM3N2ZYQ0l3OWhqS29mQm8?oc=5",
       "cluster_size": 1,
       "unique_sources_count": 1,
       "sources": [
@@ -3945,15 +5067,74 @@
       "purity_tier": "TIER_2_VERIFIED_ENTITY",
       "relevance_score": 0.8,
       "event_tuple": {
-        "who": "미국 정부 / 군 (US Gov / Military)",
-        "who_code": "US_GOV_OR_MILITARY",
+        "who": "중국 인민해방군 / 정부 (China PLA / Gov)",
+        "who_code": "CHINA_PLA_OR_GOV",
         "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
         "action_code": "MONITORING_OR_GENERAL_EVENT",
         "target": "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)",
         "target_code": "SEMICONDUCTOR_SUPPLY_ASSET",
+        "where": "EAST_ASIA",
+        "when": "2026-11-21T16:28:20Z",
+        "when_raw": "Sat, 21 Nov 2026 16:28:20 GMT",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [
+        "EAST_ASIA"
+      ],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Sat, 21 Nov 2026 16:28:20 GMT",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0069",
+      "signal_id": "SIG-20261207-0069",
+      "representative_title": "The Nvidia Controversy Should Put Corporations on High Alert About Threats to U.S. National Security",
+      "canonical_title": "The Nvidia Controversy Should Put Corporations on High Alert About Threats to U.S. National Security",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSktHSDJBSlJ1MEdpbzFPYmpCb3I5OU1tbWZjY3d5ai1KZDRDYTFoVkFHTW9ZNUUxb2hZMDRPOHVMaFQwR0o5VVdCUmtwd29ndlNNZTVQRUo0Tjc2YzdGX2k4NUpJVWJqSW9FUE4xejlsOG5YWVRHSk96VkhlOWVIR3U1Y2tCaU5qd01DdWtCMW95Z1FBS2NrQ05OaTlQMnBRNFhCelZKb1lzeHN4VjVlNmw2ZGFUXzFKSHc?oc=5",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "us_csis_tech_semiconductors"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 0.8,
+      "event_tuple": {
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
         "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
-        "when": "2026-11-12T12:35:00Z",
-        "when_raw": "Thu, 12 Nov 2026 12:35:00 GMT",
+        "when": "2026-11-16T08:00:00Z",
+        "when_raw": "Mon, 16 Nov 2026 08:00:00 GMT",
         "extracted_metrics": [],
         "supply_impact_tags": [
           "SEMICONDUCTOR"
@@ -3972,14 +5153,14 @@
       "media_attachments": [],
       "visual_alt_texts": [],
       "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Thu, 12 Nov 2026 12:35:00 GMT",
+      "published_at": "Mon, 16 Nov 2026 08:00:00 GMT",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0042",
-      "signal_id": "SIG-20261118-0042",
+      "cluster_id": "CLUST-0071",
+      "signal_id": "SIG-20261207-0071",
       "representative_title": "Mapping the Semiconductor Supply Chain: The Critical Role of the Indo-Pacific Region",
       "canonical_title": "Mapping the Semiconductor Supply Chain: The Critical Role of the Indo-Pacific Region",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMW9OMWRUSTFkRHRxZktEeDM0VEZ1cjhqRktPYWxvN1RQY1RPcHRxUTFIVlc3MHMwU1dtY0dnbV9wdThiRVI0dEpIaWdDWlBvek9tSEd0V21XeGhCbFE5aEtPak9VMUJBVjBaM0RvVW9BMXVHN01PX1dxZkRJcGZHYkNRZ2NLaGJUa3FtVlZTRlMzczg5Y0VYb3M1NUtHa2c?oc=5",
@@ -4032,70 +5213,11 @@
       "published_at": "Tue, 30 May 2023 07:00:00 GMT",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0049",
-      "signal_id": "SIG-20261118-0049",
-      "representative_title": "Scoop: Lutnick stalled curbing Nvidia chip sales to China — again — after Oval Office showdown",
-      "canonical_title": "Scoop: Lutnick stalled curbing Nvidia chip sales to China — again — after Oval Office showdown",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa01VNnZpTE10OFNfTFRXZDZzeUJwSjFkNmlhVjFwUVExM3RmaUlNOG1jWm1aYXJMRHkyb2s1WGdMQU9IQUN6RE5kVi1ub3JkQ0wxVnc2YWFvY2VzTWRiX0FZeVlpdDNsMzBhcWpzOVhqNVh4UUFCa2cySy1ZSlkwTGRxbHVjcEU?oc=5",
-      "cluster_size": 1,
-      "unique_sources_count": 1,
-      "sources": [
-        "us_chips_supplychain_osint"
-      ],
-      "source_types": [
-        "independent_media"
-      ],
-      "observed_lanes": [
-        "CONTEXT"
-      ],
-      "primary_language": "en",
-      "detected_languages": [
-        "en"
-      ],
-      "is_cross_lingual": false,
-      "purity_tier": "TIER_2_VERIFIED_ENTITY",
-      "relevance_score": 0.8,
-      "event_tuple": {
-        "who": "중국 인민해방군 / 정부 (China PLA / Gov)",
-        "who_code": "CHINA_PLA_OR_GOV",
-        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
-        "action_code": "MONITORING_OR_GENERAL_EVENT",
-        "target": "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)",
-        "target_code": "SEMICONDUCTOR_SUPPLY_ASSET",
-        "where": "EAST_ASIA",
-        "when": "2026-11-12T09:14:59Z",
-        "when_raw": "Thu, 12 Nov 2026 09:14:59 GMT",
-        "extracted_metrics": [],
-        "supply_impact_tags": [
-          "SEMICONDUCTOR"
-        ],
-        "threat_severity": "MONITORING",
-        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
-      },
-      "chokepoints": [],
-      "supply_chain_tags": [
-        "SEMICONDUCTOR"
-      ],
-      "event_types": [],
-      "hotspot_regions": [
-        "EAST_ASIA"
-      ],
-      "has_visual_media": false,
-      "visual_modalities": [],
-      "media_attachments": [],
-      "visual_alt_texts": [],
-      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Thu, 12 Nov 2026 09:14:59 GMT",
-      "verification_state": "UNVERIFIED",
-      "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
-    },
-    {
-      "cluster_id": "CLUST-0058",
-      "signal_id": "SIG-20261118-0058",
+      "cluster_id": "CLUST-0084",
+      "signal_id": "SIG-20261207-0084",
       "representative_title": "TSM is maintaining a high-conviction ceiling at 7.8/10, even with a minor -0.7 pt dip. Despite the slight cooling, Taiwan Semi shows one of the cleanest reporting paths in the semiconductor space, avo",
       "canonical_title": "TSM is maintaining a high-conviction ceiling at 7.8/10, even with a minor -0.7 pt dip. Despite the slight cooling, Taiwan Semi shows one of the cleanest reporting paths in the semiconductor space, avo",
       "url": "https://bsky.app/profile/assetfeel.bsky.social/post/3n23ytvn2ft2q",
@@ -4150,11 +5272,11 @@
       "published_at": "2026-11-12",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0063",
-      "signal_id": "SIG-20261118-0063",
+      "cluster_id": "CLUST-0089",
+      "signal_id": "SIG-20261207-0089",
       "representative_title": "Given the current economy, Jensen Huang should just claim that his agentic wang took those actions by itself, and thus he should receive no blame for these affairs and diverting of Nvidia hardware to",
       "canonical_title": "Given the current economy, Jensen Huang should just claim that his agentic wang took those actions by itself, and thus he should receive no blame for these affairs and diverting of Nvidia hardware to",
       "url": "https://bsky.app/profile/hackkitten.bsky.social/post/3n242thpe7k2b",
@@ -4207,11 +5329,11 @@
       "published_at": "2026-11-12",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0065",
-      "signal_id": "SIG-20261118-0065",
+      "cluster_id": "CLUST-0092",
+      "signal_id": "SIG-20261207-0092",
       "representative_title": "斷電等同斷供全世界！台積電成兵推關鍵警告 中共這招比打仗更可怕 - TVBS新聞網",
       "canonical_title": "斷電等同斷供全世界！台積電成兵推關鍵警告 中共這招比打仗更可怕 - TVBS新聞網",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11RUczVm9HUWdNR3R2VTBwSGdBalZFeUppZjRsS3A0RDk1VFpsVlBvMXEzNzNRWVZERk1DeTF1QTh4UFp3ZXZ6aC04NXBxZjNta25j?oc=5",
@@ -4269,11 +5391,11 @@
       "published_at": "Wed, 12 Aug 2026",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0068",
-      "signal_id": "SIG-20261118-0068",
+      "cluster_id": "CLUST-0095",
+      "signal_id": "SIG-20261207-0095",
       "representative_title": "深度解析】台積電地緣政治風險全解析：2026 台灣半導體產業的戰略挑戰與因應 - 陳弘益 教授",
       "canonical_title": "深度解析】台積電地緣政治風險全解析：2026 台灣半導體產業的戰略挑戰與因應 - 陳弘益 教授",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JZkhyS1JtdG1KVnJMbXRRVE5KTVhQRjVMSkJ2T2pKX3JkMHVEbUtYU2ZzZEpnYkV0M3FzMHJxeG1mMGNfdzdOOEhFb21YLXFMSVRfb2ktSFJ4VXNsSDlYSlRvZkJKb0RCMk9LOGctWDQ?oc=5",
@@ -4328,11 +5450,11 @@
       "published_at": "Sun, 08 Mar 2026",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0089",
-      "signal_id": "SIG-20261118-0089",
+      "cluster_id": "CLUST-0116",
+      "signal_id": "SIG-20261207-0116",
       "representative_title": "Why Trump Can't Afford to Lose The Rare Earth Race",
       "canonical_title": "Why Trump Can't Afford to Lose The Rare Earth Race",
       "url": "https://bsky.app/profile/bigearthdata.ai/post/3myjcxrkpsq2v",
@@ -4397,18 +5519,18 @@
       "published_at": "2026-10-23T04:15:36.849709+00:00",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0040",
-      "signal_id": "SIG-20261118-0040",
-      "representative_title": "One Year After Busan: Has China Kept Its Rare Earth Promises?",
-      "canonical_title": "One Year After Busan: Has China Kept Its Rare Earth Promises?",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV3BqWHBac0pVdnQwY2lRQVlXYndZVFU0YVZNQ3pqdlNSRDUtYmVhSkFHQzlnMk41NXlXM3RXdk1YaEYwWDBtdEdsLVo3aU1nekkyWDFBdzd5T1dyWnREeWFrdC1WWlpqQ2FUTC03OUJqRVpDWEhjcXhJSHVpdlR4d05YOFZNeG5mOGsydlVJOG9KVjg?oc=5",
+      "cluster_id": "CLUST-0043",
+      "signal_id": "SIG-20261207-0043",
+      "representative_title": "半導體「奇點」時刻：以AI加速積體電路創新 - 電子工程專輯",
+      "canonical_title": "半導體「奇點」時刻：以AI加速積體電路創新 - 電子工程專輯",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ0lsa3Nkcl9idFpxY3RVVkZQNWtxeVVQOUZEU1JBMTNzU0hOODlJdlowYlYycXpMRkhxaVhRODcwN2FJTk5oWDNzbFNJX0RySWFsdm5uZkhnLUFEeThjbk5EMy04aVFfY1Etazg2UEZ4Uk8xUTlvR0RHMFR3MEU5T2JDQkFTU0QwTkhTNnFaLWRqTXdTT0tGZDlsRy1hTzRwU3NTbzZ4NA?oc=5",
       "cluster_size": 1,
       "unique_sources_count": 1,
       "sources": [
-        "us_csis_tech_semiconductors"
+        "tw_gnews_strait_zh_rss"
       ],
       "source_types": [
         "independent_media"
@@ -4416,51 +5538,282 @@
       "observed_lanes": [
         "CONTEXT"
       ],
-      "primary_language": "en",
+      "primary_language": "zh",
       "detected_languages": [
-        "en"
+        "zh"
       ],
       "is_cross_lingual": false,
       "purity_tier": "TIER_2_VERIFIED_ENTITY",
       "relevance_score": 0.5,
       "event_tuple": {
-        "who": "중국 인민해방군 / 정부 (China PLA / Gov)",
-        "who_code": "CHINA_PLA_OR_GOV",
+        "who": "미상 / 민간 다국적 출처 (Unspecified / Multiple Sources)",
+        "who_code": "UNKNOWN_OR_UNSPECIFIED",
         "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
         "action_code": "MONITORING_OR_GENERAL_EVENT",
-        "target": "희토류 / 핵심 광물 자원 (Critical Mineral Asset)",
-        "target_code": "CRITICAL_MINERAL_ASSET",
-        "where": "EAST_ASIA",
-        "when": "2026-11-10T22:10:56Z",
-        "when_raw": "Tue, 10 Nov 2026 22:10:56 GMT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-26T04:30:46Z",
+        "when_raw": "Thu, 26 Nov 2026 04:30:46 GMT",
         "extracted_metrics": [],
         "supply_impact_tags": [
-          "RARE_EARTHS"
+          "SEMICONDUCTOR"
         ],
         "threat_severity": "MONITORING",
         "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
       },
       "chokepoints": [],
       "supply_chain_tags": [
-        "RARE_EARTHS"
+        "SEMICONDUCTOR"
       ],
       "event_types": [],
-      "hotspot_regions": [
-        "EAST_ASIA"
-      ],
+      "hotspot_regions": [],
       "has_visual_media": false,
       "visual_modalities": [],
       "media_attachments": [],
       "visual_alt_texts": [],
       "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Tue, 10 Nov 2026 22:10:56 GMT",
+      "published_at": "Thu, 26 Nov 2026 04:30:46 GMT",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0041",
-      "signal_id": "SIG-20261118-0041",
+      "cluster_id": "CLUST-0044",
+      "signal_id": "SIG-20261207-0044",
+      "representative_title": "半導體新兵要來了！英柏得科技預計12月中旬掛牌 - Yahoo股市",
+      "canonical_title": "半導體新兵要來了！英柏得科技預計12月中旬掛牌 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNWXZ6bERJUkdQRVRQeG5MVlhfMy12b29LRlhGYjRjUF9IX1g0akQ5MmdxZDgtZzlMUFhETkZwd3h4aGRrcjF1NllXTnZNT25hUkh4TElVdG90SzlhdjFqV3BIQ1BRaHhpREg1cFc4NDRPNURic0w2MHRjOWdscFdLRTJQVktNNVBXdDhyeWRab1RtRWlJcy1GaVZVbUJlNXZxTHJyOEZWSlg4YzZPM25FT29RZDFvQkFzX0xFclZDY0hWLUxQU1hCS25tN0lrMEpIMnBRdGd2ZTdtYVFIUFNBMnMxQlJHd0lkUHN3RzItTm5vVHh1RzE2Rlp2NnZ4UFVVN05Kb3M1clRXd0V6VXN2aXg4QWVMVlhxVUdMLTZTTXFXUXE2OHE4YUFESTN2T1NPSFNTQ0dMVl8zWlBBa0RnMEFhUW83OV9ON0NTa0cxVVB5ckdQbXM0S3Z3?oc=5",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "tw_gnews_strait_zh_rss"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "zh",
+      "detected_languages": [
+        "zh"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 0.5,
+      "event_tuple": {
+        "who": "미상 / 민간 다국적 출처 (Unspecified / Multiple Sources)",
+        "who_code": "UNKNOWN_OR_UNSPECIFIED",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-26T06:52:51Z",
+        "when_raw": "Thu, 26 Nov 2026 06:52:51 GMT",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Thu, 26 Nov 2026 06:52:51 GMT",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0047",
+      "signal_id": "SIG-20261207-0047",
+      "representative_title": "即時新聞】東鹼跨足半導體供應鏈前三季EPS達3.58元超越去年全年！ - CMoney投資網誌",
+      "canonical_title": "即時新聞】東鹼跨足半導體供應鏈前三季EPS達3.58元超越去年全年！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOamRlYWczSHpjdVZPWVZxa2xDaUxUS2FrYUJSZDlsMHZzdFZocWZza3hHWlA0a1JZYWJJbldEQzBRcUVyYmJlN0JGRnNlUnFJNlNwMUw4Y3JEeUx0WVRyOVpVakwtbnhQYnNqcXlqcnNJRExrNmh3SmJSWEdVV3haWlZJYV84MGUzemp3cE1BTzA?oc=5",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "tw_gnews_strait_zh_rss"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "zh",
+      "detected_languages": [
+        "zh"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 0.5,
+      "event_tuple": {
+        "who": "미상 / 민간 다국적 출처 (Unspecified / Multiple Sources)",
+        "who_code": "UNKNOWN_OR_UNSPECIFIED",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-26T15:51:14Z",
+        "when_raw": "Thu, 26 Nov 2026 15:51:14 GMT",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Thu, 26 Nov 2026 15:51:14 GMT",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0048",
+      "signal_id": "SIG-20261207-0048",
+      "representative_title": "鈺創董座盧超群獲陽明交大名譽博士 表彰半導體創新與人才培育貢獻 - ETtoday財經雲",
+      "canonical_title": "鈺創董座盧超群獲陽明交大名譽博士 表彰半導體創新與人才培育貢獻 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rSHdkSzJ5cEhGbnNiNlNoSFI4SFRDeEdSRUJIaU5MUmtINUVFUlVzZVdhN2VGSjJCZUpFVDFWaGJwbjdQNnBzU25HRnJhU2FWdWfSAVBBVV95cUxPV1VPNU1FS19kdkJsOF9oOU9VcVQyeFp6ODZuSHhOclZLOUFtQ21FTGlFUkZ4MjdZbUp6QTFWSXM0OGN6Mk5oNlQ4QzgzRDBDOA?oc=5",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "tw_gnews_strait_zh_rss"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "zh",
+      "detected_languages": [
+        "zh"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 0.5,
+      "event_tuple": {
+        "who": "미상 / 민간 다국적 출처 (Unspecified / Multiple Sources)",
+        "who_code": "UNKNOWN_OR_UNSPECIFIED",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-26T14:54:00Z",
+        "when_raw": "Thu, 26 Nov 2026 14:54:00 GMT",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Thu, 26 Nov 2026 14:54:00 GMT",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0049",
+      "signal_id": "SIG-20261207-0049",
+      "representative_title": "韓股》半導體股回穩 KOSPI收漲0.29% - 台視全球資訊網",
+      "canonical_title": "韓股》半導體股回穩 KOSPI收漲0.29% - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLTBVa0JxeWFBMUFaVTBxQW1YUS1BazdXZGRnWTl6NXVvbGpuX2xVeWFyazlfYVNDU2xpTlN1S1BPUGtUMjljYnZNQlZfOG1WT2lwbEUyLWhKUHVDcklzRG5FS2JQUVJEeURuWDNDc3hPWjFsWHNWSVZ4SHlKamc1Z1VFQWVjUHVfdm9YRXdrNHZUUQ?oc=5",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "tw_gnews_strait_zh_rss"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "zh",
+      "detected_languages": [
+        "zh"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 0.5,
+      "event_tuple": {
+        "who": "미상 / 민간 다국적 출처 (Unspecified / Multiple Sources)",
+        "who_code": "UNKNOWN_OR_UNSPECIFIED",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
+        "when": "2026-11-26T13:22:37Z",
+        "when_raw": "Thu, 26 Nov 2026 13:22:37 GMT",
+        "extracted_metrics": [
+          {
+            "type": "percentage",
+            "value": "0.29%"
+          }
+        ],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [],
+      "has_visual_media": false,
+      "visual_modalities": [],
+      "media_attachments": [],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Thu, 26 Nov 2026 13:22:37 GMT",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0070",
+      "signal_id": "SIG-20261207-0070",
       "representative_title": "Securing Semiconductor Supply Chains: An Affirmative Agenda for International Cooperation",
       "canonical_title": "Securing Semiconductor Supply Chains: An Affirmative Agenda for International Cooperation",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY0dEemF6X3djOW5mQjAxT1MwTnZXWkFGOERDNUUxX0I4MjVxSTFwbWhHdlFQT3liTHRBeGhVLVZTQjFVQ09LdXJsbGYyTU5wT0VlOW11bGZHcU5MQUk0blFSbUJRQURmbVp4Nnl6NmlDX3dvcXJjal9VT3VSLXNNRjRaSUxMSVFzb1ljNFE3OExWWUVhZUU4bTBOdW9lR2ExUzQ5dE90ZE53bVN4ekUtVQ?oc=5",
@@ -4513,11 +5866,11 @@
       "published_at": "Tue, 02 Aug 2022 07:00:00 GMT",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0043",
-      "signal_id": "SIG-20261118-0043",
+      "cluster_id": "CLUST-0072",
+      "signal_id": "SIG-20261207-0072",
       "representative_title": "The Pillars Necessary for a Strong Domestic Semiconductor Industry",
       "canonical_title": "The Pillars Necessary for a Strong Domestic Semiconductor Industry",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHpvY0cxbVhDUGIxOTdvQ3dCVDBxbll1dW1JOFVqVzE3ek1BTVhWaHBqbHNKWDk3UGI3ekFTenJReU5zNkFHaEU1U0NiRmM3MnB4dXp5V2NIVFFQaXkxOUdkdm4tajZLcTVNOFN6ZEhHZEZiYUtqYS1Ub2piSmF4RkVSeW1qX1ltR0gtRXZNMA?oc=5",
@@ -4570,11 +5923,11 @@
       "published_at": "Fri, 20 May 2022 07:00:00 GMT",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0044",
-      "signal_id": "SIG-20261118-0044",
+      "cluster_id": "CLUST-0073",
+      "signal_id": "SIG-20261207-0073",
       "representative_title": "A World of Chips Acts: The Future of U.S.-EU Semiconductor Collaboration",
       "canonical_title": "A World of Chips Acts: The Future of U.S.-EU Semiconductor Collaboration",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXBCWVhQS1hQb0xUWDVndmVoT0YwU0dWbmRlX0NHZlhFTmp3aEFCZGI2enNYa210eUtnYnlxTVM2WmRkdnVRNWlIWlJCMHQzMzJZLW9mZGxUelB2dmxKOGI3MzQtbGlTaU5vX2d5b2I1akU2RnRsa2tiNklPRUZDSGRLOTBBdFlyYzdZN2ZjeUg?oc=5",
@@ -4629,18 +5982,18 @@
       "published_at": "Tue, 20 Aug 2024 07:00:00 GMT",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0045",
-      "signal_id": "SIG-20261118-0045",
-      "representative_title": "Can Semiconductor Reshoring Prime a U.S. Manufacturing Renaissance?",
-      "canonical_title": "Can Semiconductor Reshoring Prime a U.S. Manufacturing Renaissance?",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSklBVWNtQlV2R0Ribl95UzduWnhGdndRZlZwdDItTVJlRl9PcTg1eHFGTXJEZjJJNkhtSURjdUNxa2ZJZjJJamZoTzlkZkxPa3ZURUFRc2ZHekoydDlGSGZKdHl3ZFFxNXRBSzBKMTBmWHdlOUxvQ2kzdjBfcnNxNDg0bXFfVURmZE1UZUE2TTBFVDVQZGg0?oc=5",
+      "cluster_id": "CLUST-0075",
+      "signal_id": "SIG-20261207-0075",
+      "representative_title": "Nvidia Halts Server Shipments To 4 Southeast Asian Countries Amid New U.S. Export Curbs, Report Says",
+      "canonical_title": "Nvidia Halts Server Shipments To 4 Southeast Asian Countries Amid New U.S. Export Curbs, Report Says",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT2IzeDRBUHdXNi1LQjBNUEl3S21Va0NyeGN6eFZQZmdHUU5STk5FRXZTSFVhd2tYbTBHNjRfUkNDS29yNDlXYXdYMXZGMVZOZzE1STd1dEdVdk1iM0szN3B4ai1QWkpHTDlnVGZzZzNlQ09acXRCRklnWTgwMGV2Q3MtbWtYbkg0SnV1bjNCMV9tbW5zMUVEUU1IOTBNRHdDZUpGWXZuaG1MLWlSV3p2UkZFQVhoeF94RDY3Yzh6MkdtamtCVGQzamRsQ1VkbTU3X1huQ3NJTQ?oc=5",
       "cluster_size": 1,
       "unique_sources_count": 1,
       "sources": [
-        "us_csis_tech_semiconductors"
+        "us_chips_supplychain_osint"
       ],
       "source_types": [
         "independent_media"
@@ -4656,21 +6009,21 @@
       "purity_tier": "TIER_2_VERIFIED_ENTITY",
       "relevance_score": 0.5,
       "event_tuple": {
-        "who": "글로벌 싱크탱크 / 연구기관 (Think Tank / Policy Research)",
-        "who_code": "THINK_TANK_OR_RESEARCH",
-        "action": "생산능력 증설 / 투자 (Capacity Expansion / Investment)",
-        "action_code": "CAPACITY_EXPANSION_OR_INVESTMENT",
-        "target": "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)",
-        "target_code": "SEMICONDUCTOR_SUPPLY_ASSET",
+        "who": "글로벌 반도체 기업 (Semiconductor Enterprise)",
+        "who_code": "SEMICONDUCTOR_CHIPMAKER",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
         "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
-        "when": "2022-09-01T07:00:00Z",
-        "when_raw": "Thu, 01 Sep 2022 07:00:00 GMT",
+        "when": "2026-11-26T11:17:43Z",
+        "when_raw": "Thu, 26 Nov 2026 11:17:43 GMT",
         "extracted_metrics": [],
         "supply_impact_tags": [
           "SEMICONDUCTOR"
         ],
-        "threat_severity": "MONITORING_DEESCALATION",
-        "threat_description": "🕊️ 긴장 완화 / 복구·증설 (외교 합의·통항 재개·설비 투자)"
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
       },
       "chokepoints": [],
       "supply_chain_tags": [
@@ -4683,56 +6036,130 @@
       "media_attachments": [],
       "visual_alt_texts": [],
       "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Thu, 01 Sep 2022 07:00:00 GMT",
+      "published_at": "Thu, 26 Nov 2026 11:17:43 GMT",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0034",
-      "signal_id": "SIG-20261118-0034",
-      "representative_title": "BBC News: US refuelling tankers fly out of RAF Mildenhall - Royal United Services Institute (RUSI)",
-      "canonical_title": "BBC News: US refuelling tankers fly out of RAF Mildenhall - Royal United Services Institute (RUSI)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZnVTVGtLZ1BWNklBdXFXNDlJaVRNY25PMGM5RkVvaFF4djJkNjd2eXhCWGlIUU5tY0tpV1hlSjVRT2R2aDVCajNFY3RabFBHQjdUSE96bmtLaEhHZC1HMzRNVjVkWF9kc3FlS0tRMGxLNUtmcWVWbHJ5TFp4S08zM2Ffd296bndfekdTdmlHdXdXOWFnY1Y2OHVLX1lsQ0Z6OEdFRUln?oc=5",
+      "cluster_id": "CLUST-0076",
+      "signal_id": "SIG-20261207-0076",
+      "representative_title": "Вторая любовница 📝 Главу Nvidia попросят на выход? Илон Маск, подвинься — теперь главный скандалист технологического мира это Дженсен Хуанг , основатель и бес...",
+      "canonical_title": "Вторая любовница 📝 Главу Nvidia попросят на выход? Илон Маск, подвинься — теперь главный скандалист технологического мира это Дженсен Хуанг , основатель и бес...",
+      "url": "https://t.me/rybar/84627",
       "cluster_size": 1,
       "unique_sources_count": 1,
       "sources": [
-        "rusi_military"
+        "Telegram_@rybar"
       ],
       "source_types": [
-        "independent_media"
+        "telegram_osint"
       ],
       "observed_lanes": [
         "CONTEXT"
       ],
-      "primary_language": "en",
+      "primary_language": "ru",
       "detected_languages": [
-        "en"
+        "ru"
       ],
       "is_cross_lingual": false,
       "purity_tier": "TIER_2_VERIFIED_ENTITY",
-      "relevance_score": 0.2,
+      "relevance_score": 0.5,
       "event_tuple": {
         "who": "미국 정부 / 군 (US Gov / Military)",
         "who_code": "US_GOV_OR_MILITARY",
         "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
         "action_code": "MONITORING_OR_GENERAL_EVENT",
-        "target": "원유 수송 유조선 (Crude Oil Tanker)",
-        "target_code": "CRUDE_OIL_TANKER",
-        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
-        "when": "2026-11-10T18:13:45Z",
-        "when_raw": "Tue, 10 Nov 2026 18:13:45 GMT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "EAST_ASIA, NORTH_AMERICA",
+        "when": "2026-11-12T08:55:30Z",
+        "when_raw": "2026-11-12T08:55:30.444897+00:00",
         "extracted_metrics": [],
         "supply_impact_tags": [
-          "CRUDE_OIL"
+          "SEMICONDUCTOR"
         ],
         "threat_severity": "MONITORING",
         "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
       },
       "chokepoints": [],
       "supply_chain_tags": [
-        "CRUDE_OIL"
+        "SEMICONDUCTOR"
       ],
+      "event_types": [],
+      "hotspot_regions": [
+        "EAST_ASIA",
+        "NORTH_AMERICA"
+      ],
+      "has_visual_media": true,
+      "visual_modalities": [],
+      "media_attachments": [
+        {
+          "type": "image",
+          "url": "https://cdn4.telesco.pe/file/jerh97CCjkR1cDW4ZaNz0P0whuaJpv-KICX-W-S_TR_VC3_GGUQroJ8EhZL3sHhOk8TghZQAKjZYt_0Wfp821NJT2FxiBMg3iUH35LV9cm56VTB63_BVOcl2WZ6wV7KHf580r3vexzhPgoWaLHC1TB1ioOpqgTXmogg99Kq2C9tcl7r9F9YY76Fv-DUPV5iVsxP9__ZyobgUuqneemdwRfVnaEJLoDEITiPFo8ByH-vLeF3hPO4wJxlsGBP3_niuZ1WHdqo1b5EE_oisM4yeDXPIfUk7TdN4mtk9pqAToxnS_cmioG6DjJyDtQXo464F6SsKbZ4kExYr_mUDBOlBRg.jpg",
+          "alt_text": "",
+          "source": "Telegram_@rybar"
+        }
+      ],
+      "visual_alt_texts": [],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "2026-11-12T08:55:30.444897+00:00",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0039",
+      "signal_id": "SIG-20261207-0039",
+      "representative_title": "马六甲数字海峡”：马来西亚为中国人工智能企业提供数据中心",
+      "canonical_title": "马六甲数字海峡”：马来西亚为中国人工智能企业提供数据中心",
+      "url": "https://www.dw.com/zh/马六甲数字海峡-：马来西亚为中国人工智能企业提供数据中心/a-80058663?maca=chi-rss-chi-all-1127-xml-mrss",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "cn_dw_zh_rss"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "zh",
+      "detected_languages": [
+        "zh"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 0.2,
+      "event_tuple": {
+        "who": "중국 인민해방군 / 정부 (China PLA / Gov)",
+        "who_code": "CHINA_PLA_OR_GOV",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "특정 대상 미상 (Unspecified Target)",
+        "target_code": "UNSPECIFIED_TARGET",
+        "where": "말라카 해협 (Strait of Malacca)",
+        "when": "2026-11-26T10:37:00Z",
+        "when_raw": "Thu, 26 Nov 2026 10:37:00 GMT",
+        "extracted_metrics": [],
+        "supply_impact_tags": [],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [
+        {
+          "code": "CHOKEPOINT_MALACCA",
+          "name": "말라카 해협 (Strait of Malacca)",
+          "region": "Southeast Asia",
+          "primary_supply": [
+            "CRUDE_OIL",
+            "NATURAL_GAS_LNG",
+            "SEMICONDUCTOR"
+          ]
+        }
+      ],
+      "supply_chain_tags": [],
       "event_types": [],
       "hotspot_regions": [],
       "has_visual_media": false,
@@ -4740,17 +6167,85 @@
       "media_attachments": [],
       "visual_alt_texts": [],
       "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Tue, 10 Nov 2026 18:13:45 GMT",
+      "published_at": "Thu, 26 Nov 2026 10:37:00 GMT",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     },
     {
-      "cluster_id": "CLUST-0047",
-      "signal_id": "SIG-20261118-0047",
-      "representative_title": "Innovation Lightbulb: Tracking CHIPS Act Incentives",
-      "canonical_title": "Innovation Lightbulb: Tracking CHIPS Act Incentives",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXpIelpXOXZhWXhhcGduc0V3M1dJRFZRYnZDaEJnbnprYUNicUpnSkIxZmFUTUVKZkR5SFN4QXFVRmswaW1JR2ZBTmN6c251aWMzUUpkZlVSbTFaX3JjQjh5RmJsVmNPOTJTRDk0YnBxeWlZVExtTklMYW9TbjVxeEpOczhaNzQ?oc=5",
+      "cluster_id": "CLUST-0054",
+      "signal_id": "SIG-20261207-0054",
+      "representative_title": "U.S. chip curbs and distillation crackdown to impact Chinese AI model progress",
+      "canonical_title": "U.S. chip curbs and distillation crackdown to impact Chinese AI model progress",
+      "url": "https://www.japantimes.co.jp/business/2026/11/26/companies/china-ai-development-hurdles/",
+      "cluster_size": 1,
+      "unique_sources_count": 1,
+      "sources": [
+        "jp_japan_times_rss"
+      ],
+      "source_types": [
+        "independent_media"
+      ],
+      "observed_lanes": [
+        "CONTEXT"
+      ],
+      "primary_language": "en",
+      "detected_languages": [
+        "en"
+      ],
+      "is_cross_lingual": false,
+      "purity_tier": "TIER_2_VERIFIED_ENTITY",
+      "relevance_score": 0.2,
+      "event_tuple": {
+        "who": "미상 / 민간 다국적 출처 (Unspecified / Multiple Sources)",
+        "who_code": "UNKNOWN_OR_UNSPECIFIED",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
+        "target": "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)",
+        "target_code": "SEMICONDUCTOR_SUPPLY_ASSET",
+        "where": "NORTH_AMERICA",
+        "when": "2026-11-26T09:21:00Z",
+        "when_raw": "Thu, 26 Nov 2026 18:21:00 +0900",
+        "extracted_metrics": [],
+        "supply_impact_tags": [
+          "SEMICONDUCTOR"
+        ],
+        "threat_severity": "MONITORING",
+        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
+      },
+      "chokepoints": [],
+      "supply_chain_tags": [
+        "SEMICONDUCTOR"
+      ],
+      "event_types": [],
+      "hotspot_regions": [
+        "NORTH_AMERICA"
+      ],
+      "has_visual_media": true,
+      "visual_modalities": [],
+      "media_attachments": [
+        {
+          "type": "image",
+          "url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576203.JPG",
+          "alt_text": "U.S. chip curbs and distillation crackdown to impact Chinese AI model progress",
+          "source": "jp_japan_times_rss"
+        }
+      ],
+      "visual_alt_texts": [
+        "U.S. chip curbs and distillation crackdown to impact Chinese AI model progress"
+      ],
+      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
+      "published_at": "Thu, 26 Nov 2026 18:21:00 +0900",
+      "verification_state": "UNVERIFIED",
+      "alert_level_set": false,
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
+    },
+    {
+      "cluster_id": "CLUST-0067",
+      "signal_id": "SIG-20261207-0067",
+      "representative_title": "Between a Rock and a Hard Place: Evaluating the Risks of Chinese Memory Chips",
+      "canonical_title": "Between a Rock and a Hard Place: Evaluating the Risks of Chinese Memory Chips",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMEF5X0s2a0xadEVNOVd1c1BPMURqV1pTOEY3UjhfMXpfeEJKUnRIQzQ5Ykhremtnekd3OXlDamFfRkJYZkp2eUJycGlVeVZaRGllRG96UlU5ZmdXQllndGVhMXBLdDQ0WGo0NGdLTnFWM0d1YTBLWmNFcm9WcV9KaU9saTN0YWxYd1NERWV4WkVqbWg0Nmo1VWNqdw?oc=5",
       "cluster_size": 1,
       "unique_sources_count": 1,
       "sources": [
@@ -4772,72 +6267,13 @@
       "event_tuple": {
         "who": "글로벌 싱크탱크 / 연구기관 (Think Tank / Policy Research)",
         "who_code": "THINK_TANK_OR_RESEARCH",
-        "action": "전략·정책 분석 보고 (Policy / Think Tank Analysis)",
-        "action_code": "THINK_TANK_POLICY_ANALYSIS",
+        "action": "일반 정세 보고 및 모니터링 (General Geopolitical Observation)",
+        "action_code": "MONITORING_OR_GENERAL_EVENT",
         "target": "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)",
         "target_code": "SEMICONDUCTOR_SUPPLY_ASSET",
         "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
-        "when": "2025-04-25T07:00:00Z",
-        "when_raw": "Fri, 25 Apr 2025 07:00:00 GMT",
-        "extracted_metrics": [],
-        "supply_impact_tags": [
-          "SEMICONDUCTOR"
-        ],
-        "threat_severity": "MONITORING",
-        "threat_description": "🔍 상시 모니터링 (잠재 위험 징후 추적)"
-      },
-      "chokepoints": [],
-      "supply_chain_tags": [
-        "SEMICONDUCTOR"
-      ],
-      "event_types": [
-        "ELECTION_GOVERNMENT"
-      ],
-      "hotspot_regions": [],
-      "has_visual_media": false,
-      "visual_modalities": [],
-      "media_attachments": [],
-      "visual_alt_texts": [],
-      "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Fri, 25 Apr 2025 07:00:00 GMT",
-      "verification_state": "UNVERIFIED",
-      "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
-    },
-    {
-      "cluster_id": "CLUST-0048",
-      "signal_id": "SIG-20261118-0048",
-      "representative_title": "The Strategic Importance of Legacy Chips",
-      "canonical_title": "The Strategic Importance of Legacy Chips",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xZFRIdEc0QnhqWTVJNk82OHhGc0ZRZ3ZYWnZLTjdfekxENHcwNms0VWstSVNCSlZpMEtJcEltWDJyYkY2M2Fmb0tOU3BLakQ4cnEzZEp1eWZ2OVRYc19YSjhVMTFQeVRUaUNPZDBRQ0Q?oc=5",
-      "cluster_size": 1,
-      "unique_sources_count": 1,
-      "sources": [
-        "us_csis_tech_semiconductors"
-      ],
-      "source_types": [
-        "independent_media"
-      ],
-      "observed_lanes": [
-        "CONTEXT"
-      ],
-      "primary_language": "en",
-      "detected_languages": [
-        "en"
-      ],
-      "is_cross_lingual": false,
-      "purity_tier": "TIER_2_VERIFIED_ENTITY",
-      "relevance_score": 0.2,
-      "event_tuple": {
-        "who": "글로벌 싱크탱크 / 연구기관 (Think Tank / Policy Research)",
-        "who_code": "THINK_TANK_OR_RESEARCH",
-        "action": "전략·정책 분석 보고 (Policy / Think Tank Analysis)",
-        "action_code": "THINK_TANK_POLICY_ANALYSIS",
-        "target": "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)",
-        "target_code": "SEMICONDUCTOR_SUPPLY_ASSET",
-        "where": "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)",
-        "when": "2023-03-03T08:00:00Z",
-        "when_raw": "Fri, 03 Mar 2023 08:00:00 GMT",
+        "when": "2026-11-19T14:32:57Z",
+        "when_raw": "Thu, 19 Nov 2026 14:32:57 GMT",
         "extracted_metrics": [],
         "supply_impact_tags": [
           "SEMICONDUCTOR"
@@ -4856,10 +6292,10 @@
       "media_attachments": [],
       "visual_alt_texts": [],
       "visual_verification_state": "UNVERIFIED_METADATA_ONLY",
-      "published_at": "Fri, 03 Mar 2023 08:00:00 GMT",
+      "published_at": "Thu, 19 Nov 2026 14:32:57 GMT",
       "verification_state": "UNVERIFIED",
       "alert_level_set": false,
-      "preprocessed_at": "2026-11-18T10:36:34.239828+00:00"
+      "preprocessed_at": "2026-12-07T08:16:34.699059+00:00"
     }
   ]
 }
