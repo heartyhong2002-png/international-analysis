@@ -95,6 +95,7 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 | Status | Owner | Area | Files | Task | Last Updated |
 | --- | --- | --- | --- | --- | --- |
 | done | ANTIGRAVITY | spatial / gis-dashboard-and-geocoding-refinement | `scripts/analysis/spatial_risk_overlay.py`, `scripts/run_pipeline.py`, `scripts/dashboard/prototype_data.py`, `scripts/dashboard/generate_dashboard_v2.py`, `scripts/dashboard/streamlit_dashboard.py`, `output/dashboard/index.html`, `AGENT_SYNC.md` | GIS 지오코딩 노이즈 보정(워싱턴 D.C./애리조나 팹·브뤼셀/벨트호벤 분리, `macro_region_centroid` 버퍼·최단거리 산출 제외), `run_pipeline.py`(`--prototype-refresh`, `--with-early-warning`) 자동 연동, 정적 HTML(Leaflet)·Streamlit(PyDeck) 인터랙티브 GIS 지도 최신화 및 보조 지표 가드레일 유지 | 2026-12-09 |
+| done | Qwen Code / 전처리 | preprocessing / new-source-bridge-refresh | `scripts/pipeline/bridge_preprocess_lanes.py`, `scripts/automation/preprocess_signals.py`, `data/automation/*` 6종 | 12-05 신규 원천 3종(Congress.gov 65·GovInfo 83·SEC EDGAR 45) FAST 레인 브릿지 연동 + `OFFICIAL_SOURCE_HINTS`에 `congress.gov`·`govinfo.gov`·`sec.gov` 추가 → 입력 933→1226건, Standard 581클러스터(T1 66/T2 67)·High-Purity 87(T1 34/T2 53) 갱신. 커버리지: who 63.2%/83.9%, when-ISO 97.2%/93.1%, metrics 4.0%/13.8% | 2026-12-07 |
 | done | ANTIGRAVITY | portfolio / narrative-sync | `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md`, `docs/current/PORTFOLIO_AND_REPORT_GUIDE.md`, `AGENT_SYNC.md` | 2026-12-03 기준 포트폴리오·발표 서사 최신화(피벗 서사, 로컬 4모델+550B Ultra+블라인드 HITL, PG16+pgvector 듀얼 백엔드 `evidence-contract-v1`, `EPSG:6933` 300km 버퍼 GIS 프로토타입 반영; `prof_kang_project/` 분리 유지 및 미완료 수치 과장 금지) | 2026-12-03 |
 | done | Qwen Code / DB·검증 저장소 | db / evidence-layer-dual-backend | `scripts/db/evidence_writer.py`, `scripts/db/check_evidence_layer.py`, `scripts/db/manage_test_fixtures.py`, `tests/test_evidence_writer_e2e.py`, `docs/current/DATABASE_SETUP.md`, `docs/current/EVIDENCE_WRITER_CONTRACT.md` | 증거 계층 4종을 `db_conn.py` 경유 **PostgreSQL 우선·MySQL 폴백**으로 이관(방언 헬퍼 5종), `--backend` 플래그 신설, e2e를 양쪽 스크래치 DB에서 실행하도록 확장(각 21항목 ALL PASS), DATABASE_SETUP §3·§4를 PG 원천 기준으로 개편하고 방언 차이표 신설 | 2026-11-30 |
 | done | ANTIGRAVITY | db / docker-postgres-pgvector-migration | `docker-compose.yml`, `scripts/db/postgres_schema.sql`, `scripts/db/postgres_new_tables.sql`, `scripts/db/migrate_mysql_to_postgres.py`, `scripts/db/load_new_datasets_to_postgres.py` | Docker 기반 PostgreSQL 16 + `pgvector 0.8.0` 컨테이너 구축, 기존 MySQL 31개 테이블(12,592건)·14개 뷰 전체 이관 검증(불일치 0건) 및 신규 8개 데이터셋(반도체·블루스카이·5W1H 정형신호·연방관보·의회·GovInfo·공간신호, +937건, 총 39개 테이블 13,529건) JSONB+GIN 적재 완료 | 2026-11-25 |
@@ -1295,3 +1296,22 @@ un_pipeline.py에 --skip-chokepoints, --skip-cross-verification 등 플래그 �
   - `prof_kang_project/` 파일은 일절 수정·혼합하지 않았으며, 미완료/대기 상태인 Stage 1 잠금 KPI·`deepseek-r1` 비교 실측·GIS 운영 검증을 완성 수치처럼 과장하지 않도록 주의 문구를 명시함.
 - 다음 작업: Stage 1 블라인드 검수 완료 및 `spatial_risk_overlay.py` 실측 실행 결과가 확정되면 해당 수치만 발표 자료에 추가 반영.
 - 주의할 점: `docs/advisor_meeting/EXPERT_VALIDATION_REPORT.md`·`.docx` 및 `공부용/`의 기존 dirty/untracked 상태는 본 세션에서 건드리지 않음.
+
+## 2026-12-07 [Qwen Code / 전처리 · 12-05 신규 원천 브릿지 연동 및 canonical_signals 갱신]
+
+- 한 일:
+  1. worktree를 `b1a0250`(11-22)에서 `d8a7b92` 기반으로 동기화: 새 로컬 브랜치 `qwen/preprocess-refresh-20261207` 생성. 11-23 세션의 dirty 변경(산출물 재생성+handoff)은 `stash@{0}`에 보관 — 브릿지 오타 수정은 업스트림 `6ebf28d`가 이미 반영해 중복.
+  2. `bridge_preprocess_lanes.py` `load_fast_lane()`에 신규 원천 3종 로더 추가: Congress.gov(65건, `congress_bill` 등), GovInfo(83건, `gao_report`·청문 — NVIDIA/반도체 SEARCH 쿼리 포함, `pdf_url`→`document_pdf` 첨부 연결), SEC EDGAR(45건, NVDA 등 8-K/10-Q 공시). "NVIDIA 검색" 원천은 GovInfo SEARCH + signal_gap RSS 쿼리 + EDGAR NVDA 티커로 분산 확인.
+  3. `preprocess_signals.py` `OFFICIAL_SOURCE_HINTS`에 `congress.gov`·`govinfo.gov`·`sec.gov` 추가(공식 출처 인식 → FAST+하드엔티티 시 Tier-1 경로).
+  4. standard+high 양 모드 전수 재실행 및 커버리지 실측.
+- 바꾼 파일: `scripts/pipeline/bridge_preprocess_lanes.py`, `scripts/automation/preprocess_signals.py`, `data/automation/canonical_signals*·preprocess_rejects*·preprocess_summary*`(6종 재생성), `AGENT_SYNC.md`. 일회성 분석 도구는 `scratch/inspect_new_sources.py`·`scratch/analyze_preprocess_refresh.py`.
+- 확인한 것:
+  - `py_compile` 2종 통과, `--self-test` 통과(기존 7건 픽스처 불변).
+  - 입력 933→**1226건**(FAST 346→539, +193=65+83+45 정확 일치). Standard **581클러스터**(Tier-1 37→66, Tier-2 58→67, document_pdf 첨부 41→123), High-Purity **87클러스터**(Tier-1 20→34, Tier-2 43→53).
+  - 커버리지(standard/high): event_tuple 100%/100%, who 파악 63.2%/83.9%, when ISO-8601 97.2%/93.1%, extracted_metrics 4.0%/13.8%.
+  - 신규 원천 4단계 필터 통과 표본: standard 134클러스터(T1 26/T3 108)·배제 1건, high 12클러스터(전부 T1)·배제 176건 중 175건이 `high_purity_missing_hard_entity`(하드 엔티티 관문 설계대로 동작). SEMICONDUCTOR 태깅 41→64건(standard)으로 증가.
+- 다음 작업:
+  - 오분류 라벨 1건 개선: GovInfo "Romance Scam Prevention Act"가 `entertainment_sports_noise`로 배제 — 배제 자체는 타당(비공급망 소비자법안)하나 사유 라벨이 부정확. 키워드 리스트 점검 후보.
+  - metrics 커버리지 4%(standard) 저조: EDGAR 공시는 summary가 폴백 문장이라 수치가 없음 — 수집기(관할: 수집 세션)가 filing 본문 수치를 보존하는지 검토 요청 사항.
+  - `GRAIN_FOOD` 태깅 여전히 0건 — 곡물 관련 수집 입력 부재 지속.
+- 주의할 점: **커밋·push 안 함**(로컬 브랜치 워킹트리에 변경 존재) — 통합은 사용자/컨트롤타워 결정 사안. `stash@{0}`(11-23 산출물+handoff)은 업스트림 반영분을 감안하면 대부분 불필요, 확인 후 drop 여부 결정 필요. Alert Level 미산정·verification_state=UNVERIFIED 유지 원칙 준수.
