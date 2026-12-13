@@ -94,6 +94,7 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 
 | Status | Owner | Area | Files | Task | Last Updated |
 | --- | --- | --- | --- | --- | --- |
+| done | Qwen Code / 전처리 | preprocessing / main-rebase-and-latest-refresh | `data/automation/*` 6종, `AGENT_SYNC.md` | 브랜치를 origin/main(6b9ca54) 위로 rebase(12-07 작업 3커밋 선반영) 후 12-13 수집 기준 재실행: 입력 1100건 → Standard 473클러스터(T1 50/T2 72)·High-Purity 87(T1 26/T2 61). 커버리지 who 61.5%/81.6%·ISO 96.4%/92.0%·metrics 4.7%/11.5%. Bluesky 갱신분 통과율 95.3%/82.1%, GRAIN_FOOD 첫 태깅. 산식 세션 소비 가능 통보 | 2026-12-14 |
 | done | ANTIGRAVITY | spatial / gis-dashboard-and-geocoding-refinement | `scripts/analysis/spatial_risk_overlay.py`, `scripts/run_pipeline.py`, `scripts/dashboard/prototype_data.py`, `scripts/dashboard/generate_dashboard_v2.py`, `scripts/dashboard/streamlit_dashboard.py`, `output/dashboard/index.html`, `AGENT_SYNC.md` | GIS 지오코딩 노이즈 보정(워싱턴 D.C./애리조나 팹·브뤼셀/벨트호벤 분리, `macro_region_centroid` 버퍼·최단거리 산출 제외), `run_pipeline.py`(`--prototype-refresh`, `--with-early-warning`) 자동 연동, 정적 HTML(Leaflet)·Streamlit(PyDeck) 인터랙티브 GIS 지도 최신화 및 보조 지표 가드레일 유지 | 2026-12-09 |
 | done | Qwen Code / 전처리 | preprocessing / new-source-bridge-refresh | `scripts/pipeline/bridge_preprocess_lanes.py`, `scripts/automation/preprocess_signals.py`, `data/automation/*` 6종 | 12-05 신규 원천 3종(Congress.gov 65·GovInfo 83·SEC EDGAR 45) FAST 레인 브릿지 연동 + `OFFICIAL_SOURCE_HINTS`에 `congress.gov`·`govinfo.gov`·`sec.gov` 추가 → 입력 933→1226건, Standard 581클러스터(T1 66/T2 67)·High-Purity 87(T1 34/T2 53) 갱신. 커버리지: who 63.2%/83.9%, when-ISO 97.2%/93.1%, metrics 4.0%/13.8% | 2026-12-07 |
 | done | ANTIGRAVITY | portfolio / narrative-sync | `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md`, `docs/current/PORTFOLIO_AND_REPORT_GUIDE.md`, `AGENT_SYNC.md` | 2026-12-03 기준 포트폴리오·발표 서사 최신화(피벗 서사, 로컬 4모델+550B Ultra+블라인드 HITL, PG16+pgvector 듀얼 백엔드 `evidence-contract-v1`, `EPSG:6933` 300km 버퍼 GIS 프로토타입 반영; `prof_kang_project/` 분리 유지 및 미완료 수치 과장 금지) | 2026-12-03 |
@@ -1315,3 +1316,18 @@ un_pipeline.py에 --skip-chokepoints, --skip-cross-verification 등 플래그 �
   - metrics 커버리지 4%(standard) 저조: EDGAR 공시는 summary가 폴백 문장이라 수치가 없음 — 수집기(관할: 수집 세션)가 filing 본문 수치를 보존하는지 검토 요청 사항.
   - `GRAIN_FOOD` 태깅 여전히 0건 — 곡물 관련 수집 입력 부재 지속.
 - 주의할 점: **커밋·push 안 함**(로컬 브랜치 워킹트리에 변경 존재) — 통합은 사용자/컨트롤타워 결정 사안. `stash@{0}`(11-23 산출물+handoff)은 업스트림 반영분을 감안하면 대부분 불필요, 확인 후 drop 여부 결정 필요. Alert Level 미산정·verification_state=UNVERIFIED 유지 원칙 준수.
+
+## 2026-12-14 [Qwen Code / 전처리 · origin/main rebase 및 최신 수집분 canonical_signals 갱신]
+
+- 한 일:
+  1. `qwen/preprocess-refresh-20261207`(팁 d8a7b92, 커밋 0)의 12-07 미커밋 작업을 3 focused commit으로 커밋 후 **origin/main(6b9ca54) 위로 rebase 완료**(`e56c6e9` 코드 → `8c0d7a5` 산출물 → `00dc64d` 보드). AGENT_SYNC 보드 최상단 행 충돌은 GIS(12-09)·전처리(12-07) 양행 보존으로 해소. push 없음.
+  2. 최신 수집 입력으로 브릿지 standard+high 전수 재실행: 입력 **1100건**(FAST 431/CONTEXT 525/OPINION 144/BASELINE 18) → **Standard 473클러스터**(Tier-1 50/Tier-2 72) · **High-Purity 87클러스터**(Tier-1 26/Tier-2 61).
+  3. 입력 1226→1100 감소 원인 실측: 일일 light lane의 latest 스냅샷 교체(gov_announcements 11-18 304건→12-13 195건, signal_gap RSS 477행, bluesky 64건) — 롤링 윈도우 특성이지 결함 아님. 소비 입력 신선도: gov·signal_gap **12-13**, bluesky·의회·GovInfo·EDGAR **12-05**(그 이후 추가 수집 커밋 없음).
+  4. 커버리지 실측(standard/high): event_tuple 100%/100% · who 파악 **61.5%/81.6%**(직전 63.2%/83.9%) · when ISO-8601 **96.4%/92.0%**(97.2%/93.1%) · extracted_metrics **4.7%/11.5%**(4.0%/13.8%). 입력 스냅샷 교체에 따른 정상 변동.
+  5. 신규 원천 4단계 필터 통과율: 의회·GovInfo·EDGAR는 12-05 스냅샷 불변이라 직전과 동일(standard 134클러스터 T1 26/T3 108·배제 1, high 12클러스터 전부 T1·하드엔티티 관문 배제 175). **Bluesky 갱신분**: standard 41클러스터 통과율 **95.3%**(배제 2: low_relevance 1·empty_title 1), high 32클러스터 **82.1%**(배제 7: social_threshold 2·hard_entity 4·empty_title 1).
+  6. `GRAIN_FOOD` 첫 태깅 1건(standard·high 각 1) — 직전 0건 공백 해소. 신규 배제 사유 `retrospective_or_non_current_noise` 3건·`visual_meme_or_clickbait_noise` 1건 정상 동작 확인.
+- 바꾼 파일: `data/automation/*` 6종(재생성), `AGENT_SYNC.md`. 코드 변경 없음(rebase로 12-07 코드 커밋이 선반영).
+- 확인한 것: `.venv` Python 3.13 `py_compile` 2종 + `--self-test` 통과, 브릿지 양 모드 exit 0. 산출물 스키마 `canonical_signals_v1.2_nlp_structured`, `alert_level_set=false`, `verification_state=UNVERIFIED` 유지.
+- **산식 세션(③ LLM분석·경보 산식) 통보**: `data/automation/canonical_signals_latest.json`(473건)·`canonical_signals_high_purity_latest.json`(87건)가 12-13 수집 기준 최신 상태로 **소비 가능**. 브랜치 `qwen/preprocess-refresh-20261207`(origin/main+4커밋, push 전) 기준이며 통합 후 메인 체크아웃에서 재생성·소비할 것.
+- 다음 작업: ① 수집 세션 — 의회·GovInfo·EDGAR·bluesky 12-05 이후 재수집(키 필요 수집기는 `.env` 있는 메인 체크아웃에서 실행, worktree 실행은 거짓 AUTH_REQUIRED 위험) ② 전처리 후속 — "Romance Scam Prevention Act"의 `entertainment_sports_noise` 오분류 라벨 개선(잔존) ③ metrics 커버리지 저조(4.7%)는 EDGAR summary 폴백 문장 탓 — 수집 세션의 filing 수치 보존 검토 요청 유지.
+- 주의할 점: 커밋은 로컬 브랜치만, **push·main 통합은 사용자 몫**. `stash@{0}`(11-23)·`stash@{1}`(stray-slash)은 업스트림 `6ebf28d`로 중복 확인됨 — drop은 사용자 승인 후. Alert Level 미산정 원칙 준수.
