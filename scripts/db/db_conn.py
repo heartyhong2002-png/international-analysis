@@ -66,7 +66,7 @@ def _connect_postgres() -> UnifiedConnection:
         host=os.getenv("POSTGRES_HOST", "localhost"),
         port=int(os.getenv("POSTGRES_PORT", "5432")),
         user=os.getenv("POSTGRES_USER", "intl_admin"),
-        password=os.getenv("POSTGRES_PASSWORD", "intl_pg_password_2026"),
+        password=os.getenv("POSTGRES_PASSWORD", ""),
         dbname=os.getenv("POSTGRES_DATABASE", "international_analysis"),
     )
     return UnifiedConnection(conn, "postgres")

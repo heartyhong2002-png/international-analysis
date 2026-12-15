@@ -112,9 +112,8 @@ MYSQL_DATABASE=international_analysis
 - 실제 비밀번호 문자열은 이 문서에 적지 않습니다 — `DATABASE_SETUP.md`는 커밋 대상이라
   평문 비밀번호가 git 이력에 남기 때문입니다. 값은 `.env`에만 두고, `.env`는 `.gitignore`에
   등록되어 있습니다 (추적 안 됨 확인 완료).
-- **주의**: `db_conn.py`의 `_connect_postgres()`는 `POSTGRES_PASSWORD` 기본값으로 평문
-  비밀번호를 코드에 갖고 있습니다. `.env`가 없는 환경에서도 접속되는 대신 비밀이 git에
-  남으므로, 기본값을 빈 문자열로 바꾸고 `.env` 필수로 만드는 정리가 필요합니다.
+- `db_conn.py`의 `_connect_postgres()`는 `POSTGRES_PASSWORD` 기본값을 빈 문자열로 두므로
+  **`.env`에 `POSTGRES_PASSWORD`가 반드시 있어야** 합니다(2026-12-14 평문 기본값 제거).
 - `DB_BACKEND=postgres`인데 컨테이너가 꺼져 있으면 `db_conn.get_connection()`은
   **자동으로 MySQL로 폴백**합니다(`fallback=True`). 폴백된 상태에서 쓰면 MySQL에만
   기록되므로, 증거 계층 스크립트는 결과를 출력할 때 `backend`를 함께 찍습니다.
@@ -194,9 +193,10 @@ writer는 `scripts/db/evidence_writer.py`다. 같은 `run_key`가 있으면 실�
 # payload 검사만 (DB 접속 없음 — 분석·LLM 세션 CI에서 먼저 돌린다)
 python scripts/db/evidence_writer.py --emit-sample > run.json
 python scripts/db/evidence_writer.py --payload run.json --validate-only
-python scripts/db/evidence_writer.py --payload run.json --dry-run
+python scripts/db/evidence_writer.py --payload run.json --dry-run --backend postgres
 # 사람 검수 완료 행(§10.4.7 게이트 통과분)까지 포함해 검수 이력 적재
-python scripts/db/load_validation_audit.py --sources backtest,review,pending,error --dry-run
+python scripts/db/load_validation_audit.py --sources backtest,review,pending,error --dry-run --backend postgres
+python scripts/db/load_validation_audit.py --sources backtest,review,pending,error --dry-run --backend mysql
 # fixture 관리 + 증거 계층 읽기 전용 점검(exit code로 경고 알림)
 python scripts/db/manage_test_fixtures.py status --backend postgres
 python scripts/db/manage_test_fixtures.py verify --backend postgres
@@ -209,8 +209,10 @@ python tests/test_evidence_writer_e2e.py postgres        # 한쪽만
 ```
 
 **쓰기 대상 주의**: `DB_BACKEND=postgres`여도 컨테이너가 꺼져 있으면 MySQL로 폴백된다.
-폴백 상태에서 쓴 증거는 PG로 흘러가지 않으므로, 쓰기 후에는 출력의 `backend` 필드와
+폴백 상태에서 쓴 증거는 PG로 흘러가지 않으므로, 쓰기 후에는 결과 dict·CLI 출력의 `backend` 필드(`backend=...`)와
 `check_evidence_layer.py`의 `backend=` 헤더로 실제 대상을 확인한다.
+또한 `append_validation_audits`는 `source_key` 도입 전에 적재된 `source_key IS NULL` 행도
+필드 일치로 중복을 걸러 재적재 시 이중 INSERT를 막는다(2026-12-14).
 
 계약이 DB에 닿기 전에 거부하는 것: 36자를 넘는 `run_key`, `sha256:` 접두사가 붙은
 `config_hash`(CHAR(64)에서 잘림), payload에 없는 `risk_score_ref`/`alert_local_key` 참조,

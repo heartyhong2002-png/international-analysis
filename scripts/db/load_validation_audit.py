@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import os
 import sys
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Tuple
@@ -418,7 +419,16 @@ def main(argv: Optional[List[str]] = None) -> int:
     parser.add_argument("--include-fixtures", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--allow-empty", action="store_true")
+    parser.add_argument(
+        "--backend",
+        choices=["postgres", "mysql"],
+        default=None,
+        help="대상 백엔드 (기본: .env의 DB_BACKEND)",
+    )
     args = parser.parse_args(argv)
+
+    if args.backend:
+        os.environ["DB_BACKEND"] = args.backend
 
     sources = [s.strip() for s in args.sources.split(",") if s.strip()]
     rows, report = collect_rows(
@@ -446,7 +456,8 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     result = append_validation_audits(rows, dry_run=args.dry_run, skip_duplicates=True)
     print(
-        f"inserted={result['inserted']} skipped_duplicates={result['skipped_duplicates']} "
+        f"backend={result['backend']} inserted={result['inserted']} "
+        f"skipped_duplicates={result['skipped_duplicates']} "
         f"unlinked_to_alert={result['rows_without_alert_link']} idempotency={result['idempotency']} "
         f"dry_run={result['dry_run']}"
     )

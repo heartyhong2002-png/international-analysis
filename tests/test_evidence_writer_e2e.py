@@ -110,10 +110,11 @@ def sample(level: str = "WARNING"):
     return data
 
 
-def test_write_and_read(conn):
+def test_write_and_read(conn, backend: str):
     print("\n[1] 한 트랜잭션 쓰기 → 공식 뷰로 읽히는지")
     payload = sample()
     result = save_scoring_run(payload, connection=conn)
+    check("결과에 실제 쓰기 백엔드(backend) 포함", result.get("backend") == backend, str(result.get("backend")))
     cur = conn.cursor()
     check(
         "커밋 후 공식 뷰 스냅샷 조회 성공 (뷰 정의 온전)",
@@ -221,6 +222,26 @@ def test_local_key_link(conn, result):
         f"{first} / {second}",
     )
     check("멱등 방식이 field_match로 강등되지 않음", second["idempotency"] == "source_key")
+
+    legacy = ValidationInput(
+        issue_key="Legacy_Tone",
+        audit_type="human_tone_review",
+        verdict="pending_review",
+        reviewed_at="2026-10-01T12:00:00",
+        rationale="legacy row before source_key column",
+        reviewer="review_log",
+    )
+    append_validation_audits([legacy], connection=conn, skip_duplicates=False)
+    cur.execute(
+        "UPDATE alert_validation_audit SET source_key = NULL WHERE issue_key = 'Legacy_Tone'"
+    )
+    conn.commit()
+    legacy_replay = append_validation_audits([legacy], connection=conn, dry_run=True)
+    check(
+        "source_key IS NULL인 기존 행도 필드 일치로 중복 걸러냄",
+        legacy_replay["inserted"] == 0 and legacy_replay["skipped_duplicates"] == 1,
+        str(legacy_replay),
+    )
     cur.close()
 
 
@@ -296,7 +317,7 @@ def run_backend(backend: str) -> list[str]:
         print(f"SKIP: {backend} 접속/스크래치 DB 생성 불가 ({type(exc).__name__}: {exc})")
         return []
     try:
-        result = test_write_and_read(conn)
+        result = test_write_and_read(conn, backend)
         test_duplicate_run_key(conn, result)
         test_rollback_atomicity(conn)
         test_local_key_link(conn, result)

@@ -555,6 +555,7 @@ def save_scoring_run(
             )
             return {
                 "dry_run": True,
+                "backend": backend_of(conn),
                 "contract_version": EVIDENCE_CONTRACT_VERSION,
                 "run_key": payload.run_key,
                 "issue_keys": issue_keys,
@@ -772,6 +773,7 @@ def save_scoring_run(
 
         return {
             "dry_run": False,
+            "backend": backend_of(conn),
             "contract_version": EVIDENCE_CONTRACT_VERSION,
             "committed": True,
             "scoring_run_id": scoring_run_id,
@@ -829,8 +831,23 @@ def append_validation_audits(
             if skip_duplicates:
                 if has_source_key:
                     cur.execute(
-                        "SELECT id FROM alert_validation_audit WHERE source_key = %s LIMIT 1",
-                        (source_key,),
+                        """
+                        SELECT id FROM alert_validation_audit
+                        WHERE source_key = %s
+                           OR (source_key IS NULL AND issue_key = %s AND audit_type = %s
+                               AND verdict = %s AND reviewed_at = %s
+                               AND COALESCE(reviewer,'') = COALESCE(%s,'') AND rationale = %s)
+                        LIMIT 1
+                        """,
+                        (
+                            source_key,
+                            v.issue_key,
+                            v.audit_type,
+                            v.verdict,
+                            reviewed_at,
+                            v.reviewer,
+                            v.rationale,
+                        ),
                     )
                 else:
                     cur.execute(
@@ -904,6 +921,7 @@ def append_validation_audits(
             conn.commit()
         return {
             "dry_run": dry_run,
+            "backend": backend_of(conn),
             "inserted": inserted,
             "skipped_duplicates": skipped,
             "rows_without_alert_link": unlinked,
@@ -1038,7 +1056,16 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         help="alert_validation_audit.source_key 멱등 컬럼을 없으면 생성",
     )
     parser.add_argument("--print-result", action="store_true")
+    parser.add_argument(
+        "--backend",
+        choices=["postgres", "mysql"],
+        default=None,
+        help="대상 백엔드 (기본: .env의 DB_BACKEND)",
+    )
     args = parser.parse_args(argv)
+
+    if args.backend:
+        os.environ["DB_BACKEND"] = args.backend
 
     if args.emit_sample:
         print(json.dumps(sample_payload(), ensure_ascii=False, indent=2))
@@ -1081,7 +1108,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         print(json.dumps(slim, ensure_ascii=False, indent=2, default=str))
     else:
         print(
-            f"OK run_key={result.get('run_key')} dry_run={result.get('dry_run')} "
+            f"OK backend={result.get('backend')} run_key={result.get('run_key')} "
+            f"dry_run={result.get('dry_run')} "
             f"inserted={result.get('inserted') or result.get('would_insert')}"
         )
     return 0
