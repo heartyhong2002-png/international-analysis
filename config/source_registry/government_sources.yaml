@@ -108,6 +108,54 @@ sources:
     packet: A
     notes: "AUTH_REQUIRED until CONGRESS_GOV_API_KEY set. Policy/bill signals only — no seat/outcome prediction."
 
+  - source_id: us_govinfo_api
+    source_type: official_statement
+    source_role: primary
+    relationship_role: domestic_us
+    required: false
+    fallback: [us_congress_gov_api]
+    license_access_note: "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY (X-Api-Key). US government work; retain source URL + packageId."
+    robots_note: "n/a-api — respect published rate limits"
+    url: https://api.govinfo.gov/
+    endpoint: https://api.govinfo.gov/collections
+    country: US
+    language: en
+    access_method: api
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_govinfo.py
+    shared_schema: official_raw_v1
+    issue_tags: [US_Industrial_Policy_CHIPS, US_Defense_Budget, US_Trade_Tariff]
+    cadence: daily
+    priority: medium
+    lane: FAST
+    packet: A
+    notes: "Registered 2026-12-10 (collector live since 11-17). GAO 보고서·의회 청문회·공법; bridge filters publication_date >= 2024-01-01."
+
+  - source_id: us_sec_edgar_api
+    source_type: financial_filing
+    source_role: primary
+    relationship_role: domestic_us
+    required: false
+    fallback: []
+    license_access_note: "SEC EDGAR submissions API; no API key, User-Agent header mandatory, <=10 requests/min. Public filings; retain accession_number + URL."
+    robots_note: "n/a-api — respect SEC fair-access (10 req/min)"
+    url: https://data.sec.gov/submissions/
+    endpoint: https://data.sec.gov/submissions/CIK{cik10}.json
+    country: US
+    language: en
+    access_method: api
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_sec_edgar.py
+    shared_schema: official_raw_v1
+    issue_tags: [US_Industrial_Policy_CHIPS, US_Trade_Tariff]
+    cadence: daily
+    priority: medium
+    lane: FAST
+    packet: A
+    notes: "Registered 2026-12-10. 반도체·AI 9사(NVDA INTC AMD MU AMAT LRCX KLAC TSM ASML) 10-Q/10-K/8-K/20-F/6-K 메타데이터만(0-Byte). bridge/preprocess 입력 미연결 — 전처리 세션 후속 과제."
+
   - source_id: us_ustr_press_rss
     source_type: official_statement
     source_role: primary
