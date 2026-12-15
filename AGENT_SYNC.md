@@ -94,6 +94,9 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 
 | Status | Owner | Area | Files | Task | Last Updated |
 | --- | --- | --- | --- | --- | --- |
+| done | Kimi Code (검증·QA 세션 6) | validation / stage1-gate-and-precision-review | `data/false_alarm_missed_signal_log.csv`, `AGENT_SYNC.md` | Stage 1 0/7·KPI 분모 0 확인, 대시보드 66.7%(구 9월 톤검수) 표기 혼동 위험·재판관/NIM 불일치 트리거 누락·로더 fixture/보류 매핑 점검 및 VAL-20261214-01~02 append-only 기록(검증 코드 미수정) | 2026-12-14 |
+| done | Kimi Code (DB·검증 저장소) | db / dual-backend-check-and-cli-parity | `scripts/db/db_conn.py`, `scripts/db/evidence_writer.py`, `scripts/db/load_validation_audit.py`, `tests/test_evidence_writer_e2e.py`, `docs/current/DATABASE_SETUP.md` | Docker PG16 healthy 점검, 계약 30항목·양쪽 스크래치 e2e 각 22항목 ALL PASS, `evidence_writer`·`load_validation_audit`에 `--backend`·`backend=` 출력 정합 추가 및 `source_key IS NULL` 레거시 중복 방지, `db_conn` 평문 PG 비밀번호 기본값 제거(운영 DB 쓰기 0건) | 2026-12-14 |
+| done | Kimi Code (전처리 세션 2-1) | preprocessing / granular-geo-and-supply-dict | `scripts/automation/preprocess_signals.py`, `scripts/pipeline/bridge_preprocess_lanes.py`, `data/automation/*` | 12-10 미커밋분(배터리·곡물 다국어 사전·5W1H target, GIS 세부 거점 `where_granular`, `event_thread_key`, `top_keywords`, Congress.gov·GovInfo FAST 브릿지) 실데이터 검증 완료(Standard 401 / High 79 클러스터) | 2026-12-14 |
 | done | ANTIGRAVITY | spatial / gis-dashboard-and-geocoding-refinement | `scripts/analysis/spatial_risk_overlay.py`, `scripts/run_pipeline.py`, `scripts/dashboard/prototype_data.py`, `scripts/dashboard/generate_dashboard_v2.py`, `scripts/dashboard/streamlit_dashboard.py`, `output/dashboard/index.html`, `AGENT_SYNC.md` | GIS 지오코딩 노이즈 보정(워싱턴 D.C./애리조나 팹·브뤼셀/벨트호벤 분리, `macro_region_centroid` 버퍼·최단거리 산출 제외), `run_pipeline.py`(`--prototype-refresh`, `--with-early-warning`) 자동 연동, 정적 HTML(Leaflet)·Streamlit(PyDeck) 인터랙티브 GIS 지도 최신화 및 보조 지표 가드레일 유지 | 2026-12-09 |
 | done | ANTIGRAVITY | portfolio / narrative-sync | `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md`, `docs/current/PORTFOLIO_AND_REPORT_GUIDE.md`, `AGENT_SYNC.md` | 2026-12-03 기준 포트폴리오·발표 서사 최신화(피벗 서사, 로컬 4모델+550B Ultra+블라인드 HITL, PG16+pgvector 듀얼 백엔드 `evidence-contract-v1`, `EPSG:6933` 300km 버퍼 GIS 프로토타입 반영; `prof_kang_project/` 분리 유지 및 미완료 수치 과장 금지) | 2026-12-03 |
 | done | Qwen Code / DB·검증 저장소 | db / evidence-layer-dual-backend | `scripts/db/evidence_writer.py`, `scripts/db/check_evidence_layer.py`, `scripts/db/manage_test_fixtures.py`, `tests/test_evidence_writer_e2e.py`, `docs/current/DATABASE_SETUP.md`, `docs/current/EVIDENCE_WRITER_CONTRACT.md` | 증거 계층 4종을 `db_conn.py` 경유 **PostgreSQL 우선·MySQL 폴백**으로 이관(방언 헬퍼 5종), `--backend` 플래그 신설, e2e를 양쪽 스크래치 DB에서 실행하도록 확장(각 21항목 ALL PASS), DATABASE_SETUP §3·§4를 PG 원천 기준으로 개편하고 방언 차이표 신설 | 2026-11-30 |
@@ -170,6 +173,72 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 | done | ANTIGRAVITY | integration / notion-radar-live | `scripts/notion/push_radar_signal.py`, `.env` | 신규 생성된 실시간 글로벌 이상 징후 레이더 DB 스키마 주입 및 실시간 신호 전송 연동 완료 | 2026-10-29 |
 
 Status 값은 `open`, `in-progress`, `review-needed`, `done`, `blocked` 중 하나를 쓴다.
+
+2026-12-14 [Kimi Code / 검증·QA 세션 6 · Stage 1 게이트·Precision/Alert Rate·증거 적재 정합 점검 Handoff (코드 미수정)]
+- 한 일:
+  1. Stage 1 블라인드 검수(`human_blind_review.py --status`): **0/7 권역 잠금** 유지. `pending_blind_review_stage1.csv` 7건 미작성, `pending_backtest_review_stage1.csv` 10건 중 `BT-2026-TWN-02`만 12-07 QA open-review(`stage1_locked=false`)로 기록.
+  2. Precision / Base Rate / Alert Rate 관점 점검: 12-10 다자간 감사 스냅샷(11-13 분석분)에서 7개 권역 중 4개(`Russia`·`China`·`Middle_East`·`United_States_Policy_Tech`)가 `WARNING`(지점 경보율 57.1%), 3개가 `INSUFFICIENT_EVIDENCE`(보류 42.9%). 4개 WARNING이 모두 동일 점수 69.7(gap 85.0·다양성 2·커버리지 53.3)로 괴리 지표에 수렴하며, 완료된 사람 경보 검수 분모는 **0건**이므로 Precision/Base Rate는 아직 산출 불가(주장 금지).
+  3. 과장 표현 점검: 최신 커밋(`f23ba20`·`b70b93f`)과 `EXPERT_VALIDATION_REPORT.md`는 금지어 준수. 다만 `output/dashboard/index.html` 상단·하단 카드의 **"사람 검수 일치율 66.7% (4/6)"**는 9월 `tone_review_log` 톤 검수 뷰(`v_human_in_the_loop_audit`) 수치로, §10.4 멀티저지 표 바로 위에 배치되어 조기경보 검수 성적(0/7)으로 오인될 위험. 또한 해당 표 부제는 전처리 건수가 11-20 스냅샷(Standard 419/High 63)으로 남아 있음(12-14 재생성분은 401/79).
+  4. `load_validation_audit.py collect_rows()` 읽기 전용 점검(DB 쓰기 없음): `BT-2024-REDSEA-01`(확인 필요 수용·placeholder URL)이 `confirmed`로 매핑되고, `review_log.csv`의 `sample_backtest_01`(`example.com`)이 `Taiwan_Strait` 키로 fixture 필터를 통과해 `human_tone_review` 1건으로 매핑됨. `pending_backtest_review_stage1.csv`는 기본 적재 소스에 미포함.
+- 바꾼 파일: `data/false_alarm_missed_signal_log.csv`(append-only 2행: `VAL-20261214-01` 재판관/NIM 불일치 트리거 누락 `false_alarm_candidate`, `VAL-20261214-02` 로더 매핑·fixture·대시보드 표기 `evidence_gap`), `AGENT_SYNC.md`(본 블록+보드 행). 코드·기존 라벨 덮어쓰기·커밋·push 없음.
+- 확인한 것: CSV 17컬럼 정합성 확인, 기존 행 불변. 로컬 HEAD `1d09da7`은 `origin/main` 대비 behind 2이며 다른 세션의 미커밋 파일은 비접촉 유지.
+- 다음 작업: (1) 사용자·랩의 Stage 1 사람 검수 7/7(`--interactive` 또는 CSV 작성 후 `--reveal`), (2) 검증/LLM 세션의 NIM 2차 판정·재판관 불일치 트리거 보강, (3) DB/QA 세션의 로더 `INSUFFICIENT_EVIDENCE` 수용 verdict 구분·fixture 판별 보강(승인 후), (4) 대시보드 세션의 66.7% 카드에 "구 톤 분류 검수(9월, N=6)" 라벨·분모 명시.
+- 주의할 점: `rule_vs_judge_kpi` 5/7 일치는 모델 간 비교일 뿐 Human acceptance가 아니며, Stage 1 잠금 전까지 KPI 분모는 0으로 유지.
+
+2026-12-14 [Kimi Code / DB·검증 저장소 · 듀얼 백엔드 점검 + `--backend`·중복 방지 정합 수정 Handoff]
+- 한 일:
+  1. Docker `intl_postgres`(PG16+pgvector) healthy 및 MySQL 8.0.46(3306) 응답 확인 후 `check_evidence_layer.py`·`manage_test_fixtures.py status/verify`를 양쪽 백엔드에서 실행.
+  2. `evidence_writer.py`·`load_validation_audit.py` CLI에 `--backend {postgres,mysql}` 추가(문서와 불일치 해소), `save_scoring_run`·`append_validation_audits` 결과와 CLI 출력에 실제 `backend` 포함.
+  3. `append_validation_audits` 중복 검사가 `source_key` 도입 전 `source_key IS NULL` 행도 필드 일치로 걸러낸다(기존 `human_tone_review` 1건 재적재 방지).
+  4. `db_conn.py`의 평문 PG 비밀번호 기본값(`intl_pg_password_2026`) 제거 → `.env` 필수화, `DATABASE_SETUP.md` §4·§5.0.1 갱신.
+- 바꾼 파일: `scripts/db/db_conn.py`, `scripts/db/evidence_writer.py`, `scripts/db/load_validation_audit.py`, `tests/test_evidence_writer_e2e.py`, `docs/current/DATABASE_SETUP.md`, `AGENT_SYNC.md` (커밋·push 미실시).
+- 확인한 것: `py_compile` 통과, `test_evidence_contract.py` 30항목 ALL PASS, `test_evidence_writer_e2e.py` **ALL PASS (postgres, mysql)** 각 22항목(스크래치 DB 삭제 확인). 공식 뷰 실측: 양쪽 운영 run 1건(`RS-20261027143228-3f787bb6`, `RSS_RUSSIA` CRITICAL `held_for_review`, 근거 15), `v_dashboard_current_alerts` 1·`v_alert_evidence_trace` 6·`v_signal_gap_trend` 1, `v_alert_validation_summary` PG 6/MySQL 5(`Taiwan_Strait`/`taiwan_strait` 표기 차이). fixture 공식 뷰 누출 0건. `load_validation_audit --dry-run` 양쪽 `mapped=21 → inserted=20, skipped_duplicates=1`.
+- 다음 작업(사용자 승인 대기): ① dry-run 통과한 검증 CSV 20건(백테스트 6 + 오탐/미탐 후보 14) 실제 적재 여부 ② 라이브 TEST fixture 재구성(`cleanup --execute → ensure → verify`, 점수 9→4·`config_hash` 헥스 정합) ③ 운영 run 1,145.7시간 경과(stale) → 분석 세션 최신 run 생성 ④ `AGENTS.md` §3·MCP MySQL→PG 전환 검토.
+- 주의할 점: 운영 DB 쓰기·삭제 0건. 다른 세션 미커밋 파일(`scripts/automation/*` 등) 미접촉. `check_evidence_layer.py` exit 1은 위 stale·fixture 정의 차이·`issue_key` 대소문자 경고 때문이며 스키마 드리프트는 0건.
+
+2026-12-14 [Kimi Code / 발표·포트폴리오 문서화 · 피벗 서사 현행화 + 현재 상태 사실 기준 앵커 추가 (문서 전용, 코드·커밋 미수행)]
+- 한 일:
+  1. `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md`에 「### 6. 현재 상태 — 2026-12-14 AGENT_SYNC 기준 사실」 신설. 예측→조기경보 피벗 스토리 흐름(권장 흐름 1~5) 뒤에 발표용 사실 앵커를 붙임:
+     - 공식 경보 1걼 `RS-20261027143228-3f787bb6`(`RSS_RUSSIA`·CRITICAL·score 83.70·근거 15건)이나 `held_for_review` 상태·2026-10-27 이후 미갱신(11-30 점검 기준 약 34일 경과). 산식→증거 계층 자동 쓰기 파이프라인(`run_risk_scoring.py`·`alert_level_map.py`)은 전용 브랜치 미병합 → "자동 발령 완성" 표현 금지 명문화.
+     - tev1 동결 백테스트 10건 일치 5/불일치 5, 불일치 5건은 단일 검수자 잠정 판정(revise 2·accept 3, `single_reviewer_provisional`). 검증단 로컬 4모델(tev1·gemma2·nemotron-3-nano·mistral) 전수 감사 오류 0건·`auto_accept=false`, 규칙-모델 일치 5/7(12-10 기준). tev1 일치율·모델 합의율 ≠ 사람 검수 합격 명시.
+     - 사람 검수: Stage 1 잠금 0/7, §10.4.7 완료 게이트 0건(공식 KPI 분모 0). 검수 CLI·Stage 1 시트·절차서는 구축됨. 소규모 표본 검수 일치율 60%는 프롬프트 개선 근거일 뿐 최종 신뢰도 아님. 오탐 3·evidence_gap 4(`VAL-20261123-01~07`) 로그 축적 중.
+     - Precision·Base Rate·Alert Rate 중심 경보 품질 지표 재정립은 12-10 교수님 피드백(BofA 비평) 후 검토 중, 미결정.
+     - GIS는 12-09 지오코딩 노이즈 보정·대시보드 인터랙티브 지도(Leaflet·PyDeck) 연동 완료, 보조 신호 전용 프로토타입.
+  2. 동문서 「표현 원칙」의 미완료 예시를 현행으로 갱신(deepseek-r1 비교·GIS 운영 검증 → Stage 1 0/7·생산자 파이프라인 미병합·BofA 지표 재정립 미결정).
+  3. `docs/current/PORTFOLIO_AND_REPORT_GUIDE.md`에 「현재 사실 상태 스냅샷 (2026-12-14, AGENT_SYNC 기준)」 추가 — 서사 문서와 동일 수치로 과장 금지 앵커 부여.
+- 바꾼 파일: `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md`, `docs/current/PORTFOLIO_AND_REPORT_GUIDE.md`, `AGENT_SYNC.md`(본 블록). 코드·데이터·산출물 미수정. `prof_kang_project/` 미접촉(세션 8 관할).
+- 확인한 것: 모든 수치는 본 보드 상단 + 11-30·12-10·12-14 handoff 및 12-09 GIS 보드 행에서 인용. 운영 run 재생산 불가·CSV 0행 등 이미 기록된 쟁점도 서사에 "완성"이 아니라 "감사 가능한 1건 기록" 수준으로만 기술.
+- 다음 작업(컨트롤타워): ① 사용자 승인 시 문서 2종 커밋 ② Stage 1 7/7 잠금·생산자 병합·BofA 지표 재정립 결정 시 본 섹션 수치 갱신 ③ 세션 8(`prof_kang_project/`) 발표 PPT·보고서 산출 시 본 스냅샷을 사실 출처로 인용.
+
+2026-12-14 [Kimi Code / 전처리 세션 2-1 · GIS 세부 거점·공급망 사전·Congress/GovInfo 브릿지 미커밋분 검증 및 재생성 Handoff]
+- 한 일:
+  1. 12-10 미커밋으로 남아 있던 전처리 코드 diff 전수 검토: `GRANULAR_LOCATIONS` 27개 거점(팹·항만·에너지터미널·정책수도, 위경도 포함) → `where_granular`, `event_thread_key`(`THRD::{actor}::{action}::{target}::{loc}`), `top_keywords` 추가, 배터리·곡물 7개국어 사전 및 5W1H `target` 규칙 보강.
+  2. `bridge_preprocess_lanes.py` FAST 레인에 `data/congress_gov/congress_gov_latest.json` 및 `data/govinfo/govinfo_latest.json`(2024년 이전 발행본 필터) 로더 연결 확인.
+  3. 코드 추가 수정 없이 검증 및 Standard/High-Purity 산출물 재생성 수행(다른 세션 소유 파일 미접촉, commit/push 미실시).
+- 바꾼 파일: `data/automation/canonical_signals_latest.json`, `canonical_signals_high_purity_latest.json`, `preprocess_rejects_*_latest.json`, `preprocess_summary_*_latest.json`, `AGENT_SYNC.md` (검토 대상 코드: `scripts/automation/preprocess_signals.py`, `scripts/pipeline/bridge_preprocess_lanes.py`).
+- 확인한 것:
+  1. Python 3.13.15 `.venv`에서 `preprocess_signals.py --self-test` 통과.
+  2. Standard: 원시 1,093건 → 402건 배제 / 401개 클러스터(`where_granular` 76건, `top_keywords`·`event_thread_key` 401건, `UNVERIFIED`·`alert_level_set=false` 유지).
+  3. High-Purity: 885건 배제 → 79개 클러스터(기존 74건 대비 배터리·곡물 사전 보강분 +5건, `where_granular` 16건). 전체 소요 약 379초, 피크 메모리 경량.
+- 다음 작업:
+  1. GIS 세션(`scripts/analysis/spatial_risk_overlay.py`, ANTIGRAVITY 소유)에서 `where_granular` 좌표를 `macro_region_centroid`와 구분해 소비하도록 연계 검토.
+  2. 컨트롤타워에서 origin behind 2 정리 후 전처리 분(`preprocess_signals.py`·`bridge_preprocess_lanes.py`·`data/automation/*`) 선택 커밋 여부 결정.
+- 주의할 점: `scripts/collection/*`, `dags/*`, DB DDL, 대시보드 미수정. Congress/GovInfo 레인은 공식 문서 신호일 뿐 단일 출처 경보 격상 근거로 사용 금지.
+
+2026-12-14 [Kimi Code / 컨트롤타워 · 지정 문서 6종 + BofA 피드백 인수인계서 정독 및 우선순위 조율 (읽기 전용, 코드·커밋 미실시)]
+- 한 일: `PROJECT_CONTEXT.md`·`AGENT_SYNC.md`(상단+최신 handoff)·`README.md`·`docs/current/PROJECT_PLAN.md`·`docs/current/VALIDATION_PLAN.md`·`docs/SESSION_PROMPTS.md` + `20261210_bofa_early_warning_feedback.md`·`PROF_KANG_DIRECTION_REASSESSMENT_HANDOFF_20261210.md` 정독. 조율 판단 아래 최종 메시지에 보고.
+- 확인한 것: 로컬 tip `1d09da7`, origin 대비 **behind 2**(일일 light collection 자동 커밋). 워킹트리 dirty = 12-10 handoff 기록분 그대로(수정 10·untracked 3). 사용자 결정 대기: ① Precision/Base Rate/Alert Rate 중심 검증 체계 재정립 여부 ② 미커밋 정리·pull·push 지시 ③ Stage 1 사람 검수(0/7) 일정.
+- 다음 작업: 사용자 결정 수령 시 → 미커밋 소유 세션 확인(전처리 분) → 세션 6/3/8 파견 계약 작성. 완료 영역(수집·LLM·DB·대시보드)은 유지보수 파견만.
+
+2026-12-10 [ANTIGRAVITY (강송희 교수님 세션) → Qwen Code / 컨트롤타워 · 강송희 교수님 피드백 기반 조기경보 방향성 재검토 인수인계 (로컬 전용, GitHub 미반영)]
+- 배경: 강송희 교수님으로부터 안광섭 교수 글(INLEVEL9 제382호, BofA BRI 버블 지표 비평)과 함께 *"조기 경보 시스템의 의미를 생각해보는데 도움이 되기 바란다"*는 피드백 수신. 사용자는 즉시 보고서 작성보다 **프로젝트 방향성·조기경보의 의미 재검토**를 우선하기로 결정하고 컨트롤타워에 인수인계 요청.
+- 한 일 (로컬 반영, commit/push 미실시):
+  1. `prof_kang_project/feedbacks/20261210_bofa_early_warning_feedback.md` 작성 — BofA 한계(재현율 편향·기저율/정밀도 분모 누락·45% 과잉 경보·In-sample 임계값·고유특성 혼동) 및 우리 프로젝트 적용 원칙 정리.
+  2. `prof_kang_project/README.md` Action Item #3 등록.
+  3. `docs/handoff/PROF_KANG_DIRECTION_REASSESSMENT_HANDOFF_20261210.md` 작성 — 컨트롤타워용 방향성 재검토 핵심 논점 5가지 및 후속 액션 인수인계.
+- 컨트롤타워 확인 필요:
+  - Precision / Base Rate / Alert Rate(경보 점등 비율) 중심 검증 체계 재정립 여부.
+  - 기존 로컬 미커밋(`scripts/automation/preprocess_signals.py`, `scripts/pipeline/bridge_preprocess_lanes.py`, `data/automation/*` 6종, `준기에게.md`) 정리 및 GitHub 푸시는 사용자 지시 전까지 보류.
 
 2026-12-02 [Qwen Code / 컨트롤타워 · A 배치(정리·통합 큐) 실행: QA 산출물 커밋 확보 + 메인 dirty 조사 + 보드 stale 정정]
 - 한 일:
