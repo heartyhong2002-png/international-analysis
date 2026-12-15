@@ -18,11 +18,18 @@
 
 import os
 import json
+import argparse
 import pandas as pd
 import requests
 from datetime import datetime
 from pathlib import Path
 import sys
+
+from cross_verification_wiring import (
+    evaluate_promotion,
+    load_region_map,
+    load_verification_payload,
+)
 
 sys.stdout.reconfigure(encoding='utf-8')
 
@@ -43,6 +50,11 @@ OLLAMA_URL = "http://localhost:11434/api/generate"
 DATA_DIR = Path(__file__).parent.parent.parent / "data" / "signal_gap"
 INPUT_CSV = DATA_DIR / "rss_signal_gap_latest.csv"
 OUTPUT_JSON = DATA_DIR / "signal_gap_analysis.json"
+
+# CROSS_VERIFIED 승격 배선(opt-in) 입력 — 2026-12-07 설계안 P1~P6.
+ROOT_DIR = Path(__file__).parent.parent.parent
+CROSS_VERIFICATION_JSON = ROOT_DIR / "data" / "event_cross_verification" / "verification_latest.json"
+VERIFICATION_REGION_MAP_JSON = ROOT_DIR / "config" / "verification_region_map.json"
 
 # 산식 버전을 결과에 함께 남겨 백테스트와 사람 검수 때 기준 변경을 추적한다.
 SCORING_VERSION = "early-warning-v2"
@@ -318,7 +330,7 @@ def call_ollama(model_name: str, prompt: str, keep_alive: str = "15s") -> dict:
     return {}
 
 
-def analyze_signal_gap():
+def analyze_signal_gap(with_cross_verification: bool = False):
     print("🧠 3단계(다국어 Qwen2.5 -> 한국어 EXAONE3.5 & 영어 Llama3.1) 신호 괴리율 분석 파이프라인 시작...")
 
     if not INPUT_CSV.exists():
@@ -328,6 +340,14 @@ def analyze_signal_gap():
     df = pd.read_csv(INPUT_CSV)
     results = {}
     stage1_cache = {}
+
+    # opt-in 승격 배선 입력 로드(기본 off — 미지정 시 기존 거동 불변).
+    cross_payload = None
+    region_map = None
+    if with_cross_verification:
+        cross_payload = load_verification_payload(CROSS_VERIFICATION_JSON)
+        region_map = load_region_map(VERIFICATION_REGION_MAP_JSON)
+        print("  🔗 CROSS_VERIFIED 승격 배선 활성(opt-in) — 신선도·물리채널 게이트 적용")
 
     # =========================================================================
     # [Stage 1] 다국어 원문 분석 및 표준 영문 JSON 피벗 추출 (qwen2.5:7b)
@@ -386,14 +406,20 @@ def analyze_signal_gap():
         analysis_s1 = call_ollama(MULTILINGUAL_EXTRACTOR_MODEL, prompt_s1, keep_alive=keep_alive)
 
         evidence_phrases = _normalize_evidence_phrases(analysis_s1.get("evidence_phrases"))
+        verification_state = _provisional_verification_state(
+            len(official_news), len(independent_news), len(evidence_phrases)
+        )
+        cross_info = None
+        if with_cross_verification:
+            cross_info = evaluate_promotion(region, cross_payload, region_map)
+            if cross_info["promoted"]:
+                verification_state = "CROSS_VERIFIED"
         assessment = calculate_alert_assessment(
             discrepancy_score=analysis_s1.get("discrepancy_score"),
             official_count=len(official_news),
             independent_count=len(independent_news),
             evidence_count=len(evidence_phrases),
-            verification_state=_provisional_verification_state(
-                len(official_news), len(independent_news), len(evidence_phrases)
-            ),
+            verification_state=verification_state,
         )
         narrative_en = analysis_s1.get("narrative_differences") or "LLM Analysis Failed"
         print(f"    ✅ 1단계 완료! 신호 괴리: {assessment['signal_gap_score']}/100 · 경보: {assessment['alert_level']}")
@@ -403,6 +429,7 @@ def analyze_signal_gap():
             "narrative_differences_en": narrative_en,
             "evidence_phrases": evidence_phrases,
             "assessment": assessment,
+            "cross_verification": cross_info,
         }
 
     # =========================================================================
@@ -468,6 +495,7 @@ def analyze_signal_gap():
                 "english_executive_summary": s1["english_executive_summary"],
                 "evidence_phrases": s1["evidence_phrases"],
                 **ass,
+                **({"cross_verification": s1["cross_verification"]} if s1.get("cross_verification") else {}),
                 "analyzed_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
             }
 
@@ -478,4 +506,12 @@ def analyze_signal_gap():
 
 
 if __name__ == "__main__":
-    analyze_signal_gap()
+    parser = argparse.ArgumentParser(description="3-Tier 신호 괴리 분석 (early-warning-v2)")
+    parser.add_argument(
+        "--with-cross-verification",
+        action="store_true",
+        help="cross_verify_events 산출물 기반 CROSS_VERIFIED 승격(opt-in, 기본 off). "
+             "신선도 72h·물리/시장 채널 게이트 적용, 산식·계수 불변. v3 상향은 QA 통보 후 결정.",
+    )
+    args = parser.parse_args()
+    analyze_signal_gap(with_cross_verification=args.with_cross_verification)
