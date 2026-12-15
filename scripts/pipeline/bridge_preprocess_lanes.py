@@ -120,6 +120,56 @@ def load_fast_lane() -> List[Dict[str, Any]]:
             except Exception as e:
                 print(f"  [WARN] Gov Announcements 로드 실패: {e}")
 
+    # 4. US Congress.gov (의회 법안·결의안)
+    cg_path = DATA_DIR / "congress_gov" / "congress_gov_latest.json"
+    if cg_path.exists():
+        try:
+            cg_list = json.loads(cg_path.read_text(encoding="utf-8"))
+            if isinstance(cg_list, list):
+                for item in cg_list:
+                    records.append({
+                        "title": item.get("title", ""),
+                        "summary": item.get("summary") or item.get("latest_action") or "",
+                        "url": item.get("source_url") or item.get("api_url") or "",
+                        "doc_type": item.get("doc_type") or "congress_bill",
+                        "source": f"US Congress ({item.get('chamber') or 'Legislative'})",
+                        "source_type": "official_legislation",
+                        "lane": "FAST",
+                        "language": "en",
+                        "published_at": item.get("publication_date") or item.get("observed_at") or "",
+                        "country_or_region": "US",
+                        "raw_ref": "data/congress_gov/congress_gov_latest.json",
+                    })
+        except Exception as e:
+            print(f"  [WARN] Congress.gov 로드 실패: {e}")
+
+    # 5. US GovInfo (GAO 보고서 · 의회 청문회 공식 PDF; 2024년 이후 발행본 우선)
+    gi_path = DATA_DIR / "govinfo" / "govinfo_latest.json"
+    if gi_path.exists():
+        try:
+            gi_list = json.loads(gi_path.read_text(encoding="utf-8"))
+            if isinstance(gi_list, list):
+                for item in gi_list:
+                    pub_date = str(item.get("publication_date") or "")
+                    if pub_date and pub_date < "2024-01-01":
+                        continue
+                    records.append({
+                        "title": item.get("title", ""),
+                        "summary": item.get("summary") or "",
+                        "url": item.get("source_url") or item.get("pdf_url") or "",
+                        "pdf_url": item.get("pdf_url", ""),
+                        "doc_type": item.get("doc_type") or "govinfo_document",
+                        "source": f"US GovInfo ({item.get('collection_code') or 'GPO'})",
+                        "source_type": "official_document",
+                        "lane": "FAST",
+                        "language": "en",
+                        "published_at": pub_date or item.get("observed_at") or "",
+                        "country_or_region": "US",
+                        "raw_ref": "data/govinfo/govinfo_latest.json",
+                    })
+        except Exception as e:
+            print(f"  [WARN] GovInfo 로드 실패: {e}")
+
     return records
 
 

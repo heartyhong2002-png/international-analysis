@@ -770,19 +770,24 @@ SUPPLY_CHAIN_ITEMS: Dict[str, List[str]] = {
         "稀土", "鎵", "鍺", "石墨",
     ],
     "BATTERY_MINERALS": [
-        "lithium", "nickel", "cobalt", "cathode", "anode", "battery", "ev battery",
+        "lithium", "lithium hydroxide", "lithium carbonate", "nickel", "cobalt", "cathode", "anode",
+        "precursor", "lfp", "ncm", "battery", "ev battery", "solid-state battery", "sodium-ion",
+        "morowali", "albemarle", "sqm", "catl", "lg energy solution", "samsung sdi", "sk on",
         "litio", "minerio de ferro", "batterie", "bateria",
         "литий", "никель", "кобальт", "аккумулятор", "ليثيوم", "بطارية",
-        "리튬", "수산화리튬", "니켈", "코발트", "배터리", "이차전지", "양극재", "음극재",
-        "鋰", "鎳", "鈷", "電池",
+        "리튬", "수산화리튬", "탄산리튬", "니켈", "코발트", "배터리", "이차전지", "양극재", "음극재", "전구체", "전고체", "흑연",
+        "鋰", "鎳", "鈷", "電池", "動力電池",
     ],
     "GRAIN_FOOD": [
-        "grain", "wheat", "corn", "soybean", "soya", "soja", "fertilizer", "urea", "food supply",
+        "grain", "wheat", "corn", "maize", "rice", "barley", "soybean", "soybeans", "soya", "soja",
+        "sunflower oil", "palm oil", "fertilizer", "urea", "potash", "phosphate", "ammonia",
+        "food supply", "food security", "food inflation", "grain corridor", "black sea grain",
+        "fao", "usda", "cargill", "bunge", "adm",
         "cereales", "ble", "engrais", "graos", "trigo", "fertilizante", "milho", "maiz",
         "getreide", "weizen", "dungemittel", "granos",
         "зерно", "пшениц", "кукуруз", "удобрен", "соя", "قمح", "حبوب", "أسمدة",
-        "곡물", "소맥", "대두", "옥수수", "비료", "요소수", "요소",
-        "糧食", "小麥", "大豆", "玉米", "肥料",
+        "곡물", "소맥", "밀", "대두", "옥수수", "비료", "요소수", "요소", "식량안보", "칼륨", "인산염", "암모니아", "흑해 곡물",
+        "糧食", "小麥", "大豆", "玉米", "肥料", "化肥",
     ],
 }
 
@@ -1234,9 +1239,85 @@ TARGET_RULES = [
     (r"\b(diesel|gasoline|jet fuel|refined fuel|oil spill|дизельного топлива)\b|디젤|경유|휘발유|항공유|기름 유출", "REFINED_FUEL_AND_DIESEL", "정제유 / 디젤·연료 (Refined Fuel / Diesel)"),
     (r"\b(semiconductor|semiconductors|chip|chips|hbm|hbm4|fab|wafer|lithography|euv|gpu)\b|반도체|웨이퍼|팹|노광장비|晶片|полупроводник", "SEMICONDUCTOR_SUPPLY_ASSET", "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)"),
     (r"\b(rare earth|rare earths|critical minerals|lithium|nickel|cobalt)\b|희토류|리튬|핵심광물|редкоземельные", "CRITICAL_MINERAL_ASSET", "희토류 / 핵심 광물 자원 (Critical Mineral Asset)"),
+    (r"\b(battery|ev battery|cathode|anode|precursor|lfp|ncm)\b|이차전지|배터리|양극재|음극재|전구체", "BATTERY_MINERAL_AND_EV_CHAIN", "이차전지 / 배터리 소재 밸류체인 (Battery & EV Chain)"),
+    (r"\b(grain|wheat|corn|soybean|fertilizer|urea|potash|ammonia|food security)\b|곡물|소맥|밀|옥수수|대두|비료|식량안보|зерно|пшениц", "GRAIN_AND_FERTILIZER_SUPPLY", "곡물 / 비료 / 식량 공급망 (Grain & Fertilizer)"),
     (r"\b(warship|destroyer|frigate|military base|radar|air defense)\b|군함|구축함|군사기지|방공망|военный корабль", "MILITARY_FACILITY_OR_WARSHIP", "군함 / 군사 기지 시설 (Military Asset)"),
     (r"\b(supply chain|chips act|industrial policy|export policy|trade deal)\b|공급망|칩스법|산업정책|무역협정", "SUPPLY_CHAIN_POLICY_FRAMEWORK", "공급망·산업 정책 체계 (Supply Chain Policy)"),
 ]
+
+
+# GIS 연계용 세부 지명(팹·항만·수도) 사전: (regex, code, canonical_name, role, lat, lon)
+GRANULAR_LOCATIONS: List[Tuple[str, str, str, str, float, float]] = [
+    (r"\b(hsinchu)\b|신주|新竹", "LOC_TW_HSINCHU", "Hsinchu (TSMC Fab Hub)", "fab_hub", 24.8138, 120.9675),
+    (r"\b(tainan)\b|타이난|台南", "LOC_TW_TAINAN", "Tainan (TSMC Fab Hub)", "fab_hub", 22.9999, 120.2269),
+    (r"\b(kaohsiung)\b|가오슝|高雄", "LOC_TW_KAOHSIUNG", "Kaohsiung (Port/Fab)", "fab_hub", 22.6273, 120.3014),
+    (r"\b(pyeongtaek)\b|평택", "LOC_KR_PYEONGTAEK", "Pyeongtaek (Samsung Fab)", "fab_hub", 36.9921, 127.1129),
+    (r"\b(icheon|yongin)\b|이천|용인", "LOC_KR_ICHEON_YONGIN", "Icheon/Yongin (Memory Cluster)", "fab_hub", 37.2720, 127.4350),
+    (r"\b(phoenix|arizona)\b|피닉스|애리조나", "LOC_US_PHOENIX", "Phoenix, AZ (US Fab Hub)", "fab_hub", 33.4484, -112.0740),
+    (r"\b(veldhoven|eindhoven)\b|벨트호벤|에인트호번", "LOC_NL_VELDHOVEN", "Veldhoven (ASML EUV Hub)", "fab_hub", 51.4200, 5.4050),
+    (r"\b(kumamoto)\b|구마모토|熊本", "LOC_JP_KUMAMOTO", "Kumamoto (JASM Fab)", "fab_hub", 32.8032, 130.7079),
+    (r"\b(bandar abbas)\b|반다르아바스|بندرعباس", "LOC_IR_BANDAR_ABBAS", "Bandar Abbas (Hormuz Port)", "maritime_port", 27.1832, 56.2666),
+    (r"\b(kharg island)\b|하르그", "LOC_IR_KHARG", "Kharg Island (Oil Terminal)", "energy_terminal", 29.2333, 50.3167),
+    (r"\b(ras tanura)\b|라스 타누라", "LOC_SA_RAS_TANURA", "Ras Tanura (Oil Terminal)", "energy_terminal", 26.6436, 50.1592),
+    (r"\b(fujairah|ras al khaimah)\b|푸자이라", "LOC_AE_FUJAIRAH", "Fujairah / UAE Gulf Coast", "maritime_port", 25.1288, 56.3265),
+    (r"\b(hodeidah|ras issa)\b|호데이다", "LOC_YE_HODEIDAH", "Hodeidah / Ras Issa (Red Sea)", "maritime_port", 14.7979, 42.9545),
+    (r"\b(aden)\b|아덴", "LOC_YE_ADEN", "Aden (Bab-el-Mandeb)", "maritime_port", 12.7855, 45.0187),
+    (r"\b(port said|suez)\b|포트사이드|수에즈", "LOC_EG_SUEZ", "Suez / Port Said", "maritime_port", 29.9668, 32.5498),
+    (r"\b(balboa|cristobal)\b|발보아", "LOC_PA_PANAMA_PORTS", "Balboa / Cristobal (Panama)", "maritime_port", 8.9500, -79.5667),
+    (r"\b(novorossiysk|odessa|odesa)\b|노보로시스크|오데사|новороссийск|одесс", "LOC_BS_PORTS", "Novorossiysk / Odessa (Black Sea)", "maritime_port", 44.7239, 37.7687),
+    (r"\b(singapore)\b|싱가포르", "LOC_SG_SINGAPORE", "Singapore (Malacca Hub)", "maritime_port", 1.3521, 103.8198),
+    (r"\b(rotterdam)\b|로테르담", "LOC_NL_ROTTERDAM", "Rotterdam (EU Port Hub)", "maritime_port", 51.9244, 4.4777),
+    (r"\b(washington|d\.c\.)\b|워싱턴", "LOC_US_WASHINGTON_DC", "Washington, D.C.", "policy_capital", 38.9072, -77.0369),
+    (r"\b(brussels)\b|브뤼셀", "LOC_EU_BRUSSELS", "Brussels (EU Policy)", "policy_capital", 50.8503, 4.3517),
+    (r"\b(beijing)\b|베이징|北京", "LOC_CN_BEIJING", "Beijing", "policy_capital", 39.9042, 116.4074),
+    (r"\b(taipei)\b|타이베이|台北", "LOC_TW_TAIPEI", "Taipei", "policy_capital", 25.0330, 121.5654),
+    (r"\b(tehran)\b|테헤란|تهران", "LOC_IR_TEHRAN", "Tehran", "policy_capital", 35.6892, 51.3890),
+    (r"\b(moscow)\b|모스크바|москв", "LOC_RU_MOSCOW", "Moscow", "policy_capital", 55.7558, 37.6173),
+    (r"\b(seoul)\b|서울", "LOC_KR_SEOUL", "Seoul", "policy_capital", 37.5665, 126.9780),
+    (r"\b(tokyo)\b|도쿄|東京", "LOC_JP_TOKYO", "Tokyo", "policy_capital", 35.6762, 139.6503),
+]
+
+
+def extract_granular_locations(text: str) -> List[Dict[str, Any]]:
+    """GIS 공간 중첩(spatial_risk_overlay.py) 연계를 위한 세부 도시·항만·팹 좌표 힌트를 추출합니다."""
+    if not text:
+        return []
+    found: List[Dict[str, Any]] = []
+    seen_codes: Set[str] = set()
+    t_lower = text.lower()
+    for pat, code, name, role, lat, lon in GRANULAR_LOCATIONS:
+        if code not in seen_codes and re.search(pat, t_lower, re.IGNORECASE):
+            seen_codes.add(code)
+            found.append({
+                "code": code,
+                "name": name,
+                "role": role,
+                "lat": lat,
+                "lon": lon,
+            })
+    return found
+
+
+_KEYWORD_STOPWORDS = {
+    "the", "and", "for", "with", "that", "this", "from", "have", "has", "was", "were", "are",
+    "into", "over", "after", "amid", "says", "said", "will", "more", "than", "about", "been",
+    "new", "over", "could", "would", "under", "between", "against", "while", "what", "when",
+    "where", "their", "they", "them", "its", "also", "other", "some", "such", "may", "can",
+    "para", "com", "uma", "dos", "das", "que", "por", "não", "nao", "mais", "como", "sobre",
+    "для", "что", "как", "или", "при", "это", "все", "его", "она", "они",
+    "있는", "하는", "대한", "위해", "통해", "따라", "관련", "이번", "지난",
+}
+
+
+def extract_top_keywords(text: str, max_k: int = 8) -> List[str]:
+    """pgvector/BM25 검색 및 장기 이슈 추적을 위한 상위 핵심 키워드를 추출합니다."""
+    if not text:
+        return []
+    tokens = re.findall(r"[A-Za-z0-9가-힣\u4e00-\u9fff\u0600-\u06ff\u0400-\u04ff]{3,}", text.lower())
+    filtered = [t for t in tokens if t not in _KEYWORD_STOPWORDS and not t.isdigit()]
+    if not filtered:
+        return []
+    return [tok for tok, _ in Counter(filtered).most_common(max_k)]
 
 
 def extract_event_tuple(
@@ -1292,6 +1373,14 @@ def extract_event_tuple(
         where_parts.extend(hotspots)
     where_label = ", ".join(where_parts) if where_parts else "글로벌 지정학 해역 (Global Maritime / Geopolitical Area)"
 
+    # 4.5 Where Granular (GIS 세부 거점 좌표 힌트) & Thread Key
+    where_granular = extract_granular_locations(blob)
+    loc_code = (
+        chokepoints[0].get("code") if chokepoints
+        else (where_granular[0]["code"] if where_granular else (hotspots[0] if hotspots else "GLOBAL"))
+    )
+    event_thread_key = f"THRD::{actor_code}::{action_code}::{target_code}::{loc_code}"
+
     # 5. When (ISO-8601 UTC 표준화)
     parsed_dt = _parse_timestamp_utc(str(published_at or ""))
     when_iso = parsed_dt.strftime("%Y-%m-%dT%H:%M:%SZ") if parsed_dt else (published_at or "최근 관측 (Recent Observation)")
@@ -1310,6 +1399,10 @@ def extract_event_tuple(
             supplies = ["SEMICONDUCTOR"]
         elif target_code == "CRITICAL_MINERAL_ASSET":
             supplies = ["RARE_EARTHS"]
+        elif target_code == "BATTERY_MINERAL_AND_EV_CHAIN":
+            supplies = ["BATTERY_MINERALS"]
+        elif target_code == "GRAIN_AND_FERTILIZER_SUPPLY":
+            supplies = ["GRAIN_FOOD"]
 
     # 8. Threat Severity
     if action_code in ("PHYSICAL_STRIKE", "EXPLOSION_OR_FIRE") and target_code in (
@@ -1341,8 +1434,10 @@ def extract_event_tuple(
         "target": target_label,
         "target_code": target_code,
         "where": where_label,
+        "where_granular": where_granular,
         "when": when_iso,
         "when_raw": published_at or "",
+        "event_thread_key": event_thread_key,
         "extracted_metrics": extracted_metrics,
         "supply_impact_tags": supplies,
         "threat_severity": threat_severity,
@@ -1689,6 +1784,9 @@ def deduplicate_and_cluster(
             "is_cross_lingual": is_cross_lingual,
             "purity_tier": purity_tier,
             "relevance_score": rel_score,
+            "event_thread_key": event_tuple.get("event_thread_key", ""),
+            "top_keywords": extract_top_keywords(combined_text),
+            "where_granular": event_tuple.get("where_granular", []),
             "event_tuple": event_tuple,
             "chokepoints": entities["chokepoints"],
             "supply_chain_tags": entities["supply_chain_tags"],
