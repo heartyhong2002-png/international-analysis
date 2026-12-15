@@ -19,8 +19,8 @@
 8. 표준 런타임은 **Python 3.13** (프로젝트 `.venv`). PATH의 구형 Python을 쓰지 않는다.
 9. 개인 포트폴리오 트랙(`docs/`, `scripts/`, `output/`)과 강송희 교수님 트랙(`prof_kang_project/`)은 문서를 섞지 않는다.
 
-기준일: 2026-11-22.
-현재 스냅샷: 수집 패킷 A·B·C 완료 · 폰 8대 수집기 24/7 + Airflow DAG 가동 · 전처리 세밀화 완료(Standard 419 / High-Purity 63 클러스터, 행위자 미상률 6.3%) · 3단계 LLM 파이프라인 가동, 합격 판정은 tev1 단독에서 4모델 다자간 감사(tev1·gemma2·nemotron-3-nano·mistral 재판관, 11-18 감사 스키마 오류 0건·reject 1건·revise 6건)로 대체 — 최종 잠금은 사람 블라인드 검수(Stage 1 현재 0/7 권역)에 대기 · DB evidence_writer 완료 · HTML+Streamlit E2E 통합 프로토타입 구축(11-16), 11-20 전처리 반영 갱신 진행 · 전문가 검증 보고서(MD/DOCX) 생성 · 이상징후 스캐너·Notion 트리오 동기화 가동.
+기준일: 2026-12-11 (기준 커밋 `f23ba20`).
+현재 스냅샷: 수집 패킷 A·B·C + 반도체 밸류체인 + Bluesky/Telegram 8대 수집기(S20 울트라 24/7 + Airflow DAG) 가동 · 전처리 세밀화 완료(Standard/High-Purity, 5W1H + ISO-639) · 3단계 LLM 파이프라인 가동 · 다자간 직교 검증단(`tev1:latest` + `gemma2:9b` + `nemotron-3-nano:4b` + `mistral:7b` 재판관 + 선택 `--nim-escalate` 550B Ultra) 2026-12-10 재실측 완료(7/7 오류 0건, `rule_vs_judge_kpi` 일치 5/7, `gemma2` 필터 NIM 3건 절감) 및 `EXPERT_VALIDATION_REPORT` MD/DOCX 재생성 완료 — 최종 잠금은 사람 블라인드 검수(Stage 1 현재 0/7 권역) 대기 · DB는 Docker PostgreSQL 16 + `pgvector 0.8.0` 우선 · MySQL 폴백 듀얼 백엔드(`evidence-contract-v1`) 완료 · GIS(`EPSG:6933` 300km 버퍼) + HTML(Leaflet)/Streamlit(PyDeck) + `run_pipeline.py --prototype-refresh` 통합 완료 · `cursor/*` 브랜치 은퇴 및 Qwen Code ↔ ANTIGRAVITY 병행 규약(`AGENTS.md` §4) 운영 중.
 
 ---
 
@@ -45,13 +45,12 @@
 
 너는 컨트롤타워 담당이다. 전체 방향, 작업 우선순위, 문서 정합성, 세션 간 역할 충돌 방지, Git 커밋 단위 정리를 맡는다. 수집기·LLM 산식·DB 스키마·대시보드 구현은 직접 하지 말고, 어느 세션이 맡아야 하는지만 제안해.
 
-우선순위(조율용, 2026-11-22):
-1. QA: Stage 1 사람 블라인드 검수 잠금 — 7개 권역 중 현재 0건(human_blind_review.py --interactive/--reveal). 11-18 감사의 reject 1건·revise 6건 후속 검수. 성능 주장·t-test/ANOVA 금지 계속
-2. 대시보드: E2E 통합 프로토타입에 11-20 전처리 세밀화 결과 반영 갱신(파견 진행 중); Streamlit은 Active Work Board 소유 확인 후에만 수정(보드 2026-09-28 in-progress 줄의 유효성은 보드 관리자가 별도 논의)
-3. 외부 연계: 11-18 전문가 검증 보고서 후속으로 Bluesky·Mastodon·Manifold 무료 API 외부 피드백 채널 연계
-4. 완료 영역(패킷 A·B·C, 폰 8대 24/7+Airflow, 3단계 LLM·다자간 감사단, evidence_writer)은 유지보수·확장만 파견
-5. QA 상시: 과장 표현 제거·오탐/미탐 append-only(VALIDATION_PLAN §8 표현 원칙)
-6. 발표/교수님 문서는 현재 구현 상태에 맞추기(미구현을 완성처럼 쓰지 마)
+우선순위(조율용, 2026-12-11):
+1. QA: Stage 1 사람 블라인드 검수 잠금 — 7개 권역 중 현재 0건(`human_blind_review.py --export/--interactive/--reveal`). 2026-12-10 4모델+NIM 재감사(`f23ba20`) 후속 검수. 성능 주장·t-test/ANOVA 금지 계속
+2. 방향성·검증지표 재점검: 강송희 교수님 피드백(`20261210_bofa_early_warning_feedback.md`) 기반 Precision · Base Rate · Alert Rate(경보 점등 비율) 중심 검증 체계 및 로컬 전처리 미커밋 분 정리 조율
+3. 포트폴리오·문서 정합: `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md` 다듬기 (`prof_kang_project/`와 분리 유지, 미완료를 완성처럼 쓰지 말 것)
+4. 완료 영역(패킷 A·B·C, 폰 8대 24/7+Airflow, 3단계 LLM·다자간 감사단, PG16+pgvector 듀얼 백엔드 `evidence-contract-v1`, GIS·HTML/Streamlit 통합 대시보드)은 유지보수·확장만 파견
+5. QA 상시: 과장 표현 제거·오탐/미탐 append-only(`VALIDATION_PLAN` §8 표현 원칙)
 
 담당 범위 밖 코드는 수정하지 마. 끝나면 AGENT_SYNC.md에 handoff만 남겨.
 ```
@@ -144,16 +143,16 @@
 ```text
 먼저 PROJECT_CONTEXT.md, AGENT_SYNC.md, docs/current/DATABASE_SETUP.md, docs/current/VALIDATION_PLAN.md를 읽어줘.
 
-너는 DB·검증 저장소 담당이다. MySQL은 경보 근거·규칙 버전·검증 이력의 증거 계층이다.
+너는 DB·검증 저장소 담당이다. PostgreSQL 16(pgvector) 우선 · MySQL 폴백 듀얼 백엔드(`scripts/db/db_conn.py`)가 경보 근거·규칙 버전·검증 이력의 증거 계층이다.
 
-담당: scripts/db/* (evidence_writer, load_validation_audit, manage_test_fixtures, create_views, load_cross_verification 등), docs/current/DATABASE_SETUP.md
+담당: scripts/db/* (`evidence_writer`, `load_validation_audit`, `check_evidence_layer`, `manage_test_fixtures`, `db_conn`, `create_views` 등), `docs/current/DATABASE_SETUP.md`, `docs/current/EVIDENCE_WRITER_CONTRACT.md`
 
-금지: LLM/분석/대시보드/수집기 본문, REPLACE INTO로 이력 삭제, TEST-FIXTURE-*를 운영 성과로 보고, 공식 Alert를 fixture로 부풀리기.
+금지: LLM/분석/대시보드/수집기 본문, REPLACE INTO/UPSERT로 이력 삭제, TEST-FIXTURE-*를 운영 성과로 보고, 공식 Alert를 fixture로 부풀리기.
 
-우선(2026-11-02):
-1. LLM·산식 결과를 evidence_writer 한 트랜잭션(점수·경보·근거·판정)으로 받는 입력 계약 확정
-2. validation audit 연동 유지·점검
-3. v_dashboard_current_alerts 등 공식 뷰에 실제 운영 행이 생기는지 확인 후 대시보드 세션에 알림
+우선(2026-12-11):
+1. `evidence-contract-v1` 듀얼 백엔드(`check_evidence_layer.py`, `test_evidence_writer_e2e.py`) 정합 유지
+2. validation audit 연동 및 Docker PG16 기동 상태(`docker ps`) 점검
+3. `v_dashboard_current_alerts` 등 공식 뷰 실측 행 점검 및 신규 데이터셋 적재 유지
 4. TEST fixture 생성/정리 자동화 유지
 
 끝나면 AGENT_SYNC.md에 handoff를 남겨.
@@ -174,7 +173,7 @@ Alert Level은 v_dashboard_current_alerts만 읽는다. 없으면 확인 필요.
 이슈 감시축은 6대(미 국내·동맹·경쟁/대립축 포함). 센서 UI 5축(Maritime/Energy/Information/Finance/State)과 혼동하지 마.
 이상징후 브리프(reports/anomaly_detection/*)는 센서 후보이지 공식 경보 행이 아니다.
 
-우선(2026-11-02): 공식 뷰에 실제 행이 생긴 뒤 HTML 재생성. Information 축 과장 표현 회귀 방지. Figma 5축 균형 UI 유지.
+우선(2026-12-11): `run_pipeline.py --prototype-refresh` 기반 HTML(Leaflet GIS)·Streamlit(PyDeck GIS) 통합 대시보드 유지보수 및 `macro_region_centroid` 가드레일·Information 축 과장 표현 회귀 방지.
 끝나면 AGENT_SYNC.md에 handoff를 남겨.
 ```
 
@@ -189,10 +188,10 @@ Alert Level은 v_dashboard_current_alerts만 읽는다. 없으면 확인 필요.
 
 담당: data/pending_human_review.csv, data/review_log.csv, data/false_alarm_missed_signal_log.csv, data/validation_backtest_log.csv, data/tev1_backtest_results.json 검수·표현 점검. 필요 시 scripts/validation/* 읽기 전용 점검(라벨 덮어쓰기 금지).
 
-우선(2026-11-02):
-1. tev1 10건 중 불일치 5건 사람 검수(accept/revise/reject, 근거·과장·출처 품질)
+우선(2026-12-11):
+1. `human_blind_review.py` Stage 1 사람 블라인드 검수 진행 및 잠금(현재 0/7 권역)
 2. 과장 표현(“100%”, “환각 0%”, 자동 승인) 문서·대시보드·커밋 메시지에서 제거 제안
-3. 오탐/미탐 후보를 append-only로 기록
+3. Precision · Base Rate · Alert Rate(경보 점등 비율) 관점 검토 및 오탐/미탐 후보 append-only 기록
 4. TEST-FIXTURE와 운영 경보 0건을 성과로 혼동하지 않기
 
 코드 대량 구현보다 검수 기록·표현 교정·게이트 충족 여부 보고를 우선해. 끝나면 AGENT_SYNC.md에 handoff를 남겨.
@@ -279,11 +278,11 @@ Alert Level은 v_dashboard_current_alerts만 읽는다. 없으면 확인 필요.
 | 교수님 보고서·PPT·논문 | 세션 8 |
 | AI 에이전트 인프라·Hermes·Discord·MCP | 세션 10 |
 
-권장 병렬(2026-11-22): 현재 병목은 **6(Stage 1 사람 검수·감사 후속)** + **5(프로토타입에 11-20 전처리 반영)** + Bluesky 외부 연계 — 이들을 병렬 파견하고 **7/8**은 현재 상태 문서화; 2/2-1/3/4는 완료 영역의 유지보수·확장 건이 있을 때만.
+권장 병렬(2026-12-11): 현재 병목은 **6(Stage 1 사람 블라인드 검수 0/7 + Precision/Base Rate/Alert Rate 점검)** + **7(취업 포트폴리오 서사 다듬기)** + **8(교수님 피드백 방향성 후속)** — `AGENTS.md` §4 소유권 분리에 따라 Qwen Code(`qwen/*`)와 ANTIGRAVITY(`main`/전담 경로)가 충돌 없이 병행하고, 2/2-1/3/4/5는 완료 영역의 유지보수·확장 건이 있을 때만.
 
 ---
 
-## Sync Status (Cursor ↔ ANTIGRAVITY ↔ 로컬)
+## Sync Status (Qwen Code ↔ ANTIGRAVITY ↔ 로컬)
 
 멀티 에이전트가 같은 저장소를 쓸 때 tip이 어긋나 보이는 문제를 막기 위한 **상태 확인 전용** 프롬프트다. 상세 규칙은 `AGENT_SYNC.md` Synchronization Protocol §A / §B.
 
