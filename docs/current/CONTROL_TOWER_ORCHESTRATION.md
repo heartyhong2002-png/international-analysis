@@ -1,5 +1,7 @@
 # 컨트롤타워 + 서브세션 오케스트레이션 모델
 
+> **2026-12-16 보강:** Kimi Code 컨트롤타워는 내장 `Agent` 도구로 서브세션(`coder`/`explore`)을 직접 병렬 파견한다. 사용자가 외부 세션을 일일이 열지 않아도 되며, 외부 세션(Cursor/ANTIGRAVITY/Qwen Code)을 열 때는 `docs/SESSION_PROMPTS.md` §0-1의 공용 4줄 프롬프트나 `scripts/ops/handoff_brief.py --prompt <role>` 출력만 붙여넣으면 된다.
+
 기준일: 2026-11-22. 이 문서는 다중 AI 세션 분업 운영 방식을 대체하는 **실행 프로토콜**이다.
 기존 `docs/SESSION_PROMPTS.md`의 역할 정의(1~10)는 폐기하지 않고, 그 내용을 서브세션
 파견 프롬프트의 원본 재료로 재사용한다.

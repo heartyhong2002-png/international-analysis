@@ -342,6 +342,7 @@ NOISE_DOMAINS: Set[str] = {
 OFFICIAL_SOURCE_HINTS = (
     "white house", "whitehouse.gov", "state.gov", "federalregister", "federal register",
     "ofac", "bis.doc.gov", "commerce.gov", "treasury.gov", "defense.gov",
+    "congress.gov", "govinfo.gov", "sec.gov",
     "nato.", "un.org", "imf.org", "worldbank", "wto.org",
     "mofa", "ministry of foreign", "foreign ministry", "department of state", "외교부",
     "gov.br", "gov.uk", "gouv.fr", "bund.de", "go.jp", "go.kr", "fcdo",

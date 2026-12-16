@@ -24,6 +24,25 @@
 
 ---
 
+## 0-1. 원클릭 인수인계 (매번 역할별 명령을 다시 쓰지 않을 때)
+
+외부 도구(Cursor / ANTIGRAVITY / Qwen Code)를 직접 열 때는 아래 4줄만 붙여넣는다. 세션이 `AGENT_SYNC.md` 최상단에서 자기 담당 handoff를 찾아 이어서 진행한다.
+
+```text
+PROJECT_CONTEXT.md와 AGENT_SYNC.md 최상단(Active Work Board + 최신 handoff)을 읽고, 네 담당 영역의 최신 후속 작업부터 이어서 진행해줘.
+자기 담당이 아닌 파일은 수정하지 말고, 승인 대기 항목은 실행 전에 물어봐.
+끝나면 AGENT_SYNC.md에 handoff 5줄만 남겨줘.
+```
+
+CLI로 현재 tip·미병합 브랜치·후속 작업만 뽑아볼 수도 있다(읽기 전용):
+
+```bash
+.venv/Scripts/python.exe scripts/ops/handoff_brief.py --summary
+.venv/Scripts/python.exe scripts/ops/handoff_brief.py --prompt llm   # qa, db, preprocess, collection, dashboard, portfolio, prof-kang, all
+```
+
+---
+
 ## 0. 전체 프로젝트 공통 시작 (역할 선택 전)
 
 ```text

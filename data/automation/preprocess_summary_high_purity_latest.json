@@ -1,38 +1,36 @@
 {
   "schema_version": "preprocess_summary_v1.2_nlp_structured",
-  "generated_at": "2026-12-14T08:11:56.560926+00:00",
+  "generated_at": "2026-12-16T09:22:21.009718+00:00",
   "purity_mode": "high",
   "alert_level_set": false,
   "verification_state_default": "UNVERIFIED",
   "input_counts": {
-    "total_raw": 1093,
-    "FAST": 398,
+    "total_raw": 1139,
+    "FAST": 444,
     "CONTEXT": 551,
     "OPINION": 144,
     "BASELINE_SENSORS": 18
   },
   "output_counts": {
-    "canonical_clusters": 79,
-    "rejected_noise": 885,
-    "tier_1_corroborated": 19,
-    "tier_2_verified_entity": 60,
+    "canonical_clusters": 88,
+    "rejected_noise": 903,
+    "tier_1_corroborated": 29,
+    "tier_2_verified_entity": 59,
     "multi_source_clusters": 13,
-    "cross_lingual_clusters": 7,
-    "clusters_with_visual_media": 38,
-    "total_media_attachments": 58
+    "cross_lingual_clusters": 5,
+    "clusters_with_visual_media": 35,
+    "total_media_attachments": 55
   },
   "tier_distribution": {
-    "TIER_1_CORROBORATED": 19,
-    "TIER_2_VERIFIED_ENTITY": 60
+    "TIER_1_CORROBORATED": 29,
+    "TIER_2_VERIFIED_ENTITY": 59
   },
   "reject_reason_breakdown": {
-    "high_purity_missing_hard_entity": 842,
-    "ad_or_soft_section": 14,
-    "visual_meme_or_clickbait_noise": 1,
-    "entertainment_sports_noise": 5,
+    "high_purity_missing_hard_entity": 872,
+    "ad_or_soft_section": 7,
+    "entertainment_sports_noise": 3,
     "diplomatic_protocol_noise": 1,
     "empty_title": 2,
-    "retrospective_or_non_current_noise": 2,
     "high_purity_social_threshold_unmet": 18
   },
   "chokepoint_distribution": {
@@ -41,70 +39,71 @@
     "CHOKEPOINT_MALACCA": 3,
     "CHOKEPOINT_BOSPHORUS": 4,
     "CHOKEPOINT_PANAMA": 5,
-    "CHOKEPOINT_TAIWAN_STRAIT": 4
+    "CHOKEPOINT_TAIWAN_STRAIT": 5
   },
   "supply_chain_distribution": {
-    "CRUDE_OIL": 21,
+    "CRUDE_OIL": 23,
     "NATURAL_GAS_LNG": 2,
-    "SEMICONDUCTOR": 48,
-    "RARE_EARTHS": 5,
+    "SEMICONDUCTOR": 54,
+    "RARE_EARTHS": 4,
     "BATTERY_MINERALS": 1,
-    "GRAIN_FOOD": 1
+    "GRAIN_FOOD": 2
   },
   "event_type_distribution": {
-    "SANCTIONS_EXPORT_CONTROL": 13,
+    "SANCTIONS_EXPORT_CONTROL": 11,
     "ELECTION_GOVERNMENT": 10,
     "MILITARY_CONFLICT": 5,
     "PROTEST_STRIKE": 3,
     "INFRA_LOGISTICS_DISRUPTION": 2
   },
   "hotspot_distribution": {
-    "EAST_ASIA": 27,
+    "EAST_ASIA": 33,
     "NORTH_AMERICA": 16,
     "MIDDLE_EAST": 16,
     "LATIN_AMERICA": 6,
-    "EASTERN_EUROPE": 8,
-    "WESTERN_EUROPE": 4
+    "EASTERN_EUROPE": 9,
+    "WESTERN_EUROPE": 5
   },
   "language_distribution": {
-    "en": 56,
+    "en": 62,
+    "zh": 18,
     "pt": 2,
-    "zh": 15,
     "es": 1,
     "ja": 2,
     "fa": 1,
     "ru": 2
   },
-  "cross_lingual_cluster_count": 7,
+  "cross_lingual_cluster_count": 5,
   "threat_severity_distribution": {
-    "HIGH_DISRUPTION": 5,
-    "HIGH_REGULATORY_DISRUPTION": 15,
+    "HIGH_DISRUPTION": 4,
+    "HIGH_REGULATORY_DISRUPTION": 14,
     "CRITICAL_DISRUPTION": 6,
-    "MONITORING": 47,
-    "ELEVATED_TENSION": 5,
-    "MONITORING_DEESCALATION": 1
+    "MONITORING_DEESCALATION": 3,
+    "MONITORING": 58,
+    "ELEVATED_TENSION": 3
   },
   "actor_distribution": {
-    "US_GOV_OR_MILITARY": 15,
+    "US_GOV_OR_MILITARY": 12,
     "IRAN_MILITARY_OR_GOV": 13,
-    "UNKNOWN_OR_UNSPECIFIED": 19,
-    "SEMICONDUCTOR_CHIPMAKER": 10,
+    "UNKNOWN_OR_UNSPECIFIED": 16,
+    "CHINA_PLA_OR_GOV": 9,
+    "SEMICONDUCTOR_CHIPMAKER": 18,
     "ISRAEL_OR_MIDEAST_GOV": 1,
-    "CHINA_PLA_OR_GOV": 6,
+    "ENERGY_OR_MULTILATERAL_ORG": 1,
+    "RUSSIA_MILITARY_OR_GOV": 3,
     "HOUTHI_YEMEN": 2,
-    "TAIWAN_AUTHORITY": 6,
+    "TAIWAN_AUTHORITY": 9,
     "BRAZIL_GOV_OR_ENERGY": 2,
-    "RUSSIA_MILITARY_OR_GOV": 2,
-    "THINK_TANK_OR_RESEARCH": 3
+    "THINK_TANK_OR_RESEARCH": 2
   },
   "visual_modality_distribution": {
-    "FIELD_PHOTO_VIDEO": 2,
-    "OFFICIAL_DOCUMENT_PDF": 4
+    "FIELD_PHOTO_VIDEO": 3,
+    "OFFICIAL_DOCUMENT_PDF": 3
   },
   "media_attachment_type_distribution": {
     "external_card": 29,
-    "image": 23,
-    "video": 2,
-    "document_pdf": 4
+    "image": 20,
+    "video": 3,
+    "document_pdf": 3
   }
 }
