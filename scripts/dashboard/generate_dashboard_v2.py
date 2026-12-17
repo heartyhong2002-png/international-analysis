@@ -1503,11 +1503,11 @@ def generate_dashboard_html(data):
 
     <div class="kpi-card">
       <div class="kpi-header">
-        <span class="kpi-label">사람 검수 일치율</span>
+        <span class="kpi-label">톤 분류 표본 검수 일치율</span>
         <span class="kpi-icon">🧠</span>
       </div>
-      <div class="kpi-value" style="color: var(--accent-green);">{hitl_accuracy:.1f}%</div>
-      <div class="kpi-desc"><span class="kpi-tag tag-success">HITL</span> LLM 1차 라벨 vs 인간 2차 교차검증</div>
+      <div class="kpi-value" style="color: var(--accent-green);">{hitl_accuracy:.1f}% ({total_agreed}/{total_reviewed})</div>
+      <div class="kpi-desc"><span class="kpi-tag tag-success">HITL</span> 2026-09 tone_review_log 톤 검수 (v_human_in_the_loop_audit, N={total_reviewed}) — 조기경보 Stage 검수 성적과 별개</div>
     </div>
   </section>
 
@@ -1573,8 +1573,9 @@ def generate_dashboard_html(data):
       </div>
       <div style="display: flex; flex-direction: column; justify-content: space-around; height: 100%; padding: 10px 0;">
         <div style="background: rgba(0,0,0,0.25); padding: 14px; border-radius: 8px; border-left: 3px solid var(--accent-cyan);">
-          <div style="font-size: 12px; color: var(--text-muted);">모델-인간 일치율</div>
+          <div style="font-size: 12px; color: var(--text-muted);">톤 분류 표본 검수 일치율</div>
           <div style="font-size: 22px; font-weight: 700; color: var(--accent-cyan);">{hitl_accuracy:.1f}% ({total_agreed}건 일치 / {total_reviewed}건 검수)</div>
+          <div style="font-size: 11px; color: var(--text-muted); margin-top: 4px;">2026-09 tone_review_log 톤 검수 기준 (v_human_in_the_loop_audit) — 조기경보 Stage 1 검수와는 별개 지표입니다.</div>
         </div>
         <div style="background: rgba(0,0,0,0.25); padding: 14px; border-radius: 8px; border-left: 3px solid var(--accent-amber);">
           <div style="font-size: 12px; color: var(--text-muted);">근거 품질 확인</div>
