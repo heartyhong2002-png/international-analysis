@@ -6,7 +6,7 @@ Runs the 3-judge orthogonal validation suite + presiding judge sequentially on 1
   3. nemotron-3-nano:4b  -> inference & leap critic (overstatement/leap only)
   4. mistral:7b          -> presiding judge (advisory synthesis for human Stage 2; never auto-accepts)
 
-Evaluates T1-T8 human-review triggers without majority-vote averaging or auto-accept.
+Evaluates T1-T10 human-review triggers without majority-vote averaging or auto-accept.
 """
 
 from __future__ import annotations
@@ -560,7 +560,20 @@ def evaluate_triggers(
     tev1_res: dict[str, Any],
     gemma_res: dict[str, Any],
     deepseek_res: dict[str, Any],
+    nim_res: dict[str, Any] | None = None,
+    judge_rec: str | None = None,
 ) -> dict[str, Any]:
+    """Evaluate T1-T6 (+SCHEMA_OR_CALL_ERROR) plus optional T9/T10 escalation triggers.
+
+    T9/T10 inputs (NIM escalation result, presiding judge recommendation) are only
+    available after those stages run, so they are optional: when omitted the result
+    matches the legacy T1-T8-only behavior.
+
+    NOTE (VALIDATION_PLAN §10.4.4 기준): NIM/judge verdicts are reflected in
+    `triggers` only. `rule_recommended_decision` (KPI rollup value) intentionally
+    stays derived from T1-T8-equivalent conditions so `rule_vs_judge_kpi` numbers
+    remain comparable across audit runs — mismatch surfacing is T10's job.
+    """
     triggers: list[str] = []
     tev1_stage = tev1_res.get("stage_verdict")
     gemma_worst = gemma_res.get("worst_verdict")
@@ -598,6 +611,25 @@ def evaluate_triggers(
 
     rule_rec = derive_rule_recommended_decision(gemma_worst, triggers)
 
+    # T9: NIM 2nd-stage audit flagged a defective verdict (needs human review).
+    # Gemma INVALIDATED (unsupported/unverifiable_source_missing)인 경우 NIM 판정을 무시한다:
+    # 이미 T2로 강제 검수 대상이며, 근거 기반이 무효화된 주장에 대한 NIM 2차 판정은
+    # INVALIDATED 규칙과 이중 규칙을 만들어 충돌만 일으키므로(should_escalate_to_nim도
+    # 동일 기준으로 NIM 호출 자체를 스킵).
+    if (
+        nim_res is not None
+        and nim_res.get("status") == "ok"
+        and nim_res.get("inference_verdict") in {"overstated", "insufficient"}
+        and gemma_worst not in {"unsupported", "unverifiable_source_missing"}
+    ):
+        triggers.append("T9")
+
+    # T10: rule rollup vs presiding judge recommendation mismatch -> human audit.
+    # KPI(rule_vs_judge_kpi)와 별개로 검수 지정만 추가한다(§10.4.4 "불일치는 오류 확정이
+    # 아니라 감사 지정").
+    if judge_rec in VALID_RECOMMENDED_DECISIONS and judge_rec != rule_rec:
+        triggers.append("T10")
+
     return {
         "triggers": triggers,
         "needs_human_review": bool(triggers),
@@ -606,6 +638,34 @@ def evaluate_triggers(
         "rule_recommended_decision": rule_rec,
         "auto_accept": False,
     }
+
+
+def apply_escalation_triggers(row: dict[str, Any]) -> None:
+    """Fold NIM 2nd-stage verdict (T9) and judge-vs-rule mismatch (T10) into an existing row.
+
+    Called after the presiding judge and optional NIM escalation stages have attached
+    their results. Base T1-T8 triggers (incl. T8 random sample) already present in
+    row["governance"]["triggers"] are preserved. Adds region-level
+    `nim_escalated_verdict` / `judge_recommended_decision` fields alongside the
+    existing governance schema.
+    """
+    gov = row["governance"]
+    nim = row.get("nim_escalation") or {}
+    judge_rec = (row.get("presiding_judge") or {}).get("recommended_decision")
+    eval2 = evaluate_triggers(
+        row["formula_alert_en"],
+        row["tev1"],
+        row["gemma2"],
+        row["deepseek_r1"],
+        nim_res=nim,
+        judge_rec=judge_rec,
+    )
+    gov["triggers"] = list(dict.fromkeys(list(gov["triggers"]) + eval2["triggers"]))
+    gov["needs_human_review"] = bool(gov["triggers"])
+    gov["nim_escalated_verdict"] = (
+        nim.get("inference_verdict") if nim.get("status") == "ok" else None
+    )
+    gov["judge_recommended_decision"] = judge_rec
 
 
 def main() -> None:
@@ -716,6 +776,11 @@ def main() -> None:
                         "status": "skipped_by_gemma_filter",
                         "reason": reason,
                     }
+
+    # T9/T10: fold NIM 2nd-stage verdict and judge-vs-rule mismatch into governance
+    # (requires presiding judge and optional NIM results to be attached first).
+    for row in audit_rows:
+        apply_escalation_triggers(row)
 
     disagreements: list[dict[str, Any]] = []
     compared_count = 0

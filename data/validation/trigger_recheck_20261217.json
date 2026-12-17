@@ -1,0 +1,154 @@
+{
+  "generated_at": "2026-12-10T04:54:31.655323+00:00",
+  "source_file": "C:\\dev\\international-analysis\\data\\validation\\multi_judge_audit_latest.json",
+  "recheck_note": "Offline recheck of T9/T10 triggers; no model calls. T9=NIM 2nd-stage verdict in {overstated, insufficient} (ignored when Gemma worst is unsupported/unverifiable_source_missing). T10=rule_recommended_decision vs judge recommendation mismatch.",
+  "legacy_base_trigger_mismatches": [],
+  "needs_human_review_changed_regions": [
+    {
+      "region": "United_States_Policy_Tech",
+      "needs_human_review_before": false,
+      "needs_human_review_after": true,
+      "triggers_before": [],
+      "triggers_after": [
+        "T10"
+      ]
+    }
+  ],
+  "schema_compatibility": {
+    "top_level_missing": [],
+    "row_missing": {},
+    "governance_missing": {}
+  },
+  "schema_ok": true,
+  "needs_human_review_count_before": 6,
+  "needs_human_review_count_after": 7,
+  "results": [
+    {
+      "region": "Latin_America_Mexico",
+      "formula_alert_en": "INSUFFICIENT_EVIDENCE",
+      "triggers_before": [
+        "T2",
+        "T6"
+      ],
+      "triggers_after": [
+        "T2",
+        "T6"
+      ],
+      "needs_human_review_before": true,
+      "needs_human_review_after": true,
+      "rule_recommended_decision": "revise_candidate",
+      "nim_escalated_verdict": null,
+      "judge_recommended_decision": "revise_candidate",
+      "t9_applied": false,
+      "t10_applied": false
+    },
+    {
+      "region": "Japan_EastAsia",
+      "formula_alert_en": "INSUFFICIENT_EVIDENCE",
+      "triggers_before": [
+        "T2",
+        "T6"
+      ],
+      "triggers_after": [
+        "T2",
+        "T6"
+      ],
+      "needs_human_review_before": true,
+      "needs_human_review_after": true,
+      "rule_recommended_decision": "revise_candidate",
+      "nim_escalated_verdict": null,
+      "judge_recommended_decision": "revise_candidate",
+      "t9_applied": false,
+      "t10_applied": false
+    },
+    {
+      "region": "Global_Trade_Investigative",
+      "formula_alert_en": "INSUFFICIENT_EVIDENCE",
+      "triggers_before": [
+        "T2",
+        "T6"
+      ],
+      "triggers_after": [
+        "T2",
+        "T6"
+      ],
+      "needs_human_review_before": true,
+      "needs_human_review_after": true,
+      "rule_recommended_decision": "revise_candidate",
+      "nim_escalated_verdict": null,
+      "judge_recommended_decision": "revise_candidate",
+      "t9_applied": false,
+      "t10_applied": false
+    },
+    {
+      "region": "Russia",
+      "formula_alert_en": "WARNING",
+      "triggers_before": [
+        "T4"
+      ],
+      "triggers_after": [
+        "T4",
+        "T9"
+      ],
+      "needs_human_review_before": true,
+      "needs_human_review_after": true,
+      "rule_recommended_decision": "revise_candidate",
+      "nim_escalated_verdict": "overstated",
+      "judge_recommended_decision": "revise_candidate",
+      "t9_applied": true,
+      "t10_applied": false
+    },
+    {
+      "region": "China",
+      "formula_alert_en": "WARNING",
+      "triggers_before": [
+        "T4"
+      ],
+      "triggers_after": [
+        "T4",
+        "T9"
+      ],
+      "needs_human_review_before": true,
+      "needs_human_review_after": true,
+      "rule_recommended_decision": "revise_candidate",
+      "nim_escalated_verdict": "overstated",
+      "judge_recommended_decision": "revise_candidate",
+      "t9_applied": true,
+      "t10_applied": false
+    },
+    {
+      "region": "Middle_East",
+      "formula_alert_en": "WARNING",
+      "triggers_before": [
+        "T8"
+      ],
+      "triggers_after": [
+        "T8",
+        "T9",
+        "T10"
+      ],
+      "needs_human_review_before": true,
+      "needs_human_review_after": true,
+      "rule_recommended_decision": "accept_candidate",
+      "nim_escalated_verdict": "overstated",
+      "judge_recommended_decision": "revise_candidate",
+      "t9_applied": true,
+      "t10_applied": true
+    },
+    {
+      "region": "United_States_Policy_Tech",
+      "formula_alert_en": "WARNING",
+      "triggers_before": [],
+      "triggers_after": [
+        "T10"
+      ],
+      "needs_human_review_before": false,
+      "needs_human_review_after": true,
+      "rule_recommended_decision": "accept_candidate",
+      "nim_escalated_verdict": null,
+      "judge_recommended_decision": "revise_candidate",
+      "t9_applied": false,
+      "t10_applied": true
+    }
+  ]
+}
