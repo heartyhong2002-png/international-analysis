@@ -94,6 +94,8 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 
 | Status | Owner | Area | Files | Task | Last Updated |
 | --- | --- | --- | --- | --- | --- |
+| done | Kimi Code (컨트롤타워 서브세션 3) | validation / t9-t10-escalation-triggers | `scripts/validation/run_multi_judge_audit.py`, `tests/recheck_triggers_20261217.py`, `data/validation/trigger_recheck_20261217.json` | T9(NIM 2차 overstated/insufficient→검수 지정, Gemma INVALIDATED 시 NIM 무시)·T10(규칙↔재판관 불일치→검수 지정) 트리거 추가, KPI 롤업 미변경, 오프라인 재계산으로 US_Policy_Tech nhr false→true·Middle_East T8+T9+T10·nhr 6→7 확인(`VAL-20261214-01` 해소) | 2026-12-17 |
+| done | Kimi Code (컨트롤타워 서브세션 5) | dashboard / tone-audit-label-and-refresh | `scripts/dashboard/generate_dashboard_v2.py`, `output/dashboard/index.html`(gitignore 산출물) | "사람 검수 일치율 66.7%" 카드·타일을 "톤 분류 표본 검수 일치율 (4/6, 2026-09 tone_review_log, N=6)" 출처·분모 명시로 정정(`VAL-20261214-02` 해소), PG backend로 재생성(v_dashboard_current_alerts 1건), 멀티저지 부제 503/88 자동 갱신 | 2026-12-17 |
 | done | Kimi Code (검증·QA 세션 6) | validation / stage1-gate-and-precision-review | `data/false_alarm_missed_signal_log.csv`, `AGENT_SYNC.md` | Stage 1 0/7·KPI 분모 0 확인, 대시보드 66.7%(구 9월 톤검수) 표기 혼동 위험·재판관/NIM 불일치 트리거 누락·로더 fixture/보류 매핑 점검 및 VAL-20261214-01~02 append-only 기록(검증 코드 미수정) | 2026-12-14 |
 | done | Kimi Code (DB·검증 저장소) | db / dual-backend-check-and-cli-parity | `scripts/db/db_conn.py`, `scripts/db/evidence_writer.py`, `scripts/db/load_validation_audit.py`, `tests/test_evidence_writer_e2e.py`, `docs/current/DATABASE_SETUP.md` | Docker PG16 healthy 점검, 계약 30항목·양쪽 스크래치 e2e 각 22항목 ALL PASS, `evidence_writer`·`load_validation_audit`에 `--backend`·`backend=` 출력 정합 추가 및 `source_key IS NULL` 레거시 중복 방지, `db_conn` 평문 PG 비밀번호 기본값 제거(운영 DB 쓰기 0건) | 2026-12-14 |
 | done | Kimi Code (전처리 세션 2-1) | preprocessing / granular-geo-and-supply-dict | `scripts/automation/preprocess_signals.py`, `scripts/pipeline/bridge_preprocess_lanes.py`, `data/automation/*` | 12-10 미커밋분(배터리·곡물 다국어 사전·5W1H target, GIS 세부 거점 `where_granular`, `event_thread_key`, `top_keywords`, Congress.gov·GovInfo FAST 브릿지) 실데이터 검증 완료(Standard 401 / High 79 클러스터) | 2026-12-14 |
@@ -175,6 +177,16 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 | done | ANTIGRAVITY | integration / notion-radar-live | `scripts/notion/push_radar_signal.py`, `.env` | 신규 생성된 실시간 글로벌 이상 징후 레이더 DB 스키마 주입 및 실시간 신호 전송 연동 완료 | 2026-10-29 |
 
 Status 값은 `open`, `in-progress`, `review-needed`, `done`, `blocked` 중 하나를 쓴다.
+
+2026-12-17 [Kimi Code / 컨트롤타워 · 서브세션 3·5 병렬 파견 소비 완결 (T9/T10 트리거 + 대시보드 톤검수 라벨)]
+- 한 일:
+  1. **서브세션 3(검증 트리거)**: `evaluate_triggers()`에 T9(NIM 2차 감사 `overstated`/`insufficient` → 검수 지정, Gemma `unsupported`/`unverifiable_source_missing` 시 INVALIDATED 규칙과의 이중 규칙 방지로 NIM 판정 무시 + 근거 주석)·T10(규칙 롤업↔재판관 권고 불일치 → 검수 지정) 추가. KPI 롤업(`rule_recommended_decision`)은 §10.4.4 기준으로 변경하지 않고 triggers에만 반영 — `rule_vs_judge_kpi` 시계열 비교 가능성 유지. NIM·재판관 산출 후 governance에 병합하는 `apply_escalation_triggers()` 신설, region별 `nim_escalated_verdict`·`judge_recommended_decision` 필드 추가(기존 스키마 병존).
+  2. **오프라인 재계산 검증**(`tests/recheck_triggers_20261217.py`, 모델 호출 0): 기존 `multi_judge_audit_latest.json`로 7개 권역 재계산 — 기존 T1~T8과 0건 불일치, **US_Policy_Tech nhr false→true(T10)** · Middle_East `[T8]→[T8,T9,T10]` · Russia·China T9 추가, nhr 6→7. `VAL-20261214-01` 사례 해소 확인.
+  3. **서브세션 5(대시보드)**: "사람 검수 일치율 66.7%" 카드·§10.4 인접 타일을 "톤 분류 표본 검수 일치율 (4/6, 2026-09 tone_review_log, N=6) — 조기경보 Stage 검수 성적과 별개"로 정정(수치·분모는 DB 뷰 동적 계산 유지). PG backend 재생성(v_dashboard_current_alerts 1건), 멀티저지 표 부제가 Standard 503/High 88로 자동 갱신. `VAL-20261214-02`의 대시보드 표기 요청 해소.
+- 바꾼 파일: `scripts/validation/run_multi_judge_audit.py`, `tests/recheck_triggers_20261217.py`(신규), `data/validation/trigger_recheck_20261217.json`(신규), `scripts/dashboard/generate_dashboard_v2.py`. 커밋 2건(`d0769c8`·`2511f8c`).
+- 확인한 것: py_compile 3종 통과, 재계산 스크립트 PASS, index.html 라벨 grep 확인. output/dashboard 산출물은 gitignore 대상.
+- 미해결·문서 제안: `VALIDATION_PLAN.md` §10.4.4 표에 T9/T10 행 추가 필요(코드와 표 불일치 — 문서 갱신은 별도 승인); NIM 판정의 재판관 프롬프트 주입(`VAL-20261210-06` 연계)은 미구현; GIS 타일(12-09 spatial 스냅샷)은 `--prototype-refresh` 전체 경로 실행 시 갱신 권장.
+- 다음 작업: ① 사용자 승인 시 §10.4.4 표 T9/T10 문서 반영 ② 차기 라이브 감사(4모델+NIM 재실행)에서 T10 발동으로 KPI 불일치 2건이 검수 큐에 자동 편입되는지 운영 확인 ③ 세션 4 승인 대기 4건(DB) · Stage 1 사람 검수 7/7.
 
 2026-12-14 [Kimi Code / 검증·QA 세션 6 · Stage 1 게이트·Precision/Alert Rate·증거 적재 정합 점검 Handoff (코드 미수정)]
 - 한 일:
