@@ -94,6 +94,12 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 
 | Status | Owner | Area | Files | Task | Last Updated |
 | --- | --- | --- | --- | --- | --- |
+| done | ANTIGRAVITY | db / mysql-to-docker-pg-and-supabase-backup | `scripts/db/backup_postgres_to_supabase.py`, `AGENT_SYNC.md` | MySQL(13,461건)→Docker PostgreSQL 16+`pgvector 0.8.0`(39테이블·15,869건) 이관·신규 8종 적재 완료. Supabase(`hlyfkgfqwnrxzjkcjiyv`, PG 17+`pgvector 0.8.2`) 전용 격리 스키마 `intl_analysis` 구축(권한 회수·RLS·`security_invoker`·`search_path` 고정) 및 전체 39테이블(15,869건, 불일치 0건)·14뷰(14/14 `[OK]`) 백업·검증 완료 | 2026-12-21 |
+| done | Kimi Code (전처리 세션 2-1) | preprocessing / romance-scam-guard-and-1217-refresh | `scripts/automation/preprocess_signals.py`, `data/automation/*` 6종, `AGENT_SYNC.md` | ① "Romance Scam Prevention Act" 연예노이즈 오분류 수정(입법 명칭+공식 소스 가드 최소 추가, `--self-test` 회귀 통과) ② 세션 2 재수집 트리거에 따라 양 모드 재생성: 입력 1141건 → Standard 498클(T1 59/T2 85)·High 102클(T1 29/T2 73), metrics 4.7%→8.4% / 11.5%→20.6% 개선(EDGAR XBRL) | 2026-12-19 |
+| done | Kimi Code (검증·QA 세션 6) | validation / t9-t10-draft-and-precision-design | `docs/advisor_meeting/T9_T10_VALIDATION_PLAN_DRAFT_20261217.md`, `docs/advisor_meeting/PRECISION_BASE_RATE_ALERT_RATE_DESIGN_20261217.md`, `data/false_alarm_missed_signal_log.csv`, `AGENT_SYNC.md` | §10.4.4 T9/T10 표 행 작성안 초안(코드 주석·의견서 §3 근거, VALIDATION_PLAN 본문 반영은 사용자 승인 대기)·Precision/Base Rate/Alert Rate 측정 설계안 1페이지(RS-20261027143228 기준, 분모 0='측정 대기' 규칙)·Stage 1 사전 점검(0/7, 시트 11-13 스냅샷 — 착수 전 `--export` 권고) 및 VAL-20261217-01~03 append-only 기록 | 2026-12-17 |
+| review-needed | Kimi Code (세션 10 AI 에이전트 인프라) | agent-ops / s20-edge-status-and-mcp-pg-review | `AGENT_SYNC.md`, `docs/handoff/MCP_PG_MIGRATION_REVIEW.md` | ① S20 울트라: 마지막 폰 상태 `75199fe`(11-12)·12-05는 PC 수집 커밋, PC Tailscale `NoState`(로그인 해제)·8022/22 타임아웃으로 폰 생존 원격 확인 불가(재로그인 필요) ② PC Hermes/Discord 게이트웨이 중복 실행 0건(11-13 이후 종료, `gateway_state.json` PID 15112 stale) ③ MySQL↔PG 14개 뷰·컬럼 100% 일치 대조표 및 깨지는 경로 검토안 작성(실행 안 함) | 2026-12-17 |
+| done | Kimi Code (세션 2 수집·파이프라인) | collection / govinfo-edgar-refresh-and-xbrl | `scripts/collection/fetch_govinfo.py`, `scripts/collection/fetch_sec_edgar.py`, `scripts/collection/fetch_congress_gov.py`, `scripts/collection/fetch_bluesky_public.py`, `config/source_registry/government_sources.yaml`, `data/{govinfo,sec_edgar,congress_gov,bluesky_public}/*` | GovInfo `--min-pub-date`(기본 2024-01-01, 소급 문서 배제)·EDGAR XBRL 수치(`financial_metrics`+요약) 보존·`PACKET=A` 정합·4개 수집기 `--limit`/`--dry-run` 추가 및 12-05 이후 재수집 완료(Congress 65·GovInfo 65·EDGAR 45·Bluesky 65) | 2026-12-17 |
+| review-needed | Kimi Code (세션 4 DB·검증 저장소) | db / validation-load-and-mcp-review | `scripts/db/load_validation_audit.py`, `scripts/db/evidence_writer.py`, `tests/test_evidence_contract.py`, `docs/current/DATABASE_SETUP.md`, `AGENT_SYNC.md` | ① 검증 CSV 실적재(PG·MySQL 각 28건 INSERT·1건 중복 스킵, 재실행 dry-run 0/29 멱등 확인) ② TEST fixture cleanup dry-run 점검(run 1·경보 3·점수 9, `data_quality_audit` 기록 확인) — 삭제성 `--execute`는 명령어 제시 후 사용자 확인 대기 ③ MCP MySQL→PG 전환 검토안 `DATABASE_SETUP.md` §3.4 추가 | 2026-12-17 |
 | done | Kimi Code (컨트롤타워 서브세션 3) | validation / t9-t10-escalation-triggers | `scripts/validation/run_multi_judge_audit.py`, `tests/recheck_triggers_20261217.py`, `data/validation/trigger_recheck_20261217.json` | T9(NIM 2차 overstated/insufficient→검수 지정, Gemma INVALIDATED 시 NIM 무시)·T10(규칙↔재판관 불일치→검수 지정) 트리거 추가, KPI 롤업 미변경, 오프라인 재계산으로 US_Policy_Tech nhr false→true·Middle_East T8+T9+T10·nhr 6→7 확인(`VAL-20261214-01` 해소) | 2026-12-17 |
 | done | Kimi Code (컨트롤타워 서브세션 5) | dashboard / tone-audit-label-and-refresh | `scripts/dashboard/generate_dashboard_v2.py`, `output/dashboard/index.html`(gitignore 산출물) | "사람 검수 일치율 66.7%" 카드·타일을 "톤 분류 표본 검수 일치율 (4/6, 2026-09 tone_review_log, N=6)" 출처·분모 명시로 정정(`VAL-20261214-02` 해소), PG backend로 재생성(v_dashboard_current_alerts 1건), 멀티저지 부제 503/88 자동 갱신 | 2026-12-17 |
 | done | Kimi Code (검증·QA 세션 6) | validation / stage1-gate-and-precision-review | `data/false_alarm_missed_signal_log.csv`, `AGENT_SYNC.md` | Stage 1 0/7·KPI 분모 0 확인, 대시보드 66.7%(구 9월 톤검수) 표기 혼동 위험·재판관/NIM 불일치 트리거 누락·로더 fixture/보류 매핑 점검 및 VAL-20261214-01~02 append-only 기록(검증 코드 미수정) | 2026-12-14 |
@@ -177,6 +183,82 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 | done | ANTIGRAVITY | integration / notion-radar-live | `scripts/notion/push_radar_signal.py`, `.env` | 신규 생성된 실시간 글로벌 이상 징후 레이더 DB 스키마 주입 및 실시간 신호 전송 연동 완료 | 2026-10-29 |
 
 Status 값은 `open`, `in-progress`, `review-needed`, `done`, `blocked` 중 하나를 쓴다.
+
+2026-12-21 [Kimi Code / 컨트롤타워 · 12-17~19 외부 세션 작업분 트랙별 통합 커밋 + push]
+- 한 일: 12-17 파견 패키지 이후 외부 세션이 남긴 미커밋 변경을 소유 트랙별 8개 단위로 커밋(`2687269` 수집 → `4a070c2` 전처리 → `f3069f0` 검증 → `2593972` DB → `8928ce3` QA → `bc305ab` 포트폴리오 → `8187f5a` GIS·대시보드 → `316add4` 에이전트 인프라) 후 push.
+- 검증: 변경 코드 전체 py_compile 통과, `test_evidence_contract.py` ALL PASS(33항목). handoff 없던 변경 2건은 내용 실측 후 소유 트랙에 편입 — `run_multi_judge_audit.py` NIM→재판관 주입(세션 3 과제 1과 일치), `spatial_risk_overlay.py` where_granular 소비(세션 2-1 요청 GIS 연계). `fetch_customs_korea_china.py` PERIOD_RANGES 자동 생성도 수집 트랙에 편입.
+- 커밋에서 제외: `공부용/study_geopandas.ipynb`(개인 학습 노트 — 사용자 결정), `준기에게.md`(개인 메모, untracked 유지).
+- 다음 작업: 사용자 승인 대기 6건 유지 — ① T9/T10 초안→§10.4.4 반영 ② Precision/Base Rate/Alert Rate 설계안 ③ TEST fixture cleanup --execute ④ MCP PG 전환(§3.4) ⑤ Stage 1 사람 검수 7/7 ⑥ S20 재기동(Tailscale 로그인).
+- 바꾼 파일: 8개 커밋 단위 전부 + 본 블록.
+
+2026-12-19 [Kimi Code / 전처리 세션 2-1 · Romance Scam 라벨 수정 + 12-17 재수집분 Standard/High 재생성 Handoff (커밋·push 미실시)]
+- 한 일:
+  1. **과제 1 (라벨 개선)**: `NOISE_KEYWORDS`의 `"romance"`(`\b` 단어경계 매칭)가 GovInfo 연방공법 "Romance Scam Prevention Act"(PLAW-119publ129)를 `entertainment_sports_noise`로 배제하던 문제 수정. `classify_article`에 `_legislation_title`(제목 내 `h.r./s. 숫자`·`public law`·종결 `act`) && `_is_official_or_wire_source` 가드 1개를 추가해 3개 연예·노이즈 배제 분기(제목 노이즈·noise>geo·noise_outweighs)에만 적용. 키워드 사전·임계값·다른 분기는 미변경. 이후 기존 공식 소스 관문을 거쳐 standard는 `official_source_bypass`로 보존.
+  2. **과제 2 (재생성)**: 수집 세션(2)의 12-17 handoff에 올라온 **[전처리 세션(2-1) 재생성 트리거]** 확인 후 `bridge_preprocess_lanes.py` standard + high 실행 완료(총 715초, 산출물 `generated_at` 2026-12-17T12:50Z·12:54Z).
+- 바꾼 파일: `scripts/automation/preprocess_signals.py`(위 가드 1건), `data/automation/canonical_signals_latest.json`, `canonical_signals_high_purity_latest.json`, `preprocess_rejects_*_latest.json`, `preprocess_summary_*_latest.json` 6종, `AGENT_SYNC.md`. 수집기·DAG·DB·대시보드·`bridge_preprocess_lanes.py` 미수정.
+- 확인한 것:
+  1. `.venv` Python 3.13 `py_compile` + `--self-test` 통과(수정 전과 동일한 Rejects 3·Clusters 3). 단위 검증: 대상 공법 → standard `keep=True, official_source_bypass`, 일반 연예·로얄 웨딩 기사는 기존 `entertainment_sports_noise` 배제 유지. High-Purity에서는 하드 엔티티 부재로 `high_purity_missing_hard_entity` 배제(설계상 정상). 단 12-17 GovInfo 재수집 스냅샷(65건)에는 해당 공법 레코드 자체가 없음.
+  2. **재생성 수치(GIS·대시보드·산식 참조용)**: 입력 **1,141건**(FAST 445·CONTEXT 551·OPINION 145·BASELINE_SENSORS 18).
+     - **Standard**: 배제 349 → **498개 클러스터**(T1 59·T2 85, 다중출처 44, 교차언어 15, 멀티모달 199). `where_granular` **67건**, `event_thread_key`·`top_keywords` 전건. 커버리지: who 식별 **59.4%**, when-ISO **96.6%**, metrics **8.4%**(42/498).
+     - **High-Purity**: 배제 880 → **102개 클러스터**(T1 29·T2 73, 멀티모달 42). `where_granular` **16건**. 커버리지: who 식별 **79.4%**, when-ISO **93.1%**, metrics **20.6%**(21/102).
+     - 기존 대비(12-16 Standard 503 / High 88, 12-14 커버리지 metrics 4.7%/11.5%): metrics가 EDGAR XBRL 수치 요약 보존(45/45건 `$ billion` 형식)에 힘입어 **4.7%→8.4% / 11.5%→20.6%**로 개선. 전 클러스터 `verification_state="UNVERIFIED"`, `alert_level_set=false` 유지.
+- 다음 작업:
+  1. **[다운스트림 통보 — GIS 세션(5)·대시보드·산식 세션]**: canonical_signals가 Standard 503→**498**, High 88→**102**로 갱신됐고 `cluster_id`는 위치 순번이라 재배열에 주의. `where_granular`는 Standard 67·High 16개 클러스터에 존재 — GIS 대시보드(`spatial_risk_overlay.py`·`generate_dashboard_v2.py`) 재생성 및 대시보드 부제(현재 503/88) 갱신 필요.
+  2. `bridge_preprocess_lanes.py`가 EDGAR `financial_metrics` 정형 필드를 직접 소비하도록 확장하면 기간(`start`~`end`)·공시 폼 태깅 가능(현재는 summary의 XBRL 텍스트만 추출 — 후속 선택 개선).
+- 주의할 점: git tip `4625c68`(사용자 안내 `528337f`는 이전 커밋), 워킹트리에는 다른 세션(수집·DB·QA·GIS·대시보드) 미커밋 다수 병존 — 커밋 시 전처리 소유 파일(`preprocess_signals.py`·`data/automation/*`)만 선별할 것.
+
+2026-12-17 [Kimi Code / 검증·QA 세션 6 · T9/T10 §10.4.4 작성안 + Precision 측정 설계안 + Stage 1 사전 점검 Handoff (문서·로그 전용, 코드 미수정)]
+- 한 일:
+  1. **과제1**: §10.4.4 표 T9/T10 행 작성안 초안 작성 — `docs/advisor_meeting/T9_T10_VALIDATION_PLAN_DRAFT_20261217.md`(별도 파일, VALIDATION_PLAN 본문 반영은 사용자 승인 대기). 근거: 코드 주석(`run_multi_judge_audit.py` L585–650 T9/T10 블록·`apply_escalation_triggers`)+`qa_rule_vs_judge_opinion_20261210.md` §3+`trigger_recheck_20261217.json`. KPI 롤업 고정·Gemma INVALIDATED 시 NIM 무시 원칙을 표 비고에 명시.
+  2. **과제2**: Precision·Base Rate·Alert Rate 측정 설계안 1페이지 — `docs/advisor_meeting/PRECISION_BASE_RATE_ALERT_RATE_DESIGN_20261217.md`. 경보 1건(RS-20261027143228) 기준: 발령 후보 pending 분리 계상, 분모 0은 "측정 대기 (N=0)" 표기 규칙, 축별 Alert Rate 월 50% 피로도 감시, T+7/T+30 후속 추적 레지스트리(3분류) 제안. BofA 비평 5가지에 대한 대응 매핑 포함.
+  3. **과제3**: Stage 1 사전 점검 — `human_blind_review.py --status` 읽기 전용 확인(0/7·번복 0·`human_blind_reviews.json` 부재), 시트 7건 작성 대기 상태·11-13 스냅샷 기준 확인 → 착수 전 `--export` 재생성 권고(의견서 §3와 동일). 판정은 사람(사용자·랩) 몫.
+  4. **로그 append-only 3건**: `VAL-20261217-01`(VAL-20261214-01 해소 — T9/T10 구현·재계산 6→7)·`VAL-20261217-02`(VAL-20261214-02 대시보드 표기 부분 해소 — 로더 verdict 매핑·fixture 판별은 잔존)·`VAL-20261217-03`(의견서 VAL-20261210-05/06의 로그 미등록 정정·ID 정합 기록, 06 잔여·05는 세션 3 과제 1번). `data/validation_backtest_log.csv`는 신규 판정 사안 없음으로 append 없음.
+- 바꾼 파일: 위 초안·설계안 2종(신규), `data/false_alarm_missed_signal_log.csv`(append 3행, 원본 불변), `AGENT_SYNC.md`(본 블록+보드 행). 검증 스크립트·기존 라벨·커밋·push 미실시.
+- 확인한 것: CSV 17컬럼 정합(26행 데이터 전부 통과), `--status` 읽기 전용. git HEAD `4625c68`(=origin/main, 깨끗하지 않음 — 다른 세션 미커밋 다수 병존, 비접촉).
+- 다음 작업: ① 사용자 승인 시 T9/T10 초안을 VALIDATION_PLAN §10.4.4에 반영 + 세션 7 서사 문구 맞춤 ② Precision 설계안 승인 시 VALIDATION_PLAN §7에 분모 정의 행 반영(후속 추적 레지스트리 위치는 세션 4와 협의) ③ Stage 1 사람 검수 7/7(사용자·랩 — `--export` 후 시트 작성 또는 `--interactive`) ④ 세션 3: 라이브 4모델+NIM 감사 재실행으로 T9/T10 운영 확인·재판관 프롬프트 NIM 주입(VAL-20261210-06 잔여)·RS run 재생산.
+- 주의할 점: `rule_vs_judge_kpi` 5/7·nhr 6→7은 모델 간 비교·감사 지정일 뿐 Human acceptance가 아니며, Stage 1 잠금 전 KPI 분모는 계속 0이다. 세션 2의 12-17 재수집(Congress·GovInfo·EDGAR·Bluesky)으로 전처리 2-1 재생성 트리거가 보드에 올라오면 Stage 1 시트의 입력 스냅샷도 갱신되므로, 그 경우 `--export` 재생성 후 착수 권고.
+
+2026-12-17 [Kimi Code / 세션 10 AI 에이전트 인프라 · S20 엣지 상태·PC Discord 게이트웨이·MCP PG 전환 검토 Handoff (읽기 전용, 실행 없음)]
+- **점검 1 — S20 울트라(Termux Ubuntu) 게이트웨이 생존 및 폰 수집기 최종 동기 시각**:
+  - `git log --all --grep="data(edge)"` 및 `git log -1 -- data/phone_collector_status.json`: S20 자동 푸시(`data(edge)`)는 11-02(`0a45c12`) 3건이 마지막이며, `phone_collector_status.json`은 `75199fe`(11-12 17:56 KST, 8/8 SUCCESS, `git_sync.requested=false`) 이후 미갱신. `7c5b97d`(12-05 엣지 config 추가)·`140ce30`(11-20 수집기 10종 확장) 이후 S20 자동 푸시 이력 없음.
+  - 12-05 스냅샷(`3513c6f` 12-05 20:57 KST, `semiconductor_market` receipt 12-05 11:49 UTC)은 PC 수동 수집·커밋이며 S20 산출물이 아님. 이후 GitHub Actions light lane(일 1회)과 세션 2의 PC 재수집(12-17)이 원격 데이터를 갱신해 왔으므로, 12-05 이후 엣지 정체는 폰 측 수집기 프로세스 중단(또는 git push 실패)일 가능성이 높으나 폰 단말 상태를 PC에서 직접 확인할 수 없음.
+  - `tailscale status --json`: PC Tailscale `BackendState=NoState`, `Self.Online=false`(로그인 해제/미연결). `100.93.155.94:8022`, `100.119.112.88:22` TCP 3초 타임아웃. 로컬 `adb` 미설치로 **폰 측 실제 중단 원인(Android Doze/wakelock 해제/proot·프로세스 종료)은 Tailscale 재로그인 또는 폰 단말 직접 확인이 필요**함.
+- **점검 2 — Discord 봇(헤륵메스#3484) 및 PC 게이트웨이 중복 실행 여부**:
+  - `Get-CimInstance Win32_Process`(hermes/nousresearch/python/node 필터): PC에서 Hermes 게이트웨이·Desktop GUI 프로세스 **0건**(중복 실행 없음, 꺼져 있는 것이 정상). `Get-Process -Id 15112` 결과 없음 — `gateway_state.json`의 `pid=15112`·`state=running`은 11-13 잔여 stale 파일.
+  - `%LOCALAPPDATA%\hermes\logs\gateway.log` 마지막 기록: `2026-11-13 20:49:45 [Discord] Connected as 헤륵메스#3484` 후 종료(11-16 S20 이관 시 정지 상태 유지). 시작프로그램(`Startup`)에도 `StartHermesGateway.lnk` 없음. PC 측은 개발 시에만 켜는 원칙과 일치하며 S20 봇 중복 접속 충돌 요인은 PC에 없음.
+- **점검 3 — MCP MySQL→PG 전환 검토안(실행 안 함)**:
+  - 산출물: `docs/handoff/MCP_PG_MIGRATION_REVIEW.md` (1페이지). `create_views.sql`·`postgres_schema.sql`·`migrate_mysql_to_postgres.py` 오프라인 대조로 **14개 뷰 이름 및 외부 SELECT 컬럼명·순서 14/14 일치** 확인. 도구 3종(`execute_sql`·`get_schema_info`·`get_table_sample`)의 방언 차이(`IFNULL`, `DATABASE()`, `JSON_EXTRACT`, `CHAR(36)` 패딩, `issue_key` 대소문자 구분에 따른 14행/13행 차이), `root` 쓰기 권한→PG 읽기 전용 롤 필요성, Docker 미기동 시 MCP 단절 경로 정리. S20 엣지 설정(`config/hermes_edge/config.yaml`)은 MCP 미사용이라 PC Hermes 설정만 전환하면 됨.
+- **보안·금지 준수**: 유료 모델 호출 0건, Hermes 설정 파일 내용·토큰·키 출력/기록 0건(상태만 점검), Docker/DB 설정 변경 0건, 코드·DB 쓰기 0건. 커밋·push 미실시.
+- **다음 작업**: ① 사용자가 PC Tailscale 로그인(또는 폰에서 `pgrep -af hermes`·`termux-wake-lock`·수집 로그 확인) 후 S20 생존 확정 및 재기동(수집 세션 2와 연계) ② MCP PG 전환 승인 시 `DATABASE_SETUP.md` §3.4·본 검토안 절차 실행(세션 4 협업).
+
+2026-12-17 [Kimi Code / 세션 2 수집·파이프라인 · GovInfo/EDGAR 보강 및 4개 원천 재수집 Handoff]
+- 한 일: (1) `fetch_govinfo.py`에 `--min-pub-date`(기본 `2024-01-01`) 추가 — `lastModified` 기준 조회 시 끌려오던 1926~2001년 소급 스캔 문서(12-05 기준 22건)를 차단해 브릿지 필터와 정합. (2) `fetch_sec_edgar.py`에 SEC XBRL `companyconcept`(`Revenues`/`RevenueFromContractWithCustomerExcludingAssessedTax`/`NetIncomeLoss` + 외국기업용 `ifrs-full:Revenue`) 연동 — 동일 공시 accession 내 최신 종료일·최단 기간(분기) 수치를 요약(`XBRL: Revenues $115.84 billion (2026-07-27~2026-10-25)`)과 `financial_metrics` JSON에 보존하고 `PACKET="A"`로 registry 정합 수정. (3) 4개 수집기에 `--limit`·`--dry-run` 추가 및 `raw_ref`·`canonical_url` 보강, 메인 체크아웃(`.env`)에서 4개 원천 재수집: Congress.gov 65건 / GovInfo 65건(구문서 21건 배제) / SEC EDGAR 45건(XBRL 수치 45/45, 100%) / Bluesky 65건(멀티미디어 13·외부카드 46).
+- 바꾼 파일: `scripts/collection/{fetch_govinfo,fetch_sec_edgar,fetch_congress_gov,fetch_bluesky_public}.py`, `config/source_registry/government_sources.yaml`, `data/{govinfo,sec_edgar,congress_gov,bluesky_public}/*`, `AGENT_SYNC.md`. 커밋·push 미실시.
+- 확인한 것: `py_compile`·YAML 파싱 통과, 4개 수집기 `--limit 3 --dry-run` 전부 `SUCCESS`(운영 파일 미기록), 실수집 영수증 4건 `SUCCESS`, `.env` 시크릿 값 산출물·영수증 노출 0건. 전처리기 `extract_quantitative_metrics` 직접 적용 시 EDGAR 45/45(100%)에서 `$ billion` 금액 수치 추출 확인(기존 요약 폰백만으로는 4.7%였음). 기본 파이프라인은 `--with-congress`/`--with-govinfo`/`--with-sec-edgar` 선택 경로 그대로 유지.
+- 다음 작업: **[전처리 세션(2-1) 재생성 트리거]** 12-05에 멈춰 있던 FAST/OPINION 원시 입력이 12-17 스냅샷으로 갱신됨. `scripts/pipeline/bridge_preprocess_lanes.py` 재실행(`standard` 및 `high`)으로 canonical 신호를 재생성할 것. 참고: 현재 브릿지는 EDGAR `summary`만 전달하므로 XBRL 금액은 즉시 추출되며, 기간(`start`~`end`)·통화·공시 폼 등 정형 값이 추가로 필요하면 `sec_edgar_latest.json`의 `financial_metrics` 필드를 브릿지에서 선택적으로 소비 가능.
+- 주의할 점: SEC 요청 시 `Accept-Encoding: gzip, deflate` 수동 지정은 SEC WAF 403("Undeclared Automated Tool")을 유발하므로 넣지 말 것(기본 `User-Agent` + `Accept: application/json` 유지). `SEC_EDGAR_USER_AGENT` 환경변수로 UA 재정의 가능. 수집기 단독 실행 시 GovInfo·Congress.gov·Bluesky는 전처리 노이즈 필터를 통과하지 못하는 제목이 다수라 클러스터 수는 브릿지 재실행 결과로 확인해야 함.
+
+2026-12-17 [Kimi Code / 세션 7 발표·포트폴리오 · §6 12-17 기준 갱신 + T9/T10·톤검수 정정 반영 + 면접 Q&A 1개 추가 (문서 전용, 코드·커밋 미수행)]
+- 한 일:
+  1. `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md` §6 헤더를 2026-12-17 기준으로 갱신. 경보 stale 약 1,222시간(세션 4 handoff `1,221.8h`)·검증 감사 28건 실적재(advisory_history, 공식 KPI 분모 0)·생산자 파이프라인 메인 미포함 실측(`scripts/analysis/`에 `run_risk_scoring.py`·`alert_level_map.py` 없음 — `qwen/*` 병합 대상 아님) 명시.
+  2. 검증단 문구 T1~T10으로 확장: T9(NIM `overstated`/`insufficient`)·T10(규칙↔재판관 불일치) 검수 지정 트리거(`d0769c8`), 오프라인 재계산 nhr 6→7·`VAL-20261214-01` 해소, KPI 롤업 5/7 유지. VALIDATION_PLAN §10.4.4 표 미갱신(grep T9/T10 무일치) 실측 → "승인 대기"로만 기술.
+  3. 사람 검수 bullet에 대시보드 66.7% 카드 정정(2026-09 톤 표본 4/6, N=6, `2511f8c`·`VAL-20261214-02` 해소) 반영. "경보 품질 지표" bullet 신설 — 4/7 WARNING(57.1%)·3 보류(42.9%)는 Alert Rate 관찰 자료, Precision·Base Rate는 분모 0으로 산출 불가. GIS bullet에 멀티저지 표 부제 Standard 503 / High 88 자동 갱신(12-17) 추가.
+  4. 면접 예상질문 1개 추가 — "사람 검수가 아직 0걍데 시스템 출력을 어떻게 신뢰하나요?" → `auto_accept=false`·T1~T10 검수 지정·불일치를 로그/큐로 드러내고 KPI 분모 0·`held_for_review`를 유지하는 "신뢰 전제가 아니라 검수 가능한 출력 + 명시적 미검수 상태" 답변 흐름.
+  5. `docs/current/PORTFOLIO_AND_REPORT_GUIDE.md` 스냅샷을 2026-12-17 기준으로 동일 갱신.
+- 바꾼 파일: `docs/current/PRESENTATION_PORTFOLIO_NARRATIVE.md`, `docs/current/PORTFOLIO_AND_REPORT_GUIDE.md`, `AGENT_SYNC.md`(본 블록). 코드·데이터·산출물 미수정, 커밋·push 미실시. `prof_kang_project/` 미접촉.
+- 확인한 것(AGENT_SYNC 최신 handoff 항목별 대조): 경보 1건·`held_for_review`·stale 1,221.8h(12-17 세션 4)·28건 적재·advisory_history·분모 0 / T9·T10 정의·nhr 6→7·KPI 롤업 미변경(12-17 컨트롤타워)·66.7%→4/6 톤 표기·503/88(서브세션 5)·Stage 1 0/7(12-14 QA)·WARNING 4/7·보류 3/7(12-14 QA) — 전부 일치.
+- 다음 작업(컨트롤타워): ① 사용자 승인 시 문서 2종 커밋 ② §10.4.4 표 T9/T10 반영 승인 시 서사 §6 "승인 대기" 문구 제거 ③ Stage 1 7/7·생산자 병합 시 §6 수치 재갱신.
+
+2026-12-17 [Kimi Code / 세션 4 DB·검증 저장소 · 검증 CSV 실적재 + 로더 길이 버그 수정 + MCP 전환 검토안 (② fixture cleanup은 사용자 확인 대기)]
+- 한 일:
+  1. **① 실적재**: `docker ps`(`intl_postgres` healthy) 확인 후 `load_validation_audit.py` 실행 — PG·MySQL 각각 **28건 INSERT**(백테스트 6 + 오탐/미탐 22) + 기존 `human_tone_review` 1건 중복 스킵. 12-14의 20건에서 늘어난 이유는 `qwen/qa-review-20261123` 병합(`c15cc12`)으로 12-07·12-10 재검토 8건이 CSV에 추가됐기 때문. 재실행 dry-run은 `inserted=0, skipped_duplicates=29`로 멱등 확인.
+  2. **실적재 중 발견한 버그 수정**: `from_error_log`가 `alert_level_at_time`(`확인 필요(INSUFFICIENT_EVIDENCE)` 28자)을 정규화 없이 넣어 `expected_alert_level VARCHAR(20)`에서 1차 INSERT가 롤백됨(부분 적재 0건). `load_validation_audit._normalize_alert_level()`를 3개 매퍼에 공통 적용(`고경보(CRITICAL)`→`CRITICAL`, 보류/비경보→`None` + 원문은 `rationale` 보존)하고 `append_validation_audits`에도 `expected_alert_level`·`audit_type` 길이 검증 추가. `test_evidence_contract.py` §8 회귀 추가(33항목 ALL PASS), e2e 양쪽 ALL PASS.
+  3. **② fixture 재구성(확인 대기)**: `cleanup` dry-run으로 대상 확인 — `TEST-FIXTURE-20261010-00000001`(run id=4, 경보 id 6·7·8, 근거 6, 점수 9, gap 3, fixture 판정 3). `data_quality_audit`에 `is_dry_run=true` 기록됨. 삭제성 `--execute`는 사용자 지시에 따라 명령어를 먼저 제시하고 확인 대기.
+  4. **③ MCP 검토안**: `docs/current/DATABASE_SETUP.md` §3.4에 MySQL→PG MCP 전환 선택지·권장 절차(읽기 전용 롤 + 병기 검증 후 MySQL 제거, `AGENTS.md` §3·`AI_AGENT_SESSION_PROMPT.md` §3-2 동반 갱신) 작성. 실전환은 별도 승인 대기.
+- 바꾼 파일: `scripts/db/load_validation_audit.py`, `scripts/db/evidence_writer.py`, `tests/test_evidence_contract.py`, `docs/current/DATABASE_SETUP.md`, `AGENT_SYNC.md` + DB `alert_validation_audit`(+28행/백엔드), `data_quality_audit`(dry-run 감사 행). 커밋·push 미실시.
+- 확인한 것: `check_evidence_layer.py` 양쪽 `validations_total=37`, `v_dashboard_current_alerts=1`·`v_alert_evidence_trace=6`·`v_signal_gap_trend=1`·`v_alert_validation_summary` PG 14/MySQL 13, 공식 뷰 fixture 누출 **0건**(`exclusion_ok=true`), 스키마 드리프트 0건. 28건은 모두 `RSS_RUSSIA`와 무관해 `advisory_history`로 분류되며 공식 KPI(`official_kpi_eligible=1`) 분모는 변동 없음(완료 사람 검수 0건).
+- 다음 작업: ① 사용자가 ② `cleanup --execute → ensure → verify` 승인 시 실행 ② MCP PG 전환 승인 시 §3.4 절차 실행(세션 10 협업) ③ 운영 run stale(1,221.8h) 해소는 세션 3 생산자 파이프라인 이관 후.
+- 주의할 점: `BT-2024-REDSEA-01`의 `accept→confirmed` 매핑과 `review_log.csv`의 `sample_backtest_01`(`example.com`) fixture 미필터(`Taiwan_Strait`)는 QA 지적(`VAL-20261214-02`)대로 남아 있으며, 이번 승인 범위(적재·fixture·MCP 검토) 밖이라 로더 의미 변경은 별도 지시 필요.
 
 2026-12-17 [Kimi Code / 컨트롤타워 · 서브세션 3·5 병렬 파견 소비 완결 (T9/T10 트리거 + 대시보드 톤검수 라벨)]
 - 한 일:
