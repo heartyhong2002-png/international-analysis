@@ -1,16 +1,21 @@
 {
-  "generated_at": "2026-12-17T12:19:51.945241+00:00",
+  "generated_at": "2026-12-21T14:26:25.874459+00:00",
   "geopandas_version": "1.2.0",
   "crs_input": "EPSG:4326",
   "crs_metric_analysis": "EPSG:6933",
   "buffer_km": 300.0,
-  "total_canonical_signals": 503,
-  "geocoded_signals": 351,
-  "geocoded_points": 353,
-  "geocoded_signals_precise": 213,
-  "geocoded_signals_where_granular": 31,
-  "geocoded_signals_title_gazetteer": 182,
-  "geocoded_signals_centroid": 138,
+  "total_canonical_signals": 498,
+  "geocoded_signals": 338,
+  "geocoded_points": 339,
+  "geocoded_signals_precise": 234,
+  "geocoded_signals_where_granular": 22,
+  "geocoded_signals_title_gazetteer": 212,
+  "geocoded_signals_centroid": 104,
+  "risk_channel_counts": {
+    "physical_maritime": 23,
+    "policy_sanctions_tech": 57,
+    "general_geopolitical": 258
+  },
   "assets": [
     {
       "asset_id": "CHK-REDSEA",
@@ -18,18 +23,10 @@
       "asset_type": "maritime_chokepoint",
       "sector": "Container_Energy",
       "overlapping_signals": 25,
-      "tier1_overlapping": 7,
+      "tier1_overlapping": 2,
+      "physical_overlapping": 8,
+      "policy_overlapping": 0,
       "nearest_signal_km": 0.0,
-      "spatial_exposure_level": "HIGH"
-    },
-    {
-      "asset_id": "SEMI-KR-PYEONGTAEK",
-      "name": "Samsung Pyeongtaek & SK hynix Icheon (한국 반도체 클러스터)",
-      "asset_type": "semiconductor_hub",
-      "sector": "Memory_Foundry",
-      "overlapping_signals": 19,
-      "tier1_overlapping": 0,
-      "nearest_signal_km": 52.3,
       "spatial_exposure_level": "HIGH"
     },
     {
@@ -37,8 +34,10 @@
       "name": "Taiwan Strait (대만 해협)",
       "asset_type": "maritime_chokepoint",
       "sector": "Semiconductor_Container",
-      "overlapping_signals": 18,
+      "overlapping_signals": 23,
       "tier1_overlapping": 2,
+      "physical_overlapping": 0,
+      "policy_overlapping": 10,
       "nearest_signal_km": 0.0,
       "spatial_exposure_level": "HIGH"
     },
@@ -47,9 +46,23 @@
       "name": "TSMC Hsinchu / Fab Cluster (대만 신주·타이난)",
       "asset_type": "semiconductor_hub",
       "sector": "Foundry_Advanced",
-      "overlapping_signals": 18,
+      "overlapping_signals": 23,
       "tier1_overlapping": 2,
+      "physical_overlapping": 0,
+      "policy_overlapping": 10,
       "nearest_signal_km": 0.0,
+      "spatial_exposure_level": "HIGH"
+    },
+    {
+      "asset_id": "SEMI-KR-PYEONGTAEK",
+      "name": "Samsung Pyeongtaek & SK hynix Icheon (한국 반도체 클러스터)",
+      "asset_type": "semiconductor_hub",
+      "sector": "Memory_Foundry",
+      "overlapping_signals": 17,
+      "tier1_overlapping": 0,
+      "physical_overlapping": 1,
+      "policy_overlapping": 1,
+      "nearest_signal_km": 52.3,
       "spatial_exposure_level": "HIGH"
     },
     {
@@ -57,8 +70,10 @@
       "name": "ASML Veldhoven EUV HQ (네덜란드)",
       "asset_type": "semiconductor_hub",
       "sector": "Lithography_Equipment",
-      "overlapping_signals": 11,
-      "tier1_overlapping": 7,
+      "overlapping_signals": 8,
+      "tier1_overlapping": 6,
+      "physical_overlapping": 0,
+      "policy_overlapping": 5,
       "nearest_signal_km": 0.0,
       "spatial_exposure_level": "HIGH"
     },
@@ -68,9 +83,11 @@
       "asset_type": "maritime_chokepoint",
       "sector": "Energy_LNG_Crude",
       "overlapping_signals": 5,
-      "tier1_overlapping": 3,
+      "tier1_overlapping": 2,
+      "physical_overlapping": 2,
+      "policy_overlapping": 1,
       "nearest_signal_km": 0.0,
-      "spatial_exposure_level": "HIGH"
+      "spatial_exposure_level": "MODERATE"
     },
     {
       "asset_id": "CHK-MALACCA",
@@ -78,7 +95,9 @@
       "asset_type": "maritime_chokepoint",
       "sector": "Global_Trade_Energy",
       "overlapping_signals": 3,
-      "tier1_overlapping": 1,
+      "tier1_overlapping": 0,
+      "physical_overlapping": 0,
+      "policy_overlapping": 0,
       "nearest_signal_km": 0.0,
       "spatial_exposure_level": "MODERATE"
     },
@@ -87,20 +106,12 @@
       "name": "Panama Canal (파나마 운하)",
       "asset_type": "maritime_chokepoint",
       "sector": "Global_Container_LNG",
-      "overlapping_signals": 1,
-      "tier1_overlapping": 0,
+      "overlapping_signals": 3,
+      "tier1_overlapping": 1,
+      "physical_overlapping": 2,
+      "policy_overlapping": 0,
       "nearest_signal_km": 0.0,
-      "spatial_exposure_level": "LOW"
-    },
-    {
-      "asset_id": "SEMI-US-ARIZONA",
-      "name": "US Semiconductor Fab Hub (미국 애리조나 피닉스)",
-      "asset_type": "semiconductor_hub",
-      "sector": "Foundry_CHIPS_Act",
-      "overlapping_signals": 1,
-      "tier1_overlapping": 0,
-      "nearest_signal_km": 0.4,
-      "spatial_exposure_level": "LOW"
+      "spatial_exposure_level": "MODERATE"
     },
     {
       "asset_id": "SEMI-JP-KUMAMOTO",
@@ -109,6 +120,8 @@
       "sector": "Materials_Foundry",
       "overlapping_signals": 0,
       "tier1_overlapping": 0,
+      "physical_overlapping": 0,
+      "policy_overlapping": 0,
       "nearest_signal_km": 614.5,
       "spatial_exposure_level": "NONE"
     },
@@ -119,7 +132,21 @@
       "sector": "Rare_Earth_Materials",
       "overlapping_signals": 0,
       "tier1_overlapping": 0,
+      "physical_overlapping": 0,
+      "policy_overlapping": 0,
       "nearest_signal_km": 646.1,
+      "spatial_exposure_level": "NONE"
+    },
+    {
+      "asset_id": "SEMI-US-ARIZONA",
+      "name": "US Semiconductor Fab Hub (미국 애리조나 피닉스)",
+      "asset_type": "semiconductor_hub",
+      "sector": "Foundry_CHIPS_Act",
+      "overlapping_signals": 0,
+      "tier1_overlapping": 0,
+      "physical_overlapping": 0,
+      "policy_overlapping": 0,
+      "nearest_signal_km": 2030.9,
       "spatial_exposure_level": "NONE"
     }
   ]

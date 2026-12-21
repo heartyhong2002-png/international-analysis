@@ -572,12 +572,13 @@ def generate_dashboard_html(data):
           <td style="padding: 9px 8px;"><span class="kpi-tag {lvl_cls}">{html.escape(lvl)}</span></td>
           <td style="padding: 9px 8px; font-weight: 700;">{int(a.get('overlapping_signals') or 0)}건</td>
           <td style="padding: 9px 8px; color: {'#f87171' if int(a.get('tier1_overlapping') or 0) > 0 else 'var(--text-muted)'}; font-weight: 600;">{int(a.get('tier1_overlapping') or 0)}건</td>
+          <td style="padding: 9px 8px; font-size: 12px;"><span style="color:#fb923c;">물리 {int(a.get('physical_overlapping') or 0)}</span> / <span style="color:#a78bfa;">정책 {int(a.get('policy_overlapping') or 0)}</span></td>
           <td style="padding: 9px 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px;">{safe_float(a.get('nearest_signal_km'), 0.0):.1f} km</td>
           <td style="padding: 9px 8px;"><button type="button" class="pill-btn" style="padding:4px 10px;font-size:11px;" onclick="focusSpatialAsset({lat_v}, {lon_v}, {zoom_lvl})">이동</button></td>
         </tr>
         """
     if not spatial_asset_rows_html:
-        spatial_asset_rows_html = '<tr><td colspan="7" style="text-align:center;color:var(--text-muted);padding:18px;">공간 중첩 산출물이 없습니다. <code>scripts/analysis/spatial_risk_overlay.py</code>를 먼저 실행하세요.</td></tr>'
+        spatial_asset_rows_html = '<tr><td colspan="8" style="text-align:center;color:var(--text-muted);padding:18px;">공간 중첩 산출물이 없습니다. <code>scripts/analysis/spatial_risk_overlay.py</code>를 먼저 실행하세요.</td></tr>'
 
     spatial_assets_json = json.dumps(
         spatial.get("assets_geojson") or {"type": "FeatureCollection", "features": []},
@@ -933,6 +934,11 @@ def generate_dashboard_html(data):
       <button type="button" class="pill-btn" onclick="focusSpatialAsset(51.41, 5.41, 5, this)">🇳🇱 ASML EUV</button>
       <button type="button" class="pill-btn" onclick="focusSpatialAsset(9.1, -79.75, 6, this)">🚢 파나마 운하</button>
       <button type="button" class="pill-btn" onclick="focusSpatialAsset(3.25, 102.0, 6, this)">⚓ 말라카 해협</button>
+      <span style="width:1px;height:22px;background:rgba(255,255,255,0.14);margin:0 4px;"></span>
+      <button type="button" class="pill-btn channel-btn active" onclick="filterSpatialChannel('all', this)">전체 채널</button>
+      <button type="button" class="pill-btn channel-btn" onclick="filterSpatialChannel('physical_maritime', this)">⚓ 물리·해상</button>
+      <button type="button" class="pill-btn channel-btn" onclick="filterSpatialChannel('policy_sanctions_tech', this)">🔬 정책·제재·기술</button>
+      <button type="button" class="pill-btn channel-btn" onclick="filterSpatialChannel('general_geopolitical', this)">🌐 일반 지정학</button>
     </div>
     <div id="spatialRiskMap" class="spatial-map-canvas"></div>
     <div class="spatial-legend-bar">
@@ -953,6 +959,7 @@ def generate_dashboard_html(data):
             <th style="padding: 8px;">공간 노출도 (보조)</th>
             <th style="padding: 8px;">{int(spatial_buffer_km)}km 중첩 신호</th>
             <th style="padding: 8px;">Tier-1 중첩</th>
+            <th style="padding: 8px;">물리 / 정책</th>
             <th style="padding: 8px;">최단 신호 거리</th>
             <th style="padding: 8px;">포커스</th>
           </tr>
@@ -1853,43 +1860,67 @@ def generate_dashboard_html(data):
         }}
       }});
 
-      // 2) 300km 영향 반경(정밀 지오코딩 기준) & OSINT 신호 클러스터
-      signalClusters.forEach(c => {{
-        const hasT1 = (c.tier1_count || 0) > 0;
-        const ringColor = hasT1 ? '#f43f5e' : '#38bdf8';
+      // 2) 300km 영향 반경(정밀 지오코딩 기준) & OSINT 신호 클러스터 (risk_channel 필터 연동)
+      const renderSignalLayers = (channel) => {{
+        bufferLayer.clearLayers();
+        signalLayer.clearLayers();
+        signalClusters.forEach(c => {{
+          const physCnt = c.physical_count || 0;
+          const polCnt = c.policy_count || 0;
+          const genCnt = c.general_count || 0;
+          let shownCnt = c.signal_count || 0;
+          if (channel === 'physical_maritime') shownCnt = physCnt;
+          else if (channel === 'policy_sanctions_tech') shownCnt = polCnt;
+          else if (channel === 'general_geopolitical') shownCnt = genCnt;
+          if (shownCnt <= 0) return;
 
-        // 300km metric buffer ring (where_granular·title_gazetteer 정밀 좌표만 자산 중첩 대상과 일치시킴)
-        if (c.geo_method === 'where_granular' || c.geo_method === 'title_gazetteer') {{
-          L.circle([c.lat, c.lon], {{
-            radius: bufferMeters,
-            color: ringColor,
+          const hasT1 = (c.tier1_count || 0) > 0;
+          const ringColor = channel === 'physical_maritime'
+            ? '#fb923c'
+            : (channel === 'policy_sanctions_tech' ? '#a78bfa' : (hasT1 ? '#f43f5e' : '#38bdf8'));
+
+          // 300km metric buffer ring (where_granular·title_gazetteer 정밀 좌표만 자산 중첩 대상과 일치시킴)
+          if (c.geo_method === 'where_granular' || c.geo_method === 'title_gazetteer') {{
+            L.circle([c.lat, c.lon], {{
+              radius: bufferMeters,
+              color: ringColor,
+              weight: 1.2,
+              dashArray: '5 5',
+              fillColor: ringColor,
+              fillOpacity: hasT1 ? 0.08 : 0.04,
+              interactive: false,
+            }}).addTo(bufferLayer);
+          }}
+
+          // Signal cluster marker
+          const r = Math.max(5, Math.min(16, 4 + Math.sqrt(shownCnt) * 1.9));
+          const terms = (c.matched_terms || []).map(t => `<code style="background:rgba(255,255,255,0.08);padding:1px 4px;border-radius:3px;">${{escapeHtml(t)}}</code>`).join(' ');
+          const samples = (c.sample_titles || []).map(t => `<li style="margin-top:3px;">${{escapeHtml(t)}}</li>`).join('');
+          const sigPopup = `
+            <div style="max-width:300px;">
+              <div style="font-weight:800;font-size:13px;color:#38bdf8;">📍 ${{escapeHtml(c.place_name)}}</div>
+              <div style="font-size:11px;color:#94a3b8;margin:3px 0 6px;">방식: ${{escapeHtml(c.geo_method)}} · 좌표 (${{c.lat}}, ${{c.lon}})</div>
+              <div><b>지오코딩 신호:</b> ${{c.signal_count}}건 (Tier-1: <span style="color:#f87171;font-weight:700;">${{c.tier1_count}}</span> / Tier-2: ${{c.tier2_count}})</div>
+              <div style="font-size:11px;margin-top:3px;"><span style="color:#fb923c;">물리 ${{physCnt}}</span> · <span style="color:#a78bfa;">정책 ${{polCnt}}</span> · <span style="color:#94a3b8;">일반 ${{genCnt}}</span></div>
+              ${{terms ? `<div style="font-size:11px;margin-top:4px;"><b>매칭 근거:</b> ${{terms}}</div>` : ''}}
+              ${{samples ? `<ul style="margin:6px 0 0 14px;padding:0;font-size:11px;color:#cbd5e1;">${{samples}}</ul>` : ''}}
+            </div>
+          `;
+          L.circleMarker([c.lat, c.lon], {{
+            radius: r,
+            color: '#ffffff',
             weight: 1.2,
-            dashArray: '5 5',
             fillColor: ringColor,
-            fillOpacity: hasT1 ? 0.08 : 0.04,
-            interactive: false,
-          }}).addTo(bufferLayer);
-        }}
-
-        // Signal cluster marker
-        const r = Math.max(5, Math.min(16, 4 + Math.sqrt(c.signal_count || 1) * 1.9));
-        const samples = (c.sample_titles || []).map(t => `<li style="margin-top:3px;">${{escapeHtml(t)}}</li>`).join('');
-        const sigPopup = `
-          <div style="max-width:290px;">
-            <div style="font-weight:800;font-size:13px;color:#38bdf8;">📍 ${{escapeHtml(c.place_name)}}</div>
-            <div style="font-size:11px;color:#94a3b8;margin:3px 0 6px;">방식: ${{escapeHtml(c.geo_method)}} · 좌표 (${{c.lat}}, ${{c.lon}})</div>
-            <div><b>지오코딩 신호:</b> ${{c.signal_count}}건 (Tier-1: <span style="color:#f87171;font-weight:700;">${{c.tier1_count}}</span> / Tier-2: ${{c.tier2_count}})</div>
-            ${{samples ? `<ul style="margin:6px 0 0 14px;padding:0;font-size:11px;color:#cbd5e1;">${{samples}}</ul>` : ''}}
-          </div>
-        `;
-        L.circleMarker([c.lat, c.lon], {{
-          radius: r,
-          color: '#ffffff',
-          weight: 1.2,
-          fillColor: hasT1 ? '#f43f5e' : '#38bdf8',
-          fillOpacity: 0.78,
-        }}).bindPopup(sigPopup).bindTooltip(`${{c.place_name}} (${{c.signal_count}}건)`, {{ direction: 'top' }}).addTo(signalLayer);
-      }});
+            fillOpacity: 0.78,
+          }}).bindPopup(sigPopup).bindTooltip(`${{c.place_name}} (${{shownCnt}}건 · 물리${{physCnt}}/정책${{polCnt}})`, {{ direction: 'top' }}).addTo(signalLayer);
+        }});
+      }};
+      renderSignalLayers('all');
+      window.filterSpatialChannel = (channel, btn) => {{
+        document.querySelectorAll('.channel-btn').forEach(b => b.classList.remove('active'));
+        if (btn) btn.classList.add('active');
+        renderSignalLayers(channel);
+      }};
 
       L.control.layers(null, {{
         '⚓ 5대 해협 폴리곤': chokepointLayer,

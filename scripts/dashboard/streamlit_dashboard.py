@@ -283,16 +283,36 @@ with tab_spatial:
             zoom_v = 4.6 if a["asset_type"] == "maritime_chokepoint" else 5.5
             focus_options[f"{a['name']} [{a['spatial_exposure_level']}]"] = (a["lat"], a["lon"], zoom_v)
 
-        ctrl_col1, ctrl_col2 = st.columns([1.4, 2.2])
+        ctrl_col1, ctrl_col2, ctrl_col3 = st.columns([1.3, 1.1, 2.0])
         with ctrl_col1:
             selected_focus = st.selectbox("지도 포커스 이동", list(focus_options.keys()))
         with ctrl_col2:
+            channel_options = {
+                "전체 채널": "all",
+                "⚓ 물리·해상 (physical_maritime)": "physical_maritime",
+                "🔬 정책·제재·기술 (policy_sanctions_tech)": "policy_sanctions_tech",
+                "🌐 일반 지정학 (general_geopolitical)": "general_geopolitical",
+            }
+            selected_channel_label = st.selectbox("리스크 채널 필터", list(channel_options.keys()))
+            selected_channel = channel_options[selected_channel_label]
+        with ctrl_col3:
             st.markdown("<div style='height:26px;'></div>", unsafe_allow_html=True)
             lc1, lc2, lc3, lc4 = st.columns(4)
             show_chokepoints = lc1.checkbox("⚓ 해협 폴리곤", value=True)
             show_hubs = lc2.checkbox("🔬 반도체 거점", value=True)
             show_buffers = lc3.checkbox(f"⭕ {int(buffer_km)}km 반경", value=True)
             show_signals = lc4.checkbox("📡 OSINT 신호", value=True)
+
+        def _channel_count(c: dict) -> int:
+            if selected_channel == "physical_maritime":
+                return int(c.get("physical_count") or 0)
+            if selected_channel == "policy_sanctions_tech":
+                return int(c.get("policy_count") or 0)
+            if selected_channel == "general_geopolitical":
+                return int(c.get("general_count") or 0)
+            return int(c.get("signal_count") or 0)
+
+        filtered_clusters = [c for c in signal_clusters if _channel_count(c) > 0]
 
         view_lat, view_lon, view_zoom = focus_options[selected_focus]
 
@@ -344,17 +364,28 @@ with tab_spatial:
                     )
 
             # 2) 300km 영향 반경 (정밀 지오코딩 기준, ScatterplotLayer in meters)
-            precise_clusters = [c for c in signal_clusters if c.get("geo_method") == "title_gazetteer"]
+            precise_clusters = [
+                c for c in filtered_clusters
+                if c.get("geo_method") in ("where_granular", "title_gazetteer")
+            ]
             if show_buffers and precise_clusters:
                 buf_df = pd.DataFrame([
                     {
                         "lon": c["lon"],
                         "lat": c["lat"],
                         "radius_m": int(buffer_km * 1000),
-                        "fill_rgba": [244, 63, 94, 28] if c["tier1_count"] > 0 else [56, 189, 248, 18],
-                        "line_rgba": [244, 63, 94, 150] if c["tier1_count"] > 0 else [56, 189, 248, 110],
+                        "fill_rgba": (
+                            [251, 146, 60, 28] if selected_channel == "physical_maritime"
+                            else ([167, 139, 250, 28] if selected_channel == "policy_sanctions_tech"
+                            else ([244, 63, 94, 28] if c["tier1_count"] > 0 else [56, 189, 248, 18]))
+                        ),
+                        "line_rgba": (
+                            [251, 146, 60, 170] if selected_channel == "physical_maritime"
+                            else ([167, 139, 250, 170] if selected_channel == "policy_sanctions_tech"
+                            else ([244, 63, 94, 150] if c["tier1_count"] > 0 else [56, 189, 248, 110]))
+                        ),
                         "tooltip_title": f"⭕ {int(buffer_km)}km 영향 반경 · {c['place_name']}",
-                        "tooltip_detail": f"지오코딩 신호 {c['signal_count']}건 (Tier-1: {c['tier1_count']}건)",
+                        "tooltip_detail": f"표시 신호 {_channel_count(c)}건 (Tier-1: {c['tier1_count']}건)",
                     }
                     for c in precise_clusters
                 ])
@@ -375,20 +406,25 @@ with tab_spatial:
                 )
 
             # 3) OSINT 신호 클러스터 (ScatterplotLayer in pixels)
-            if show_signals and signal_clusters:
+            if show_signals and filtered_clusters:
                 sig_df = pd.DataFrame([
                     {
                         "lon": c["lon"],
                         "lat": c["lat"],
-                        "radius_px": max(5, min(16, 4 + (c["signal_count"] ** 0.5) * 1.9)),
-                        "fill_rgba": [244, 63, 94, 210] if c["tier1_count"] > 0 else [56, 189, 248, 195],
-                        "tooltip_title": f"📡 {c['place_name']} ({c['signal_count']}건)",
+                        "radius_px": max(5, min(16, 4 + (_channel_count(c) ** 0.5) * 1.9)),
+                        "fill_rgba": (
+                            [251, 146, 60, 220] if selected_channel == "physical_maritime"
+                            else ([167, 139, 250, 220] if selected_channel == "policy_sanctions_tech"
+                            else ([244, 63, 94, 210] if c["tier1_count"] > 0 else [56, 189, 248, 195]))
+                        ),
+                        "tooltip_title": f"📡 {c['place_name']} ({_channel_count(c)}건)",
                         "tooltip_detail": (
-                            f"Tier-1: {c['tier1_count']} / Tier-2: {c['tier2_count']} ({c['geo_method']})"
+                            f"Tier-1: {c['tier1_count']} / 물리: {c.get('physical_count', 0)} / 정책: {c.get('policy_count', 0)} ({c['geo_method']})"
+                            + (f"<br/>매칭 근거: {', '.join(c.get('matched_terms', [])[:4])}" if c.get("matched_terms") else "")
                             + (f"<br/>• {c['sample_titles'][0]}" if c["sample_titles"] else "")
                         ),
                     }
-                    for c in signal_clusters
+                    for c in filtered_clusters
                 ])
                 layers.append(
                     pdk.Layer(
@@ -475,6 +511,8 @@ with tab_spatial:
                     "공간 노출도 (보조)": a["spatial_exposure_level"],
                     f"{int(buffer_km)}km 중첩": a["overlapping_signals"],
                     "Tier-1 중첩": a["tier1_overlapping"],
+                    "물리 중첩": a.get("physical_overlapping", 0),
+                    "정책 중첩": a.get("policy_overlapping", 0),
                     "최단 거리 (km)": a["nearest_signal_km"],
                 }
                 for a in asset_rows
@@ -483,7 +521,7 @@ with tab_spatial:
             hide_index=True,
         )
 
-        with st.expander(f"📡 지오코딩 OSINT 신호 클러스터 상세 ({len(signal_clusters)}개 좌표)"):
+        with st.expander(f"📡 지오코딩 OSINT 신호 클러스터 상세 ({len(filtered_clusters)}개 좌표)"):
             st.dataframe(
                 pd.DataFrame([
                     {
@@ -491,7 +529,9 @@ with tab_spatial:
                         "지오코딩 방식": c["geo_method"],
                         "전체 신호": c["signal_count"],
                         "Tier-1": c["tier1_count"],
-                        "Tier-2": c["tier2_count"],
+                        "물리·해상": c.get("physical_count", 0),
+                        "정책·기술": c.get("policy_count", 0),
+                        "매칭 근거 (matched_term)": ", ".join(c.get("matched_terms", [])[:4]) or "-",
                         "위도": c["lat"],
                         "경도": c["lon"],
                         "대표 헤드라인": c["sample_titles"][0] if c["sample_titles"] else "-",

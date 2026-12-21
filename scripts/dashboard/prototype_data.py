@@ -268,6 +268,8 @@ def load_spatial_overlay() -> dict[str, Any]:
             "region": str(props.get("region") or ""),
             "overlapping_signals": int(float(props.get("overlapping_signals") or 0)),
             "tier1_overlapping": int(float(props.get("tier1_overlapping") or 0)),
+            "physical_overlapping": int(float(props.get("physical_overlapping") or 0)),
+            "policy_overlapping": int(float(props.get("policy_overlapping") or 0)),
             "nearest_signal_km": round(float(props.get("nearest_signal_km") or 0.0), 1),
             "spatial_exposure_level": str(props.get("spatial_exposure_level") or "NONE"),
             "geometry_type": str(geom.get("type") or ""),
@@ -298,6 +300,10 @@ def load_spatial_overlay() -> dict[str, Any]:
                 "tier1_count": 0,
                 "tier2_count": 0,
                 "tier3_count": 0,
+                "physical_count": 0,
+                "policy_count": 0,
+                "general_count": 0,
+                "matched_terms": [],
                 "sample_titles": [],
             }
         bucket = cluster_map[key]
@@ -309,6 +315,16 @@ def load_spatial_overlay() -> dict[str, Any]:
             bucket["tier2_count"] += 1
         else:
             bucket["tier3_count"] += 1
+        r_ch = str(props.get("risk_channel") or "general_geopolitical")
+        if r_ch == "physical_maritime":
+            bucket["physical_count"] += 1
+        elif r_ch == "policy_sanctions_tech":
+            bucket["policy_count"] += 1
+        else:
+            bucket["general_count"] += 1
+        m_term = str(props.get("matched_term") or "").strip()
+        if m_term and m_term not in bucket["matched_terms"] and len(bucket["matched_terms"]) < 6:
+            bucket["matched_terms"].append(m_term)
         title = str(props.get("title") or "").strip()
         if title and len(bucket["sample_titles"]) < 4 and title not in bucket["sample_titles"]:
             bucket["sample_titles"].append(title[:110])
@@ -331,6 +347,7 @@ def load_spatial_overlay() -> dict[str, Any]:
         "geocoded_signals_where_granular": int(summary.get("geocoded_signals_where_granular") or 0),
         "geocoded_signals_title_gazetteer": int(summary.get("geocoded_signals_title_gazetteer") or 0),
         "geocoded_signals_centroid": int(summary.get("geocoded_signals_centroid") or 0),
+        "risk_channel_counts": dict(summary.get("risk_channel_counts") or {}),
         "assets_geojson": assets_geo if available else {"type": "FeatureCollection", "features": []},
         "signals_geojson": signals_geo if signal_features else {"type": "FeatureCollection", "features": []},
         "asset_rows": asset_rows,
