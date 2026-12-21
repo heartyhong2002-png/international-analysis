@@ -30,7 +30,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T16:02:55.845934800Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "aa36cf7dc35c16e9",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -65,7 +65,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T14:42:57Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "355461e1b01e59cf",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -98,7 +98,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T11:57:15.000Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "67d4405fd85580f2",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -129,11 +129,11 @@
     "alt_text": "Gulf oil exports have rebounded to near pre-war levels thanks to shuttle shipping and ship-to-ship transfers.",
     "has_video": false,
     "has_media": true,
-    "like_count": 12,
+    "like_count": 13,
     "repost_count": 3,
     "reply_count": 1,
     "published_at": "2026-12-21T10:12:20.191Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "521671f3596eaeb6",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -168,7 +168,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T10:03:24.544Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "4151c94e3899003c",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -207,7 +207,7 @@
     "repost_count": 0,
     "reply_count": 1,
     "published_at": "2026-12-21T08:17:20.077Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "6d8624a300e7ca04",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -244,8 +244,41 @@
     "repost_count": 0,
     "reply_count": 1,
     "published_at": "2026-12-21T07:18:31.920939Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "a189d83820d90dbf",
+    "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
+  },
+  {
+    "source_id": "bluesky_public_search",
+    "source_type": "online_expression",
+    "signal_class": "online_information_environment_signal",
+    "verification_state": "UNVERIFIED",
+    "query_matched": "Red Sea Houthi shipping",
+    "issue_tags": "Middle_East_Energy;Red_Sea_Disruption",
+    "chokepoint_tag": "BAB_EL_MANDEB",
+    "commodity_tag": "Container_Shipping",
+    "post_uri": "at://did:plc:tn6emkbcth6av2o6ydh3jrrf/app.bsky.feed.post/3n56zac4cgi2e",
+    "post_url": "https://bsky.app/profile/mor-ganreyes.bsky.social/post/3n56zac4cgi2e",
+    "canonical_url": "https://bsky.app/profile/mor-ganreyes.bsky.social/post/3n56zac4cgi2e",
+    "raw_ref": "data/bluesky_public/bluesky_latest.json",
+    "author_did": "did:plc:tn6emkbcth6av2o6ydh3jrrf",
+    "author_handle": "@mor-ganreyes.bsky.social",
+    "author_display_name": "mor-ganreyes.bsky.social",
+    "language": "unknown",
+    "text": "Fact: A projectile hit a pier at Saudi Arabia's Jazan port on Dec. 20, 2026, killing one worker and wounding two, Saudi state news said. Quoted: the Saudi-led coalition blamed Houthi attacks on Red Sea ports. Read: shipping risk returns to oil prices.",
+    "external_link": "",
+    "external_title": "",
+    "media_urls": [],
+    "alt_texts": [],
+    "alt_text": "",
+    "has_video": false,
+    "has_media": false,
+    "like_count": 0,
+    "repost_count": 0,
+    "reply_count": 0,
+    "published_at": "2026-12-21T16:51:47.039Z",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
+    "content_hash": "b157a26edeeb7e7a",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
   {
@@ -279,7 +312,7 @@
     "repost_count": 1,
     "reply_count": 1,
     "published_at": "2026-12-21T13:53:42.854Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "9b6cc7fc8088e1b9",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -310,11 +343,11 @@
     "alt_text": "Oil prices rose as fresh Houthi attacks and persistent shipping risks outweighed forecasts of a global crude surplus in 2027.",
     "has_video": false,
     "has_media": true,
-    "like_count": 1,
+    "like_count": 3,
     "repost_count": 1,
     "reply_count": 1,
     "published_at": "2026-12-21T11:05:46.686Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "ff028af37089eacd",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -349,7 +382,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T09:40:31.910191Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "64bf5f6339a43e0d",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -384,7 +417,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T02:57:30.632006Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "d36394348f72cee4",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -419,7 +452,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T02:57:16.508134Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "2828a9e2732da44b",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -454,7 +487,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T02:57:03.668783Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "13fa11a5b96b48f1",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -489,43 +522,8 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T02:56:50.356783Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "a93ab58273f35c4e",
-    "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
-  },
-  {
-    "source_id": "bluesky_public_search",
-    "source_type": "online_expression",
-    "signal_class": "online_information_environment_signal",
-    "verification_state": "UNVERIFIED",
-    "query_matched": "Red Sea Houthi shipping",
-    "issue_tags": "Middle_East_Energy;Red_Sea_Disruption",
-    "chokepoint_tag": "BAB_EL_MANDEB",
-    "commodity_tag": "Container_Shipping",
-    "post_uri": "at://did:plc:pyrh4zigvhmpztjtddoce2n7/app.bsky.feed.post/3n55k2th6rx2x",
-    "post_url": "https://bsky.app/profile/24hhotnewsai.bsky.social/post/3n55k2th6rx2x",
-    "canonical_url": "https://bsky.app/profile/24hhotnewsai.bsky.social/post/3n55k2th6rx2x",
-    "raw_ref": "data/bluesky_public/bluesky_latest.json",
-    "author_did": "did:plc:pyrh4zigvhmpztjtddoce2n7",
-    "author_handle": "@24hhotnewsai.bsky.social",
-    "author_display_name": "24hhotnewsai.bsky.social",
-    "language": "ng",
-    "text": "🔥 Strait of Hormuz Under Siege: Houthi Campaign Threatens Global Energy Supplies #NewsBrief #NGNews",
-    "external_link": "https://news-brief.com/ng/news/strait-of-hormuz-under-siege-houthi-campaign-threatens-global-energy-supplies-20261221035624",
-    "external_title": "Strait of Hormuz Under Siege: Houthi Campaign Threatens Global Energy Supplies",
-    "media_urls": [],
-    "alt_texts": [
-      "Houthi forces have intensified drone and missile attacks on commercial shipping in the Strait of Hormuz, with three vessels damaged in the past 72 hours, while Iran-backed proxies expand operations across the Red Sea and Gulf of Aden; the b"
-    ],
-    "alt_text": "Houthi forces have intensified drone and missile attacks on commercial shipping in the Strait of Hormuz, with three vessels damaged in the past 72 hours, while Iran-backed proxies expand operations across the Red Sea and Gulf of Aden; the b",
-    "has_video": false,
-    "has_media": true,
-    "like_count": 0,
-    "repost_count": 0,
-    "reply_count": 0,
-    "published_at": "2026-12-21T02:56:36.746779Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
-    "content_hash": "df731cd9b435c3ab",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
   {
@@ -559,7 +557,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-11-25T23:46:25.047Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "1a0d913c1b16de2a",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -594,7 +592,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-09-18T05:50:00.980Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "034109f6e894a436",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -629,7 +627,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-05-27T21:31:18.663Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "9682ceb737918aae",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -662,7 +660,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-05-18T01:44:08.742Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "30230e00fcb91cb1",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -697,7 +695,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-05-17T17:12:00.857Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "712223af249c45d4",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -732,7 +730,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-05-14T17:55:48.245Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "0949dabba4db774a",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -769,7 +767,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-04-10T10:09:54.788Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "7520798a1bdd9e67",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -802,7 +800,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T01:29:27.302Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "f78d3b49c4d9caa9",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -837,7 +835,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-15T23:08:48.630103Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "e0a2ff1482666894",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -872,7 +870,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-15T13:42:35.731Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "3d9dbce67115890c",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -907,7 +905,7 @@
     "repost_count": 1,
     "reply_count": 0,
     "published_at": "2026-12-10T18:07:16.575152Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "27815703de600c9d",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -940,7 +938,7 @@
     "repost_count": 0,
     "reply_count": 2,
     "published_at": "2026-11-11T12:27:57.064Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "4130dc1da5425399",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -977,7 +975,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-04T19:43:42.227Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "a341046df4585abe",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1014,7 +1012,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-10-15T23:05:11.973Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "d61566afaef9d4ca",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1051,7 +1049,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-10-02T16:38:55.122Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "fec3e16fbc45c0a9",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1088,7 +1086,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-04-09T00:01:48.720Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "bbbc70f9ab60f1d0",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1123,7 +1121,7 @@
     "repost_count": 0,
     "reply_count": 1,
     "published_at": "2026-01-22T10:07:21.873Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "4349164823365604",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1158,7 +1156,7 @@
     "repost_count": 1,
     "reply_count": 0,
     "published_at": "2026-12-09T18:16:06.712Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "0c1c0960d92b2166",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1193,7 +1191,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-11-16T07:45:42.972Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "17b796866b1f884b",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1230,7 +1228,7 @@
     "repost_count": 0,
     "reply_count": 3,
     "published_at": "2026-07-20T08:05:37.971Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "6aec66e1dc6f8905",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1265,7 +1263,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-06-01T01:32:40Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "1616a8b93f50ed9c",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1300,7 +1298,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-05-22T21:02:17.746Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "e6af0b9431b55981",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1335,7 +1333,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-05-20T14:33:43.557Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "ca2741b8c769675a",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1370,7 +1368,7 @@
     "repost_count": 0,
     "reply_count": 1,
     "published_at": "2026-05-19T22:26:50.873Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "a0b6da305be61cc5",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1405,7 +1403,7 @@
     "repost_count": 0,
     "reply_count": 1,
     "published_at": "2026-12-08T13:42:14.635596+00:00",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "956f5e2ffddc9439",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1440,7 +1438,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-05T05:00:29.543Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "3e0b9e1254509fd2",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1475,7 +1473,7 @@
     "repost_count": 1,
     "reply_count": 0,
     "published_at": "2026-12-04T21:17:54.772Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "a0a004eb402c7382",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1510,7 +1508,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-04T14:01:08.220Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "18648c504f8d8335",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1545,7 +1543,7 @@
     "repost_count": 1,
     "reply_count": 0,
     "published_at": "2026-12-04T13:01:43.306Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "734be8f15236a3bf",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1582,7 +1580,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-11-26T12:22:10.139Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "02feb2b327f1c09d",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1617,7 +1615,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-11-20T11:10:08.000Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "6b971d62125b166f",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1652,7 +1650,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-11-16T07:00:14+00:00",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "6d5205659e20081a",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1687,7 +1685,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-18T22:02:41.626Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "5e533fea9424a214",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1722,7 +1720,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-17T21:22:48.900Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "2c23c0f32b73e9d2",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1757,7 +1755,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-17T15:20:47.561Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "daa27d12f8cd7377",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1792,7 +1790,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-17T01:21:26.654Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "4af2192f891878a5",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1827,7 +1825,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-16T07:12:41.000Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "61030df12fd2d139",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1860,7 +1858,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-16T01:40:04.638Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "f9cb129b26c93b79",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1893,7 +1891,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-13T18:41:22.475Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "af79c5bc1998d996",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1928,7 +1926,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-13T12:36:09.874Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "6885b2951b999d25",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -1963,8 +1961,43 @@
     "repost_count": 0,
     "reply_count": 2,
     "published_at": "2024-10-03T12:50:10.741Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "d6505e7dee87441f",
+    "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
+  },
+  {
+    "source_id": "bluesky_public_search",
+    "source_type": "online_expression",
+    "signal_class": "online_information_environment_signal",
+    "verification_state": "UNVERIFIED",
+    "query_matched": "Nvidia export control China",
+    "issue_tags": "US_Export_Control;Semiconductor_Security;US_Industrial_Policy_CHIPS",
+    "chokepoint_tag": "NONE",
+    "commodity_tag": "Semiconductor",
+    "post_uri": "at://did:plc:j3aig7og5qsqtfpjjxd5fk5n/app.bsky.feed.post/3n5722fuzf22m",
+    "post_url": "https://bsky.app/profile/danw329.bsky.social/post/3n5722fuzf22m",
+    "canonical_url": "https://bsky.app/profile/danw329.bsky.social/post/3n5722fuzf22m",
+    "raw_ref": "data/bluesky_public/bluesky_latest.json",
+    "author_did": "did:plc:j3aig7og5qsqtfpjjxd5fk5n",
+    "author_handle": "@danw329.bsky.social",
+    "author_display_name": "Dan Weiner",
+    "language": "en",
+    "text": "Nvidia’s massive influence campaign to get the previously hawkish Trump Administration to let it sell advanced AI chips to China is what voters mean when they tell pollsters they think government corruption is pervasive. www.nytimes.com/2026/12/17/u...",
+    "external_link": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+    "external_title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+    "media_urls": [],
+    "alt_texts": [
+      "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies."
+    ],
+    "alt_text": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
+    "has_video": false,
+    "has_media": true,
+    "like_count": 7,
+    "repost_count": 1,
+    "reply_count": 1,
+    "published_at": "2026-12-21T17:15:22.522Z",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
+    "content_hash": "cb01888e11ff41fd",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
   {
@@ -1998,43 +2031,8 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T16:43:05.956Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "77c41ad9fd8ac4da",
-    "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
-  },
-  {
-    "source_id": "bluesky_public_search",
-    "source_type": "online_expression",
-    "signal_class": "online_information_environment_signal",
-    "verification_state": "UNVERIFIED",
-    "query_matched": "Nvidia export control China",
-    "issue_tags": "US_Export_Control;Semiconductor_Security;US_Industrial_Policy_CHIPS",
-    "chokepoint_tag": "NONE",
-    "commodity_tag": "Semiconductor",
-    "post_uri": "at://did:plc:4ohgm56lvrcj6p7kjgxz5wey/app.bsky.feed.post/3n56wkm4vyf2e",
-    "post_url": "https://bsky.app/profile/flingjore.com/post/3n56wkm4vyf2e",
-    "canonical_url": "https://bsky.app/profile/flingjore.com/post/3n56wkm4vyf2e",
-    "raw_ref": "data/bluesky_public/bluesky_latest.json",
-    "author_did": "did:plc:4ohgm56lvrcj6p7kjgxz5wey",
-    "author_handle": "@flingjore.com",
-    "author_display_name": "Flingjore",
-    "language": "en",
-    "text": "",
-    "external_link": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
-    "external_title": "Senate passes bipartisan bill to restrict AI chip sales to China",
-    "media_urls": [],
-    "alt_texts": [
-      "The US Senate early Sunday voted through a package of export control bills in an expedited, bipartisan push, sending the legislation to the House of Representatives and one step closer to becoming law. The legislative package wraps in langu"
-    ],
-    "alt_text": "The US Senate early Sunday voted through a package of export control bills in an expedited, bipartisan push, sending the legislation to the House of Representatives and one step closer to becoming law. The legislative package wraps in langu",
-    "has_video": false,
-    "has_media": true,
-    "like_count": 0,
-    "repost_count": 0,
-    "reply_count": 0,
-    "published_at": "2026-12-21T16:12:50.654Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
-    "content_hash": "91777e4ec7f4420b",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
   {
@@ -2068,7 +2066,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T16:00:26.780Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "965afe043a0ab95c",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -2101,7 +2099,7 @@
     "repost_count": 1,
     "reply_count": 0,
     "published_at": "2026-12-21T15:45:37.069Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "b6040e39f63620fe",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -2136,7 +2134,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T15:25:03.000Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "fb71ba583c2cc125",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -2171,7 +2169,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T14:18:20.573Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "488eefd9bf7668c3",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -2206,7 +2204,7 @@
     "repost_count": 0,
     "reply_count": 0,
     "published_at": "2026-12-21T14:18:07Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "3356c10bdb6fa90a",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   },
@@ -2239,7 +2237,7 @@
     "repost_count": 0,
     "reply_count": 1,
     "published_at": "2026-12-21T14:11:20.000Z",
-    "observed_at": "2026-12-21T16:52:15.332659+00:00",
+    "observed_at": "2026-12-21T17:22:52.611037+00:00",
     "content_hash": "03b2e05728282872",
     "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
   }
