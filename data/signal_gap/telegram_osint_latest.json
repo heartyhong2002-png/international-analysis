@@ -16,8 +16,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-20T20:30:00+00:00",
-    "Scraped_At": "2026-12-21 22:27:14",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:08",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "41a38891ce5a37bc"
   },
   {
@@ -37,8 +37,8 @@
     "Document_Title": "",
     "Has_Media": true,
     "Published_At": "2026-12-21T06:38:15+00:00",
-    "Scraped_At": "2026-12-21 22:27:14",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:08",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "4676548e5e9b744a"
   },
   {
@@ -58,8 +58,8 @@
     "Document_Title": "",
     "Has_Media": true,
     "Published_At": "2026-12-21T07:39:57+00:00",
-    "Scraped_At": "2026-12-21 22:27:14",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:08",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "1197e4e6c89b3098"
   },
   {
@@ -79,8 +79,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T08:41:01+00:00",
-    "Scraped_At": "2026-12-21 22:27:14",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:08",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "f56f50fd1ae3246b"
   },
   {
@@ -100,8 +100,8 @@
     "Document_Title": "",
     "Has_Media": true,
     "Published_At": "2026-12-21T09:35:09+00:00",
-    "Scraped_At": "2026-12-21 22:27:14",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:08",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "6cbd9907ee050dbc"
   },
   {
@@ -121,8 +121,8 @@
     "Document_Title": "",
     "Has_Media": true,
     "Published_At": "2026-12-21T10:24:02+00:00",
-    "Scraped_At": "2026-12-21 22:27:14",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:08",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "029a429c2a7cb5a9"
   },
   {
@@ -142,8 +142,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T11:26:27+00:00",
-    "Scraped_At": "2026-12-21 22:27:14",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:08",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "897ec1a3a7dc2132"
   },
   {
@@ -163,8 +163,8 @@
     "Document_Title": "",
     "Has_Media": true,
     "Published_At": "2026-12-21T12:19:01+00:00",
-    "Scraped_At": "2026-12-21 22:27:14",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:08",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "2c9a25a0e9b2e7c4"
   },
   {
@@ -184,72 +184,9 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T13:18:05+00:00",
-    "Scraped_At": "2026-12-21 22:27:14",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:08",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "a25e55b0b19542e0"
-  },
-  {
-    "Source_ID": "telegram_osint_public",
-    "Signal_Class": "online_information_environment_signal",
-    "Verification_State": "UNVERIFIED",
-    "Region": "Ukraine_Live",
-    "Channel_ID": "@UaOnlii",
-    "Channel_Desc": "우크라이나 현지 실시간 속보 채널",
-    "Issue_Tags": "Ukraine_War;Baltic_Security",
-    "Source_URL": "https://t.me/UaOnlii/138482",
-    "Message_Content": "\"Родичами Клочка, Стефанішиної та Кириленка цікавилися, тепер варто звернути увагу й на оточення самого Клименка\", — політолог Політолог Олексій Буряченко звернув увагу на подвійні стандарти української антикорупції. За інформацією ЗМІ, близьке оточення керівника САП обзавелось квартирами у Києві, приміщенням у ЖК «Причал 8», паркомісцем на Солом’янці та апартаментами в карпатському Wood Hotel Resort & SPA. Коли журналісти виявили у родичів дружини голови АМКУ Кириленка майно на 70 млн грн, кримінальне провадження відкрили вже наступного дня. «Хотілося б зрозуміти, куди зникає ця блискавична п",
-    "Photo_URL": "https://cdn4.telesco.pe/file/azqlt3QDZGuDY-z2MsBL6dX4-ZlWFgFbs2SwB0qMKvXC1xkJ8fPeuOwf8fhUjOt1ir_yXbGlmIFYCWJ9J_ZIXHfMJ9beqtKW13M-etx8e-NZNj9U1hkD1JP-ut_zCyfPDbhu-AYb6zAktHGrlPCv5mKUt1jkq_LxpacAAdzJerHEz8eksnd5bhz6aWwlD35IiH5JYviKJCDUVe1c1OgghoUWIZknfS_km9-7va1lkAHfG1shxb4T_uC7Rg4LlmkBRrjz8Fwj2PGyypCLvwXtEc6Zi3mw2Y5xRo1R0Go6uaUP9a-1KviIRSkM62wSDUGt2Fj8OGlZqwPoccROEju_AA.jpg",
-    "Video_URL": "",
-    "Media_URL": "https://cdn4.telesco.pe/file/azqlt3QDZGuDY-z2MsBL6dX4-ZlWFgFbs2SwB0qMKvXC1xkJ8fPeuOwf8fhUjOt1ir_yXbGlmIFYCWJ9J_ZIXHfMJ9beqtKW13M-etx8e-NZNj9U1hkD1JP-ut_zCyfPDbhu-AYb6zAktHGrlPCv5mKUt1jkq_LxpacAAdzJerHEz8eksnd5bhz6aWwlD35IiH5JYviKJCDUVe1c1OgghoUWIZknfS_km9-7va1lkAHfG1shxb4T_uC7Rg4LlmkBRrjz8Fwj2PGyypCLvwXtEc6Zi3mw2Y5xRo1R0Go6uaUP9a-1KviIRSkM62wSDUGt2Fj8OGlZqwPoccROEju_AA.jpg",
-    "Media_URLs": "https://cdn4.telesco.pe/file/azqlt3QDZGuDY-z2MsBL6dX4-ZlWFgFbs2SwB0qMKvXC1xkJ8fPeuOwf8fhUjOt1ir_yXbGlmIFYCWJ9J_ZIXHfMJ9beqtKW13M-etx8e-NZNj9U1hkD1JP-ut_zCyfPDbhu-AYb6zAktHGrlPCv5mKUt1jkq_LxpacAAdzJerHEz8eksnd5bhz6aWwlD35IiH5JYviKJCDUVe1c1OgghoUWIZknfS_km9-7va1lkAHfG1shxb4T_uC7Rg4LlmkBRrjz8Fwj2PGyypCLvwXtEc6Zi3mw2Y5xRo1R0Go6uaUP9a-1KviIRSkM62wSDUGt2Fj8OGlZqwPoccROEju_AA.jpg",
-    "Document_Title": "",
-    "Has_Media": true,
-    "Published_At": "2026-12-21T09:56:11+00:00",
-    "Scraped_At": "2026-12-21 22:27:16",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
-    "Content_Hash": "b988138eeb9b8922"
-  },
-  {
-    "Source_ID": "telegram_osint_public",
-    "Signal_Class": "online_information_environment_signal",
-    "Verification_State": "UNVERIFIED",
-    "Region": "Ukraine_Live",
-    "Channel_ID": "@UaOnlii",
-    "Channel_Desc": "우크라이나 현지 실시간 속보 채널",
-    "Issue_Tags": "Ukraine_War;Baltic_Security",
-    "Source_URL": "https://t.me/UaOnlii/138483",
-    "Message_Content": "Київський бульвар Верховної Ради затоплює через прорив водопроводу: вода заливає проїжджу частину Україна Online | Підписатись",
-    "Photo_URL": "",
-    "Video_URL": "https://cdn4.telesco.pe/file/9d17a334ab.mp4?token=JcPee9Rirh3tUplaTkXqvifqOr8KNqZwDc4Q7BLgXOiEmqOaF2cqfEbAZxDxN81IPnNc22a5SUcgHt7SpYAHBvDpsUuo8S-Yt-oouEd70I9Rn1nf4Yp4v84TNLftrCgFDFO2s3pTxOziGwmy22wctBB13cQBZIOivl3qfws8_taq8vn-jKUvsp4xuHkChta0zDMXCLIBCZhy0ASGxl6IJcc6-LmvOtDiNZaGwKPiwo2E3myTRAcR0nsChc3kw06ooFROQ0DwfnoAZsg4Z4zHCkGyq7kXSJ7o-Qa2wmxlHDUbK0p4FNZZKZ7s95fyxQkinDRMJToIdHFa2BudikwUww",
-    "Media_URL": "https://cdn4.telesco.pe/file/9d17a334ab.mp4?token=JcPee9Rirh3tUplaTkXqvifqOr8KNqZwDc4Q7BLgXOiEmqOaF2cqfEbAZxDxN81IPnNc22a5SUcgHt7SpYAHBvDpsUuo8S-Yt-oouEd70I9Rn1nf4Yp4v84TNLftrCgFDFO2s3pTxOziGwmy22wctBB13cQBZIOivl3qfws8_taq8vn-jKUvsp4xuHkChta0zDMXCLIBCZhy0ASGxl6IJcc6-LmvOtDiNZaGwKPiwo2E3myTRAcR0nsChc3kw06ooFROQ0DwfnoAZsg4Z4zHCkGyq7kXSJ7o-Qa2wmxlHDUbK0p4FNZZKZ7s95fyxQkinDRMJToIdHFa2BudikwUww",
-    "Media_URLs": "https://cdn4.telesco.pe/file/9d17a334ab.mp4?token=JcPee9Rirh3tUplaTkXqvifqOr8KNqZwDc4Q7BLgXOiEmqOaF2cqfEbAZxDxN81IPnNc22a5SUcgHt7SpYAHBvDpsUuo8S-Yt-oouEd70I9Rn1nf4Yp4v84TNLftrCgFDFO2s3pTxOziGwmy22wctBB13cQBZIOivl3qfws8_taq8vn-jKUvsp4xuHkChta0zDMXCLIBCZhy0ASGxl6IJcc6-LmvOtDiNZaGwKPiwo2E3myTRAcR0nsChc3kw06ooFROQ0DwfnoAZsg4Z4zHCkGyq7kXSJ7o-Qa2wmxlHDUbK0p4FNZZKZ7s95fyxQkinDRMJToIdHFa2BudikwUww;https://cdn4.telesco.pe/file/YtfDgzkVmuK_EJdLa8S1mcZDDtR_BJkecrwjDjQvlWqXc11q1MhZ17V6IiKefLGfcbMpRPXxWDWwY0jZkhqj3c6LdW8kCBD-9mcULGk2-7Ozm6IiIhmfqw6Ll3amd-eX7nLWcJQXAMLrBbFFa84aKTB8CDC_z2X4V5fEoIj8dK4m_3qdUUgIsjtQhJsP4hNMR3EISemCTU1DoDfVC9Ik_TY7j1PRaYGZxScvI2Qb8OUJBbwA8IS-8WoHlAqQ6ejev-Emh76jz7eatysmxXTiKaX-DNv7kQIEbjoPwNN-aXEHSLMbMw4MJ7-ZUcIo12mn2ZFi_te4s-D0xBIPcES0LQ",
-    "Document_Title": "",
-    "Has_Media": true,
-    "Published_At": "2026-12-21T13:27:12.824027+00:00",
-    "Scraped_At": "2026-12-21 22:27:16",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
-    "Content_Hash": "b586e96bc3fc4bad"
-  },
-  {
-    "Source_ID": "telegram_osint_public",
-    "Signal_Class": "online_information_environment_signal",
-    "Verification_State": "UNVERIFIED",
-    "Region": "Ukraine_Live",
-    "Channel_ID": "@UaOnlii",
-    "Channel_Desc": "우크라이나 현지 실시간 속보 채널",
-    "Issue_Tags": "Ukraine_War;Baltic_Security",
-    "Source_URL": "https://t.me/UaOnlii/138484",
-    "Message_Content": "У Раді з’явилася нова народна депутатка від «Слуги народу»: Христина Калина замінила Людмилу Марченко, засуджену до двох років ув’язнення за хабарництво Україна Online | Підписатись",
-    "Photo_URL": "https://cdn4.telesco.pe/file/cYubHxzGp3NiCoub5qm67yDcuiQaYSbtu-9WW0R7YxyRPcg9o0ALUIj2va0FANRrCvavPZ_LaaJ4rv5P7qnqDgFTRQNcvoMzgnmEwwBTobdIcrArBgyl7qzXe7G0A4pdLb_GfMQ4ICvD58ixO11rsJlBnO1dIAEQ2AIYmff05KogYdq3QJAadAcs71sp_sP9c1SLOrrfF2DkA0gIjJKF3lbBH09K_NMRH0cWAcLXVe0wjJHOjnOmjCYEvgqDAuqwR0aId3dNr_lykl8DMGFVm3LxYOARAVLtXQjjn11DlwB7-hlBKsnG-Se-CJ9ayW_Kj2x1bJLPIGXHp9vX09o4aw.jpg",
-    "Video_URL": "",
-    "Media_URL": "https://cdn4.telesco.pe/file/cYubHxzGp3NiCoub5qm67yDcuiQaYSbtu-9WW0R7YxyRPcg9o0ALUIj2va0FANRrCvavPZ_LaaJ4rv5P7qnqDgFTRQNcvoMzgnmEwwBTobdIcrArBgyl7qzXe7G0A4pdLb_GfMQ4ICvD58ixO11rsJlBnO1dIAEQ2AIYmff05KogYdq3QJAadAcs71sp_sP9c1SLOrrfF2DkA0gIjJKF3lbBH09K_NMRH0cWAcLXVe0wjJHOjnOmjCYEvgqDAuqwR0aId3dNr_lykl8DMGFVm3LxYOARAVLtXQjjn11DlwB7-hlBKsnG-Se-CJ9ayW_Kj2x1bJLPIGXHp9vX09o4aw.jpg",
-    "Media_URLs": "https://cdn4.telesco.pe/file/cYubHxzGp3NiCoub5qm67yDcuiQaYSbtu-9WW0R7YxyRPcg9o0ALUIj2va0FANRrCvavPZ_LaaJ4rv5P7qnqDgFTRQNcvoMzgnmEwwBTobdIcrArBgyl7qzXe7G0A4pdLb_GfMQ4ICvD58ixO11rsJlBnO1dIAEQ2AIYmff05KogYdq3QJAadAcs71sp_sP9c1SLOrrfF2DkA0gIjJKF3lbBH09K_NMRH0cWAcLXVe0wjJHOjnOmjCYEvgqDAuqwR0aId3dNr_lykl8DMGFVm3LxYOARAVLtXQjjn11DlwB7-hlBKsnG-Se-CJ9ayW_Kj2x1bJLPIGXHp9vX09o4aw.jpg",
-    "Document_Title": "",
-    "Has_Media": true,
-    "Published_At": "2026-12-21T10:21:48+00:00",
-    "Scraped_At": "2026-12-21 22:27:16",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
-    "Content_Hash": "fb78a9bcfc47bccc"
   },
   {
     "Source_ID": "telegram_osint_public",
@@ -267,9 +204,9 @@
     "Media_URLs": "https://cdn4.telesco.pe/file/eHmOR72oK8kGUdkS6o7_9_wclg-GKCklYf148fWNGpC0qgUGGwBVKUMWXz0UD5griio5DIHvRfXbSb-tuJLfG3JeW0E8XqiWg1eFTN01kbxCyRA9gOo3ZGLUyf2TzS13H82dz16sZWeLvIbfYfyucdwVO5kt0ArnnGtfcj59P-WiJXdhQL-vGOqOGP2IGbNRBMbcivf6d2i_zHMaAX2Fe3n8sjjkEehOxbmX50ejxKyVoM5lljXGL-IUZq4Tg_VsL-tEfoNnH1mgs-iJjIMKAs2l9U8vOt2P2JP6RkSqjCVw6eh8PUZWBfz9x_b8mK5TB6DwO24TJPLUrkwl5EdEfw.jpg;https://cdn4.telesco.pe/file/FRBLcLMicL6JpH3sgX6qe_eL6VyVls2R5bmMfmkTGF9Vw7V7tCBupOY2gBasUFgQhRgerA2q6j6Bg3714hdhiMsiFS_FFcqoY1JFWldY-7-LqBYG5KimqZQmw4qjcu8QIUsO9KZ3y2NQPdRG3qFCdgytAjiZWaY9Bp-LyrzMjyw5ESQsNvNHtDHbmIdzsqETaOud0CguHYWl8eXkL_xxWsrLnHPr1bLfJOttihlrI-4V5tfrxCHiLj4x8g5pAZrrP42BbJ3MQ8ZxPLTwV_s1JKhtK297WwPPpg2iN5KRS9CzqYXu5jJLE9EILS9K8fVtL1yULGhnHhcyeBxHlFRWRA.jpg;https://cdn4.telesco.pe/file/hXdwHKoHyJwTljPW1J_uaePEpm8UntDLjatd4cUkV5CkOqQ2vY0WNnp6asgfOBp4plYK4h7aQhh04tf60DDEDf3sP3M60OobyjvDyAHW0YwzNO_2chrI90J-apGLt5WTnhrgoKqXnvJV8dhlerYffI4MgrXSFC_J25gHItw9O1XuyK61PXDB2e0nXjgLQldshl7NVeTnwJUUazRwRAQwwpFV_tA4bPNNUVlYtRummjNS9xygR6_upOn7D9b457uldnzXyZR3sPI3IpczbE8PLLwGTtVWc5qig17ek-zo2-EJNtqQdOCtQqEQQjMXXfdurIO1Fsja96aUjhsPWfZSlw",
     "Document_Title": "",
     "Has_Media": true,
-    "Published_At": "2026-12-21T13:27:12.824027+00:00",
-    "Scraped_At": "2026-12-21 22:27:16",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Published_At": "2026-12-21T13:45:06.972991+00:00",
+    "Scraped_At": "2026-12-21 22:45:10",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "c1a5598a09eb3961"
   },
   {
@@ -289,8 +226,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T10:59:18+00:00",
-    "Scraped_At": "2026-12-21 22:27:16",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:10",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "d2e19aa0ff619c0c"
   },
   {
@@ -310,8 +247,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T11:36:00+00:00",
-    "Scraped_At": "2026-12-21 22:27:16",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:10",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "9ca53c6f1cb48861"
   },
   {
@@ -330,9 +267,9 @@
     "Media_URLs": "https://cdn4.telesco.pe/file/4faa6d7033.mp4?token=Y-Z6HRM41wxVmZsdf1uoh2Objyj3Pq5yX7o9KL59s5WNjhxDh2zrAVPXulLkZkfwOFKr87TAjCnNwNQml-v5SYem9SEQGIBNtq_DvrE3jnNHWvZzMu_dHsmzLJBwIUYttbjrusI29BDvX07G4v1ZKZzyZiD7FBS5NPpLAdmIPMdf21ixwaASUjZGGxzOON2MGDAjwwLpq3Em-xliRIoHvrOwDO82cTvcOLWXBIt5inqBsP-JLS2nNeSEGOStwODV7BjYXBNymphyk91j4ji45TNjeHzxzRF-1fvAC_wIO7IcNLu00ky0hNq-t8tYmZupw40nJXmrxcGZcmrUyAft7Bck0MGzEAFuksUBwBwooPhGG_MfN2ww5OVccZyhQLIY3dBVPTtU05oLo7wg2h0uAqWrnGDt5L2ew4E9oAiOv0-sVyF4vzHV30kezoQ7o2BK3vfZFLXgVNVjMBk2LRzkFylWmmToP2TRF01QZgt7OgtY9SZC5aocn_l2JTbcbmNtPn6iA3Opl8BaIrbpqGHIlAw1jWTbC8fjXUlo3CH6xkUtGhkRG_p8LlEgkttBHGjOcDPvlxa1CGqak5TQBARnRgTBvgCxlznJz20vX7mjgAnqp3KTeyPLjXaWIKf3yi866ehnH_39jbVIT00n0cZWu72xjQB_FC_hJXvkqjMGGoQ;https://cdn4.telesco.pe/file/pz0v1wHyehX_vUQu1wAkvlHjL30vi5V5as9Cd9KPVkuSp7zLUv2tB9dBuuB3HrgjYZAYuGWGOq5pVY4HtZY6DWmDlW4rkNxMRXWLzlxJvJPwv4bLG-puq5-ViF4YQr6Jd8JGs9ORFvMqxTvRt9dLus7Rvqrr7KRTI3Q0QwIt5AXwV7HeMqhHmzO8QgGV5R1ntu-EK4D-uVPIBh7XruiemaWrkqVNIPBH7BozvvfRoMGhBseskEKTD-am8QvqILWct9MQ0ywiTEeArJCAXd9aUewMmXk6k0AK2aokB83JfZMQTP62LJyXHyPmd5W-Mu-Synxih14TNRudXhQ7q2EQ_A",
     "Document_Title": "",
     "Has_Media": true,
-    "Published_At": "2026-12-21T13:27:12.824027+00:00",
-    "Scraped_At": "2026-12-21 22:27:16",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Published_At": "2026-12-21T13:45:06.972991+00:00",
+    "Scraped_At": "2026-12-21 22:45:10",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "43044631746d3414"
   },
   {
@@ -352,8 +289,8 @@
     "Document_Title": "",
     "Has_Media": true,
     "Published_At": "2026-12-21T12:03:28+00:00",
-    "Scraped_At": "2026-12-21 22:27:16",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:10",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "97233651e67979a1"
   },
   {
@@ -372,9 +309,9 @@
     "Media_URLs": "https://cdn4.telesco.pe/file/2bb578bd74.mp4?token=mBFKE6O_Dcg__8rXd64jKWJ1L29CU2aeJRwtxoTPXnviyzr6yx1xO1EAbtpk76mJQoX8cZspihJ8u18gMIvH8fgYpoCPEORg9UwmSXZKoR5jZXtrvAY5zL6cNislhc5w50qXW_mbDwBqQIB_uLNT1YcNaRSqL1n-h22_SYlnAN9YST2CtDV6jmBKYj8Rt12ZiNleyMB5CUZAgoRI-HD_62JncXNL0IlEabkWgcdBEY9wfuXx2XCtQvVguzFd1WYwyGvC2_y_EaGyGCK4aSSVdCKB32FczefOVrA316wlf63bVkrw8wMr8hdvWjyriXJHiBKxbNS0glp_ggQrWM4sXC5n7zpb-aJ3yPk3WAB7qoSNToMLkXO8YHMqDwzndqCzRmU97ubi_Y6-XmWUvWFOaYe0LLqqvikIYeBDIROcn1MMa78wUBBfZif1T88I-HpH5ORnGwXDHGyZWuCxvVjMFjtwE2pQsZyMRpGoIAc577NpsBxxqgcGg50gaJhICxFUqempcntyq8eofm3ixTTVxDPIcrYBbuVDDjCXGVvLV0VMXxFlaOwvGWEBO1un5p_UkcpDvi-DSFcCoX8f_whuxl71npgig0FshrJPjy5_eFckpfGwJGhTGBs_dlqU9Efovmw7A4XR_DQeapwz0UD2zYwm4d9GWiKlz0bBUHkqAgM;https://cdn4.telesco.pe/file/Dvytn_6ASyl1WSScoMxk6Tr_JsPk7d5HK_CzlmOWdpQnwC011NkTCk4Qzsg6Py9FBOL4PXcWMcuIRs-gQpd6wKnMzXdHQZZb_LAOJ3jH9QteGSVZQfCt7zXWLVwn-V5XgHGkRPGLb1UvRjPkdVDG9AbvdkjT2-Hiv7jo_plgJNx58jNfIluDTruZv0LhHEZWSO7TKrNrgfpggjt2v4dAq7te2jbQHYUeqjgHNPp95MnjR6Rtd8cAwq7J4NImqfQ0kpxoY7UgPDd-xdMr8yvgi9tosJYn-X6nEII8Rf8yIeKXByRmelxnLMH31SVSe1HmZ3533S8KOlQv042XqEnOsA",
     "Document_Title": "",
     "Has_Media": true,
-    "Published_At": "2026-12-21T13:27:12.824027+00:00",
-    "Scraped_At": "2026-12-21 22:27:16",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Published_At": "2026-12-21T13:45:06.972991+00:00",
+    "Scraped_At": "2026-12-21 22:45:10",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "cfa03c5a4e0f171c"
   },
   {
@@ -394,51 +331,72 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T12:36:15+00:00",
-    "Scraped_At": "2026-12-21 22:27:16",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:10",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "cf7a03e547457240"
   },
   {
     "Source_ID": "telegram_osint_public",
     "Signal_Class": "online_information_environment_signal",
     "Verification_State": "UNVERIFIED",
-    "Region": "Iran_IRGC_Proxy",
-    "Channel_ID": "@sepah_pasdaran",
-    "Channel_Desc": "이란 혁명수비대(IRGC) 관련 공개 채널",
-    "Issue_Tags": "Iran_Nuclear;Middle_East_Energy",
-    "Source_URL": "https://t.me/sepah_pasdaran/218769",
-    "Message_Content": "☑️ واکنش بقایی به اظهارات امارات علیه ایران: طرف سنگ ریزه‌ای به دریا انداخت و احساس کرد که طوفان به پا کرده است ‎ ✅ @sepah_pasdaran",
+    "Region": "Ukraine_Live",
+    "Channel_ID": "@UaOnlii",
+    "Channel_Desc": "우크라이나 현지 실시간 속보 채널",
+    "Issue_Tags": "Ukraine_War;Baltic_Security",
+    "Source_URL": "https://t.me/UaOnlii/138494",
+    "Message_Content": "У Китаї вперше за 11 років виявили небезпечний та смертельний коронавірус MERS — одна людина вже померла, — ВООЗ 📍 У місті Урумчі підтвердили три випадки зараження. Усі пацієнти старші за 50 років та мають хронічні захворювання. 📍 Ніхто з інфікованих не залишав межі міста та не контактував із відомими носіями вірусу. Джерело зараження досі невідоме. 📍 ВООЗ не виключає, що вірус міг непомітно передаватися між людьми. Під медичний нагляд взяли 367 контактних осіб. 📍 Основні симптоми — висока температура, кашель, задишка та пневмонія. У важких випадках можливі дихальна недостатність та відмова вн",
     "Photo_URL": "",
-    "Video_URL": "https://cdn4.telesco.pe/file/dd07ca2a45.mp4?token=U3fWGA4X3pt-Q92D7F1TWRurCr5_Jn265n7XsB3KRfkvre5cwO50PMGbirF4YqY1ygWTtd6kNq9a_PJOlJaJZB1NBYwx4SkZPKvY8UXvqdz7JMee9hS_Fc445-QDeZw34Qee9eqTTqW2QuZ-1IzXOkkmUJ5rj5bAd8p8J2vlgUZmmy_M-MocKE954M7Uo0lHOBzBX2VN3Lm0d4WcTbhpRHyceDT645nElKKLERlL0nssx9UXAab3b5nMe1yURkkJCg3BFo7EYX3afb9po1_Xs277pqPa7QzNZRF7GjWVF4M628sygLwDIvwfn_BTIfyP9zM1IeIpPfvTqZl1NdFK4Q",
-    "Media_URL": "https://cdn4.telesco.pe/file/dd07ca2a45.mp4?token=U3fWGA4X3pt-Q92D7F1TWRurCr5_Jn265n7XsB3KRfkvre5cwO50PMGbirF4YqY1ygWTtd6kNq9a_PJOlJaJZB1NBYwx4SkZPKvY8UXvqdz7JMee9hS_Fc445-QDeZw34Qee9eqTTqW2QuZ-1IzXOkkmUJ5rj5bAd8p8J2vlgUZmmy_M-MocKE954M7Uo0lHOBzBX2VN3Lm0d4WcTbhpRHyceDT645nElKKLERlL0nssx9UXAab3b5nMe1yURkkJCg3BFo7EYX3afb9po1_Xs277pqPa7QzNZRF7GjWVF4M628sygLwDIvwfn_BTIfyP9zM1IeIpPfvTqZl1NdFK4Q",
-    "Media_URLs": "https://cdn4.telesco.pe/file/dd07ca2a45.mp4?token=U3fWGA4X3pt-Q92D7F1TWRurCr5_Jn265n7XsB3KRfkvre5cwO50PMGbirF4YqY1ygWTtd6kNq9a_PJOlJaJZB1NBYwx4SkZPKvY8UXvqdz7JMee9hS_Fc445-QDeZw34Qee9eqTTqW2QuZ-1IzXOkkmUJ5rj5bAd8p8J2vlgUZmmy_M-MocKE954M7Uo0lHOBzBX2VN3Lm0d4WcTbhpRHyceDT645nElKKLERlL0nssx9UXAab3b5nMe1yURkkJCg3BFo7EYX3afb9po1_Xs277pqPa7QzNZRF7GjWVF4M628sygLwDIvwfn_BTIfyP9zM1IeIpPfvTqZl1NdFK4Q;https://cdn4.telesco.pe/file/HCRvX5MsnilXGw0YpCZGzqcSUmUlUlogzgjUMfkZc0FtEd37mRb0P9Sro_mPMgu3eUT1k16c_XRx7ZI5Krpa-3nIbntagzsBQoqrcxPVUisUHySotBKzXUNhERRW0g9KJG9GJzO0Uu5uG--3MZiu73wgNbeWaRX8j2JqNZdUOCCJ030ZPIQ-g6UbvhtD0EYoxuMTYmlld__pR_00UyIgR14J_5OSRVvdj_EdEvhuXL9l2CojvvOvTq7c6UiNCohC31U6zoFcI4Mko6gaBW1BeyNuH2Cet-vCd_bGO5EzxyRURlxMElyMUJ8wnv2bVQ-ZOaGkAC0uCx7OJBWhL70hLw",
+    "Video_URL": "",
+    "Media_URL": "",
+    "Media_URLs": "",
     "Document_Title": "",
-    "Has_Media": true,
-    "Published_At": "2026-12-21T13:27:12.824027+00:00",
-    "Scraped_At": "2026-12-21 22:27:17",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
-    "Content_Hash": "fb12bcf6209613fe"
+    "Has_Media": false,
+    "Published_At": "2026-12-21T13:28:48+00:00",
+    "Scraped_At": "2026-12-21 22:45:10",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
+    "Content_Hash": "b717191be13681c1"
   },
   {
     "Source_ID": "telegram_osint_public",
     "Signal_Class": "online_information_environment_signal",
     "Verification_State": "UNVERIFIED",
-    "Region": "Iran_IRGC_Proxy",
-    "Channel_ID": "@sepah_pasdaran",
-    "Channel_Desc": "이란 혁명수비대(IRGC) 관련 공개 채널",
-    "Issue_Tags": "Iran_Nuclear;Middle_East_Energy",
-    "Source_URL": "https://t.me/sepah_pasdaran/218770",
-    "Message_Content": "☑️ بقائی: علت حادثه ملارد در دست بررسی است سخنگوی وزارت امور خارجه: نهادهای مسئول پس از تکمیل بررسی‌ها و جمع‌بندی نهایی، درباره حادثه ملارد اطلاع‌رسانی خواهند کرد. ‎ ✅ @sepah_pasdaran",
+    "Region": "Ukraine_Live",
+    "Channel_ID": "@UaOnlii",
+    "Channel_Desc": "우크라이나 현지 실시간 속보 채널",
+    "Issue_Tags": "Ukraine_War;Baltic_Security",
+    "Source_URL": "https://t.me/UaOnlii/138495",
+    "Message_Content": "Долю українських судів вирішують за кордоном, а відповідальність залишається в Україні, — Власенко Нардеп Сергій Власенко в ефірі Radio NV викрив головний абсурд судової реформи: українських суддів відбирають міжнародні експерти, які не знають української мови, не читають наших законів і навіть не приїжджають в Україну. Політик неодноразово запитував у представників Єврокомісії, як іноземці можуть із Відня чи Литви оцінювати знання українського законодавства кандидатами , але жодної логічної відповіді так і не почув. «Хай обирають суддів Герої України, які отримали звання Героя України на фрон",
     "Photo_URL": "",
-    "Video_URL": "https://cdn4.telesco.pe/file/b54f35a9a3.mp4?token=fgpCMvVsC7i3dGcpKs25SG3g4krvHuTBh-lOutaDnDRfJ3BcXgDs-oMSjjIjDmfAWLjrrcBr_HD8aBzsldzmmcdP2IBU1dntp7u0o_ZkrrrDoXe1enp6NfGuYQFXcq2EesNYNUaWMNXm2ucoEc57lHtRQV1IkVw9-Oss9539YAX-ZRz725obbsfxwnRQStqwZx5wWGuNv6anCwnSwsljndLALtEE69NF84eC_phUu82TA4myXptB9H0hR6zk4uKErTo_FBfY5XdUtcOdejIiP5Rhe6t5EIOEY-ogIGa62z4G8f_A19wh6PLMhPEphWBNT6bcu5Ono-LYtocyLs7O-g",
-    "Media_URL": "https://cdn4.telesco.pe/file/b54f35a9a3.mp4?token=fgpCMvVsC7i3dGcpKs25SG3g4krvHuTBh-lOutaDnDRfJ3BcXgDs-oMSjjIjDmfAWLjrrcBr_HD8aBzsldzmmcdP2IBU1dntp7u0o_ZkrrrDoXe1enp6NfGuYQFXcq2EesNYNUaWMNXm2ucoEc57lHtRQV1IkVw9-Oss9539YAX-ZRz725obbsfxwnRQStqwZx5wWGuNv6anCwnSwsljndLALtEE69NF84eC_phUu82TA4myXptB9H0hR6zk4uKErTo_FBfY5XdUtcOdejIiP5Rhe6t5EIOEY-ogIGa62z4G8f_A19wh6PLMhPEphWBNT6bcu5Ono-LYtocyLs7O-g",
-    "Media_URLs": "https://cdn4.telesco.pe/file/b54f35a9a3.mp4?token=fgpCMvVsC7i3dGcpKs25SG3g4krvHuTBh-lOutaDnDRfJ3BcXgDs-oMSjjIjDmfAWLjrrcBr_HD8aBzsldzmmcdP2IBU1dntp7u0o_ZkrrrDoXe1enp6NfGuYQFXcq2EesNYNUaWMNXm2ucoEc57lHtRQV1IkVw9-Oss9539YAX-ZRz725obbsfxwnRQStqwZx5wWGuNv6anCwnSwsljndLALtEE69NF84eC_phUu82TA4myXptB9H0hR6zk4uKErTo_FBfY5XdUtcOdejIiP5Rhe6t5EIOEY-ogIGa62z4G8f_A19wh6PLMhPEphWBNT6bcu5Ono-LYtocyLs7O-g;https://cdn4.telesco.pe/file/D6D5oddTo6pK9KGEBb7i1s6PUH8eLe-WvVgOC7rEolWfoeiwLLpMzTZdKXvIqX9_ctHQoSti5l6yQZeppAeQu5HI9DYcJkWWbg6JJMGFypa2mUG0s2YrE9TybMkYOPBIPkwncGmHRwCq7EcgZmke4XSD8rg1_oLy99EcqUs90MpYQOARTGg0a1uteDzMR9sqsyRUtepuItWZCcPFLt31_ROuxPRllOTAQ7Rc6ZtqD7EasqkrEfJx50SRxOEmwRCkFCYaRR-qojGOO1d_OK4c3LQbkGk3i2D1gpkyg41ck1PzylcpjyYS9ZmbIhZR61d_gOZdFLCx9X2JjffBPgb9BA",
+    "Video_URL": "https://cdn4.telesco.pe/file/f549b75f58.mp4?token=ZpS714KPycAsEjZlZnYDc4iFNPJruaocxSD1ZNC4GF0sYZTLC70KGbdCuGN9EOV8wBU_VEZpXp54JjmQRORQzyrOCaQHjp9w3JEfkfHJ-20mQnOfWYGMTHd_2WH-2QxxOFY7-ggNzMMWfc4oNnn7XGrwVhlDlg8RK1yy5MDfzg08eGPnAySRNeYB4g9VHNhfYVK8K3kLNZKuo7NtCZWJTntjsNj8qP_kpDyop8460rPPNb9QsTXSCss3iIyV96rDDxEbKMkFGeb8y7Ihv9MZuW49iJJd_RzaNUkxyGEdXhHiKadF20ifME_ZB_GFFI_XWhVGsJnegbq2OtseiWPZzVv0QNZBX8I_bE92MOoDgRIN1UwlfEDA8RVdTZewiR-v8KW2j5-k0IWSzGGKAW3kBG3cIC9Rtee2Me6_Ok_K8eMOS3zD6B5FTdYfyNvCtEngpVz55RGnrLeRPlLs-DLPQdJWlvhgbWaxyK9--zcYoOdpY_z1U0D_upLVHaRf5ESlip5XXtQ83S0DnFoljICh6qtAdC62rbLEn6eybUFM-4FATPCwK6nwea-sQpV80G81DL0BZOKv6dAZipywBLsj3p1qjD9fvziHSKTDzOHcA8EUYdsfQ2JY0dxWNNxz9DWibJbQqbrTogkDmlUP0E7yPSsubenIZF2e3RLzQn2HsV8",
+    "Media_URL": "https://cdn4.telesco.pe/file/f549b75f58.mp4?token=ZpS714KPycAsEjZlZnYDc4iFNPJruaocxSD1ZNC4GF0sYZTLC70KGbdCuGN9EOV8wBU_VEZpXp54JjmQRORQzyrOCaQHjp9w3JEfkfHJ-20mQnOfWYGMTHd_2WH-2QxxOFY7-ggNzMMWfc4oNnn7XGrwVhlDlg8RK1yy5MDfzg08eGPnAySRNeYB4g9VHNhfYVK8K3kLNZKuo7NtCZWJTntjsNj8qP_kpDyop8460rPPNb9QsTXSCss3iIyV96rDDxEbKMkFGeb8y7Ihv9MZuW49iJJd_RzaNUkxyGEdXhHiKadF20ifME_ZB_GFFI_XWhVGsJnegbq2OtseiWPZzVv0QNZBX8I_bE92MOoDgRIN1UwlfEDA8RVdTZewiR-v8KW2j5-k0IWSzGGKAW3kBG3cIC9Rtee2Me6_Ok_K8eMOS3zD6B5FTdYfyNvCtEngpVz55RGnrLeRPlLs-DLPQdJWlvhgbWaxyK9--zcYoOdpY_z1U0D_upLVHaRf5ESlip5XXtQ83S0DnFoljICh6qtAdC62rbLEn6eybUFM-4FATPCwK6nwea-sQpV80G81DL0BZOKv6dAZipywBLsj3p1qjD9fvziHSKTDzOHcA8EUYdsfQ2JY0dxWNNxz9DWibJbQqbrTogkDmlUP0E7yPSsubenIZF2e3RLzQn2HsV8",
+    "Media_URLs": "https://cdn4.telesco.pe/file/f549b75f58.mp4?token=ZpS714KPycAsEjZlZnYDc4iFNPJruaocxSD1ZNC4GF0sYZTLC70KGbdCuGN9EOV8wBU_VEZpXp54JjmQRORQzyrOCaQHjp9w3JEfkfHJ-20mQnOfWYGMTHd_2WH-2QxxOFY7-ggNzMMWfc4oNnn7XGrwVhlDlg8RK1yy5MDfzg08eGPnAySRNeYB4g9VHNhfYVK8K3kLNZKuo7NtCZWJTntjsNj8qP_kpDyop8460rPPNb9QsTXSCss3iIyV96rDDxEbKMkFGeb8y7Ihv9MZuW49iJJd_RzaNUkxyGEdXhHiKadF20ifME_ZB_GFFI_XWhVGsJnegbq2OtseiWPZzVv0QNZBX8I_bE92MOoDgRIN1UwlfEDA8RVdTZewiR-v8KW2j5-k0IWSzGGKAW3kBG3cIC9Rtee2Me6_Ok_K8eMOS3zD6B5FTdYfyNvCtEngpVz55RGnrLeRPlLs-DLPQdJWlvhgbWaxyK9--zcYoOdpY_z1U0D_upLVHaRf5ESlip5XXtQ83S0DnFoljICh6qtAdC62rbLEn6eybUFM-4FATPCwK6nwea-sQpV80G81DL0BZOKv6dAZipywBLsj3p1qjD9fvziHSKTDzOHcA8EUYdsfQ2JY0dxWNNxz9DWibJbQqbrTogkDmlUP0E7yPSsubenIZF2e3RLzQn2HsV8;https://cdn4.telesco.pe/file/M-rsCiDzewenixr68HxL6BnbTCRcm5mvDUbzQLp7bwRqrs5h36YycS991XTYue9LcFybplGJDpytTgLtWLnbL4io_m1lneMoCtfitIPnxpLofBHBHTZz-4eKAHEKL2rsAMP-A-_Y1cWIw_9k2pkKphTzK1MtF8qCB7gt-7aEXEdzcllKWD-JrkJf9iVkpXnwPGHIU2FcwQD9C1kCSz7teYZwz-cVO8RUrrY70nwBFK180KESvXKViAvH43HCt2ryKQjALIqA0DcSMIspf6fHq-1Xw3vPUwqsNeTMmftndEQzkxvZxY2tnqlr6V_iha59lUojvK8BB6hK5GZaPBTC3g",
     "Document_Title": "",
     "Has_Media": true,
-    "Published_At": "2026-12-21T13:27:12.824027+00:00",
-    "Scraped_At": "2026-12-21 22:27:17",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
-    "Content_Hash": "2faa9caba0f819aa"
+    "Published_At": "2026-12-21T13:45:06.972991+00:00",
+    "Scraped_At": "2026-12-21 22:45:10",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
+    "Content_Hash": "08cb847eae773a5e"
+  },
+  {
+    "Source_ID": "telegram_osint_public",
+    "Signal_Class": "online_information_environment_signal",
+    "Verification_State": "UNVERIFIED",
+    "Region": "Ukraine_Live",
+    "Channel_ID": "@UaOnlii",
+    "Channel_Desc": "우크라이나 현지 실시간 속보 채널",
+    "Issue_Tags": "Ukraine_War;Baltic_Security",
+    "Source_URL": "https://t.me/UaOnlii/138496",
+    "Message_Content": "Нові «Месники: Сходження Доктора Дума» зібрали майже $1 млрд лише за три дні прокату: фільм показав другий найкасовіший старт в історії кінематографа, — Disney 📍 «Месники: Сходження Доктора Дума» зібрали $975 млн за перший вікенд: $365 млн у США та Канаді й $610 млн у решті світу. 📍 Фільм побив історичні рекорди стартових зборів у 28 країнах. 📍 За попередніми прогнозами, загальні збори фільму можуть сягнути $2–2,5 млрд , а за оптимістичного сценарію — наблизитися до $3 млрд. Топ-5 найкасовіших стартів в історії кіно: 📍 «Месники: Завершення» (2019) — $1,224 млрд. 📍 «Месники: Сходження Доктора Д",
+    "Photo_URL": "https://cdn4.telesco.pe/file/Z3f0QvBUU3SeuKokxMO3bz6Jza112NYuU1IrjdyADrQedmZAa2UVl0-bG9XayQZMShvUxWVASoCfvJjy13uA-e6RA-A7ouiLyyvApv_BF4kwI0E_4eB2GEjXh6ka-Nq7DMR5SUMUzfcaV45ck1ZlsYyQ6JpP3ef6xLeRkyKWQZ6SDakVgU3pny9z5GLZkCpKfsJ9R1fumrYe4LkAjX0cOhH0DltC8PFAVJyYTwvBo_OdNBzarpMMDiX7MlQEuu-HiO1mxm8R3f8G1yoR6l6VsqEU0hzOJASX2OezydqJbwCk77GYsJI-4bJbuiW0YhQ0RvM5aSWFGKjUNt8aPIl9Tg.jpg",
+    "Video_URL": "",
+    "Media_URL": "https://cdn4.telesco.pe/file/Z3f0QvBUU3SeuKokxMO3bz6Jza112NYuU1IrjdyADrQedmZAa2UVl0-bG9XayQZMShvUxWVASoCfvJjy13uA-e6RA-A7ouiLyyvApv_BF4kwI0E_4eB2GEjXh6ka-Nq7DMR5SUMUzfcaV45ck1ZlsYyQ6JpP3ef6xLeRkyKWQZ6SDakVgU3pny9z5GLZkCpKfsJ9R1fumrYe4LkAjX0cOhH0DltC8PFAVJyYTwvBo_OdNBzarpMMDiX7MlQEuu-HiO1mxm8R3f8G1yoR6l6VsqEU0hzOJASX2OezydqJbwCk77GYsJI-4bJbuiW0YhQ0RvM5aSWFGKjUNt8aPIl9Tg.jpg",
+    "Media_URLs": "https://cdn4.telesco.pe/file/Z3f0QvBUU3SeuKokxMO3bz6Jza112NYuU1IrjdyADrQedmZAa2UVl0-bG9XayQZMShvUxWVASoCfvJjy13uA-e6RA-A7ouiLyyvApv_BF4kwI0E_4eB2GEjXh6ka-Nq7DMR5SUMUzfcaV45ck1ZlsYyQ6JpP3ef6xLeRkyKWQZ6SDakVgU3pny9z5GLZkCpKfsJ9R1fumrYe4LkAjX0cOhH0DltC8PFAVJyYTwvBo_OdNBzarpMMDiX7MlQEuu-HiO1mxm8R3f8G1yoR6l6VsqEU0hzOJASX2OezydqJbwCk77GYsJI-4bJbuiW0YhQ0RvM5aSWFGKjUNt8aPIl9Tg.jpg",
+    "Document_Title": "",
+    "Has_Media": true,
+    "Published_At": "2026-12-21T13:43:43+00:00",
+    "Scraped_At": "2026-12-21 22:45:10",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
+    "Content_Hash": "ea9223c15e5df933"
   },
   {
     "Source_ID": "telegram_osint_public",
@@ -456,9 +414,9 @@
     "Media_URLs": "https://cdn4.telesco.pe/file/0b5be83894.mp4?token=amWT3eWUMKNxQrJBqbPa9sJy_TeJZ9tVbPdJUbV4GA7HOY2ENnn0jYx_40HsIKqSOkSODOohdk4bLSGaI8JDXAlDqVWeVLcKBqLZKI7w_Fy-kTXUVzgmpfuY6ryijuH61xcBbINHSjJ1xvMGb6zwUM1lfVyT2rpfF00YwX28_766V9p1XMVzpBcGpqLid2ikakJuQYzOz1eBVQZojyQY4v53xhUIjvFtoSH5TORKNVwAzgWZknJ-he9mkz1KYhPVeiW6X-IxqNzr_9GT82PDcq_6qh-DjFzBSr-RJMBBP1xN5tTtQ21_hFUsh43K6iVwk7SUA9664CSa8J1JzbLNyQ;https://cdn4.telesco.pe/file/fglk3cKHVqxI6JofLHbeQM_QjkxH3ISSWKC1i-pcII7Z2Pa-dV5llzk2eQfctFCbbuUiwK10rg4dfRwRRRL1rDZQy-UbvOPnJpUT1XNHz1FTjIXuZf8Ep_pGOu-q6Mb4svE3T4PAqUtnwXDfz5iVToQ-gOXCZ7CWSAcQKV5Wv0DHrt7YWX0hjY7RkonHvIdOeYxJHEglJ7jhG55-l9QOWkFKjENxkqjEft-hvb1-u5bdDymxHf4yxSO38fFPLs7OyY42L3bURNjYSCAlB28S44Hrd2FLIRNRFvgvSlBwlKsFQx8b8GS0du-ana2mj3yy9vNRbvsobCShS1foj98M7Q",
     "Document_Title": "",
     "Has_Media": true,
-    "Published_At": "2026-12-21T13:27:12.824027+00:00",
-    "Scraped_At": "2026-12-21 22:27:17",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Published_At": "2026-12-21T13:45:06.972991+00:00",
+    "Scraped_At": "2026-12-21 22:45:11",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "ce56c74b7e4201db"
   },
   {
@@ -478,8 +436,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T09:05:18+00:00",
-    "Scraped_At": "2026-12-21 22:27:17",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:11",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "3e907e1ba707c5fa"
   },
   {
@@ -498,9 +456,9 @@
     "Media_URLs": "https://cdn4.telesco.pe/file/0b6c25f1c2.mp4?token=Q-wQJ3yem7OHFts7_MQNwVDodfN5HbGgIs1XC5RC6IGGUQJTutupV555OcZBvpfHUyBavIfRWeEB3FTwMrk4zFuxVH287e8kkUbx_5j2u-zb16dBTTv_oh0L2azRG55meukCyUgnd96YeS4RpJUxh-L0RRgUBIdcZDlXYlTFSstuA4nUdT-yVxAWslqt1Q50xa1uxAx1O65SDnITNvnBx5UvCZZ97Z4VmK85gMlh0z4wTwuz1Pt7PDep4AF-F6dMkrsbiQ0hIv1P98k1Vq4MwLd-I3JhlqJB9sSLAynSHX9uycfNzNfBMeiKSKwTAtqXY90GmhTAcAuZSvgnnZ3dK3-DJaDi8TdHuMiWRg91Rssih7qIlyN8BiTRaFILW08X6_9X-KfilJnZF_oR-Gm07J_hCaL-MxxrNGbCjqrJ7itZvYhDHKlb2v_k3aOXlT0LJ1xvZsODHre5EngFX7C7i64y1o_oq_0g-HKF0ZThFwvoaAC1kJhLIWVhw9J_T9nyDuGEsi5gfB4tjfk7m4bgxbwf9WEA4ZGJKxsTXWXT24wh8-LUjIpz2z4-7v65Y4Lx7iaK0HrflJVbOCP814P82rCvzthsW-gNRPclW-MavPyegn7YRtny7UcailsldJuaBjk0jHUHb1YER1vpKJqgfGe4fBQ6uUsnwGhmRvH5Xho;https://cdn4.telesco.pe/file/k-PooTZnoUjfLnwYSP7Ku-vPlKX5QrWuG5DLsiVshJae0gQodoWijjpTpk8xLOF95zh6ptjaWCzLRUDmFj2dmNGRluwPeLgWFsfYrztW8bKWgiNAKpSTkbsijklKvpBYNyZeft4CzFXxL8Q1YaDpGZnSjQ9ZwAZ88yGpCD-_AjZs7MMy2ROfp1vVC7xkKaFKa1YgUMwGYMp-PVSWeDlVxViPHKfqvb9tY-mdo_PS3Kr6dP5GckSt_O5K6sjwnDc2YnClCYcLnDKsfGOsu6TibXCE5lditsMEriH6vQq71wtuxV4aLQ7AL-Ry9cczKnUxr9AzBg_8LxfeqQ_6KhsVyA",
     "Document_Title": "",
     "Has_Media": true,
-    "Published_At": "2026-12-21T13:27:12.824027+00:00",
-    "Scraped_At": "2026-12-21 22:27:17",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Published_At": "2026-12-21T13:45:06.972991+00:00",
+    "Scraped_At": "2026-12-21 22:45:11",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "fb12e947ef0abfed"
   },
   {
@@ -520,8 +478,8 @@
     "Document_Title": "",
     "Has_Media": true,
     "Published_At": "2026-12-21T11:01:38+00:00",
-    "Scraped_At": "2026-12-21 22:27:17",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:11",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "acbeb9cc64fab75f"
   },
   {
@@ -540,9 +498,9 @@
     "Media_URLs": "https://cdn4.telesco.pe/file/0948b4d18a.mp4?token=stBSbWoBh3ylgNcS8f8wFVOJ7iZILe0D65UnNndO-MnH0qChh8P_tlfQanzUsNrR2b4IvUkwtV_u5_Cu6f5Uy15Oqk3muYsGbQ4oZxMx-u6LW-89WK_6Sq2nslcRmLwbE_-cNWoTnuvQQ9EGrRs7DZYTbWdg86ct2tz-SbGVUM2vUQdKRSYcDcgEYZUpo-4m1XtQDRd2VgEGEoEoqewD3W03Org9NZGM7RzQ7wXbWjorZUarOVcEhgKO0nsgpmHx27QU7jcfOJVjMXojERn_yJ_dVbv-WQUnsLdmO88VEXNOdz7iWJ6hE_VouVJJxUaPXXg70SySZT-S1ZW1qGnSig;https://cdn4.telesco.pe/file/ggiFK1KhhWlr-99J5gqlQss1vKBEYUiAL31XG-Zs08B4Gu_H3U2-i5OHDItunHpoxt0AdEvEy1wA6RoLb-wu8I1m5AvpJ1YgSaVLV2uv7bkvDQyQ1PlKChLq7NyiChIYTFcGcCauivr_b7o4DivgwOK3UnB4SgdBppVNeEoV06QwjG2o_Q8vR9VxB64okQSugbV1H4elIK4Sh-VvYnXRjlbhRdubry19p3OBKsSsbcJzmpVX8RXCW5ZrAY-baa-ITa5-YPbAwo5ubOKbugrb5vXyQOZ_tmblpqcnXH0Ar4zjgcveKzzSO8KQP1iqqBMn-B4teZkZ7YFSaQAu8-tatg",
     "Document_Title": "",
     "Has_Media": true,
-    "Published_At": "2026-12-21T13:27:12.824027+00:00",
-    "Scraped_At": "2026-12-21 22:27:17",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Published_At": "2026-12-21T13:45:06.972991+00:00",
+    "Scraped_At": "2026-12-21 22:45:11",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "bf37af9c4a8b89b6"
   },
   {
@@ -562,8 +520,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T11:41:02+00:00",
-    "Scraped_At": "2026-12-21 22:27:17",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:11",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "9a5490a372f05d2d"
   },
   {
@@ -583,8 +541,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T12:11:56+00:00",
-    "Scraped_At": "2026-12-21 22:27:17",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:11",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "ae70fe188b277d1c"
   },
   {
@@ -603,31 +561,31 @@
     "Media_URLs": "https://cdn4.telesco.pe/file/508d448e18.mp4?token=OYWebEC5vh3kX5EukB1t9UpndaKIs61TKPseIWciFjfkksr6Sm0hLMvMLUG3kcxOVWrrTYepU0gMbv4DGaknSnBqZE9P6qMHgrs6kVHzXFGgFlnO8Z1xngNo3UJ4ryQUp9BJQS3lX45G96FeOLMF-gheZyKKsqtsZLI1ioDFQeCw1MLNsOdfP9BKpcrxaf1YMVnCKDUIYIPkzXu-wIVQoATu2SWKsdAJhWJnxdTsqltVLteluB4y0PEo4t8P8txN6UzOAevJN6ovnoqtIsz-MFnBJzx_-hMcp8KlwVz2et_sFoWp_hcXTn2OmbVZj1c2HmUgsx8IWNr2lbqgqs3CCw;https://cdn4.telesco.pe/file/d0MjFIl0cRNLouXbSamLKgQdzKBAvggMVF4wn6pJNSJc396QLXGcSYFpAlWmIGx5X3MOJ5o4TkCpGgWaxQgt9jbykXVi6RBNw0BTT_UOE0KXFfJ5K_9_Y4VhtYCoVz2t-JN_AqnN7FJ1Ed2-AmG89r-FPfGvLJTijMz7j_x_DLdDWl0bJo-WN3oTT03GAlzmyCLwCeuWMC51exw_3r7nHSB8_xIwYrjlztNtqpEgx9fE31kIPXPHyLsAEPvBnehkKl0UAPWlTyRSyoG8_ocDow6PR3UDMGvzRGy-bzeFNUv68Y1sLOyfI-pF_fJuly9IrdUYOLpdcTnIVDAvAWC3zQ",
     "Document_Title": "",
     "Has_Media": true,
-    "Published_At": "2026-12-21T13:27:12.824027+00:00",
-    "Scraped_At": "2026-12-21 22:27:17",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Published_At": "2026-12-21T13:45:06.972991+00:00",
+    "Scraped_At": "2026-12-21 22:45:11",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "4d4296f034ee6a41"
   },
   {
     "Source_ID": "telegram_osint_public",
     "Signal_Class": "online_information_environment_signal",
     "Verification_State": "UNVERIFIED",
-    "Region": "Saudi_AlArabiya",
-    "Channel_ID": "@AlArabiya",
-    "Channel_Desc": "사우디아라비아 알Arabiya 공개 뉴스 채널",
-    "Issue_Tags": "Middle_East_Energy;Israel_Palestine",
-    "Source_URL": "https://t.me/Alarabiya/172598",
-    "Message_Content": "\"خلصت الحدوتة\".. من النوبة إلى عرش الغناء حكاية محمد منير حتى الرحيل https://ara.tv/qhvqx",
-    "Photo_URL": "",
+    "Region": "Iran_IRGC_Proxy",
+    "Channel_ID": "@sepah_pasdaran",
+    "Channel_Desc": "이란 혁명수비대(IRGC) 관련 공개 채널",
+    "Issue_Tags": "Iran_Nuclear;Middle_East_Energy",
+    "Source_URL": "https://t.me/sepah_pasdaran/218781",
+    "Message_Content": "☑️ ارتش: یک پهپاد MQM-۱۷۰ در غرب تنگهٔ هرمز منهدم شد ‎ ✅ @sepah_pasdaran",
+    "Photo_URL": "https://cdn4.telesco.pe/file/aE7GFbgjwtz9_WNYBrFCXdSVs_pgFCfTCSnYCnP1HtSAoRZxsS-zlsKRPmN0fKtQ2NoXwOy7i4T6WBlmXZJNplGhJPhNhJXqqcklA-0rZOzluNVuo1rUe3J2iuc9Ky_DpCojSAnkYMQimnXaQI3M_vSZslBAGPQi_qAuoyoMqycHhEVEPsml6qehzq1PU4CcRnyAs3P1_kQdzQrK5xgQlrSjr5arvuBJjWDjFvia0DFBHOD-y0DzrBZjCIyN8Wd-ZeItqaLXR_5XRewXod7d1HQ2J9-LgMdGtxN2hT_8V6jApM5fTXBQxi8Q2WvoXXAzOHvEm4z4RZAGDyQvdz7t0A.jpg",
     "Video_URL": "",
-    "Media_URL": "",
-    "Media_URLs": "",
+    "Media_URL": "https://cdn4.telesco.pe/file/aE7GFbgjwtz9_WNYBrFCXdSVs_pgFCfTCSnYCnP1HtSAoRZxsS-zlsKRPmN0fKtQ2NoXwOy7i4T6WBlmXZJNplGhJPhNhJXqqcklA-0rZOzluNVuo1rUe3J2iuc9Ky_DpCojSAnkYMQimnXaQI3M_vSZslBAGPQi_qAuoyoMqycHhEVEPsml6qehzq1PU4CcRnyAs3P1_kQdzQrK5xgQlrSjr5arvuBJjWDjFvia0DFBHOD-y0DzrBZjCIyN8Wd-ZeItqaLXR_5XRewXod7d1HQ2J9-LgMdGtxN2hT_8V6jApM5fTXBQxi8Q2WvoXXAzOHvEm4z4RZAGDyQvdz7t0A.jpg",
+    "Media_URLs": "https://cdn4.telesco.pe/file/aE7GFbgjwtz9_WNYBrFCXdSVs_pgFCfTCSnYCnP1HtSAoRZxsS-zlsKRPmN0fKtQ2NoXwOy7i4T6WBlmXZJNplGhJPhNhJXqqcklA-0rZOzluNVuo1rUe3J2iuc9Ky_DpCojSAnkYMQimnXaQI3M_vSZslBAGPQi_qAuoyoMqycHhEVEPsml6qehzq1PU4CcRnyAs3P1_kQdzQrK5xgQlrSjr5arvuBJjWDjFvia0DFBHOD-y0DzrBZjCIyN8Wd-ZeItqaLXR_5XRewXod7d1HQ2J9-LgMdGtxN2hT_8V6jApM5fTXBQxi8Q2WvoXXAzOHvEm4z4RZAGDyQvdz7t0A.jpg",
     "Document_Title": "",
-    "Has_Media": false,
-    "Published_At": "2026-12-21T11:36:26+00:00",
-    "Scraped_At": "2026-12-21 22:27:19",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
-    "Content_Hash": "978b64d23ffae19d"
+    "Has_Media": true,
+    "Published_At": "2026-12-21T13:39:26+00:00",
+    "Scraped_At": "2026-12-21 22:45:11",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
+    "Content_Hash": "dadd722575872a28"
   },
   {
     "Source_ID": "telegram_osint_public",
@@ -646,8 +604,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T11:37:57+00:00",
-    "Scraped_At": "2026-12-21 22:27:19",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:13",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "94044f4a08b89054"
   },
   {
@@ -667,8 +625,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T11:49:24+00:00",
-    "Scraped_At": "2026-12-21 22:27:19",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:13",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "82b8822d9bb29e64"
   },
   {
@@ -688,8 +646,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T11:58:24+00:00",
-    "Scraped_At": "2026-12-21 22:27:19",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:13",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "d4652a5d5a796f7e"
   },
   {
@@ -709,8 +667,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T12:09:58+00:00",
-    "Scraped_At": "2026-12-21 22:27:19",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:13",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "5c7b748a5cf53635"
   },
   {
@@ -730,8 +688,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T12:16:47+00:00",
-    "Scraped_At": "2026-12-21 22:27:19",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:13",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "c95ba766f42a4569"
   },
   {
@@ -751,8 +709,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T12:17:29+00:00",
-    "Scraped_At": "2026-12-21 22:27:19",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:13",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "90ff00484d608326"
   },
   {
@@ -772,8 +730,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T12:54:27+00:00",
-    "Scraped_At": "2026-12-21 22:27:19",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:13",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "a77a063ae6785ccb"
   },
   {
@@ -793,8 +751,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T13:20:47+00:00",
-    "Scraped_At": "2026-12-21 22:27:19",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:13",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "e3dcc00f4ebc0c83"
   },
   {
@@ -814,9 +772,30 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-21T13:24:12+00:00",
-    "Scraped_At": "2026-12-21 22:27:19",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:13",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "582d02fe33230ae0"
+  },
+  {
+    "Source_ID": "telegram_osint_public",
+    "Signal_Class": "online_information_environment_signal",
+    "Verification_State": "UNVERIFIED",
+    "Region": "Saudi_AlArabiya",
+    "Channel_ID": "@AlArabiya",
+    "Channel_Desc": "사우디아라비아 알Arabiya 공개 뉴스 채널",
+    "Issue_Tags": "Middle_East_Energy;Israel_Palestine",
+    "Source_URL": "https://t.me/Alarabiya/172608",
+    "Message_Content": "فجر اليمن.. مواجهات عنيفة بين القوات المسلحة وميليشيا الحوثي شرق تعز https://ara.tv/6fi8s",
+    "Photo_URL": "",
+    "Video_URL": "",
+    "Media_URL": "",
+    "Media_URLs": "",
+    "Document_Title": "",
+    "Has_Media": false,
+    "Published_At": "2026-12-21T13:39:21+00:00",
+    "Scraped_At": "2026-12-21 22:45:13",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
+    "Content_Hash": "975feaeda725b5ab"
   },
   {
     "Source_ID": "telegram_osint_public",
@@ -829,15 +808,15 @@
     "Source_URL": "https://t.me/army21ye/4269",
     "Message_Content": "بيان القوات المسلحة اليمنية بشأن تنفيذ خمس عمليات عسكرية نوعية استهدفت مصفاة الرياض وأبراج التقطير ومحطة الكهرباء التاسعة في عاصمة العدو السعودي الرياض ومحطة الكهرباء في جيزان ومعمل غاز الحوية في المنطقة الشرقية، وتحشيدات العدو السعودي في محافظة تعز وشرقي محافظة الجوف. http://t.me/army21ye",
     "Photo_URL": "",
-    "Video_URL": "https://cdn4.telesco.pe/file/cG9vcD_aZaWGLkT3yr8OqVpxby0iUxRb8vmkEpSGZb1and3GUaqAww3iIz9RZEtjOwJxu_ZTvQ70N4iJO7RG9zAzusNjkfKPLt408rX4Oav6Xmlrd6xWJkNGXyU-mRgkaCR2QQgyMN2dE0_R2kLgJ_5O8sgGBTfgMdtcuF1eRm_kJ1UXBmV2nKtqyj1AIswfnwrk5Dcp7gLY9t861gNl70bPH2JsQnZPJ8hcMjGC8NAZ3K2_amtQ2QTcYzOHe9h67SU990PZPGEZYvsCcbkiQGKU9c1d8g5xB1y7Z6L70ukpeQ_xUctEi4wLmJCSkoqkH2lmdnXlu1tMd-jH0NhLiQ",
-    "Media_URL": "https://cdn4.telesco.pe/file/cG9vcD_aZaWGLkT3yr8OqVpxby0iUxRb8vmkEpSGZb1and3GUaqAww3iIz9RZEtjOwJxu_ZTvQ70N4iJO7RG9zAzusNjkfKPLt408rX4Oav6Xmlrd6xWJkNGXyU-mRgkaCR2QQgyMN2dE0_R2kLgJ_5O8sgGBTfgMdtcuF1eRm_kJ1UXBmV2nKtqyj1AIswfnwrk5Dcp7gLY9t861gNl70bPH2JsQnZPJ8hcMjGC8NAZ3K2_amtQ2QTcYzOHe9h67SU990PZPGEZYvsCcbkiQGKU9c1d8g5xB1y7Z6L70ukpeQ_xUctEi4wLmJCSkoqkH2lmdnXlu1tMd-jH0NhLiQ",
-    "Media_URLs": "https://cdn4.telesco.pe/file/cG9vcD_aZaWGLkT3yr8OqVpxby0iUxRb8vmkEpSGZb1and3GUaqAww3iIz9RZEtjOwJxu_ZTvQ70N4iJO7RG9zAzusNjkfKPLt408rX4Oav6Xmlrd6xWJkNGXyU-mRgkaCR2QQgyMN2dE0_R2kLgJ_5O8sgGBTfgMdtcuF1eRm_kJ1UXBmV2nKtqyj1AIswfnwrk5Dcp7gLY9t861gNl70bPH2JsQnZPJ8hcMjGC8NAZ3K2_amtQ2QTcYzOHe9h67SU990PZPGEZYvsCcbkiQGKU9c1d8g5xB1y7Z6L70ukpeQ_xUctEi4wLmJCSkoqkH2lmdnXlu1tMd-jH0NhLiQ",
+    "Video_URL": "https://cdn4.telesco.pe/file/eNc9QoJt0UYyR9zozOcByWHVvNc-CkMTVhPzVrk2e1PpolEIOwSs44AYNLOx__KZgTvh4AojEwWrQAn7W0Y70eKKnnJ2ne8eDKydT2wBZb-_V8ibpvmLt3cR_wqAlycCDsqLAEMfCtueRJ52y0LjSEGTx-qexrJaiEZI0UT5M8CqpqIZZORm-lZjxWNRWJX0sVueZ-LPUYCObUT4-DXf2qwYTsv6K5L3cWU4n-tAejigMHS9haDc31G3W4pGrPJrcZs643swkqXa4dM7K8P7kyzXiZk9_g3U-6twE6KLnW83a7t15XRJ2ajxwu9t8pEVUkyQeI3ddpu0IkTHSieJ8A",
+    "Media_URL": "https://cdn4.telesco.pe/file/eNc9QoJt0UYyR9zozOcByWHVvNc-CkMTVhPzVrk2e1PpolEIOwSs44AYNLOx__KZgTvh4AojEwWrQAn7W0Y70eKKnnJ2ne8eDKydT2wBZb-_V8ibpvmLt3cR_wqAlycCDsqLAEMfCtueRJ52y0LjSEGTx-qexrJaiEZI0UT5M8CqpqIZZORm-lZjxWNRWJX0sVueZ-LPUYCObUT4-DXf2qwYTsv6K5L3cWU4n-tAejigMHS9haDc31G3W4pGrPJrcZs643swkqXa4dM7K8P7kyzXiZk9_g3U-6twE6KLnW83a7t15XRJ2ajxwu9t8pEVUkyQeI3ddpu0IkTHSieJ8A",
+    "Media_URLs": "https://cdn4.telesco.pe/file/eNc9QoJt0UYyR9zozOcByWHVvNc-CkMTVhPzVrk2e1PpolEIOwSs44AYNLOx__KZgTvh4AojEwWrQAn7W0Y70eKKnnJ2ne8eDKydT2wBZb-_V8ibpvmLt3cR_wqAlycCDsqLAEMfCtueRJ52y0LjSEGTx-qexrJaiEZI0UT5M8CqpqIZZORm-lZjxWNRWJX0sVueZ-LPUYCObUT4-DXf2qwYTsv6K5L3cWU4n-tAejigMHS9haDc31G3W4pGrPJrcZs643swkqXa4dM7K8P7kyzXiZk9_g3U-6twE6KLnW83a7t15XRJ2ajxwu9t8pEVUkyQeI3ddpu0IkTHSieJ8A",
     "Document_Title": "",
     "Has_Media": true,
-    "Published_At": "2026-12-21T13:27:12.824027+00:00",
-    "Scraped_At": "2026-12-21 22:27:20",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
-    "Content_Hash": "e49bc48112aa9781"
+    "Published_At": "2026-12-21T13:45:06.972991+00:00",
+    "Scraped_At": "2026-12-21 22:45:14",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
+    "Content_Hash": "a64a59a0e81efed2"
   },
   {
     "Source_ID": "telegram_osint_public",
@@ -850,15 +829,15 @@
     "Source_URL": "https://t.me/army21ye/4270",
     "Message_Content": "بيان القوات المسلحة اليمنية بشأن تنفيذ خمس عمليات عسكرية نوعية استهدفت مصفاة الرياض وأبراج التقطير ومحطة الكهرباء التاسعة في عاصمة العدو السعودي الرياض ومحطة الكهرباء في جيزان ومعمل غاز الحوية في المنطقة الشرقية، وتحشيدات العدو السعودي في محافظة تعز وشرقي محافظة الجوف. جودة منخفضة http://t.me/army21ye",
     "Photo_URL": "",
-    "Video_URL": "https://cdn4.telesco.pe/file/O5bqfe1QWO2yYoebvn5-R8j9NbQTCZnucJjU4gzde9DXtblHamPRECTsHCQ-KzeUhD_lYWv2m2PJNvr4sIJtaDO_n_6JqdpKWOLhOK7GpfabUUxuF5uXYNgABK8f8hQ0aoVSpEvUvTdVAy-lQJ_3lIFWI8T5qIe7omOEdMJQNHI7VW11ujJTD8002IG4l0aVgkM_wc1X3hDBFER3XsvKxPXqznz1zcQCJ_NtoQ5gHO7xMHAf56vgZpVdFNVv0ugFhZxNqYPJXyjI6XFcVeMV_qSHIOEotOwcpUeASQVdyITQdo78AQwenFCM-jgRxzhKz5xMbFj7Rv-gN8eTEInwQQ",
-    "Media_URL": "https://cdn4.telesco.pe/file/O5bqfe1QWO2yYoebvn5-R8j9NbQTCZnucJjU4gzde9DXtblHamPRECTsHCQ-KzeUhD_lYWv2m2PJNvr4sIJtaDO_n_6JqdpKWOLhOK7GpfabUUxuF5uXYNgABK8f8hQ0aoVSpEvUvTdVAy-lQJ_3lIFWI8T5qIe7omOEdMJQNHI7VW11ujJTD8002IG4l0aVgkM_wc1X3hDBFER3XsvKxPXqznz1zcQCJ_NtoQ5gHO7xMHAf56vgZpVdFNVv0ugFhZxNqYPJXyjI6XFcVeMV_qSHIOEotOwcpUeASQVdyITQdo78AQwenFCM-jgRxzhKz5xMbFj7Rv-gN8eTEInwQQ",
-    "Media_URLs": "https://cdn4.telesco.pe/file/O5bqfe1QWO2yYoebvn5-R8j9NbQTCZnucJjU4gzde9DXtblHamPRECTsHCQ-KzeUhD_lYWv2m2PJNvr4sIJtaDO_n_6JqdpKWOLhOK7GpfabUUxuF5uXYNgABK8f8hQ0aoVSpEvUvTdVAy-lQJ_3lIFWI8T5qIe7omOEdMJQNHI7VW11ujJTD8002IG4l0aVgkM_wc1X3hDBFER3XsvKxPXqznz1zcQCJ_NtoQ5gHO7xMHAf56vgZpVdFNVv0ugFhZxNqYPJXyjI6XFcVeMV_qSHIOEotOwcpUeASQVdyITQdo78AQwenFCM-jgRxzhKz5xMbFj7Rv-gN8eTEInwQQ",
+    "Video_URL": "https://cdn4.telesco.pe/file/cGeSuG9ILGNGvIu_0A_lUrimU_PG8QUiVgGE9tktiYnk-Yt6PrcpocWd2ZGLZ0bUnealE9OS44mdFvJOXbQkL6xL1HrOHZz04w9w_-iWcgXDsp2nZ_oTfOhpzggSvc8NWc_b9WoMFXXdEnmhHyo4wNjPdZJVkEtKpOlgTcjmsqhkNc26kAeDkAh49VMVBvh0WQL2yqE1xWG1R9QFtYUrgokpNQev5lBIHO2nDHVFZFULMXQ2yV6uZmGxfgKdP4dba_9D7d8Mctaa67jap1enCtXN-OZMTsEYuYHjtJY7lL1X-bD9rn2obLF6SGwcJjizhsRnuMvO_2O76mlL_sFa6w",
+    "Media_URL": "https://cdn4.telesco.pe/file/cGeSuG9ILGNGvIu_0A_lUrimU_PG8QUiVgGE9tktiYnk-Yt6PrcpocWd2ZGLZ0bUnealE9OS44mdFvJOXbQkL6xL1HrOHZz04w9w_-iWcgXDsp2nZ_oTfOhpzggSvc8NWc_b9WoMFXXdEnmhHyo4wNjPdZJVkEtKpOlgTcjmsqhkNc26kAeDkAh49VMVBvh0WQL2yqE1xWG1R9QFtYUrgokpNQev5lBIHO2nDHVFZFULMXQ2yV6uZmGxfgKdP4dba_9D7d8Mctaa67jap1enCtXN-OZMTsEYuYHjtJY7lL1X-bD9rn2obLF6SGwcJjizhsRnuMvO_2O76mlL_sFa6w",
+    "Media_URLs": "https://cdn4.telesco.pe/file/cGeSuG9ILGNGvIu_0A_lUrimU_PG8QUiVgGE9tktiYnk-Yt6PrcpocWd2ZGLZ0bUnealE9OS44mdFvJOXbQkL6xL1HrOHZz04w9w_-iWcgXDsp2nZ_oTfOhpzggSvc8NWc_b9WoMFXXdEnmhHyo4wNjPdZJVkEtKpOlgTcjmsqhkNc26kAeDkAh49VMVBvh0WQL2yqE1xWG1R9QFtYUrgokpNQev5lBIHO2nDHVFZFULMXQ2yV6uZmGxfgKdP4dba_9D7d8Mctaa67jap1enCtXN-OZMTsEYuYHjtJY7lL1X-bD9rn2obLF6SGwcJjizhsRnuMvO_2O76mlL_sFa6w",
     "Document_Title": "",
     "Has_Media": true,
-    "Published_At": "2026-12-21T13:27:12.824027+00:00",
-    "Scraped_At": "2026-12-21 22:27:20",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
-    "Content_Hash": "de7ae3d4c6f52ddb"
+    "Published_At": "2026-12-21T13:45:06.972991+00:00",
+    "Scraped_At": "2026-12-21 22:45:14",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
+    "Content_Hash": "688f2b5696473e10"
   },
   {
     "Source_ID": "telegram_osint_public",
@@ -877,8 +856,8 @@
     "Document_Title": "",
     "Has_Media": true,
     "Published_At": "2026-12-18T14:37:51+00:00",
-    "Scraped_At": "2026-12-21 22:27:20",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:14",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "c8ab14aee8bde783"
   },
   {
@@ -898,8 +877,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-18T18:14:25+00:00",
-    "Scraped_At": "2026-12-21 22:27:20",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:14",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "b8fe5ae4cd766006"
   },
   {
@@ -919,8 +898,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-19T12:38:09+00:00",
-    "Scraped_At": "2026-12-21 22:27:20",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:14",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "113db05f187094e7"
   },
   {
@@ -940,8 +919,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-19T13:55:24+00:00",
-    "Scraped_At": "2026-12-21 22:27:20",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:14",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "02583c774c2b554d"
   },
   {
@@ -961,8 +940,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-19T17:38:01+00:00",
-    "Scraped_At": "2026-12-21 22:27:20",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:14",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "46d4272f42bfddea"
   },
   {
@@ -982,8 +961,8 @@
     "Document_Title": "",
     "Has_Media": true,
     "Published_At": "2026-12-19T18:49:23+00:00",
-    "Scraped_At": "2026-12-21 22:27:20",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:14",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "90617d5e323687ca"
   },
   {
@@ -1003,8 +982,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-20T16:57:16+00:00",
-    "Scraped_At": "2026-12-21 22:27:20",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:14",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "53855d2f40147925"
   },
   {
@@ -1024,8 +1003,8 @@
     "Document_Title": "",
     "Has_Media": false,
     "Published_At": "2026-12-20T17:53:36+00:00",
-    "Scraped_At": "2026-12-21 22:27:20",
-    "Observed_At_UTC": "2026-12-21T13:27:12.824027+00:00",
+    "Scraped_At": "2026-12-21 22:45:14",
+    "Observed_At_UTC": "2026-12-21T13:45:06.972991+00:00",
     "Content_Hash": "df4ff021228668a5"
   }
 ]
