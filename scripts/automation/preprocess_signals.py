@@ -1040,9 +1040,16 @@ def classify_article(
             "geo_hits": geo_hits,
         }
 
+    # 공식 정부·입법 문서 보호: 법안/공법 명칭에 연예 키워드("romance" 등)가 포함돼도
+    # 입법 문서 자체는 연예 노이즈로 배제하지 않음 (예: GovInfo "Romance Scam Prevention Act")
+    _legislation_title = bool(re.search(
+        r"\b(?:h\.r\.|s\.)\s*\d+\b|\bpublic law\b|\bact\s*$", title_clean
+    ))
+    _protected_official_doc = _legislation_title and _is_official_or_wire_source(url, source)
+
     # 연예·스포츠·가십 노이즈 배제
     title_noise_hits = _count_keyword_hits(title_clean, NOISE_KEYWORDS)
-    if title_noise_hits > 0 and not has_hard_entity:
+    if title_noise_hits > 0 and not has_hard_entity and not _protected_official_doc:
         return {
             "keep": False,
             "reason": "entertainment_sports_noise",
@@ -1051,7 +1058,7 @@ def classify_article(
             "geo_hits": geo_hits,
         }
 
-    if noise_hits > 0 and geo_hits == 0 and not has_any_entity:
+    if noise_hits > 0 and geo_hits == 0 and not has_any_entity and not _protected_official_doc:
         return {
             "keep": False,
             "reason": "entertainment_sports_noise",
@@ -1060,7 +1067,7 @@ def classify_article(
             "geo_hits": geo_hits,
         }
 
-    if noise_hits >= 2 and geo_hits <= 1 and not has_hard_entity:
+    if noise_hits >= 2 and geo_hits <= 1 and not has_hard_entity and not _protected_official_doc:
         return {
             "keep": False,
             "reason": "noise_outweighs_geo",
