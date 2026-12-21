@@ -90,6 +90,27 @@ python scripts\run_pipeline.py --only-db       # 수집 생략, build_database.p
 | 이진 비교 collation | `COLLATE utf8mb4_bin` | `COLLATE "C"` | `evidence_writer.binary_collate()` |
 | `GROUP BY` 엄격도 | `ONLY_FULL_GROUP_BY` | 항상 엄격 | 집계 뷰는 비집계 컬럼을 `GROUP BY`에 포함하거나 `MAX()`로 감싼다 |
 
+### 3.4 MCP 서버 MySQL → PostgreSQL 전환 검토안 (2026-12-17, 실전환은 별도 승인)
+
+**현황과 문제점**
+- Hermes Agent(`%LOCALAPPDATA%\hermes\config.yaml`)와 Claude Desktop(`claude_desktop_config.json`의 `international-analysis-mysql`)은 `uvx mysql_mcp_server`로 MySQL(`localhost:3306`)에 연결한다(`AGENTS.md` §3, `AI_AGENT_SESSION_PROMPT.md` §3-2).
+- 2026-11-25 이후 운영 원천은 PG16이며, 12-17 검증 CSV 28건 적재 후 `alert_validation_audit`도 PG·MySQL 모두 37행으로 맞췄지만 `v_alert_validation_summary`는 collation 차이로 PG 14행 / MySQL 13행이다. 신규 수집·점수 run이 PG에만 쌓이면 MCP(MySQL) 응답은 점점 더 오래된 상태가 된다.
+- 반대로 Docker Desktop이 꺼져 있으면 PG MCP는 접속할 수 없다(`db_conn.py`의 MySQL 자동 fallback을 MCP가 그대로 제공하지 않음).
+
+**선택지 비교**
+1. **PG 전용 MCP로 교체 (`uvx postgres-mcp` 등 + 읽기 전용 계정)** — 권장.
+   - 장점: 원천 DB를 직접 조회해 드리프트가 없고, PG 방언(`JSONB`, `::jsonb`, CTE/Window)을 그대로 쓸 수 있다.
+   - 조건: 별도 읽기 전용 롤(`SELECT`만 부여, `default_transaction_read_only=on`)로 증거 계층 append-only 규칙을 DB 권한으로 강제해야 한다. 도구명이 `mcp_mysql_*`에서 바뀌므로 `AGENTS.md` §3, `AI_AGENT_SESSION_PROMPT.md` §3-2, Hermes `SOUL.md`의 도구 안내를 함께 고쳐야 한다.
+   - 단점: Docker Desktop 미기동 시 MCP 조회가 실패한다(대시보드는 `db_conn` fallback으로 MySQL을 읽음).
+2. **PG·MySQL MCP 병기 (PG 기본 + MySQL 레거시 보조)** — 전환 초기 1~2주 검증용.
+   - 장점: PG 컨테이너가 꺼졌을 때 MySQL로 확인 가능. 단점: 도구가 6종으로 늘어 모델이 어느 쪽을 읽을지 혼동할 수 있어, 서버명에 `primary`/`legacy`를 명시하고 검증 후 MySQL 쪽은 제거하는 편이 낫다.
+3. **현상 유지 (MySQL MCP)** — 비권장. Hermes 모바일 관제가 구형 fallback 데이터를 최신으로 오인할 위험이 있다.
+
+**권장 전환 절차 (승인 시)**
+1. PG에 MCP 전용 읽기 전용 롤 생성 및 비밀번호를 `.env`/로컬 MCP 설정에만 저장.
+2. Hermes `config.yaml`에 PG MCP를 먼저 추가하고 `v_dashboard_current_alerts`·`check_evidence_layer`와 동일 행 수(운영 경보 1건, 검증 요약 14행)를 반환하는지 대조.
+3. 정상 확인 후 MySQL MCP 항목 제거, `AGENTS.md` §3·`AI_AGENT_SESSION_PROMPT.md` §3-2·§4 체크리스트를 PG 기준으로 갱신하고 컨테이너 미기동 시 안내 문구 추가.
+
 ## 4. `.env` 설정
 
 `scripts/db/db_conn.py`와 `build_database.py`는 `python-dotenv`로 프로젝트 루트의 `.env`를

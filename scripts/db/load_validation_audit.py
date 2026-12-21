@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 import csv
 import os
+import re
 import sys
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Tuple
@@ -92,6 +93,17 @@ def _map_verdict(raw: str) -> Optional[str]:
     return DECISION_TO_VERDICT.get(key)
 
 
+def _normalize_alert_level(raw: str) -> Optional[str]:
+    """`고경보(CRITICAL)` 같은 표시 문자열에서 WATCH|WARNING|CRITICAL만 추출한다(VARCHAR(20) 보호)."""
+    text = (raw or "").strip().upper()
+    if not text:
+        return None
+    if text in {"WATCH", "WARNING", "CRITICAL"}:
+        return text
+    m = re.search(r"\b(WATCH|WARNING|CRITICAL)\b", text)
+    return m.group(1) if m else None
+
+
 def from_backtest_log(
     path: Path,
     *,
@@ -125,9 +137,7 @@ def from_backtest_log(
             f"limitations={r.get('limitations') or ''}",
             f"post_note={r.get('post_reference_note') or r.get('post_event_notes') or ''}",
         ]
-        alert_level = (r.get("alert_level") or "").strip().upper() or None
-        if alert_level and alert_level not in {"WATCH", "WARNING", "CRITICAL"}:
-            alert_level = None
+        alert_level = _normalize_alert_level(r.get("alert_level") or "")
         out.append(
             ValidationInput(
                 issue_key=issue,
@@ -261,9 +271,7 @@ def from_pending_review(
             reviewed_at = (r.get("analyzed_at") or "").strip()
             reviewed_from = "analyzed_at"
         reviewed_at = reviewed_at.replace("Z", "").split("+")[0]
-        alert_level = (r.get("formula_alert_en") or r.get("alert_level") or "").strip().upper()
-        if alert_level not in {"WATCH", "WARNING", "CRITICAL"}:
-            alert_level = None
+        alert_level = _normalize_alert_level(r.get("formula_alert_en") or r.get("alert_level") or "")
         stage1 = (r.get("stage1_locked") or "not_tracked").strip() or "not_tracked"
         row_id = (r.get("article_id") or r.get("alert_id") or f"row{i + 2}").strip()
         rationale = "; ".join(
@@ -323,11 +331,14 @@ def from_error_log(
         reviewed_at = (r.get("discovered_at") or r.get("recheck_date") or "").strip()
         if not reviewed_at:
             continue
+        raw_level = (r.get("alert_level_at_time") or "").strip()
         rationale = (
             f"source=false_alarm_missed_signal_log.csv; record_id={r.get('record_id')}; "
             f"why_flagged={r.get('why_flagged')}; hypothesis={r.get('root_cause_hypothesis')}; "
             f"status={r.get('status')}; notes={r.get('notes')}"
         )
+        if raw_level:
+            rationale += f"; alert_level_at_time={raw_level}"
         out.append(
             ValidationInput(
                 issue_key=issue,
@@ -335,7 +346,7 @@ def from_error_log(
                 verdict=verdict,
                 reviewed_at=reviewed_at,
                 rationale=rationale,
-                expected_alert_level=(r.get("alert_level_at_time") or None),
+                expected_alert_level=_normalize_alert_level(raw_level),
                 observed_outcome=(r.get("status") or None),
                 validation_window_start=(r.get("observation_start") or None),
                 validation_window_end=(r.get("observation_end") or None),

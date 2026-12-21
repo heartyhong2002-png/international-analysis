@@ -33,7 +33,7 @@ from evidence_writer import (  # noqa: E402
     sample_payload,
     validate_payload,
 )
-from load_validation_audit import _incomplete_reason, from_pending_review  # noqa: E402
+from load_validation_audit import _incomplete_reason, from_error_log, from_pending_review  # noqa: E402
 
 FAILURES: list[str] = []
 
@@ -292,6 +292,36 @@ def test_pending_review_gate() -> None:
         check("--include-fixtures에서도 fixture 이슈는 별도 집계", stats2["fixture"] == 0 and len(rows2) == 2)
 
 
+def test_error_log_alert_level_normalization() -> None:
+    print("\n[8] 오탐/미탐 로더 expected_alert_level 정규화 (VARCHAR(20) 초과 방지)")
+    fields = [
+        "record_id", "record_type", "issue_id", "discovered_at", "alert_level_at_time",
+        "why_flagged", "root_cause_hypothesis", "status", "owner", "notes",
+    ]
+    base = {
+        "discovered_at": "2026-12-14",
+        "why_flagged": "test",
+        "root_cause_hypothesis": "test",
+        "status": "open",
+        "owner": "qa",
+        "notes": "",
+    }
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "false_alarm_missed_signal_log.csv"
+        with path.open("w", encoding="utf-8", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=fields)
+            writer.writeheader()
+            writer.writerow({**base, "record_id": "V-1", "record_type": "evidence_gap", "issue_id": "red_sea_shipping", "alert_level_at_time": "확인 필요(INSUFFICIENT_EVIDENCE)"})
+            writer.writerow({**base, "record_id": "V-2", "record_type": "false_alarm_candidate", "issue_id": "russia_sanctions_energy", "alert_level_at_time": "고경보(CRITICAL)"})
+        rows = from_error_log(path)
+        check("오탐/미탐 로그 2건 매핑", len(rows) == 2)
+        check(
+            "INSUFFICIENT_EVIDENCE 표시는 None으로 정규화되고 원문은 rationale에 보존",
+            rows[0].expected_alert_level is None and "확인 필요(INSUFFICIENT_EVIDENCE)" in rows[0].rationale,
+        )
+        check("고경보(CRITICAL) → CRITICAL", rows[1].expected_alert_level == "CRITICAL")
+
+
 def main() -> int:
     print("=" * 68)
     print("evidence-contract-v1 회귀 테스트 (DB 접속 없음)")
@@ -303,6 +333,7 @@ def main() -> int:
     test_source_key_idempotency()
     test_unknown_field()
     test_pending_review_gate()
+    test_error_log_alert_level_normalization()
     print("\n" + "=" * 68)
     if FAILURES:
         print(f"FAILED {len(FAILURES)}건")

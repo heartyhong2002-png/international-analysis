@@ -811,9 +811,14 @@ def append_validation_audits(
     """alert_validation_audit에만 append. CSV 원본은 건드리지 않는다."""
     for v in rows:
         _require(bool(v.issue_key), "validation.issue_key required")
-        _require(bool(v.audit_type), "validation.audit_type required")
+        _require(bool(v.audit_type) and len(v.audit_type) <= 30, "validation.audit_type invalid or >30 chars")
         _require(v.verdict in VERDICTS, f"invalid verdict: {v.verdict}")
         _require(bool(v.rationale and v.rationale.strip()), "validation.rationale required")
+        if v.expected_alert_level:
+            _require(
+                v.expected_alert_level in ALERT_LEVELS,
+                f"invalid expected_alert_level: {v.expected_alert_level}",
+            )
         parse_dt(v.reviewed_at, "validation.reviewed_at")
 
     own_conn = connection is None
