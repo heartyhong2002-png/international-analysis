@@ -860,3 +860,422 @@ sources:
     lane: CONTEXT
     packet: B
 
+  # --- Major Global International News Outlets (Verified HTTP 200 RSS, 2026-12-21) ---
+  - source_id: uk_bbc_world_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: []
+    license_access_note: "BBC World public RSS; headline/summary metadata only."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://feeds.bbci.co.uk/news/world/rss.xml
+    country: GB
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Global_World]
+    orientation: public_international_broadcaster
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+
+  - source_id: uk_ft_world_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: []
+    license_access_note: "Financial Times World public RSS; headline/summary metadata only."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://www.ft.com/world?format=rss
+    country: GB
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Global_Trade, Sanctions]
+    orientation: financial_daily
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+
+  - source_id: fr_france24_en_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: []
+    license_access_note: "France 24 English public RSS; European perspective on global affairs."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://www.france24.com/en/rss
+    country: FR
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [EU_Russia, Middle_East_Energy]
+    orientation: public_international_broadcaster
+    cadence: daily
+    priority: medium
+    lane: CONTEXT
+    packet: B
+
+  - source_id: de_dw_world_en_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: []
+    license_access_note: "Deutsche Welle English World RSS; German public international broadcaster."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://rss.dw.com/rdf/rss-en-world
+    country: DE
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [EU_Russia, Global_World]
+    orientation: public_international_broadcaster
+    cadence: daily
+    priority: medium
+    lane: CONTEXT
+    packet: B
+
+  - source_id: eu_euronews_en_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: []
+    license_access_note: "Euronews English public RSS; EU policy and energy security."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://www.euronews.com/rss
+    country: EU
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [EU_Russia, Global_Trade]
+    orientation: pan_european_broadcaster
+    cadence: daily
+    priority: medium
+    lane: CONTEXT
+    packet: B
+
+  - source_id: eu_politico_europe_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: []
+    license_access_note: "Politico Europe public RSS; EU institutions, tariffs, and regulation."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://www.politico.eu/feed/
+    country: EU
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [EU_Russia, US_China_Trade]
+    orientation: policy_news_outlet
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+
+  - source_id: us_nyt_world_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: domestic_us
+    required: false
+    fallback: []
+    license_access_note: "New York Times World public RSS; headline/summary metadata only."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+    country: US
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Global_World]
+    orientation: major_daily
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+
+  - source_id: us_wapo_world_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: domestic_us
+    required: false
+    fallback: []
+    license_access_note: "Washington Post World public RSS; headline/summary metadata only."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://feeds.washingtonpost.com/rss/world
+    country: US
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Global_World]
+    orientation: major_daily
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+
+  - source_id: us_wsj_world_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: domestic_us
+    required: false
+    fallback: []
+    license_access_note: "Wall Street Journal World public RSS; trade, supply chain, and markets."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://feeds.a.dj.com/rss/RSSWorldNews.xml
+    country: US
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Global_Trade, US_China_Trade]
+    orientation: financial_daily
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+
+  - source_id: us_npr_world_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: domestic_us
+    required: false
+    fallback: []
+    license_access_note: "NPR World public RSS; US public radio international news."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://feeds.npr.org/1004/rss.xml
+    country: US
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Global_World]
+    orientation: public_radio_broadcaster
+    cadence: daily
+    priority: medium
+    lane: CONTEXT
+    packet: B
+
+  - source_id: us_cnbc_world_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: domestic_us
+    required: false
+    fallback: []
+    license_access_note: "CNBC World public RSS; market, earnings, and tariff news."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362
+    country: US
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Global_Trade, Semiconductor_Supply_Chain]
+    orientation: financial_broadcaster
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+
+  - source_id: hk_scmp_world_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: other
+    required: false
+    fallback: []
+    license_access_note: "South China Morning Post public RSS; Hong Kong perspective on China, trade, and tech."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://www.scmp.com/rss/91/feed
+    country: HK
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, US_China_Trade]
+    orientation: regional_daily
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: C
+
+  - source_id: jp_nikkei_asia_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: []
+    license_access_note: "Nikkei Asia public RSS; semiconductor and Asian supply chain coverage."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://asia.nikkei.com/rss/feed/nar
+    country: JP
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Semiconductor_Supply_Chain, Taiwan_Strait, Japan_Korea]
+    orientation: asian_business_daily
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+
+  - source_id: sg_cna_asia_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: []
+    license_access_note: "Channel NewsAsia (Singapore) public RSS; ASEAN and Malacca Strait lens."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511
+    country: SG
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [South_China_Sea, Taiwan_Strait]
+    orientation: southeast_asia_broadcaster
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+
+  - source_id: in_the_hindu_intl_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: other
+    required: false
+    fallback: []
+    license_access_note: "The Hindu International public RSS; Indian and South Asian geopolitics."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://www.thehindu.com/news/international/feeder/default.rss
+    country: IN
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [India_Pakistan, Global_World]
+    orientation: major_daily
+    cadence: daily
+    priority: medium
+    lane: CONTEXT
+    packet: B
+
+  - source_id: au_abc_world_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: []
+    license_access_note: "ABC News Australia World public RSS; AUKUS, Indo-Pacific, and critical minerals."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://www.abc.net.au/news/feed/45910/rss.xml
+    country: AU
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [South_China_Sea, Taiwan_Strait]
+    orientation: public_international_broadcaster
+    cadence: daily
+    priority: medium
+    lane: CONTEXT
+    packet: B
+
+  - source_id: kr_yonhap_en_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: []
+    license_access_note: "Yonhap News English public RSS; Korean peninsula diplomacy and industry."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://en.yna.co.kr/RSS/news.xml
+    country: KR
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [North_Korea_Nuclear, Japan_Korea, Semiconductor_Supply_Chain]
+    orientation: national_news_agency
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+
+  - source_id: il_haaretz_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: []
+    license_access_note: "Haaretz public RSS; Israeli domestic and regional analysis."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://www.haaretz.com/srv/haaretz-latest-headlines
+    country: IL
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Israel_Palestine, Iran_Nuclear, Middle_East_Energy]
+    orientation: major_daily
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+
+  - source_id: af_africanews_rss
+    source_type: international_media
+    source_role: secondary
+    relationship_role: other
+    required: false
+    fallback: []
+    license_access_note: "Africanews public RSS; African geopolitics, resources, and conflicts."
+    robots_note: "checked-via-existing-collector — RSS only"
+    url: https://www.africanews.com/feed/rss
+    country: AF
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: true
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Congo_Minerals, Sudan_Conflict, Ethiopia_Crisis]
+    orientation: regional_broadcaster
+    cadence: daily
+    priority: medium
+    lane: CONTEXT
+    packet: B
+

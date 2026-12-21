@@ -435,6 +435,155 @@ RSS_FEEDS = {
                 "license_access_note": "Targeted Google News RSS on NVIDIA CEO Jensen Huang, export control compliance & security rumors."
             }
         ]
+    },
+    "Europe_UK": {
+        "Independent": [
+            {
+                "source_id": "uk_bbc_world_rss",
+                "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+                "relationship_role": "ally",
+                "packet": "B",
+                "license_access_note": "BBC World public RSS; headline/summary metadata only."
+            },
+            {
+                "source_id": "uk_ft_world_rss",
+                "url": "https://www.ft.com/world?format=rss",
+                "relationship_role": "ally",
+                "packet": "B",
+                "license_access_note": "Financial Times World public RSS; headline/summary metadata only."
+            },
+            {
+                "source_id": "fr_france24_en_rss",
+                "url": "https://www.france24.com/en/rss",
+                "relationship_role": "ally",
+                "packet": "B",
+                "license_access_note": "France 24 English public RSS; European perspective on global affairs."
+            },
+            {
+                "source_id": "de_dw_world_en_rss",
+                "url": "https://rss.dw.com/rdf/rss-en-world",
+                "relationship_role": "ally",
+                "packet": "B",
+                "license_access_note": "Deutsche Welle English World RSS; German public international broadcaster."
+            },
+            {
+                "source_id": "eu_euronews_en_rss",
+                "url": "https://www.euronews.com/rss",
+                "relationship_role": "ally",
+                "packet": "B",
+                "license_access_note": "Euronews English public RSS; EU policy and energy security."
+            },
+            {
+                "source_id": "eu_politico_europe_rss",
+                "url": "https://www.politico.eu/feed/",
+                "relationship_role": "ally",
+                "packet": "B",
+                "license_access_note": "Politico Europe public RSS; EU institutions, tariffs, and regulation."
+            }
+        ]
+    },
+    "US_Mainstream": {
+        "Independent": [
+            {
+                "source_id": "us_nyt_world_rss",
+                "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+                "relationship_role": "domestic_us",
+                "packet": "B",
+                "license_access_note": "New York Times World public RSS; headline/summary metadata only."
+            },
+            {
+                "source_id": "us_wapo_world_rss",
+                "url": "https://feeds.washingtonpost.com/rss/world",
+                "relationship_role": "domestic_us",
+                "packet": "B",
+                "license_access_note": "Washington Post World public RSS; headline/summary metadata only."
+            },
+            {
+                "source_id": "us_wsj_world_rss",
+                "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
+                "relationship_role": "domestic_us",
+                "packet": "B",
+                "license_access_note": "Wall Street Journal World public RSS; trade, supply chain, and markets."
+            },
+            {
+                "source_id": "us_npr_world_rss",
+                "url": "https://feeds.npr.org/1004/rss.xml",
+                "relationship_role": "domestic_us",
+                "packet": "B",
+                "license_access_note": "NPR World public RSS; US public radio international news."
+            },
+            {
+                "source_id": "us_cnbc_world_rss",
+                "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362",
+                "relationship_role": "domestic_us",
+                "packet": "B",
+                "license_access_note": "CNBC World public RSS; market, earnings, and tariff news."
+            }
+        ]
+    },
+    "Asia_IndoPacific": {
+        "Independent": [
+            {
+                "source_id": "hk_scmp_world_rss",
+                "url": "https://www.scmp.com/rss/91/feed",
+                "relationship_role": "other",
+                "packet": "C",
+                "license_access_note": "South China Morning Post public RSS; Hong Kong perspective on China, trade, and tech."
+            },
+            {
+                "source_id": "jp_nikkei_asia_rss",
+                "url": "https://asia.nikkei.com/rss/feed/nar",
+                "relationship_role": "ally",
+                "packet": "B",
+                "license_access_note": "Nikkei Asia public RSS; semiconductor and Asian supply chain coverage."
+            },
+            {
+                "source_id": "sg_cna_asia_rss",
+                "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511",
+                "relationship_role": "ally",
+                "packet": "B",
+                "license_access_note": "Channel NewsAsia (Singapore) public RSS; ASEAN and Malacca Strait lens."
+            },
+            {
+                "source_id": "in_the_hindu_intl_rss",
+                "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+                "relationship_role": "other",
+                "packet": "B",
+                "license_access_note": "The Hindu International public RSS; Indian and South Asian geopolitics."
+            },
+            {
+                "source_id": "au_abc_world_rss",
+                "url": "https://www.abc.net.au/news/feed/45910/rss.xml",
+                "relationship_role": "ally",
+                "packet": "B",
+                "license_access_note": "ABC News Australia World public RSS; AUKUS, Indo-Pacific, and critical minerals."
+            },
+            {
+                "source_id": "kr_yonhap_en_rss",
+                "url": "https://en.yna.co.kr/RSS/news.xml",
+                "relationship_role": "ally",
+                "packet": "B",
+                "license_access_note": "Yonhap News English public RSS; Korean peninsula diplomacy and industry."
+            }
+        ]
+    },
+    "MiddleEast_Africa_Mainstream": {
+        "Independent": [
+            {
+                "source_id": "il_haaretz_rss",
+                "url": "https://www.haaretz.com/srv/haaretz-latest-headlines",
+                "relationship_role": "ally",
+                "packet": "B",
+                "license_access_note": "Haaretz public RSS; Israeli domestic and regional analysis."
+            },
+            {
+                "source_id": "af_africanews_rss",
+                "url": "https://www.africanews.com/feed/rss",
+                "relationship_role": "other",
+                "packet": "B",
+                "license_access_note": "Africanews public RSS; African geopolitics, resources, and conflicts."
+            }
+        ]
     }
 }
 
