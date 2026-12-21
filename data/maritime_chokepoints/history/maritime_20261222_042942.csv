@@ -1,0 +1,8 @@
+ticker,asset_name,category,unit,latest_price,daily_change_pct,monthly_change_pct,risk_signal,uncertainty_note,observed_at
+BDRY,발틱 건화물 운임선물 ETF,Freight_Bulk,USD,15.0,3.09,18.45,ELEVATED,금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음,2026-12-21T19:29:38.150300+00:00
+ZIM,ZIM 컨테이너 해운,Shipping_Container,USD,32.89,0.15,9.85,NORMAL,금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음,2026-12-21T19:29:38.150300+00:00
+AMKBY,머스크 (A.P. Moller-Maersk),Shipping_Container,USD,15.33,0.79,4.21,NORMAL,금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음,2026-12-21T19:29:38.150300+00:00
+FRO,프론트라인 (Frontline 원유탱커),Shipping_Tanker,USD,48.8,2.37,5.06,NORMAL,금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음,2026-12-21T19:29:38.150300+00:00
+BZ=F,브렌트유 선물 (Brent Crude),Energy_Crude,USD/bbl,88.37,-1.83,-1.12,NORMAL,금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음,2026-12-21T19:29:38.150300+00:00
+CL=F,WTI 원유 선물,Energy_Crude,USD/bbl,81.42,0.21,1.56,NORMAL,금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음,2026-12-21T19:29:38.150300+00:00
+NG=F,천연가스 선물 (Henry Hub LNG),Energy_Gas,USD/MMBtu,3.5,-2.04,9.86,NORMAL,금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음,2026-12-21T19:29:38.150300+00:00
