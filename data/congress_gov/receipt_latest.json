@@ -3,7 +3,7 @@
   "source_id": "us_congress_gov_api",
   "relationship_role": "domestic_us",
   "packet": "A",
-  "observed_at": "2026-12-05T11:56:49.079474+00:00",
+  "observed_at": "2026-12-17T12:21:57.199555+00:00",
   "total_items_collected": 65,
   "status": "SUCCESS",
   "endpoints": [
@@ -39,5 +39,6 @@
   "error": null,
   "alert_level_set": false,
   "verification_state_set": false,
+  "dry_run": false,
   "notes": "Congress.gov API v3 ingestion under official_raw_v1 contract. No API key stored in artifacts."
 }

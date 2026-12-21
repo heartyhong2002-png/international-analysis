@@ -2,67 +2,88 @@
   "collector": "scripts/collection/fetch_sec_edgar.py",
   "source_id": "us_sec_edgar_api",
   "relationship_role": "domestic_us",
-  "packet": "B",
-  "observed_at": "2026-12-05T11:56:56.579053+00:00",
+  "packet": "A",
+  "observed_at": "2026-12-17T12:41:25.703875+00:00",
   "total_items_collected": 45,
+  "items_with_xbrl_metrics": 45,
+  "xbrl_metrics_enabled": true,
   "status": "SUCCESS",
   "companies": [
     {
       "ticker": "NVDA",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 5
+      "items": 5,
+      "items_with_xbrl_metrics": 5,
+      "xbrl_errors": []
     },
     {
       "ticker": "INTC",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 5
+      "items": 5,
+      "items_with_xbrl_metrics": 5,
+      "xbrl_errors": []
     },
     {
       "ticker": "AMD",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 5
+      "items": 5,
+      "items_with_xbrl_metrics": 5,
+      "xbrl_errors": []
     },
     {
       "ticker": "MU",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 5
+      "items": 5,
+      "items_with_xbrl_metrics": 5,
+      "xbrl_errors": []
     },
     {
       "ticker": "AMAT",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 5
+      "items": 5,
+      "items_with_xbrl_metrics": 5,
+      "xbrl_errors": []
     },
     {
       "ticker": "LRCX",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 5
+      "items": 5,
+      "items_with_xbrl_metrics": 5,
+      "xbrl_errors": []
     },
     {
       "ticker": "KLAC",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 5
+      "items": 5,
+      "items_with_xbrl_metrics": 5,
+      "xbrl_errors": []
     },
     {
       "ticker": "TSM",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 5
+      "items": 5,
+      "items_with_xbrl_metrics": 5,
+      "xbrl_errors": []
     },
     {
       "ticker": "ASML",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 5
+      "items": 5,
+      "items_with_xbrl_metrics": 5,
+      "xbrl_errors": []
     }
   ],
   "alert_level_set": false,
   "verification_state_set": false,
-  "notes": "0-byte SEC EDGAR corporate earnings & filing metadata only."
+  "dry_run": false,
+  "notes": "0-byte SEC EDGAR filing metadata + XBRL companyconcept financial metrics (Revenues, Net income)."
 }

@@ -39,6 +39,7 @@ import os
 import json
 import time
 import xml.etree.ElementTree as ET
+from datetime import date
 from pathlib import Path
 
 import requests
@@ -63,11 +64,18 @@ COUNTRY_CODE = "CN"
 HS_CODES = ["8541", "8542"]
 
 # 관세청 API는 한 번 호출에 최대 1년 범위까지만 허용되어, 연도 단위로 나눠서 호출합니다.
-# END는 조회 가능한 가장 최근 달로 필요시 조정하세요 (관세청 통계는 보통 전월/전전월까지 갱신됩니다).
-PERIOD_RANGES = [
-    ("202501", "202512"),
-    ("202601", "202609"),
-]
+# 현재 연·월까지 연도별 구간을 자동 생성합니다 (관세청 통계는 보통 전월/전전월까지 갱신됩니다).
+def build_period_ranges(start_year: int = 2025, today: date | None = None) -> list[tuple[str, str]]:
+    """Build yearly (YYYY01, YYYYMM) query ranges from start_year through today."""
+    ref = today or date.today()
+    ranges: list[tuple[str, str]] = []
+    for year in range(start_year, ref.year + 1):
+        end_month = 12 if year < ref.year else ref.month
+        ranges.append((f"{year}01", f"{year}{end_month:02d}"))
+    return ranges
+
+
+PERIOD_RANGES = build_period_ranges()
 
 OUTPUT_DIR = Path("data/customs_korea")
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)

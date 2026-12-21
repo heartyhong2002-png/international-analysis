@@ -3,43 +3,50 @@
   "source_id": "us_govinfo_api",
   "relationship_role": "domestic_us",
   "packet": "A",
-  "observed_at": "2026-12-05T11:56:53.999902+00:00",
-  "total_items_collected": 83,
+  "observed_at": "2026-12-17T12:22:03.843897+00:00",
+  "total_items_collected": 65,
   "status": "SUCCESS",
+  "min_publication_date": "2024-01-01",
+  "skipped_pre_min_date_total": 21,
   "collections": [
     {
       "collection": "GAOREPORTS",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 1,
+      "items": 0,
+      "skipped_pre_2024": 1,
       "error": null
     },
     {
       "collection": "CHRG",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 15,
+      "items": 13,
+      "skipped_pre_2024": 3,
       "error": null
     },
     {
       "collection": "CRPT",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 15,
+      "items": 1,
+      "skipped_pre_2024": 17,
       "error": null
     },
     {
       "collection": "CREC",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 9,
+      "items": 13,
+      "skipped_pre_2024": 18,
       "error": null
     },
     {
       "collection": "PLAW",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 13,
+      "items": 8,
+      "skipped_pre_2024": 21,
       "error": null
     },
     {
@@ -47,6 +54,7 @@
       "http_status": 200,
       "status": "SUCCESS",
       "items": 15,
+      "skipped_pre_2024": 21,
       "error": null
     },
     {
@@ -54,11 +62,13 @@
       "http_status": 200,
       "status": "SUCCESS",
       "items": 15,
+      "skipped_pre_2024": 0,
       "error": null
     }
   ],
   "error": null,
   "alert_level_set": false,
   "verification_state_set": false,
+  "dry_run": false,
   "notes": "GovInfo API ingestion under official_raw_v1 contract. No API key stored in artifacts."
 }

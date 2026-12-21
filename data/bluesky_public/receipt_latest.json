@@ -3,27 +3,28 @@
   "source_id": "bluesky_public_search",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-05T11:49:48.051409+00:00",
-  "total_unique_posts": 64,
+  "observed_at": "2026-12-17T12:40:20.496349+00:00",
+  "total_unique_posts": 65,
   "posts_with_images_or_video": 13,
-  "posts_with_external_cards": 44,
+  "posts_with_external_cards": 46,
   "queries_executed": 11,
   "alert_level_set": false,
   "verification_state_set": false,
+  "dry_run": false,
   "query_receipts": [
     {
       "query": "Strait of Hormuz oil tanker",
       "http_status": 200,
       "parse_status": "SUCCESS",
-      "items_fetched": 7,
-      "media_items_fetched": 4
+      "items_fetched": 8,
+      "media_items_fetched": 7
     },
     {
       "query": "Red Sea Houthi shipping",
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_fetched": 8,
-      "media_items_fetched": 8
+      "media_items_fetched": 7
     },
     {
       "query": "Taiwan Strait semiconductor TSMC",
@@ -72,7 +73,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_fetched": 8,
-      "media_items_fetched": 8
+      "media_items_fetched": 6
     },
     {
       "query": "US election semiconductor tariff",
@@ -86,7 +87,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_fetched": 8,
-      "media_items_fetched": 6
+      "media_items_fetched": 8
     }
   ],
   "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."

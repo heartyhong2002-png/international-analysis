@@ -177,7 +177,9 @@ def fetch_congress_documents(limit: int = 20) -> tuple[list[dict[str, Any]], dic
                     "latest_action": action_text,
                     "summary": summary,
                     "source_url": source_url,
+                    "canonical_url": source_url,
                     "api_url": api_url,
+                    "raw_ref": "data/congress_gov/congress_gov_latest.json",
                     "issue_tags": ";".join(tag_issue(title, summary)),
                     "content_hash": content_hash,
                     "observed_at": observed_at,
@@ -232,7 +234,9 @@ def fetch_congress_documents(limit: int = 20) -> tuple[list[dict[str, Any]], dic
                     "latest_action": status,
                     "summary": summary,
                     "source_url": source_url,
+                    "canonical_url": source_url,
                     "api_url": api_url,
+                    "raw_ref": "data/congress_gov/congress_gov_latest.json",
                     "issue_tags": ";".join(tag_issue(title, summary)),
                     "content_hash": content_hash,
                     "observed_at": observed_at,
@@ -300,7 +304,9 @@ def fetch_congress_documents(limit: int = 20) -> tuple[list[dict[str, Any]], dic
                     "latest_action": f"Updated {update_date}",
                     "summary": summary,
                     "source_url": source_url,
+                    "canonical_url": source_url,
                     "api_url": api_url,
+                    "raw_ref": "data/congress_gov/congress_gov_latest.json",
                     "issue_tags": ";".join(tag_issue(title, summary)),
                     "content_hash": content_hash,
                     "observed_at": observed_at,
@@ -367,7 +373,9 @@ def fetch_congress_documents(limit: int = 20) -> tuple[list[dict[str, Any]], dic
                     "latest_action": citation,
                     "summary": summary,
                     "source_url": source_url,
+                    "canonical_url": source_url,
                     "api_url": api_url,
+                    "raw_ref": "data/congress_gov/congress_gov_latest.json",
                     "issue_tags": ";".join(tag_issue(title, summary)),
                     "content_hash": content_hash,
                     "observed_at": observed_at,
@@ -382,26 +390,11 @@ def fetch_congress_documents(limit: int = 20) -> tuple[list[dict[str, Any]], dic
     return documents, {"status": overall_status, "endpoints": endpoint_receipts, "error": None}
 
 
-def save_documents_and_receipt(documents: list[dict[str, Any]], meta: dict[str, Any]) -> None:
+def save_documents_and_receipt(documents: list[dict[str, Any]], meta: dict[str, Any], dry_run: bool = False) -> None:
     observed_at = datetime.now(timezone.utc).isoformat()
     json_path = DATA_DIR / "congress_gov_latest.json"
     csv_path = DATA_DIR / "congress_gov_latest.csv"
     receipt_path = DATA_DIR / "receipt_latest.json"
-
-    with open(json_path, "w", encoding="utf-8") as f:
-        json.dump(documents, f, ensure_ascii=False, indent=2)
-
-    fieldnames = list(documents[0].keys()) if documents else [
-        "source_id", "relationship_role", "packet", "document_id", "doc_type",
-        "congress", "chamber", "title", "publication_date", "latest_action",
-        "summary", "source_url", "api_url", "issue_tags", "content_hash",
-        "observed_at", "license_access_note",
-    ]
-    with open(csv_path, "w", encoding="utf-8-sig", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
-        writer.writeheader()
-        if documents:
-            writer.writerows(documents)
 
     receipt = {
         "collector": "scripts/collection/fetch_congress_gov.py",
@@ -415,8 +408,30 @@ def save_documents_and_receipt(documents: list[dict[str, Any]], meta: dict[str, 
         "error": meta["error"],
         "alert_level_set": False,
         "verification_state_set": False,
+        "dry_run": dry_run,
         "notes": "Congress.gov API v3 ingestion under official_raw_v1 contract. No API key stored in artifacts.",
     }
+
+    if dry_run:
+        print(f"\n[DRY-RUN | {meta['status']}] Congress.gov 수집 시험 완료: 총 {len(documents)}건 (운영 산출물 미기록)")
+        print(json.dumps(receipt, ensure_ascii=False, indent=2))
+        return
+
+    with open(json_path, "w", encoding="utf-8") as f:
+        json.dump(documents, f, ensure_ascii=False, indent=2)
+
+    fieldnames = list(documents[0].keys()) if documents else [
+        "source_id", "relationship_role", "packet", "document_id", "doc_type",
+        "congress", "chamber", "title", "publication_date", "latest_action",
+        "summary", "source_url", "canonical_url", "api_url", "raw_ref", "issue_tags", "content_hash",
+        "observed_at", "license_access_note",
+    ]
+    with open(csv_path, "w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        if documents:
+            writer.writerows(documents)
+
     with open(receipt_path, "w", encoding="utf-8") as f:
         json.dump(receipt, f, ensure_ascii=False, indent=2)
 
@@ -429,10 +444,11 @@ def save_documents_and_receipt(documents: list[dict[str, Any]], meta: dict[str, 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Congress.gov API v3 Official Legislative Ingestion (Packet A)")
     parser.add_argument("--limit", type=int, default=20, help="엔드포인트당 최대 수집 건수 (기본: 20)")
+    parser.add_argument("--dry-run", action="store_true", help="실제 API 호출 후 영수증만 출력하고 파일 저장 생략")
     args = parser.parse_args()
 
     docs, meta = fetch_congress_documents(limit=args.limit)
-    save_documents_and_receipt(docs, meta)
+    save_documents_and_receipt(docs, meta, dry_run=args.dry_run)
     return 0 if meta["status"] in {"SUCCESS", "PARTIAL", "AUTH_REQUIRED"} else 1
 
 

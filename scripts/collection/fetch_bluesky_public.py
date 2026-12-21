@@ -299,6 +299,8 @@ def fetch_bluesky_posts(limit_per_query: int = 8) -> tuple[list[dict], list[dict
                         "commodity_tag": q_meta["commodity"],
                         "post_uri": uri,
                         "post_url": post_url,
+                        "canonical_url": post_url,
+                        "raw_ref": "data/bluesky_public/bluesky_latest.json",
                         "author_did": did,
                         "author_handle": f"@{handle}",
                         "author_display_name": display_name,
@@ -344,12 +346,37 @@ def fetch_bluesky_posts(limit_per_query: int = 8) -> tuple[list[dict], list[dict
     return list(deduped_posts.values()), query_receipts
 
 
-def save_outputs(posts: list[dict], query_receipts: list[dict]) -> None:
+def save_outputs(posts: list[dict], query_receipts: list[dict], dry_run: bool = False) -> None:
     """수집된 블루스카이 포스트와 수집 영수증을 저장한다."""
     observed_at = datetime.now(timezone.utc).isoformat()
     json_path = DATA_DIR / "bluesky_latest.json"
     csv_path = DATA_DIR / "bluesky_latest.csv"
     receipt_path = DATA_DIR / "receipt_latest.json"
+
+    media_post_count = sum(1 for p in posts if p.get("media_urls") or p.get("has_video"))
+    ext_card_count = sum(1 for p in posts if p.get("external_link"))
+
+    receipt = {
+        "collector": "scripts/collection/fetch_bluesky_public.py",
+        "source_id": SOURCE_ID,
+        "signal_class": "online_information_environment_signal",
+        "multimodal_zero_byte_mode": True,
+        "observed_at": observed_at,
+        "total_unique_posts": len(posts),
+        "posts_with_images_or_video": media_post_count,
+        "posts_with_external_cards": ext_card_count,
+        "queries_executed": len(query_receipts),
+        "alert_level_set": False,
+        "verification_state_set": False,
+        "dry_run": dry_run,
+        "query_receipts": query_receipts,
+        "license_access_note": LICENSE_NOTE,
+    }
+
+    if dry_run:
+        print(f"\n[DRY-RUN] Bluesky 공개 신호 수집 시험 완료: 고유 포스트 {len(posts)}건 (운영 산출물 미기록)")
+        print(json.dumps(receipt, ensure_ascii=False, indent=2))
+        return
 
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(posts, f, ensure_ascii=False, indent=2)
@@ -367,24 +394,6 @@ def save_outputs(posts: list[dict], query_receipts: list[dict]) -> None:
                     row_copy["alt_texts"] = " | ".join(row_copy["alt_texts"])
                 writer.writerow(row_copy)
 
-    media_post_count = sum(1 for p in posts if p.get("media_urls") or p.get("has_video"))
-    ext_card_count = sum(1 for p in posts if p.get("external_link"))
-
-    receipt = {
-        "collector": "scripts/collection/fetch_bluesky_public.py",
-        "source_id": SOURCE_ID,
-        "signal_class": "online_information_environment_signal",
-        "multimodal_zero_byte_mode": True,
-        "observed_at": observed_at,
-        "total_unique_posts": len(posts),
-        "posts_with_images_or_video": media_post_count,
-        "posts_with_external_cards": ext_card_count,
-        "queries_executed": len(query_receipts),
-        "alert_level_set": False,
-        "verification_state_set": False,
-        "query_receipts": query_receipts,
-        "license_access_note": LICENSE_NOTE,
-    }
     with open(receipt_path, "w", encoding="utf-8") as f:
         json.dump(receipt, f, ensure_ascii=False, indent=2)
 
@@ -400,10 +409,13 @@ def save_outputs(posts: list[dict], query_receipts: list[dict]) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Bluesky AT Protocol 공개 지정학·공급망 신호 수집기")
     parser.add_argument("--limit-per-query", type=int, default=8, help="쿼리당 최대 수집 건수 (기본 8)")
+    parser.add_argument("--limit", type=int, default=None, help="쿼리당 최대 수집 건수 (--limit-per-query 별칭)")
+    parser.add_argument("--dry-run", action="store_true", help="실제 API 호출 후 영수증만 출력하고 파일 저장 생략")
     args = parser.parse_args()
 
-    posts, receipts = fetch_bluesky_posts(limit_per_query=args.limit_per_query)
-    save_outputs(posts, receipts)
+    limit_per_query = args.limit if args.limit is not None else args.limit_per_query
+    posts, receipts = fetch_bluesky_posts(limit_per_query=limit_per_query)
+    save_outputs(posts, receipts, dry_run=args.dry_run)
     return 0 if posts else 1
 
 

@@ -130,7 +130,7 @@ sources:
     priority: medium
     lane: FAST
     packet: A
-    notes: "Registered 2026-12-10 (collector live since 11-17). GAO 보고서·의회 청문회·공법; bridge filters publication_date >= 2024-01-01."
+    notes: "Collector active; optional --with-govinfo. GAO 보고서·의회 청문회·공법; collector --min-pub-date 기본 2024-01-01로 lastModified 기준 소급 문서 배제(브릿지 필터와 정합). --limit / --dry-run 지원."
 
   - source_id: us_sec_edgar_api
     source_type: financial_filing
@@ -154,7 +154,7 @@ sources:
     priority: medium
     lane: FAST
     packet: A
-    notes: "Registered 2026-12-10. 반도체·AI 9사(NVDA INTC AMD MU AMAT LRCX KLAC TSM ASML) 10-Q/10-K/8-K/20-F/6-K 메타데이터만(0-Byte). bridge/preprocess 입력 미연결 — 전처리 세션 후속 과제."
+    notes: "Collector active; optional --with-sec-edgar. 반도체·AI 9사(NVDA INTC AMD MU AMAT LRCX KLAC TSM ASML) 10-Q/10-K/8-K/20-F/6-K 메타데이터(0-Byte HTML) + XBRL companyconcept(Revenues/Net income) 수치를 summary·financial_metrics에 보존. --limit / --dry-run / --no-xbrl-metrics 지원."
 
   - source_id: us_ustr_press_rss
     source_type: official_statement

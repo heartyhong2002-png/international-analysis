@@ -106,7 +106,11 @@ def _fetch_collection(
         return None, f"JSONParseError: {exc}", None
 
 
-def fetch_govinfo_documents(days: int = 14, page_size: int = 15) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+def fetch_govinfo_documents(
+    days: int = 14,
+    page_size: int = 15,
+    min_pub_date: str = "2024-01-01",
+) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     """GovInfo API에서 5대 공식 컬렉션을 독립적으로 수집한다."""
     observed_at = datetime.now(timezone.utc).isoformat()
     start_dt = datetime.now(timezone.utc) - timedelta(days=days)
@@ -116,6 +120,7 @@ def fetch_govinfo_documents(days: int = 14, page_size: int = 15) -> tuple[list[d
     collection_receipts: list[dict[str, Any]] = []
     documents: list[dict[str, Any]] = []
     seen_pkg_ids: set[str] = set()
+    skipped_old = 0
 
     if not api_key:
         print(f"[{SOURCE_ID}] ⚠️ GOVINFO_API_KEY가 .env에 설정되지 않았습니다 (AUTH_REQUIRED).")
@@ -146,10 +151,13 @@ def fetch_govinfo_documents(days: int = 14, page_size: int = 15) -> tuple[list[d
                     pkg_id = str(pkg.get("packageId") or "").strip()
                     if not pkg_id or pkg_id in seen_pkg_ids:
                         continue
-                    seen_pkg_ids.add(pkg_id)
-
                     title = (pkg.get("title") or "").strip()
                     date_issued = (pkg.get("dateIssued") or pkg.get("lastModified") or "")[:10]
+                    if date_issued and date_issued < min_pub_date:
+                        skipped_old += 1
+                        continue
+                    seen_pkg_ids.add(pkg_id)
+
                     last_mod = pkg.get("lastModified") or ""
                     pkg_link = pkg.get("packageLink") or ""
                     source_url = f"https://www.govinfo.gov/app/details/{pkg_id}"
@@ -173,8 +181,10 @@ def fetch_govinfo_documents(days: int = 14, page_size: int = 15) -> tuple[list[d
                         "last_modified": last_mod,
                         "summary": summary,
                         "source_url": source_url,
+                        "canonical_url": source_url,
                         "pdf_url": pdf_url,
                         "api_url": pkg_link,
+                        "raw_ref": "data/govinfo/govinfo_latest.json",
                         "issue_tags": ";".join(tag_issue(title, doc_type)),
                         "content_hash": content_hash,
                         "observed_at": observed_at,
@@ -187,6 +197,7 @@ def fetch_govinfo_documents(days: int = 14, page_size: int = 15) -> tuple[list[d
                     "http_status": 200,
                     "status": "SUCCESS",
                     "items": added,
+                    "skipped_pre_2024": skipped_old,
                     "error": None,
                 })
 
@@ -237,8 +248,10 @@ def fetch_govinfo_documents(days: int = 14, page_size: int = 15) -> tuple[list[d
                         "last_modified": last_mod,
                         "summary": summary,
                         "source_url": source_url,
+                        "canonical_url": source_url,
                         "pdf_url": pdf_url,
                         "api_url": pkg.get("packageLink") or "",
+                        "raw_ref": "data/govinfo/govinfo_latest.json",
                         "issue_tags": ";".join(tag_issue(title, doc_type)),
                         "content_hash": content_hash,
                         "observed_at": observed_at,
@@ -246,7 +259,7 @@ def fetch_govinfo_documents(days: int = 14, page_size: int = 15) -> tuple[list[d
                     })
                     s_added += 1
                 print(f"  ✓ [SEARCH: NVIDIA/Semiconductor] {s_added}건 수집 완료")
-                collection_receipts.append({"collection": "SEARCH_NVIDIA_SEMICONDUCTOR", "http_status": 200, "status": "SUCCESS", "items": s_added, "error": None})
+                collection_receipts.append({"collection": "SEARCH_NVIDIA_SEMICONDUCTOR", "http_status": 200, "status": "SUCCESS", "items": s_added, "skipped_pre_2024": 0, "error": None})
             else:
                 print(f"  ⚠️ [SEARCH] HTTP {s_resp.status_code}: {s_resp.text[:120]}")
                 collection_receipts.append({"collection": "SEARCH_NVIDIA_SEMICONDUCTOR", "http_status": s_resp.status_code, "status": "FAILED", "items": 0, "error": s_resp.text[:160]})
@@ -256,29 +269,20 @@ def fetch_govinfo_documents(days: int = 14, page_size: int = 15) -> tuple[list[d
 
     any_ok = any(c["status"] == "SUCCESS" for c in collection_receipts)
     overall_status = "SUCCESS" if (any_ok and all(c["status"] == "SUCCESS" for c in collection_receipts)) else ("PARTIAL" if any_ok else "FAILED")
-    return documents, {"status": overall_status, "collections": collection_receipts, "error": None}
+    return documents, {
+        "status": overall_status,
+        "collections": collection_receipts,
+        "error": None,
+        "min_publication_date": min_pub_date,
+        "skipped_pre_min_date_total": skipped_old,
+    }
 
 
-def save_documents_and_receipt(documents: list[dict[str, Any]], meta: dict[str, Any]) -> None:
+def save_documents_and_receipt(documents: list[dict[str, Any]], meta: dict[str, Any], dry_run: bool = False) -> None:
     observed_at = datetime.now(timezone.utc).isoformat()
     json_path = DATA_DIR / "govinfo_latest.json"
     csv_path = DATA_DIR / "govinfo_latest.csv"
     receipt_path = DATA_DIR / "receipt_latest.json"
-
-    with open(json_path, "w", encoding="utf-8") as f:
-        json.dump(documents, f, ensure_ascii=False, indent=2)
-
-    fieldnames = list(documents[0].keys()) if documents else [
-        "source_id", "relationship_role", "packet", "package_id", "collection_code",
-        "doc_type", "doc_class", "congress", "title", "publication_date",
-        "last_modified", "summary", "source_url", "pdf_url", "api_url",
-        "issue_tags", "content_hash", "observed_at", "license_access_note",
-    ]
-    with open(csv_path, "w", encoding="utf-8-sig", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
-        writer.writeheader()
-        if documents:
-            writer.writerows(documents)
 
     receipt = {
         "collector": "scripts/collection/fetch_govinfo.py",
@@ -288,16 +292,40 @@ def save_documents_and_receipt(documents: list[dict[str, Any]], meta: dict[str, 
         "observed_at": observed_at,
         "total_items_collected": len(documents),
         "status": meta["status"],
+        "min_publication_date": meta.get("min_publication_date"),
+        "skipped_pre_min_date_total": meta.get("skipped_pre_min_date_total", 0),
         "collections": meta["collections"],
         "error": meta["error"],
         "alert_level_set": False,
         "verification_state_set": False,
+        "dry_run": dry_run,
         "notes": "GovInfo API ingestion under official_raw_v1 contract. No API key stored in artifacts.",
     }
+
+    if dry_run:
+        print(f"\n[DRY-RUN | {meta['status']}] GovInfo 수집 시험 완료: 총 {len(documents)}건 (운영 산출물 미기록)")
+        print(json.dumps(receipt, ensure_ascii=False, indent=2))
+        return
+
+    with open(json_path, "w", encoding="utf-8") as f:
+        json.dump(documents, f, ensure_ascii=False, indent=2)
+
+    fieldnames = list(documents[0].keys()) if documents else [
+        "source_id", "relationship_role", "packet", "package_id", "collection_code",
+        "doc_type", "doc_class", "congress", "title", "publication_date",
+        "last_modified", "summary", "source_url", "canonical_url", "pdf_url", "api_url",
+        "raw_ref", "issue_tags", "content_hash", "observed_at", "license_access_note",
+    ]
+    with open(csv_path, "w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        if documents:
+            writer.writerows(documents)
+
     with open(receipt_path, "w", encoding="utf-8") as f:
         json.dump(receipt, f, ensure_ascii=False, indent=2)
 
-    print(f"\n[{meta['status']}] GovInfo 수집 완료: 총 {len(documents)}건")
+    print(f"\n[{meta['status']}] GovInfo 수집 완료: 총 {len(documents)}건 (구문서 배제 {meta.get('skipped_pre_min_date_total', 0)}건)")
     print(f"  - JSON: {json_path}")
     print(f"  - CSV:  {csv_path}")
     print(f"  - 영수증: {receipt_path}")
@@ -307,10 +335,14 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="GovInfo Official Publications Ingestion (Packet A)")
     parser.add_argument("--days", type=int, default=14, help="최근 며칠 변경분 조회 (기본: 14일)")
     parser.add_argument("--page-size", type=int, default=15, help="컬렉션당 최대 수집 건수 (기본: 15)")
+    parser.add_argument("--limit", type=int, default=None, help="컬렉션당 최대 수집 건수 (--page-size 별칭)")
+    parser.add_argument("--min-pub-date", default="2024-01-01", help="최소 발행일 YYYY-MM-DD (기본: 2024-01-01, 소급 스캔 문서 배제)")
+    parser.add_argument("--dry-run", action="store_true", help="실제 API 호출 후 영수증만 출력하고 파일 저장 생략")
     args = parser.parse_args()
 
-    docs, meta = fetch_govinfo_documents(days=args.days, page_size=args.page_size)
-    save_documents_and_receipt(docs, meta)
+    page_size = args.limit if args.limit is not None else args.page_size
+    docs, meta = fetch_govinfo_documents(days=args.days, page_size=page_size, min_pub_date=args.min_pub_date)
+    save_documents_and_receipt(docs, meta, dry_run=args.dry_run)
     return 0 if meta["status"] in {"SUCCESS", "PARTIAL", "AUTH_REQUIRED"} else 1
 
 
