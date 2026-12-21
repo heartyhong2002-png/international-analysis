@@ -4,7 +4,8 @@ Runs the 3-judge orthogonal validation suite + presiding judge sequentially on 1
   1. tev1:latest         -> alert stage verdict (formula alert masked)
   2. gemma2:9b           -> claim-level evidence grounding (factuality only)
   3. nemotron-3-nano:4b  -> inference & leap critic (overstatement/leap only)
-  4. mistral:7b          -> presiding judge (advisory synthesis for human Stage 2; never auto-accepts)
+  (--nim-escalate) NVIDIA NIM -> optional 2nd-stage deep audit for flagged rows
+  4. mistral:7b          -> presiding judge (sees the NIM verdict; advisory only)
 
 Evaluates T1-T10 human-review triggers without majority-vote averaging or auto-accept.
 """
@@ -384,10 +385,11 @@ def run_presiding_judge(
     gemma_res: dict[str, Any],
     critic_res: dict[str, Any],
     gov_eval: dict[str, Any],
+    nim_res: dict[str, Any] | None = None,
     keep_alive: str | int = "15s",
     model_id: str = DEFAULT_JUDGE_MODEL,
 ) -> dict[str, Any]:
-    """Synthesize the 3 orthogonal judges into an advisory draft for human Stage 2 review."""
+    """Synthesize the orthogonal judges (+ optional NIM 2nd-stage) into an advisory draft for human Stage 2 review."""
     evidence = item.get("evidence_phrases") or []
     ev_lines = (
         "\n".join(f"- E-{i:02d}: {txt}" for i, txt in enumerate(evidence[:6], 1))
@@ -395,13 +397,29 @@ def run_presiding_judge(
         else "- E-01: (NO EVIDENCE PHRASES PROVIDED)"
     )
     claim_text = item.get("korean_briefing") or item.get("narrative_differences") or ""
+    if nim_res and nim_res.get("status") == "ok":
+        nim_line = (
+            f"Juror 4 (NIM 2nd-stage deep audit): fact={nim_res.get('fact_verdict')} | "
+            f"inference={nim_res.get('inference_verdict')} | leap={nim_res.get('leap_type')} | "
+            f"note={str(nim_res.get('note', ''))[:180]}"
+        )
+        nim_rule = (
+            "- The NIM 2nd-stage verdict (Juror 4) is a senior deep-audit opinion: if it flags "
+            "'overstated' or 'insufficient', explicitly weigh it in the ruling_rationale and "
+            "never recommend accept_candidate without addressing it.\n"
+        )
+    else:
+        nim_status = (nim_res or {}).get("status") or "not_run"
+        nim_line = f"Juror 4 (NIM 2nd-stage deep audit): NOT AVAILABLE (status={nim_status})"
+        nim_rule = ""
     system_prompt = (
         "You are an independent Presiding Judge (재판관) reviewing an early-warning alert audit. "
-        "You DO NOT have final authority (humans decide); you synthesize the 3 jurors' orthogonal verdicts "
+        "You DO NOT have final authority (humans decide); you synthesize the jurors' orthogonal verdicts "
         "and governance triggers into a concise advisory ruling in Korean.\n"
         "Allowed recommended_decision: accept_candidate, revise_candidate, reject_candidate.\n"
         "Rules:\n"
         "- If Gemma worst_verdict is 'unsupported' or 'unverifiable_source_missing', NEVER recommend accept_candidate.\n"
+        f"{nim_rule}"
         "- Return ONLY valid JSON: "
         '{"recommended_decision":"...","key_dispute":"한국어 쟁점 요약 (1문장)","ruling_rationale":"한국어 판결문 초안 (2~3문장)"}'
     )
@@ -413,6 +431,7 @@ def run_presiding_judge(
         f"Juror 1 (tev1 stage_verdict): {tev1_res.get('stage_verdict')}\n"
         f"Juror 2 (Gemma2 factuality worst_verdict): {gemma_res.get('worst_verdict')}\n"
         f"Juror 3 (Critic inference_verdict): {critic_res.get('inference_verdict')} | note={critic_res.get('note', '')[:180]}\n"
+        f"{nim_line}\n"
         f"Governance Triggers: {gov_eval.get('triggers')} | invalidated_by_unsupported_fact={gov_eval.get('invalidated_by_unsupported_fact')}\n\n"
         "Output JSON only."
     )
@@ -739,21 +758,9 @@ def main() -> None:
             audit_rows[idx]["governance"]["needs_human_review"] = True
             audit_rows[idx]["governance"]["random_audit_sample"] = True
 
-    if not args.skip_judge:
-        item_by_region = {it["region"]: it for it in items}
-        for row in audit_rows:
-            reg = row["region"]
-            row["presiding_judge"] = run_presiding_judge(
-                item_by_region[reg],
-                row["tev1"],
-                row["gemma2"],
-                row["deepseek_r1"],
-                row["governance"],
-                keep_alive="15s",
-                model_id=args.judge_model,
-            )
-        _unload_model(args.judge_model)
-
+    # NIM 2nd-stage escalation runs BEFORE the presiding judge so the judge can see
+    # the deep-audit verdict in its prompt (VAL-20261210-06). NIM only depends on
+    # base triggers (T1-T8), not on the judge result.
     if args.nim_escalate:
         nim_key = _load_env_var("NVIDIA_API_KEY")
         if not nim_key:
@@ -776,6 +783,22 @@ def main() -> None:
                         "status": "skipped_by_gemma_filter",
                         "reason": reason,
                     }
+
+    if not args.skip_judge:
+        item_by_region = {it["region"]: it for it in items}
+        for row in audit_rows:
+            reg = row["region"]
+            row["presiding_judge"] = run_presiding_judge(
+                item_by_region[reg],
+                row["tev1"],
+                row["gemma2"],
+                row["deepseek_r1"],
+                row["governance"],
+                nim_res=row.get("nim_escalation"),
+                keep_alive="15s",
+                model_id=args.judge_model,
+            )
+        _unload_model(args.judge_model)
 
     # T9/T10: fold NIM 2nd-stage verdict and judge-vs-rule mismatch into governance
     # (requires presiding judge and optional NIM results to be attached first).
