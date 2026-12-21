@@ -1651,6 +1651,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+      "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+      "pub_date": "Mon, 21 Dec 2026 19:35:52 +0000",
+      "description": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Sudan_Conflict"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Sudan gold mine collapse kills at least 30 people",
       "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
       "pub_date": "Mon, 21 Dec 2026 17:32:06 +0000",
@@ -1741,6 +1756,36 @@
     }
   ],
   "Brazil_Politics": [
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Câmara aprova exigência de educador físico em academias; veja regras",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras",
+      "pub_date": "Mon, 21 Dec 2026 16:20:00 -0300",
+      "description": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que traz uma série de regras de segurança para o funcionamento das academias em território nacional. O texto segue para análise do Senado, onde também precisa tramitar e ser votado para poder entrar em vigor. Entre as obrigações está manter, no mínimo, um profissional de educação física devidamente habilitado em cada unidade durante o período de funcionamento. Notícias relacionadas: Câmara aprova PL que proíbe recusa de ab <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713068&o=rss\" alt=\"Câmara aprova exigência de educador físico em academias; veja regras\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713068&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "STF aprova acordo de R$ 1 bilhão entre União e Rondônia",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia",
+      "pub_date": "Mon, 21 Dec 2026 15:54:00 -0300",
+      "description": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), aprovou oficialmente um acordo entre a Advocacia Geral da União (AGU) e o governo de Rondônia, no valor de R$ 1 bilhão, que prevê uma redução de dívida daquele estado. Segundo explica a AGU, a ação trata da transferência para os quadros federais de servidores do extinto território e do ressarcimento dos salários pagos pelo Estado. Notícias relacionadas: Moraes reduz penas de mais 27 condenados por atos golpistas . Começa hoje julgament <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713067&o=rss\" alt=\"STF aprova acordo de R$ 1 bilhão entre União e Rondônia\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713067&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
@@ -1854,36 +1899,6 @@
       "pub_date": "Mon, 21 Dec 2026 13:04:00 -0300",
       "description": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nesta segunda-feira (21), as penas de mais 27 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três Poderes, em Brasília. Com isso, já são 134 os condenados que tiveram as penas revisadas para baixo por Moraes, com base na aplicação da Lei da Dosimetria ( Lei 15.402/2026 ) . Na quinta-feira (18), foram 37 processos despachados,  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713051&o=rss\" alt=\"Moraes reduz penas de mais 27 condenados por atos golpistas\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713051&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Governadores do Nordeste discutem recursos e crise climática com União",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-recursos-crise-climatica-com-uniao",
-      "pub_date": "Mon, 21 Dec 2026 11:36:00 -0300",
-      "description": "Governadores, governadoras e representantes dos nove estados da região Nordeste participam, nesta segunda-feira (21), de uma reunião do Consórcio Nordeste – grupo criado em 2019 para estimular a cooperação regional, atrair investimentos e viabilizar projetos conjuntos. O encontro deve contar com a participação da ministra da Casa Civil, Miriam Belchior, e servirá para que governadoras, governadores e seus representantes discutam investimentos estratégicos e ações de enfrentamento às emergências  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713045&o=rss\" alt=\"Governadores do Nordeste discutem recursos e crise climática com União\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713045&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Começa hoje julgamento sobre decisões monocráticas no STF",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
-      "pub_date": "Mon, 21 Dec 2026 11:07:00 -0300",
-      "description": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, convocou para esta segunda-feira (21) o início da sessão virtual extraordinária do plenário que vai analisar questão de ordem apresentada pelo ministro Gilmar Mendes sobre os limites das decisões monocráticas no âmbito da Corte. O julgamento terá início às 12h desta segunda-feira (21/12) e término às 12h de 8 janeiro de 2027. Notícias relacionadas: STF condena ex-assessor de Moraes a 11 anos de prisão. Dosimetria já reduziu p <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713044&o=rss\" alt=\"Começa hoje julgamento sobre decisões monocráticas no STF\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713044&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
