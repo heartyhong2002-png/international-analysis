@@ -10,13 +10,16 @@
 import os
 import json
 import hashlib
+import argparse
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit
 import feedparser
 import csv
 import requests
 import sys
 import re
+import yaml
 
 try:
     from bs4 import BeautifulSoup
@@ -35,8 +38,14 @@ except ImportError:
 sys.stdout.reconfigure(encoding='utf-8')
 
 # 폴더 설정
-DATA_DIR = Path(__file__).parent.parent.parent / "data" / "signal_gap"
+PROJECT_ROOT = Path(__file__).parent.parent.parent
+DATA_DIR = PROJECT_ROOT / "data" / "signal_gap"
 DATA_DIR.mkdir(parents=True, exist_ok=True)
+RAW_REF = "data/signal_gap/rss_signal_gap_latest.csv"
+REGISTRY_PATHS = (
+    PROJECT_ROOT / "config" / "source_registry" / "local_media_feeds.yaml",
+    PROJECT_ROOT / "config" / "source_registry" / "government_sources.yaml",
+)
 
 # 6대 핵심 권역 크롤링 타겟 (관영 매체 vs 망명/독립 언론 & 특화 싱크탱크) — source_registry 정렬
 RSS_FEEDS = {
@@ -723,14 +732,114 @@ def extract_entry_multimodal(entry, title: str, raw_summary: str) -> dict:
     }
 
 
-def fetch_rss_data():
+def load_registered_feeds():
+    registered = {}
+    for registry_path in REGISTRY_PATHS:
+        with registry_path.open(encoding="utf-8") as f:
+            payload = yaml.safe_load(f) or {}
+        for source in payload.get("sources", []):
+            if (
+                source.get("collector") != "scripts/collection/fetch_signal_gap_rss.py"
+                or not source.get("enabled", False)
+                or source.get("access_method") != "rss"
+            ):
+                continue
+            source_id = source["source_id"]
+            region = "China" if source.get("country") in {"CN", "HK", "TW"} else "Registry_Optional"
+            source_type = (
+                "Official"
+                if source.get("source_type") in {"official_statement", "state_media", "state_media_news"}
+                else "Independent"
+            )
+            registered[source_id] = {
+                "region": region,
+                "source_type": source_type,
+                "feed_meta": {
+                    "source_id": source_id,
+                    "url": source["url"],
+                    "relationship_role": source.get("relationship_role", "other"),
+                    "packet": source.get("packet", "legacy"),
+                    "license_access_note": source["license_access_note"],
+                },
+            }
+    return registered
+
+
+def resolve_feeds(source_ids=None, with_source_ids=None):
+    default_jobs = []
+    default_ids = set()
+    for region, source_types in RSS_FEEDS.items():
+        for source_type, feeds in source_types.items():
+            for feed_meta in feeds:
+                default_jobs.append((region, source_type, feed_meta))
+                if isinstance(feed_meta, dict):
+                    default_ids.add(feed_meta["source_id"])
+
+    only_ids = source_ids or []
+    extra_ids = with_source_ids or []
+    if not only_ids and not extra_ids:
+        selected_jobs = default_jobs
+    else:
+        selected_jobs = [] if only_ids else list(default_jobs)
+        registered = load_registered_feeds()
+        defaults_by_id = {
+            feed_meta["source_id"]: (region, source_type, feed_meta)
+            for region, source_type, feed_meta in default_jobs
+            if isinstance(feed_meta, dict)
+        }
+        requested_ids = only_ids or extra_ids
+        unknown_ids = [
+            source_id for source_id in requested_ids
+            if source_id not in registered and source_id not in defaults_by_id
+        ]
+        if unknown_ids:
+            raise ValueError(f"Unknown or disabled source_id: {', '.join(unknown_ids)}")
+        selected_ids = set(default_ids) if not only_ids else set()
+        for source_id in requested_ids:
+            if source_id in selected_ids:
+                continue
+            job = registered.get(source_id) or defaults_by_id[source_id]
+            if isinstance(job, tuple):
+                selected_jobs.append(job)
+            else:
+                selected_jobs.append((job["region"], job["source_type"], job["feed_meta"]))
+            selected_ids.add(source_id)
+
+    selected_feeds = {}
+    for region, source_type, feed_meta in selected_jobs:
+        selected_feeds.setdefault(region, {}).setdefault(source_type, []).append(feed_meta)
+    return selected_feeds
+
+
+def canonicalize_url(url):
+    parts = urlsplit((url or "").strip())
+    path = parts.path.rstrip("/") or "/"
+    return urlunsplit((parts.scheme.lower(), parts.netloc.lower(), path, parts.query, ""))
+
+
+def fetch_rss_data(source_ids=None, with_source_ids=None, limit=10, dry_run=False, output_tag=None):
     print("📡 글로벌 신호 괴리율(Signal Gap) RSS 데이터 수집 시작 (Packet C 레지스트리 연동)...")
+    selected_feeds = resolve_feeds(source_ids=source_ids, with_source_ids=with_source_ids)
+
+    if dry_run:
+        planned = [
+            feed_meta["source_id"]
+            for source_types in selected_feeds.values()
+            for feeds in source_types.values()
+            for feed_meta in feeds
+        ]
+        print(f"DRY-RUN: {len(planned)}개 소스, 피드당 최대 {limit}건 — 네트워크·파일 쓰기 없음")
+        for source_id in planned:
+            print(f"  - {source_id}")
+        return []
 
     collected_data = []
     source_receipts = []
+    output_suffix = f"_{output_tag}" if output_tag else ""
+    raw_ref = f"data/signal_gap/rss_signal_gap{output_suffix}_latest.csv" if output_tag else RAW_REF
     observed_at_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    for region, source_types in RSS_FEEDS.items():
+    for region, source_types in selected_feeds.items():
         print(f"\n[{region}] 권역 수집 중...")
 
         for source_type, feeds in source_types.items():
@@ -771,7 +880,7 @@ def fetch_rss_data():
                         continue
 
                     feed = feedparser.parse(response.content)
-                    entries = feed.entries[:10]
+                    entries = feed.entries[:limit]
 
                     if not entries:
                         print("     ⚠️ 기사가 없습니다. (RSS 형식이 아니거나 차단되었을 수 있음)")
@@ -828,6 +937,8 @@ def fetch_rss_data():
                             'Scraped_At': datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                             'Observed_At_UTC': observed_at_utc,
                             'Content_Hash': content_hash,
+                            'Raw_Ref': raw_ref,
+                            'Canonical_URL': canonicalize_url(link),
                             'License_Access_Note': license_note,
                         })
 
@@ -880,11 +991,15 @@ def fetch_rss_data():
                         "license_access_note": license_note,
                     })
 
-    receipt_path = DATA_DIR / "receipt_latest.json"
+    receipt_path = DATA_DIR / f"receipt{output_suffix}_latest.json"
     receipt_payload = {
         "collector": "scripts/collection/fetch_signal_gap_rss.py",
         "observed_at": observed_at_utc,
         "packet": "C",
+        "raw_ref": raw_ref,
+        "selected_source_ids": source_ids or [],
+        "added_source_ids": with_source_ids or [],
+        "per_feed_limit": limit,
         "alert_level_set": False,
         "verification_state_set": False,
         "total_items_collected": len(collected_data),
@@ -895,7 +1010,7 @@ def fetch_rss_data():
     print(f"\n🧾 수집 영수증 저장: {receipt_path}")
 
     if collected_data:
-        file_path = DATA_DIR / "rss_signal_gap_latest.csv"
+        file_path = DATA_DIR / f"rss_signal_gap{output_suffix}_latest.csv"
         fieldnames = list(collected_data[0].keys())
         with open(file_path, "w", encoding="utf-8-sig", newline="") as f:
             writer = csv.DictWriter(f, fieldnames=fieldnames)
@@ -908,5 +1023,41 @@ def fetch_rss_data():
         return None
 
 
+def parse_args():
+    parser = argparse.ArgumentParser(description="Signal Gap 공개 RSS 원시 센서 수집기")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument(
+        "--source-id",
+        action="append",
+        default=[],
+        help="지정한 source_id만 수집(반복 지정 가능). 기본 소스와 registry 선택 소스 모두 지원",
+    )
+    selection.add_argument(
+        "--with-source-id",
+        action="append",
+        default=[],
+        help="기본 수집 목록에 registry 선택 source_id를 추가(반복 지정 가능)",
+    )
+    parser.add_argument("--limit", type=int, default=10, help="피드당 최대 기사 수(기본 10)")
+    parser.add_argument("--dry-run", action="store_true", help="수집 계획만 출력하고 네트워크·파일 쓰기를 하지 않음")
+    parser.add_argument("--output-tag", default="", help="선택 수집 산출물 구분자(영문 소문자·숫자·밑줄만)")
+    args = parser.parse_args()
+    if args.limit < 1:
+        parser.error("--limit must be >= 1")
+    if args.output_tag and not re.fullmatch(r"[a-z0-9_]+", args.output_tag):
+        parser.error("--output-tag must match [a-z0-9_]+")
+    return args
+
+
 if __name__ == "__main__":
-    fetch_rss_data()
+    cli_args = parse_args()
+    try:
+        fetch_rss_data(
+            source_ids=cli_args.source_id,
+            with_source_ids=cli_args.with_source_id,
+            limit=cli_args.limit,
+            dry_run=cli_args.dry_run,
+            output_tag=cli_args.output_tag or None,
+        )
+    except ValueError as exc:
+        raise SystemExit(str(exc)) from exc

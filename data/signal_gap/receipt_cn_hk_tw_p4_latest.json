@@ -1,0 +1,60 @@
+{
+  "collector": "scripts/collection/fetch_signal_gap_rss.py",
+  "observed_at": "2026-12-21T13:50:36Z",
+  "packet": "C",
+  "raw_ref": "data/signal_gap/rss_signal_gap_cn_hk_tw_p4_latest.csv",
+  "selected_source_ids": [
+    "hk_scmp_china_rss",
+    "hk_scmp_hong_kong_rss",
+    "hk_scmp_economy_rss"
+  ],
+  "added_source_ids": [],
+  "per_feed_limit": 3,
+  "alert_level_set": false,
+  "verification_state_set": false,
+  "total_items_collected": 9,
+  "sources": [
+    {
+      "source_id": "hk_scmp_china_rss",
+      "region": "China",
+      "source_type": "Independent",
+      "relationship_role": "other",
+      "packet": "C",
+      "source_url": "https://www.scmp.com/rss/4/feed",
+      "observed_at": "2026-12-21T13:50:36Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 3,
+      "license_access_note": "South China Morning Post China public RSS; Hong Kong perspective on mainland policy and society."
+    },
+    {
+      "source_id": "hk_scmp_hong_kong_rss",
+      "region": "China",
+      "source_type": "Independent",
+      "relationship_role": "other",
+      "packet": "C",
+      "source_url": "https://www.scmp.com/rss/5/feed",
+      "observed_at": "2026-12-21T13:50:36Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 3,
+      "license_access_note": "South China Morning Post Hong Kong public RSS; local policy, economy, and society coverage."
+    },
+    {
+      "source_id": "hk_scmp_economy_rss",
+      "region": "China",
+      "source_type": "Independent",
+      "relationship_role": "other",
+      "packet": "C",
+      "source_url": "https://www.scmp.com/rss/96/feed",
+      "observed_at": "2026-12-21T13:50:36Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 3,
+      "license_access_note": "South China Morning Post Economy public RSS; China, Hong Kong, trade, and supply-chain coverage."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "collector": "scripts/collection/fetch_signal_gap_rss.py",
+  "observed_at": "2026-12-21T13:50:16Z",
+  "packet": "C",
+  "raw_ref": "data/signal_gap/rss_signal_gap_cn_hk_tw_p3_latest.csv",
+  "selected_source_ids": [
+    "hk_hkfp_en_rss",
+    "hk_initium_zh_rss"
+  ],
+  "added_source_ids": [],
+  "per_feed_limit": 3,
+  "alert_level_set": false,
+  "verification_state_set": false,
+  "total_items_collected": 6,
+  "sources": [
+    {
+      "source_id": "hk_hkfp_en_rss",
+      "region": "China",
+      "source_type": "Independent",
+      "relationship_role": "other",
+      "packet": "C",
+      "source_url": "https://hongkongfp.com/feed/",
+      "observed_at": "2026-12-21T13:50:16Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 3,
+      "license_access_note": "Hong Kong Free Press public RSS; independent English news; retain source URL and access note."
+    },
+    {
+      "source_id": "hk_initium_zh_rss",
+      "region": "China",
+      "source_type": "Independent",
+      "relationship_role": "other",
+      "packet": "C",
+      "source_url": "https://theinitium.com/feed/",
+      "observed_at": "2026-12-21T13:50:16Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 3,
+      "license_access_note": "Initium Media (端傳媒) public RSS; independent Chinese-language reporting and investigations."
+    }
+  ]
+}

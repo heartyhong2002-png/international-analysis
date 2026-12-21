@@ -3,7 +3,7 @@
 # Packet C adds signal_gap independent/exiled feeds with relationship_role: competitor_adversary_axis.
 
 schema_version: 2
-updated_at: "2026-11-02"
+updated_at: "2026-12-21"
 
 sources:
   - source_id: mediacloud_search_us_national
@@ -859,6 +859,376 @@ sources:
     priority: high
     lane: CONTEXT
     packet: B
+
+  # --- China / Hong Kong / Taiwan expansion (verified HTTP 200 RSS, 2026-12-21) ---
+  # Selection-only: use fetch_signal_gap_rss.py --source-id/--with-source-id.
+  - source_id: cn_xinhua_en_world_rss
+    source_type: state_media
+    source_role: secondary
+    relationship_role: competitor_adversary_axis
+    required: false
+    fallback: [cn_people_daily_world_rss]
+    license_access_note: "Xinhua English World public RSS; Chinese state media narrative layer, never ground truth."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no HTML crawling"
+    url: http://www.xinhuanet.com/english/rss/worldrss.xml
+    country: CN
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, South_China_Sea, US_China_Trade, US_Export_Control]
+    orientation: state_media
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: C
+    notes: "Expansion priority 1; optional collection only."
+
+  - source_id: cn_xinhua_zh_politics_rss
+    source_type: state_media
+    source_role: secondary
+    relationship_role: competitor_adversary_axis
+    required: false
+    fallback: [cn_people_daily_zh_politics_rss]
+    license_access_note: "Xinhua Simplified Chinese Politics public RSS; Chinese state media narrative layer, never ground truth."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no HTML crawling"
+    url: http://www.xinhuanet.com/politics/news_politics.xml
+    country: CN
+    language: zh
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, South_China_Sea, US_China_Trade]
+    orientation: state_media
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: C
+    notes: "Expansion priority 1; optional collection only."
+
+  - source_id: cn_xinhua_zh_world_rss
+    source_type: state_media
+    source_role: secondary
+    relationship_role: competitor_adversary_axis
+    required: false
+    fallback: [cn_people_daily_zh_world_rss]
+    license_access_note: "Xinhua Simplified Chinese World public RSS; Chinese state media narrative layer, never ground truth."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no HTML crawling"
+    url: http://www.xinhuanet.com/world/news_world.xml
+    country: CN
+    language: zh
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, South_China_Sea, US_China_Trade, US_Export_Control]
+    orientation: state_media
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: C
+    notes: "Expansion priority 1; optional collection only."
+
+  - source_id: cn_xinhua_zh_military_rss
+    source_type: state_media
+    source_role: secondary
+    relationship_role: competitor_adversary_axis
+    required: false
+    fallback: [cn_xinhua_zh_world_rss]
+    license_access_note: "Xinhua Simplified Chinese Military public RSS; official defense narrative layer, never ground truth."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no HTML crawling"
+    url: http://www.xinhuanet.com/mil/news_mil.xml
+    country: CN
+    language: zh
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, South_China_Sea]
+    orientation: state_media_defense
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: C
+    notes: "Expansion priority 1; optional collection only."
+
+  - source_id: cn_xinhua_zh_economy_rss
+    source_type: state_media
+    source_role: secondary
+    relationship_role: competitor_adversary_axis
+    required: false
+    fallback: [cn_people_daily_zh_world_rss]
+    license_access_note: "Xinhua Simplified Chinese Economy public RSS; Chinese state media economic narrative layer, never ground truth."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no HTML crawling"
+    url: http://www.xinhuanet.com/fortune/news_fortune.xml
+    country: CN
+    language: zh
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [US_China_Trade, US_Export_Control, Taiwan_Strait]
+    orientation: state_media_economy
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: C
+    notes: "Expansion priority 1; optional collection only."
+
+  - source_id: hk_rthk_en_greater_china_rss
+    source_type: local_media
+    source_role: secondary
+    relationship_role: other
+    required: false
+    fallback: [hk_scmp_world_rss]
+    license_access_note: "RTHK Greater China English public RSS; Hong Kong public broadcaster headline/summary metadata."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no HTML crawling"
+    url: https://rthk.hk/rthk/news/rss/e_expressnews_egreaterchina.xml
+    country: HK
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, South_China_Sea, US_China_Trade]
+    orientation: hong_kong_public_broadcaster
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: C
+    notes: "Expansion priority 2; optional collection only."
+
+  - source_id: hk_hkfp_en_rss
+    source_type: local_media
+    source_role: secondary
+    relationship_role: other
+    required: false
+    fallback: [hk_scmp_world_rss]
+    license_access_note: "Hong Kong Free Press public RSS; independent English news; retain source URL and access note."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; large feed, apply per-feed item limit"
+    url: https://hongkongfp.com/feed/
+    country: HK
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, South_China_Sea, US_China_Trade]
+    orientation: independent_hong_kong
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: C
+    notes: "Expansion priority 3; optional collection only."
+
+  - source_id: hk_initium_zh_rss
+    source_type: local_media
+    source_role: secondary
+    relationship_role: other
+    required: false
+    fallback: [tw_reporter_zh_rss]
+    license_access_note: "Initium Media (端傳媒) public RSS; independent Chinese-language reporting and investigations."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no paywall bypass"
+    url: https://theinitium.com/feed/
+    country: HK
+    language: zh-Hant
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, South_China_Sea, US_China_Trade]
+    orientation: independent_chinese_investigative
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: C
+    notes: "Expansion priority 3; optional collection only."
+
+  - source_id: hk_scmp_china_rss
+    source_type: local_media
+    source_role: secondary
+    relationship_role: other
+    required: false
+    fallback: [hk_scmp_world_rss]
+    license_access_note: "South China Morning Post China public RSS; Hong Kong perspective on mainland policy and society."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no paywall bypass"
+    url: https://www.scmp.com/rss/4/feed
+    country: HK
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, South_China_Sea, US_China_Trade, US_Export_Control]
+    orientation: hong_kong_newspaper
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: C
+    notes: "Expansion priority 4; optional collection only."
+
+  - source_id: hk_scmp_hong_kong_rss
+    source_type: local_media
+    source_role: secondary
+    relationship_role: other
+    required: false
+    fallback: [hk_scmp_world_rss]
+    license_access_note: "South China Morning Post Hong Kong public RSS; local policy, economy, and society coverage."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no paywall bypass"
+    url: https://www.scmp.com/rss/5/feed
+    country: HK
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [US_China_Trade, Taiwan_Strait]
+    orientation: hong_kong_newspaper
+    cadence: daily
+    priority: medium
+    lane: CONTEXT
+    packet: C
+    notes: "Expansion priority 4; optional collection only."
+
+  - source_id: hk_scmp_economy_rss
+    source_type: local_media
+    source_role: secondary
+    relationship_role: other
+    required: false
+    fallback: [hk_scmp_world_rss]
+    license_access_note: "South China Morning Post Economy public RSS; China, Hong Kong, trade, and supply-chain coverage."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no paywall bypass"
+    url: https://www.scmp.com/rss/96/feed
+    country: HK
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [US_China_Trade, US_Export_Control, Taiwan_Strait]
+    orientation: hong_kong_business_news
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: C
+    notes: "Expansion priority 4; optional collection only."
+
+  - source_id: tw_ltn_politics_zh_rss
+    source_type: local_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: [tw_cna_politics_zh_rss]
+    license_access_note: "Liberty Times (自由時報) Traditional Chinese Politics public RSS; Taiwanese domestic politics and cross-strait coverage."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no HTML crawling"
+    url: https://news.ltn.com.tw/rss/politics.xml
+    country: TW
+    language: zh-Hant
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, South_China_Sea]
+    orientation: taiwan_independent_newspaper
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+    notes: "Expansion priority 5; optional collection only."
+
+  - source_id: tw_ltn_world_zh_rss
+    source_type: local_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: [tw_gnews_strait_zh_rss]
+    license_access_note: "Liberty Times (自由時報) Traditional Chinese World public RSS; international and cross-strait coverage."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no HTML crawling"
+    url: https://news.ltn.com.tw/rss/world.xml
+    country: TW
+    language: zh-Hant
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, South_China_Sea, US_China_Trade]
+    orientation: taiwan_independent_newspaper
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+    notes: "Expansion priority 5; optional collection only."
+
+  - source_id: tw_ettoday_realtime_zh_rss
+    source_type: local_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: [tw_gnews_strait_zh_rss]
+    license_access_note: "ETtoday realtime public RSS via FeedBurner; Taiwanese breaking-news metadata; monitor third-party feed availability."
+    robots_note: "pending — FeedBurner RSS verified HTTP 200 on 2026-12-21; monitor hosted-feed continuity"
+    url: https://feeds.feedburner.com/ettoday/realtime
+    country: TW
+    language: zh-Hant
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, US_China_Trade]
+    orientation: taiwan_online_news
+    cadence: daily
+    priority: medium
+    lane: CONTEXT
+    packet: B
+    notes: "Expansion priority 5; optional collection only."
+
+  - source_id: tw_newtalk_all_zh_rss
+    source_type: local_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: [tw_gnews_strait_zh_rss]
+    license_access_note: "Newtalk (新頭殼) Traditional Chinese public RSS; Taiwanese politics and cross-strait news."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; large feed, apply per-feed item limit"
+    url: https://newtalk.tw/rss/all
+    country: TW
+    language: zh-Hant
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, South_China_Sea]
+    orientation: taiwan_online_news
+    cadence: daily
+    priority: medium
+    lane: CONTEXT
+    packet: B
+    notes: "Expansion priority 5; optional collection only."
+
+  - source_id: tw_pts_news_zh_rss
+    source_type: local_media
+    source_role: secondary
+    relationship_role: ally
+    required: false
+    fallback: [tw_cna_politics_zh_rss]
+    license_access_note: "Public Television Service (公視新聞) Traditional Chinese public RSS; Taiwanese public broadcaster metadata."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; RSS only, no HTML crawling"
+    url: https://news.pts.org.tw/xml/newsfeed.xml
+    country: TW
+    language: zh-Hant
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    issue_tags: [Taiwan_Strait, South_China_Sea]
+    orientation: taiwan_public_broadcaster
+    cadence: daily
+    priority: high
+    lane: CONTEXT
+    packet: B
+    notes: "Expansion priority 5; optional collection only."
 
   # --- Major Global International News Outlets (Verified HTTP 200 RSS, 2026-12-21) ---
   - source_id: uk_bbc_world_rss

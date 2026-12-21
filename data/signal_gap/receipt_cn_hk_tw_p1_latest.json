@@ -1,0 +1,90 @@
+{
+  "collector": "scripts/collection/fetch_signal_gap_rss.py",
+  "observed_at": "2026-12-21T13:49:21Z",
+  "packet": "C",
+  "raw_ref": "data/signal_gap/rss_signal_gap_cn_hk_tw_p1_latest.csv",
+  "selected_source_ids": [
+    "cn_xinhua_en_world_rss",
+    "cn_xinhua_zh_politics_rss",
+    "cn_xinhua_zh_world_rss",
+    "cn_xinhua_zh_military_rss",
+    "cn_xinhua_zh_economy_rss"
+  ],
+  "added_source_ids": [],
+  "per_feed_limit": 3,
+  "alert_level_set": false,
+  "verification_state_set": false,
+  "total_items_collected": 15,
+  "sources": [
+    {
+      "source_id": "cn_xinhua_en_world_rss",
+      "region": "China",
+      "source_type": "Official",
+      "relationship_role": "competitor_adversary_axis",
+      "packet": "C",
+      "source_url": "http://www.xinhuanet.com/english/rss/worldrss.xml",
+      "observed_at": "2026-12-21T13:49:21Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 0,
+      "license_access_note": "Xinhua English World public RSS; Chinese state media narrative layer, never ground truth."
+    },
+    {
+      "source_id": "cn_xinhua_zh_politics_rss",
+      "region": "China",
+      "source_type": "Official",
+      "relationship_role": "competitor_adversary_axis",
+      "packet": "C",
+      "source_url": "http://www.xinhuanet.com/politics/news_politics.xml",
+      "observed_at": "2026-12-21T13:49:21Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 0,
+      "license_access_note": "Xinhua Simplified Chinese Politics public RSS; Chinese state media narrative layer, never ground truth."
+    },
+    {
+      "source_id": "cn_xinhua_zh_world_rss",
+      "region": "China",
+      "source_type": "Official",
+      "relationship_role": "competitor_adversary_axis",
+      "packet": "C",
+      "source_url": "http://www.xinhuanet.com/world/news_world.xml",
+      "observed_at": "2026-12-21T13:49:21Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 0,
+      "license_access_note": "Xinhua Simplified Chinese World public RSS; Chinese state media narrative layer, never ground truth."
+    },
+    {
+      "source_id": "cn_xinhua_zh_military_rss",
+      "region": "China",
+      "source_type": "Official",
+      "relationship_role": "competitor_adversary_axis",
+      "packet": "C",
+      "source_url": "http://www.xinhuanet.com/mil/news_mil.xml",
+      "observed_at": "2026-12-21T13:49:21Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 0,
+      "license_access_note": "Xinhua Simplified Chinese Military public RSS; official defense narrative layer, never ground truth."
+    },
+    {
+      "source_id": "cn_xinhua_zh_economy_rss",
+      "region": "China",
+      "source_type": "Official",
+      "relationship_role": "competitor_adversary_axis",
+      "packet": "C",
+      "source_url": "http://www.xinhuanet.com/fortune/news_fortune.xml",
+      "observed_at": "2026-12-21T13:49:21Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 0,
+      "license_access_note": "Xinhua Simplified Chinese Economy public RSS; Chinese state media economic narrative layer, never ground truth."
+    }
+  ]
+}

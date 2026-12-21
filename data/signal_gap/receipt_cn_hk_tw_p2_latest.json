@@ -1,0 +1,60 @@
+{
+  "collector": "scripts/collection/fetch_signal_gap_rss.py",
+  "observed_at": "2026-12-21T13:49:50Z",
+  "packet": "C",
+  "raw_ref": "data/signal_gap/rss_signal_gap_cn_hk_tw_p2_latest.csv",
+  "selected_source_ids": [
+    "hk_rthk_en_greater_china_rss",
+    "hk_gov_press_zh_rss",
+    "hk_gov_press_en_rss"
+  ],
+  "added_source_ids": [],
+  "per_feed_limit": 3,
+  "alert_level_set": false,
+  "verification_state_set": false,
+  "total_items_collected": 9,
+  "sources": [
+    {
+      "source_id": "hk_rthk_en_greater_china_rss",
+      "region": "China",
+      "source_type": "Independent",
+      "relationship_role": "other",
+      "packet": "C",
+      "source_url": "https://rthk.hk/rthk/news/rss/e_expressnews_egreaterchina.xml",
+      "observed_at": "2026-12-21T13:49:50Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 0,
+      "license_access_note": "RTHK Greater China English public RSS; Hong Kong public broadcaster headline/summary metadata."
+    },
+    {
+      "source_id": "hk_gov_press_zh_rss",
+      "region": "China",
+      "source_type": "Official",
+      "relationship_role": "other",
+      "packet": "C",
+      "source_url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+      "observed_at": "2026-12-21T13:49:50Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 1,
+      "license_access_note": "Hong Kong SAR Government press releases Traditional Chinese public RSS; official statements, not independent reporting or ground truth."
+    },
+    {
+      "source_id": "hk_gov_press_en_rss",
+      "region": "China",
+      "source_type": "Official",
+      "relationship_role": "other",
+      "packet": "C",
+      "source_url": "https://www.info.gov.hk/gia/rss/general_en.xml",
+      "observed_at": "2026-12-21T13:49:50Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 1,
+      "license_access_note": "Hong Kong SAR Government press releases English public RSS; official statements, not independent reporting or ground truth."
+    }
+  ]
+}

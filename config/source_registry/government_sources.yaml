@@ -7,7 +7,7 @@
 # into gov_announcements_collector.
 
 schema_version: 2
-updated_at: "2026-11-02"
+updated_at: "2026-12-21"
 shared_schema_ref: official_raw_v1
 
 sources:
@@ -627,6 +627,52 @@ sources:
     lane: CONTEXT
     packet: C
     notes: "Active in fetch_signal_gap_rss.py (China Official)."
+
+  - source_id: hk_gov_press_zh_rss
+    source_type: official_statement
+    source_role: primary
+    relationship_role: other
+    required: false
+    fallback: [hk_gov_press_en_rss]
+    license_access_note: "Hong Kong SAR Government press releases Traditional Chinese public RSS; official statements, not independent reporting or ground truth."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; high-volume feed, enforce per-feed item limit"
+    url: https://www.info.gov.hk/gia/rss/general_zh.xml
+    country: HK
+    language: zh-Hant
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    shared_schema: official_raw_v1
+    issue_tags: [US_China_Trade, Taiwan_Strait, South_China_Sea]
+    cadence: daily
+    priority: high
+    lane: FAST
+    packet: C
+    notes: "Expansion priority 2; optional collection only."
+
+  - source_id: hk_gov_press_en_rss
+    source_type: official_statement
+    source_role: primary
+    relationship_role: other
+    required: false
+    fallback: [hk_gov_press_zh_rss]
+    license_access_note: "Hong Kong SAR Government press releases English public RSS; official statements, not independent reporting or ground truth."
+    robots_note: "pending — public RSS verified HTTP 200 on 2026-12-21; high-volume feed, enforce per-feed item limit"
+    url: https://www.info.gov.hk/gia/rss/general_en.xml
+    country: HK
+    language: en
+    access_method: rss
+    enabled: true
+    pipeline_default: false
+    collector: scripts/collection/fetch_signal_gap_rss.py
+    shared_schema: official_raw_v1
+    issue_tags: [US_China_Trade, Taiwan_Strait, South_China_Sea]
+    cadence: daily
+    priority: high
+    lane: FAST
+    packet: C
+    notes: "Expansion priority 2; optional collection only."
 
   - source_id: ru_mid_foreign_policy_html
     source_type: official_statement

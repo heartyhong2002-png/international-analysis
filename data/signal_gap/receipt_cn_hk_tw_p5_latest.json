@@ -1,0 +1,90 @@
+{
+  "collector": "scripts/collection/fetch_signal_gap_rss.py",
+  "observed_at": "2026-12-21T13:50:58Z",
+  "packet": "C",
+  "raw_ref": "data/signal_gap/rss_signal_gap_cn_hk_tw_p5_latest.csv",
+  "selected_source_ids": [
+    "tw_ltn_politics_zh_rss",
+    "tw_ltn_world_zh_rss",
+    "tw_ettoday_realtime_zh_rss",
+    "tw_newtalk_all_zh_rss",
+    "tw_pts_news_zh_rss"
+  ],
+  "added_source_ids": [],
+  "per_feed_limit": 3,
+  "alert_level_set": false,
+  "verification_state_set": false,
+  "total_items_collected": 15,
+  "sources": [
+    {
+      "source_id": "tw_ltn_politics_zh_rss",
+      "region": "China",
+      "source_type": "Independent",
+      "relationship_role": "ally",
+      "packet": "B",
+      "source_url": "https://news.ltn.com.tw/rss/politics.xml",
+      "observed_at": "2026-12-21T13:50:58Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 0,
+      "license_access_note": "Liberty Times (自由時報) Traditional Chinese Politics public RSS; Taiwanese domestic politics and cross-strait coverage."
+    },
+    {
+      "source_id": "tw_ltn_world_zh_rss",
+      "region": "China",
+      "source_type": "Independent",
+      "relationship_role": "ally",
+      "packet": "B",
+      "source_url": "https://news.ltn.com.tw/rss/world.xml",
+      "observed_at": "2026-12-21T13:50:58Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 0,
+      "license_access_note": "Liberty Times (自由時報) Traditional Chinese World public RSS; international and cross-strait coverage."
+    },
+    {
+      "source_id": "tw_ettoday_realtime_zh_rss",
+      "region": "China",
+      "source_type": "Independent",
+      "relationship_role": "ally",
+      "packet": "B",
+      "source_url": "https://feeds.feedburner.com/ettoday/realtime",
+      "observed_at": "2026-12-21T13:50:58Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 3,
+      "license_access_note": "ETtoday realtime public RSS via FeedBurner; Taiwanese breaking-news metadata; monitor third-party feed availability."
+    },
+    {
+      "source_id": "tw_newtalk_all_zh_rss",
+      "region": "China",
+      "source_type": "Independent",
+      "relationship_role": "ally",
+      "packet": "B",
+      "source_url": "https://newtalk.tw/rss/all",
+      "observed_at": "2026-12-21T13:50:58Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 2,
+      "license_access_note": "Newtalk (新頭殼) Traditional Chinese public RSS; Taiwanese politics and cross-strait news."
+    },
+    {
+      "source_id": "tw_pts_news_zh_rss",
+      "region": "China",
+      "source_type": "Independent",
+      "relationship_role": "ally",
+      "packet": "B",
+      "source_url": "https://news.pts.org.tw/xml/newsfeed.xml",
+      "observed_at": "2026-12-21T13:50:58Z",
+      "http_status": 200,
+      "parse_status": "SUCCESS",
+      "items_collected": 3,
+      "media_items_collected": 0,
+      "license_access_note": "Public Television Service (公視新聞) Traditional Chinese public RSS; Taiwanese public broadcaster metadata."
+    }
+  ]
+}

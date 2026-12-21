@@ -94,6 +94,7 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 
 | Status | Owner | Area | Files | Task | Last Updated |
 | --- | --- | --- | --- | --- | --- |
+| done | Kimi Code (세션 2 수집·파이프라인) | collection / cn-hk-tw-rss-expansion | `scripts/collection/fetch_signal_gap_rss.py`, `config/source_registry/{local_media_feeds,government_sources}.yaml`, `data/signal_gap/*`, `docs/current/DATA_COLLECTION_GUIDE.md` | 중국·홍콩·대만 신규 공개 RSS 18종 등록·선택 수집(54건, 18/18 SUCCESS) 및 기존 70종+신규 18종 통합 재수집(873건, 88/88 SUCCESS) 완료. `--source-id`/`--with-source-id`/`--limit`/`--dry-run` 추가, 신규 소스는 기본 파이프라인 자동 추가 없음 | 2026-12-21 |
 | done | ANTIGRAVITY | db / mysql-to-docker-pg-and-supabase-backup | `scripts/db/backup_postgres_to_supabase.py`, `AGENT_SYNC.md` | MySQL(13,461건)→Docker PostgreSQL 16+`pgvector 0.8.0`(39테이블·15,869건) 이관·신규 8종 적재 완료. Supabase(`hlyfkgfqwnrxzjkcjiyv`, PG 17+`pgvector 0.8.2`) 전용 격리 스키마 `intl_analysis` 구축(권한 회수·RLS·`security_invoker`·`search_path` 고정) 및 전체 39테이블(15,869건, 불일치 0건)·14뷰(14/14 `[OK]`) 백업·검증 완료 | 2026-12-21 |
 | done | Kimi Code (전처리 세션 2-1) | preprocessing / romance-scam-guard-and-1217-refresh | `scripts/automation/preprocess_signals.py`, `data/automation/*` 6종, `AGENT_SYNC.md` | ① "Romance Scam Prevention Act" 연예노이즈 오분류 수정(입법 명칭+공식 소스 가드 최소 추가, `--self-test` 회귀 통과) ② 세션 2 재수집 트리거에 따라 양 모드 재생성: 입력 1141건 → Standard 498클(T1 59/T2 85)·High 102클(T1 29/T2 73), metrics 4.7%→8.4% / 11.5%→20.6% 개선(EDGAR XBRL) | 2026-12-19 |
 | done | Kimi Code (검증·QA 세션 6) | validation / t9-t10-draft-and-precision-design | `docs/advisor_meeting/T9_T10_VALIDATION_PLAN_DRAFT_20261217.md`, `docs/advisor_meeting/PRECISION_BASE_RATE_ALERT_RATE_DESIGN_20261217.md`, `data/false_alarm_missed_signal_log.csv`, `AGENT_SYNC.md` | §10.4.4 T9/T10 표 행 작성안 초안(코드 주석·의견서 §3 근거, VALIDATION_PLAN 본문 반영은 사용자 승인 대기)·Precision/Base Rate/Alert Rate 측정 설계안 1페이지(RS-20261027143228 기준, 분모 0='측정 대기' 규칙)·Stage 1 사전 점검(0/7, 시트 11-13 스냅샷 — 착수 전 `--export` 권고) 및 VAL-20261217-01~03 append-only 기록 | 2026-12-17 |
@@ -183,6 +184,14 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 | done | ANTIGRAVITY | integration / notion-radar-live | `scripts/notion/push_radar_signal.py`, `.env` | 신규 생성된 실시간 글로벌 이상 징후 레이더 DB 스키마 주입 및 실시간 신호 전송 연동 완료 | 2026-10-29 |
 
 Status 값은 `open`, `in-progress`, `review-needed`, `done`, `blocked` 중 하나를 쓴다.
+
+2026-12-21 [Kimi Code / 세션 2 수집·파이프라인 · 중국·홍콩·대만 RSS 18종 확장 Handoff (커밋 완료, push 미실시)]
+- 한 일: ① 신화사 EN/中 5종 → ② RTHK Greater China + 홍콩 정부 공보 중/EN → ③ HKFP + 端傳媒 → ④ SCMP 중국/홍콩/경제 → ⑤ 자유時報 정치/국제 + ETtoday + 뉴톡 + 공視 순으로 18개 공개 RSS를 registry에 등록하고 개별 드라이런·실수집·영수증 검증. 신화사는 관영 서사, 홍콩 정부 공보는 `official_statement`로 분리. ②~⑤의 언론 11종과 신화사 5종(총 16종)은 `local_media_feeds.yaml`, 공보 2종은 `government_sources.yaml`에 등록.
+- 바꾼 파일: `config/source_registry/local_media_feeds.yaml`, `government_sources.yaml`, `scripts/collection/fetch_signal_gap_rss.py`, `docs/current/DATA_COLLECTION_GUIDE.md`, `data/signal_gap/receipt_latest.json`, `rss_signal_gap_latest.csv`, 단계별 `receipt_cn_hk_tw_p1~p5_latest.json`·`rss_signal_gap_cn_hk_tw_p1~p5_latest.csv`, 본 보드.
+- 수집기 연결: registry 로더와 `--source-id`(선택만), `--with-source-id`(기본 목록에 명시 추가), `--limit`, `--dry-run`, `--output-tag` 추가. 신규 18종은 모두 `pipeline_default: false`이며 무인자 기본 실행은 기존 70종만 계획하는 것을 드라이런으로 확인. 레코드에 `Raw_Ref`·`Canonical_URL` 추가, 기존 `Content_Hash`·라이선스·접근 상태 보존.
+- 확인한 것: Python 3.13 `py_compile` 통과. 단계별 `--limit 3` 실수집 54건, 18/18 소스 `SUCCESS`, 필수 추적 필드 54/54·해시 중복 0. 명시적 통합 실행은 기존 70종+신규 18종 = 88/88 `SUCCESS`, 총 873건(신규 180건)이며 행 수↔영수증 873/873 일치, `alert_level_set=false`·`verification_state_set=false` 유지. 전체 registry 신규 18종 ID 중복·fallback 대상 누락 0건. `git diff --check`(데이터 CSV 제외) 통과. `pytest --collect-only`는 `.venv`에 pytest 미설치로 실행하지 못함(별도 설치하지 않음).
+- 다음 작업: **[전처리 세션(2-1) 재생성 트리거]** `data/signal_gap/rss_signal_gap_latest.csv`가 12-21 873건으로 갱신됐으므로 standard/high 재생성 시 신규 중국어·영문 센서 반영 가능. 신규 18종을 일상 기본 레인에 승격하려면 별도 승인 필요(현재는 명시 플래그 경유만).
+- 주의할 점: ETtoday는 FeedBurner 의존성을 모니터링하고, HKFP·뉴톡·홍콩 공보는 피드당 상한을 유지. 관영·공식 소스만으로 Alert Level을 올리지 않음. 사용자 파일 `공부용/study_geopandas.ipynb`, `준기에게.md`는 미수정.
 
 2026-12-21 [Kimi Code / 컨트롤타워 · 12-17~19 외부 세션 작업분 트랙별 통합 커밋 + push]
 - 한 일: 12-17 파견 패키지 이후 외부 세션이 남긴 미커밋 변경을 소유 트랙별 8개 단위로 커밋(`2687269` 수집 → `4a070c2` 전처리 → `f3069f0` 검증 → `2593972` DB → `8928ce3` QA → `bc305ab` 포트폴리오 → `8187f5a` GIS·대시보드 → `316add4` 에이전트 인프라) 후 push.
