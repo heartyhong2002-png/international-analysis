@@ -509,6 +509,9 @@ def generate_dashboard_html(data):
     spatial_buffer_km = safe_float(spatial.get("buffer_km"), 300.0)
     spatial_total_sig = int(spatial.get("total_canonical_signals") or 0)
     spatial_geo_sig = int(spatial.get("geocoded_signals") or 0)
+    spatial_geo_wg = int(spatial.get("geocoded_signals_where_granular") or 0)
+    spatial_geo_tg = int(spatial.get("geocoded_signals_title_gazetteer") or 0)
+    spatial_geo_mc = int(spatial.get("geocoded_signals_centroid") or 0)
     spatial_geo_pct = round((spatial_geo_sig / spatial_total_sig * 100.0), 1) if spatial_total_sig else 0.0
     spatial_high_cnt = sum(1 for a in spatial_assets if a.get("spatial_exposure_level") == "HIGH")
     spatial_high_choke = sum(
@@ -526,7 +529,7 @@ def generate_dashboard_html(data):
         <div class="refine-tile">
           <div class="refine-label">지오코딩 신호 커버리지</div>
           <div class="refine-value">{f"{spatial_geo_sig} / {spatial_total_sig}건" if spatial_available else "확인 필요"}</div>
-          <div class="refine-sub">{f"커버리지 {spatial_geo_pct}% · {len(spatial_clusters)}개 좌표 클러스터" if spatial_available else "spatial_risk_overlay.py 실행 필요"}<br>산출 시각 {spatial_stamp}</div>
+          <div class="refine-sub">{f"커버리지 {spatial_geo_pct}% · {len(spatial_clusters)}개 좌표 클러스터<br>세부 거점 {spatial_geo_wg} · 제목 지명 {spatial_geo_tg} · 광역 중심점 {spatial_geo_mc}" if spatial_available else "spatial_risk_overlay.py 실행 필요"}<br>산출 시각 {spatial_stamp}</div>
         </div>
         <div class="refine-tile">
           <div class="refine-label">HIGH 노출 공급망 자산</div>
@@ -1855,8 +1858,8 @@ def generate_dashboard_html(data):
         const hasT1 = (c.tier1_count || 0) > 0;
         const ringColor = hasT1 ? '#f43f5e' : '#38bdf8';
 
-        // 300km metric buffer ring (title_gazetteer 정밀 좌표만 자산 중첩 대상과 일치시킴)
-        if (c.geo_method === 'title_gazetteer') {{
+        // 300km metric buffer ring (where_granular·title_gazetteer 정밀 좌표만 자산 중첩 대상과 일치시킴)
+        if (c.geo_method === 'where_granular' || c.geo_method === 'title_gazetteer') {{
           L.circle([c.lat, c.lon], {{
             radius: bufferMeters,
             color: ringColor,

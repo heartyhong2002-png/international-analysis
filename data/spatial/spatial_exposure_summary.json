@@ -1,22 +1,35 @@
 {
-  "generated_at": "2026-12-09T14:45:58.485189+00:00",
+  "generated_at": "2026-12-17T12:19:51.945241+00:00",
   "geopandas_version": "1.2.0",
   "crs_input": "EPSG:4326",
   "crs_metric_analysis": "EPSG:6933",
   "buffer_km": 300.0,
-  "total_canonical_signals": 419,
-  "geocoded_signals": 308,
-  "geocoded_signals_precise": 174,
-  "geocoded_signals_centroid": 134,
+  "total_canonical_signals": 503,
+  "geocoded_signals": 351,
+  "geocoded_points": 353,
+  "geocoded_signals_precise": 213,
+  "geocoded_signals_where_granular": 31,
+  "geocoded_signals_title_gazetteer": 182,
+  "geocoded_signals_centroid": 138,
   "assets": [
     {
       "asset_id": "CHK-REDSEA",
       "name": "Bab el-Mandeb & Suez Corridor (홍해·수에즈)",
       "asset_type": "maritime_chokepoint",
       "sector": "Container_Energy",
-      "overlapping_signals": 20,
-      "tier1_overlapping": 3,
+      "overlapping_signals": 25,
+      "tier1_overlapping": 7,
       "nearest_signal_km": 0.0,
+      "spatial_exposure_level": "HIGH"
+    },
+    {
+      "asset_id": "SEMI-KR-PYEONGTAEK",
+      "name": "Samsung Pyeongtaek & SK hynix Icheon (한국 반도체 클러스터)",
+      "asset_type": "semiconductor_hub",
+      "sector": "Memory_Foundry",
+      "overlapping_signals": 19,
+      "tier1_overlapping": 0,
+      "nearest_signal_km": 52.3,
       "spatial_exposure_level": "HIGH"
     },
     {
@@ -24,8 +37,8 @@
       "name": "Taiwan Strait (대만 해협)",
       "asset_type": "maritime_chokepoint",
       "sector": "Semiconductor_Container",
-      "overlapping_signals": 12,
-      "tier1_overlapping": 0,
+      "overlapping_signals": 18,
+      "tier1_overlapping": 2,
       "nearest_signal_km": 0.0,
       "spatial_exposure_level": "HIGH"
     },
@@ -34,8 +47,18 @@
       "name": "TSMC Hsinchu / Fab Cluster (대만 신주·타이난)",
       "asset_type": "semiconductor_hub",
       "sector": "Foundry_Advanced",
-      "overlapping_signals": 12,
-      "tier1_overlapping": 0,
+      "overlapping_signals": 18,
+      "tier1_overlapping": 2,
+      "nearest_signal_km": 0.0,
+      "spatial_exposure_level": "HIGH"
+    },
+    {
+      "asset_id": "SEMI-ASML-VELDHOVEN",
+      "name": "ASML Veldhoven EUV HQ (네덜란드)",
+      "asset_type": "semiconductor_hub",
+      "sector": "Lithography_Equipment",
+      "overlapping_signals": 11,
+      "tier1_overlapping": 7,
       "nearest_signal_km": 0.0,
       "spatial_exposure_level": "HIGH"
     },
@@ -45,47 +68,27 @@
       "asset_type": "maritime_chokepoint",
       "sector": "Energy_LNG_Crude",
       "overlapping_signals": 5,
-      "tier1_overlapping": 4,
+      "tier1_overlapping": 3,
       "nearest_signal_km": 0.0,
       "spatial_exposure_level": "HIGH"
-    },
-    {
-      "asset_id": "SEMI-ASML-VELDHOVEN",
-      "name": "ASML Veldhoven EUV HQ (네덜란드)",
-      "asset_type": "semiconductor_hub",
-      "sector": "Lithography_Equipment",
-      "overlapping_signals": 5,
-      "tier1_overlapping": 1,
-      "nearest_signal_km": 111.8,
-      "spatial_exposure_level": "MODERATE"
-    },
-    {
-      "asset_id": "SEMI-KR-PYEONGTAEK",
-      "name": "Samsung Pyeongtaek & SK hynix Icheon (한국 반도체 클러스터)",
-      "asset_type": "semiconductor_hub",
-      "sector": "Memory_Foundry",
-      "overlapping_signals": 4,
-      "tier1_overlapping": 0,
-      "nearest_signal_km": 52.3,
-      "spatial_exposure_level": "MODERATE"
     },
     {
       "asset_id": "CHK-MALACCA",
       "name": "Strait of Malacca (말라카 해협)",
       "asset_type": "maritime_chokepoint",
       "sector": "Global_Trade_Energy",
-      "overlapping_signals": 2,
-      "tier1_overlapping": 0,
+      "overlapping_signals": 3,
+      "tier1_overlapping": 1,
       "nearest_signal_km": 0.0,
-      "spatial_exposure_level": "LOW"
+      "spatial_exposure_level": "MODERATE"
     },
     {
       "asset_id": "CHK-PANAMA",
       "name": "Panama Canal (파나마 운하)",
       "asset_type": "maritime_chokepoint",
       "sector": "Global_Container_LNG",
-      "overlapping_signals": 2,
-      "tier1_overlapping": 1,
+      "overlapping_signals": 1,
+      "tier1_overlapping": 0,
       "nearest_signal_km": 0.0,
       "spatial_exposure_level": "LOW"
     },
@@ -96,7 +99,7 @@
       "sector": "Foundry_CHIPS_Act",
       "overlapping_signals": 1,
       "tier1_overlapping": 0,
-      "nearest_signal_km": 0.0,
+      "nearest_signal_km": 0.4,
       "spatial_exposure_level": "LOW"
     },
     {

@@ -35,7 +35,7 @@ OUT_DIR = PROJECT_ROOT / "data" / "spatial"
 # Deterministic Gazetteer (lon, lat) in WGS84 (EPSG:4326)
 PLACE_GAZETTEER: list[tuple[str, str, float, float]] = [
     (r"\bhormuz\b|호르무즈", "Strait of Hormuz", 56.35, 26.57),
-    (r"\btaiwan\b|\btaipei\b|\btsmc\b|대만", "Taiwan / Hsinchu", 121.00, 24.78),
+    (r"\btaiwan\b|\btaipei\b|\btsmc\b|대만|台灣|台海|台北", "Taiwan / Hsinchu", 121.00, 24.78),
     (r"\bred sea\b|\bsuez\b|\bhouthi\b|\byemen\b|홍해|수에즈", "Red Sea / Bab el-Mandeb", 43.30, 12.60),
     (r"\bmalacca\b|\bsingapore\b|말라카", "Strait of Malacca", 102.25, 2.20),
     (r"\bpanama\b|파나마", "Panama Canal", -79.75, 9.08),
@@ -45,7 +45,7 @@ PLACE_GAZETTEER: list[tuple[str, str, float, float]] = [
     (r"\brussia\b|\bmoscow\b|\bputin\b|\bbelarus\b|러시아", "Moscow, Russia", 37.62, 55.75),
     (r"\bkorea\b|\bseoul\b|\bpyongyang\b|\bsamsung\b|\bhynix\b|한국|북한", "Korean Peninsula", 127.00, 37.55),
     (r"\bjapan\b|\btokyo\b|\bkumamoto\b|일본", "Japan", 139.69, 35.69),
-    (r"\bchina\b|\bbeijing\b|\bshanghai\b|중국", "Beijing, China", 116.40, 39.90),
+    (r"\bchina\b|\bbeijing\b|\bshanghai\b|중국|中國", "Beijing, China", 116.40, 39.90),
     (r"\basml\b|\bnetherlands\b|\bveldhoven\b|네덜란드", "Veldhoven, Netherlands", 5.41, 51.41),
     (r"\beurope\b|\beu\b|\bbrussels\b|유럽", "Brussels, EU", 4.35, 50.85),
     (r"\bmexico\b|\bvenezuela\b|\bbrazil\b|멕시코", "Mexico City", -99.13, 19.43),
@@ -64,18 +64,63 @@ MACRO_REGION_CENTROIDS: dict[str, tuple[str, float, float]] = {
 }
 
 
-def geocode_signal(sig: dict[str, Any]) -> tuple[str, float, float, str] | None:
+PHYSICAL_GRANULAR_ROLES = {"fab_hub", "maritime_port", "energy_terminal"}
+PRECISE_GEO_METHODS = ("where_granular", "title_gazetteer")
+
+
+def extract_where_granular(sig: dict[str, Any]) -> list[tuple[str, str, str, float, float]]:
+    """전처리 5W1H의 세부 거점 좌표(팹·항만·터미널·수도)를 코드 기준 중복 제거해 반환한다."""
+    raw_locs = (
+        sig.get("where_granular")
+        or (sig.get("event_tuple") or {}).get("where_granular")
+        or []
+    )
+    found: list[tuple[str, str, str, float, float]] = []
+    seen_codes: set[str] = set()
+    for loc in raw_locs:
+        if not isinstance(loc, dict):
+            continue
+        code = str(loc.get("code") or "").strip()
+        if not code or code in seen_codes:
+            continue
+        try:
+            lat = float(loc.get("lat"))
+            lon = float(loc.get("lon"))
+        except (TypeError, ValueError):
+            continue
+        if not (-90.0 <= lat <= 90.0 and -180.0 <= lon <= 180.0):
+            continue
+        seen_codes.add(code)
+        found.append((code, str(loc.get("name") or code), str(loc.get("role") or ""), lon, lat))
+    return found
+
+
+def geocode_signal_points(sig: dict[str, Any]) -> list[tuple[str, float, float, str, str]]:
+    """신호 1건을 (place_name, lon, lat, geo_method, location_role) 목록으로 지오코딩한다.
+
+    우선순위: 물리 공급망 거점(where_granular) > 제목 지명사전(title_gazetteer)
+    > 정책 수도(where_granular) > 광역 중심점(macro_region_centroid, 버퍼 산정 제외).
+    """
+    granular = extract_where_granular(sig)
+    physical = [g for g in granular if g[2] in PHYSICAL_GRANULAR_ROLES]
+    if physical:
+        return [(name, lon, lat, "where_granular", role) for _, name, role, lon, lat in physical]
+
     title = str(sig.get("representative_title") or sig.get("canonical_title") or "")
     for pattern, place_name, lon, lat in PLACE_GAZETTEER:
         if re.search(pattern, title, flags=re.IGNORECASE):
-            return place_name, lon, lat, "title_gazetteer"
+            return [(place_name, lon, lat, "title_gazetteer", "headline_place")]
+
+    capitals = [g for g in granular if g[2] == "policy_capital"]
+    if capitals:
+        return [(name, lon, lat, "where_granular", role) for _, name, role, lon, lat in capitals]
 
     where_raw = str((sig.get("event_tuple") or {}).get("where") or "")
     for token in [w.strip() for w in where_raw.split(",") if w.strip()]:
         if token in MACRO_REGION_CENTROIDS:
             place_name, lon, lat = MACRO_REGION_CENTROIDS[token]
-            return place_name, lon, lat, "macro_region_centroid"
-    return None
+            return [(place_name, lon, lat, "macro_region_centroid", "coarse_centroid")]
+    return []
 
 
 def run_spatial_overlay(buffer_km: float = 300.0) -> dict[str, Any]:
@@ -87,19 +132,18 @@ def run_spatial_overlay(buffer_km: float = 300.0) -> dict[str, Any]:
 
     sig_records: list[dict[str, Any]] = []
     for s in signals:
-        geo = geocode_signal(s)
-        if not geo:
-            continue
-        place_name, lon, lat, geo_method = geo
-        sig_records.append({
-            "signal_id": s.get("signal_id") or s.get("cluster_id"),
-            "title": str(s.get("representative_title") or "")[:160],
-            "purity_tier": s.get("purity_tier", "UNVERIFIED"),
-            "unique_sources": int(s.get("unique_sources_count") or 1),
-            "place_name": place_name,
-            "geo_method": geo_method,
-            "geometry": Point(lon, lat),
-        })
+        sig_id = s.get("signal_id") or s.get("cluster_id")
+        for place_name, lon, lat, geo_method, location_role in geocode_signal_points(s):
+            sig_records.append({
+                "signal_id": sig_id,
+                "title": str(s.get("representative_title") or "")[:160],
+                "purity_tier": s.get("purity_tier", "UNVERIFIED"),
+                "unique_sources": int(s.get("unique_sources_count") or 1),
+                "place_name": place_name,
+                "geo_method": geo_method,
+                "location_role": location_role,
+                "geometry": Point(lon, lat),
+            })
 
     if not sig_records:
         raise RuntimeError("No geocodable signals found in canonical_signals_latest.json")
@@ -111,7 +155,7 @@ def run_spatial_overlay(buffer_km: float = 300.0) -> dict[str, Any]:
     signals_m = signals_gdf.to_crs("EPSG:6933")
 
     # Exclude coarse macro_region_centroid points from asset buffer/distance scoring to avoid false overlap
-    precise_mask = signals_m["geo_method"] == "title_gazetteer"
+    precise_mask = signals_m["geo_method"].isin(PRECISE_GEO_METHODS)
     precise_signals_m = signals_m[precise_mask] if precise_mask.any() else signals_m
 
     buffers_m = precise_signals_m.copy()
@@ -123,8 +167,8 @@ def run_spatial_overlay(buffer_km: float = 300.0) -> dict[str, Any]:
     for idx, asset_row in assets_m.iterrows():
         asset_id = asset_row["asset_id"]
         sub = joined[joined["asset_id"] == asset_id].dropna(subset=["signal_id"])
-        overlap_cnt = len(sub)
-        tier1_cnt = int((sub["purity_tier"] == "TIER_1_CORROBORATED").sum()) if overlap_cnt else 0
+        overlap_cnt = int(sub["signal_id"].nunique())
+        tier1_cnt = int(sub.loc[sub["purity_tier"] == "TIER_1_CORROBORATED", "signal_id"].nunique()) if overlap_cnt else 0
 
         # Exact metric nearest distance (km) in EPSG:6933 using precise geocoded signals
         nearest_km = round(float(precise_signals_m.geometry.distance(asset_row.geometry).min()) / 1000.0, 1)
@@ -168,9 +212,12 @@ def run_spatial_overlay(buffer_km: float = 300.0) -> dict[str, Any]:
         "crs_metric_analysis": "EPSG:6933",
         "buffer_km": buffer_km,
         "total_canonical_signals": len(signals),
-        "geocoded_signals": len(signals_gdf),
-        "geocoded_signals_precise": int((signals_gdf["geo_method"] == "title_gazetteer").sum()),
-        "geocoded_signals_centroid": int((signals_gdf["geo_method"] == "macro_region_centroid").sum()),
+        "geocoded_signals": int(signals_gdf["signal_id"].nunique()),
+        "geocoded_points": int(len(signals_gdf)),
+        "geocoded_signals_precise": int(signals_gdf.loc[signals_gdf["geo_method"].isin(PRECISE_GEO_METHODS), "signal_id"].nunique()),
+        "geocoded_signals_where_granular": int(signals_gdf.loc[signals_gdf["geo_method"] == "where_granular", "signal_id"].nunique()),
+        "geocoded_signals_title_gazetteer": int(signals_gdf.loc[signals_gdf["geo_method"] == "title_gazetteer", "signal_id"].nunique()),
+        "geocoded_signals_centroid": int(signals_gdf.loc[signals_gdf["geo_method"] == "macro_region_centroid", "signal_id"].nunique()),
         "assets": sorted(asset_summaries, key=lambda x: (-x["overlapping_signals"], x["nearest_signal_km"])),
     }
     summary_out.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
