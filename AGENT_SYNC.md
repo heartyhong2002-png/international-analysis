@@ -185,7 +185,7 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 
 Status 값은 `open`, `in-progress`, `review-needed`, `done`, `blocked` 중 하나를 쓴다.
 
-2026-12-21 [Kimi Code / 세션 2 수집·파이프라인 · 중국·홍콩·대만 RSS 18종 확장 Handoff (커밋 완료, push 미실시)]
+2026-12-21 [Kimi Code / 세션 2 수집·파이프라인 · 중국·홍콩·대만 RSS 18종 확장 Handoff (커밋·push 완료: `176ff72` 소스/기능, `cb4beac` 데이터 갱신)]
 - 한 일: ① 신화사 EN/中 5종 → ② RTHK Greater China + 홍콩 정부 공보 중/EN → ③ HKFP + 端傳媒 → ④ SCMP 중국/홍콩/경제 → ⑤ 자유時報 정치/국제 + ETtoday + 뉴톡 + 공視 순으로 18개 공개 RSS를 registry에 등록하고 개별 드라이런·실수집·영수증 검증. 신화사는 관영 서사, 홍콩 정부 공보는 `official_statement`로 분리. ②~⑤의 언론 11종과 신화사 5종(총 16종)은 `local_media_feeds.yaml`, 공보 2종은 `government_sources.yaml`에 등록.
 - 바꾼 파일: `config/source_registry/local_media_feeds.yaml`, `government_sources.yaml`, `scripts/collection/fetch_signal_gap_rss.py`, `docs/current/DATA_COLLECTION_GUIDE.md`, `data/signal_gap/receipt_latest.json`, `rss_signal_gap_latest.csv`, 단계별 `receipt_cn_hk_tw_p1~p5_latest.json`·`rss_signal_gap_cn_hk_tw_p1~p5_latest.csv`, 본 보드.
 - 수집기 연결: registry 로더와 `--source-id`(선택만), `--with-source-id`(기본 목록에 명시 추가), `--limit`, `--dry-run`, `--output-tag` 추가. 신규 18종은 모두 `pipeline_default: false`이며 무인자 기본 실행은 기존 70종만 계획하는 것을 드라이런으로 확인. 레코드에 `Raw_Ref`·`Canonical_URL` 추가, 기존 `Content_Hash`·라이선스·접근 상태 보존.
