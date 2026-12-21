@@ -682,22 +682,6 @@
       "matched_issues": [
         "India_Pakistan"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-      "link": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
-      "pub_date": "Mon, 21 Dec 2026 13:40:58 +0000",
-      "description": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "India_Pakistan"
-      ]
     }
   ],
   "Myanmar_Crisis": [
@@ -779,6 +763,21 @@
       "matched_issues": [
         "Ukraine_War",
         "EU_Russia"
+      ]
+    },
+    {
+      "source": "UN News (유엔 공식 뉴스)",
+      "source_type": "official_statement",
+      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+      "pub_date": "Mon, 21 Dec 2026 12:00:00 +0000",
+      "description": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-11-2022_OCHA_Ukraine.jpg/image560x340cropped.jpg\" alt=\"World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deat\">",
+      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-11-2022_OCHA_Ukraine.jpg/image560x340cropped.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Ukraine_War"
       ]
     },
     {
@@ -906,22 +905,6 @@
       "matched_issues": [
         "US_Mexico_Migration",
         "Ethiopia_Crisis"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-      "link": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
-      "pub_date": "Mon, 21 Dec 2026 13:40:58 +0000",
-      "description": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "India_Pakistan"
       ]
     },
     {
@@ -1178,36 +1161,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
       "pub_date": "Mon, 21 Dec 2026 17:08:05 +0000",
       "description": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "EU_Russia"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
-      "link": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-      "pub_date": "Mon, 21 Dec 2026 14:34:22 +0000",
-      "description": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "EU_Russia"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-      "link": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
-      "pub_date": "Mon, 21 Dec 2026 13:24:24 +0000",
-      "description": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1621,6 +1574,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Famine threatens South Sudan as millions face worsening hunger",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+      "pub_date": "Mon, 21 Dec 2026 21:41:29 +0000",
+      "description": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Sudan_Conflict"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
       "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
       "pub_date": "Mon, 21 Dec 2026 19:35:52 +0000",
@@ -1725,7 +1693,69 @@
       ]
     }
   ],
+  "Venezuela_Crisis": [
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+      "pub_date": "Mon, 21 Dec 2026 21:37:11 +0000",
+      "description": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Venezuela_Crisis"
+      ]
+    }
+  ],
   "Brazil_Politics": [
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Gilmar Mendes vota contra guerra de decisões monocráticas no STF",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf",
+      "pub_date": "Mon, 21 Dec 2026 18:57:00 -0300",
+      "description": "O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes votou contra decisões monocráticas que cassem decisões anteriores de outros ministros da Corte. O julgamento sobre os limites das decisões monocráticas – decisão tomada por um ministro, sem apreciação do colegiado – teve início na tarde desta segunda-feira (21). Notícias relacionadas: Começa hoje julgamento sobre decisões monocráticas no STF. Fachin faz apelo para TSE definir situação de Dallagnol. Ele foi o primeiro a votar em um julgam <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713086&o=rss\" alt=\"Gilmar Mendes vota contra guerra de decisões monocráticas no STF\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713086&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
+      "pub_date": "Mon, 21 Dec 2026 18:39:00 -0300",
+      "description": "Equipes que monitoram a presença de óleo no litoral de estados do Nordeste identificaram no último domingo (20) uma redução do material disperso, informou nesta segunda-feira (21) o Ministério do Meio Ambiente e Mudança do Clima. O problema afeta a costa da Paraíba, de Pernambuco e do Rio Grande do Norte. Em nota, a pasta afirma que não foram mais identificadas manchas de óleo no mar . Nas vistorias, os servidores de diferentes órgãos públicos federais, estaduais e municipais encontraram apenas  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713085&o=rss\" alt=\"Governo aponta redução de óleo no litoral de três estados do Nordeste\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713085&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Defesa Civil do Rio alerta para chuva intensa na maior parte do estado",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado",
+      "pub_date": "Mon, 21 Dec 2026 18:14:00 -0300",
+      "description": "A Defesa Civil do Rio de Janeiro emitiu nesta segunda-feira (21) um novo alerta meteorológico de chuvas intensas para a maior parte do estado. O aviso, divulgado às 11h20 e com validade até 2h de terça-feira (22), abrange todos os municípios, exceto os do Norte e Noroeste Fluminense. Notícias relacionadas: Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora. Verão sob efeito do El Niño terá calor excessivo e chuvas extremas. Após estragos de sábado, Rio tem previsão de mais pancadas <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713083&o=rss\" alt=\"Defesa Civil do Rio alerta para chuva intensa na maior parte do estado\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713083&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
@@ -1824,51 +1854,6 @@
       "pub_date": "Mon, 21 Dec 2026 15:54:00 -0300",
       "description": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), aprovou oficialmente um acordo entre a Advocacia Geral da União (AGU) e o governo de Rondônia, no valor de R$ 1 bilhão, que prevê uma redução de dívida daquele estado. Segundo explica a AGU, a ação trata da transferência para os quadros federais de servidores do extinto território e do ressarcimento dos salários pagos pelo Estado. Notícias relacionadas: Moraes reduz penas de mais 27 condenados por atos golpistas . Começa hoje julgament <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713067&o=rss\" alt=\"STF aprova acordo de R$ 1 bilhão entre União e Rondônia\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713067&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Inep divulga resultados individuais do Encceja 2026",
-      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-divulga-resultados-individuais-do-encceja-2026",
-      "pub_date": "Mon, 21 Dec 2026 15:40:00 -0300",
-      "description": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) tornou públicos, nesta segunda-feira (21), os resultados individuais do Exame Nacional para Certificação de Competências de Jovens e Adultos (Encceja) 2026. Também foram disponibilizados os resultados do exame destinado às pessoas privadas de liberdade e aos jovens que cumprem medida socioeducativa (Encceja PPL). Notícias relacionadas: Inep divulga gabarito oficial do Encceja 2026; saiba como conferir. Para conferir  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713066&o=rss\" alt=\"Inep divulga resultados individuais do Encceja 2026\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713066&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Ação humana responde por 51,1% das mortes por calor entre pobres",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/acao-humana-responde-por-511-das-mortes-por-calor-entre-pobres",
-      "pub_date": "Mon, 21 Dec 2026 15:30:00 -0300",
-      "description": "Um estudo inédito estima que cerca de 75,8 mil pessoas de baixa renda morreram no país por causas associadas ao calor provocado pela ação humana no período de 2000 a 2018. Isso equivale a uma média de 11 mortes por dia. A estimativa corresponde a pouco mais da metade (51,1%) do total de mortes associadas ao calor entre pessoas de baixa renda. Notícias relacionadas: Bombeiros encontram mais dois corpos após chuvas em Juiz de Fora. Entenda o solstício de verão, fenômeno que marca o início da estaç <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713065&o=rss\" alt=\"Ação humana responde por 51,1% das mortes por calor entre pobres\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713065&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
-      "pub_date": "Mon, 21 Dec 2026 14:46:00 -0300",
-      "description": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário da Corte. O acordo foi firmado entre o governo federal e confederações do setor produtivo, que apontaram dificuldades operacionais e pendências na regulamentação do novo sistema tr <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713064&o=rss\" alt=\"Toffoli homologa acordo que adia reforma tributária em dois meses\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713064&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
