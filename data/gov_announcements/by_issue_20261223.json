@@ -394,6 +394,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 21:31:52 +0000",
+      "description": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
       "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
       "pub_date": "Tue, 22 Dec 2026 21:09:30 +0000",
@@ -424,7 +439,7 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+      "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
       "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
       "pub_date": "Tue, 22 Dec 2026 20:01:27 +0000",
       "description": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
@@ -503,21 +518,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
       "pub_date": "Tue, 22 Dec 2026 17:15:14 +0000",
       "description": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 15:50:33 +0000",
-      "description": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -829,21 +829,6 @@
       "link": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
       "pub_date": "Tue, 22 Dec 2026 17:30:41 +0000",
       "description": "India&#039;s Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "India_Pakistan"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "India’s coal mine disaster: Families clash with government over delays",
-      "link": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 15:55:13 +0000",
-      "description": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1606,21 +1591,6 @@
         "Middle_East_Energy",
         "South_China_Sea"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-      "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 15:06:08 +0000",
-      "description": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Middle_East_Energy"
-      ]
     }
   ],
   "Ethiopia_Crisis": [
@@ -1637,6 +1607,21 @@
       "has_media": false,
       "matched_issues": [
         "US_Mexico_Migration",
+        "Ethiopia_Crisis"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 21:19:02 +0000",
+      "description": "Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
         "Ethiopia_Crisis"
       ]
     },
@@ -1721,9 +1706,69 @@
       "matched_issues": [
         "Argentina_Economy"
       ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Maradona’s medical team sentenced over football legend’s death",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 21:34:26 +0000",
+      "description": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Argentina_Economy"
+      ]
     }
   ],
   "Brazil_Politics": [
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
+      "pub_date": "Tue, 22 Dec 2026 18:02:00 -0300",
+      "description": "Quatro policiais militares do Batalhão de Operações Policiais Especiais (Bope) do Rio de Janeiro foram denunciados por impedirem as câmeras corporais de registrarem a incursão na área de mata do Complexo da Penha, durante a Operação Contenção. Dezenas de corpos foram retirados do local por moradores no dia seguinte à ação . O Ministério Público do Estado do Rio de Janeiro (MP-RJ) pediu que a Justiça torne os militares réus por desobediência a ordens superiores, por retirarem ou obstruírem delibe <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713153&o=rss\" alt=\"Policiais são denunciados por obstruir câmeras na Operação Contenção\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713153&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Celina envia à Câmara projeto para executar reestruturação do BRB",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+      "pub_date": "Tue, 22 Dec 2026 18:01:00 -0300",
+      "description": "A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo do DF e a União para enfrentar a crise financeira do Banco de Brasília (BRB). A proposta foi enviada em regime de urgência e deve ser votada pelos deputados distritais nesta quarta-feira (23). O acordo foi homologado pelo ministro Luiz Fux , do Supremo Tribunal Federal (STF), em 18 de dezembro. Entre  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713192&o=rss\" alt=\"Celina envia à Câmara projeto para executar reestruturação do BRB\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713192&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+      "pub_date": "Tue, 22 Dec 2026 18:00:00 -0300",
+      "description": "A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado. Com isso, somam-se seis mortes em todo o país, com três no Rio de Janeiro e duas em São Paulo. Goiás tem 41 casos confirmados e 26 casos em investigação. A Mpox é especialmente perigosa para pessoas imunossuprimidas, ou seja, com a imunidade mais baixa. Um exemplo são pacientes com HIV. O óbito registrado em Goiás foi, inclusive, com paciente portador do HIV. Notícias relacionadas: Com 3.379 ca <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713191&o=rss\" alt=\"Goiás registra primeira morte por Mpox; 26 casos são investigados\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713191&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
@@ -1822,51 +1867,6 @@
       "pub_date": "Tue, 22 Dec 2026 14:01:00 -0300",
       "description": "Um levantamento do Instituto Sou da Paz, com base em dados da Secretaria de Segurança Pública, mostrou que o roubo de celulares representou 60,9% do total de crimes de roubo de rua na cidade de São Paulo, de janeiro a outubro deste ano. A proporção se manteve estável e é similar às observadas nos dois anos anteriores: 60,4% em 2025 e 60,2% em 2024. Notícias relacionadas: Mais de 500 celulares são recuperados em operação no Rio. Estado de SP tem queda em roubos de celulares entre janeiro e setemb <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713145&o=rss\" alt=\"Seis em cada dez roubos na capital paulista têm celulares como alvo\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713145&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Ministro defende frente ampla com lealdade a Lula no Congresso",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
-      "pub_date": "Tue, 22 Dec 2026 12:43:00 -0300",
-      "description": "O ministro das Relações Institucionais, José Guimarães, defendeu nesta terça-feira (22) a manutenção de um governo de frente ampla no próximo mandato do presidente Luiz Inácio Lula da Silva. Ele afirmou que os partidos que irão integrar a nova gestão precisam demonstrar lealdade e fidelidade ao governo nas votações do Congresso Nacional, e que a falta desse compromisso foi \"falha do terceiro mandato\". \"Defendo o governo de frente ampla desde que se exercite lealdade e fidelidade. Quem está no go <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713139&o=rss\" alt=\"Ministro defende frente ampla com lealdade a Lula no Congresso\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713139&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo",
-      "pub_date": "Tue, 22 Dec 2026 12:19:00 -0300",
-      "description": "O novo Arcebispo Metropolitano de São Paulo, o cardeal Sergio da Rocha, foi nomeado pelo papa Leão XIV nesta terça-feira (22). Até então, ele ocupava a função de Arcebispo Metropolitano de São Salvador da Bahia e Primaz do Brasil. Dom Sergio sucederá o cardeal Odilo Pedro Scherer, que conduzia a Arquidiocese desde 2007. Após completar 75 anos, em setembro de 2024, dom Odilo havia apresentado ao Papa sua renúncia ao governo pastoral da Arquidiocese, conforme prevê o Código de Direito Canônico. No <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713137&o=rss\" alt=\"Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713137&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste",
-      "pub_date": "Tue, 22 Dec 2026 12:19:00 -0300",
-      "description": "As regiões Sul, Norte e parte do Centro-Oeste e Sudeste terão uma semana de Natal de muita chuva, especialmente o sudeste gaúcho, onde os volumes podem ficar muito acima da média diária até o dia 28 de dezembro, informa o Instituto Nacional de Meteorologia (Inmet). Já na Região Nordeste e em grande parte do Centro-Oeste do país o calor e poucas chuvas devem prevalecer nos próximos dias, especialmente no interior do país. Chuvas Notícias relacionadas: Verão sob efeito do El Niño terá calor excess <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713136&o=rss\" alt=\"Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713136&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
