@@ -17,6 +17,21 @@
       ]
     },
     {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Can the war in Sudan widen into a regional conflict?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 19:40:30 +0000",
+      "description": "Fighting spreads across the country causing more deaths and displacement.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Sudan_Conflict"
+      ]
+    },
+    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict’s front lines: UK statement at the UN Security Council",
@@ -364,6 +379,51 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 20:01:27 +0000",
+      "description": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Jerusalem Daily: French FM visits Gaza crossing",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 19:39:23 +0000",
+      "description": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 19:30:41 +0000",
+      "description": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "France’s Macron proposes new multinational force in Lebanon",
       "link": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
       "pub_date": "Tue, 22 Dec 2026 18:29:48 +0000",
@@ -428,66 +488,6 @@
       "link": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
       "pub_date": "Tue, 22 Dec 2026 14:37:56 +0000",
       "description": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Israeli students shave heads in solidarity with detained Palestinian",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 13:36:17 +0000",
-      "description": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Israeli drone strike kills three in central Gaza",
-      "link": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 13:36:01 +0000",
-      "description": "At least three separate Israeli attacks have killed five people across Gaza since dawn on Tuesday.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
-      "link": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 13:31:45 +0000",
-      "description": "Critics say the visit&#039;s aim is &#039;whitewashing&#039; the image of Israel&#039;s new government as Gaza faces continued attacks.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-      "link": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 13:00:55 +0000",
-      "description": "Israel&#039;s new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1325,25 +1325,10 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
-      "link": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 13:45:41 +0000",
-      "description": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "EU_Russia"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-      "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 12:58:29 +0000",
-      "description": "Kremlin firmly denies Russian involvement in the incident outside Serbia’s capital earlier this month.",
+      "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+      "link": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 19:15:10 +0000",
+      "description": "The ICC pushes to shift financial systems away from the US dollar to protect the court&#039;s work.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1614,21 +1599,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
       "pub_date": "Tue, 22 Dec 2026 15:06:08 +0000",
       "description": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Middle_East_Energy"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Al-Hilal’s Watkins dismisses Premier League return amid Man United link",
-      "link": "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 12:46:51 +0000",
-      "description": "England striker Ollie Watkins rules out Premier League return from Saudi Pro League.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
