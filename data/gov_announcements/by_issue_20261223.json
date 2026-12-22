@@ -333,10 +333,10 @@
     {
       "source": "IRNA (이란 국영 통신사)",
       "source_type": "state_media_news",
-      "title": "Araghchi: Every Accusation by Israel Is an Admission of Its Own Crimes",
-      "link": "https://en.irna.ir/news/86357138/Araghchi-Every-Accusation-by-Israel-Is-an-Admission-of-Its-Own",
+      "title": "Araghchi: Every accusation by Israel is an admission of its own crimes",
+      "link": "https://en.irna.ir/news/86357138/Araghchi-Every-accusation-by-Israel-is-an-admission-of-its-own",
       "pub_date": "Tue, 22 Dec 2026 20:57:37 GMT",
-      "description": "Iranian Foreign Minister Abbas Araghchi has said that every accusation made by Israel and its supporters is effectively an admission of their own crimes. <img src=\"https://img9.irna.ir/d/r2/2026/12/23/4/173320240.jpg\" alt=\"Araghchi: Every Accusation by Israel Is an Admission of Its Own Crimes\">",
+      "description": "Tehran, IRNA — Iranian Foreign Minister Abbas Araghchi has said that every accusation made by Israel and its supporters is effectively an admission of their own crimes. <img src=\"https://img9.irna.ir/d/r2/2026/12/23/4/173320240.jpg\" alt=\"Araghchi: Every accusation by Israel is an admission of its own crimes\">",
       "media_url": "https://img9.irna.ir/d/r2/2026/12/23/4/173320240.jpg",
       "pdf_url": "",
       "alt_text": "",
@@ -387,6 +387,21 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 22:55:17 +0000",
+      "description": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
       "matched_issues": [
         "Israel_Palestine"
       ]
@@ -488,36 +503,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
       "pub_date": "Tue, 22 Dec 2026 18:29:48 +0000",
       "description": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
-      "link": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 17:50:37 +0000",
-      "description": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Israeli attacks kill five Palestinians across Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 17:15:14 +0000",
-      "description": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -821,21 +806,6 @@
       "matched_issues": [
         "India_Pakistan"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
-      "link": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 17:30:41 +0000",
-      "description": "India&#039;s Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "India_Pakistan"
-      ]
     }
   ],
   "Myanmar_Crisis": [
@@ -932,6 +902,37 @@
       "matched_issues": [
         "Ukraine_War",
         "EU_Russia"
+      ]
+    },
+    {
+      "source": "UN News (유엔 공식 뉴스)",
+      "source_type": "official_statement",
+      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "description": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg\" alt=\"World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Co\">",
+      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Ukraine_War",
+        "Congo_Minerals"
+      ]
+    },
+    {
+      "source": "UN News (유엔 공식 뉴스)",
+      "source_type": "official_statement",
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+      "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "description": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF)&nbsp;warned on Tuesday. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg\" alt=\"Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears\">",
+      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Ukraine_War"
       ]
     },
     {
@@ -1086,6 +1087,36 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
+      "matched_issues": [
+        "US_Mexico_Migration"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 22:13:39 +0000",
+      "description": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "US_Mexico_Migration"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+      "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 22:06:12 +0000",
+      "description": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
       "matched_issues": [
         "US_Mexico_Migration"
       ]
@@ -1368,21 +1399,6 @@
         "Ukraine_War",
         "EU_Russia"
       ]
-    },
-    {
-      "source": "UN News (유엔 공식 뉴스)",
-      "source_type": "official_statement",
-      "title": "Cuba facing its ‘most difficult year’ in decades",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-      "pub_date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "description": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-03.jpg/image560x340cropped.jpg\" alt=\"Cuba facing its ‘most difficult year’ in decades\">",
-      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/29-10-2026-Adobe-Stock-Cuba-Havana-03.jpg/image560x340cropped.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "EU_Russia"
-      ]
     }
   ],
   "Congo_Minerals": [
@@ -1430,6 +1446,22 @@
       "matched_issues": [
         "US_Canada_Trade",
         "EU_Russia",
+        "Congo_Minerals"
+      ]
+    },
+    {
+      "source": "UN News (유엔 공식 뉴스)",
+      "source_type": "official_statement",
+      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "description": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg\" alt=\"World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Co\">",
+      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Ukraine_War",
         "Congo_Minerals"
       ]
     },
@@ -1591,6 +1623,21 @@
         "Middle_East_Energy",
         "South_China_Sea"
       ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 22:36:31 +0000",
+      "description": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Middle_East_Energy"
+      ]
     }
   ],
   "Ethiopia_Crisis": [
@@ -1727,6 +1774,51 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "BC comunica exposição de dados de 471 mil chaves Pix",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+      "pub_date": "Tue, 22 Dec 2026 19:49:00 -0300",
+      "description": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. Segundo o BC, a exposição ocorreu de 1º de agosto a 27 de novembro e abrangeu as seguintes informações: nome do usuário; CPF; instituição de relacionamento; número da agência; número e tipo da conta; estatísticas de fraude  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713200&o=rss\" alt=\"BC comunica exposição de dados de 471 mil chaves Pix\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713200&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Governo não encontra novas manchas de óleo no mar do Nordeste",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
+      "pub_date": "Tue, 22 Dec 2026 18:58:00 -0300",
+      "description": "As equipes federais não identificaram novas manchas de óleo no mar nas áreas monitoradas do litoral da Paraíba, de Pernambuco e do Rio Grande do Norte. Apesar da ausência de novos registros na água, equipes ainda encontraram pequenos fragmentos do material espalhados pela areia. Nas vistorias realizadas na segunda-feira (21), os resíduos ocupavam menos de 1% da faixa de areia nos trechos atingidos. Notícias relacionadas: Novas manchas de óleo devem chegar ao litoral da Paraíba. Satélites indicam <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713196&o=rss\" alt=\"Governo não encontra novas manchas de óleo no mar do Nordeste\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713196&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
+      "pub_date": "Tue, 22 Dec 2026 18:47:00 -0300",
+      "description": "A cidade do Rio de Janeiro deve receber 1,1 milhão de turistas nas próximas duas semanas, quando ocorrem as festividades de Natal e Ano Novo. A estimativa foi divulgada nesta terça-feira (22) pela prefeitura, que apresentou o plano operacional para o período. A previsão para o período de 23 de dezembro a 3 de janeiro representa um aumento de 7,4% de visitantes nacionais e de 8,2% de internacionais . Notícias relacionadas: Mostra com 80 obras de Picasso circula pelo país e chega ao Rio. Turistas  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713195&o=rss\" alt=\"Rio de Janeiro (RJ), 01/01/2026 - Vista do Cristo Redentor durante queima de fogos na virada do ano novo do réveillon em Copacabana. Foto: Fernando Maia/Prefeitura do Rio\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713195&o=rss",
+      "pdf_url": "",
+      "alt_text": "Rio de Janeiro (RJ), 01/01/2026 - Vista do Cristo Redentor durante queima de fogos na virada do ano novo do réveillon em Copacabana. Foto: Fernando Maia/Prefeitura do Rio",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
       "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
       "pub_date": "Tue, 22 Dec 2026 18:02:00 -0300",
@@ -1822,51 +1914,6 @@
       "pub_date": "Tue, 22 Dec 2026 17:16:00 -0300",
       "description": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou, nesta terça-feira (22), a proibição de produtos como incensos, cosméticos e dispositivo médico. Ausência de regularização e fórmulas diferentes das aprovadas são alguns dos problemas. O órgão determinou a apreensão dos seguintes produtos: Incenso HXJ Chen, Incenso Aromatizador de Ambiente HXJ Chen e Aromatizador de Ambiente Repelente de Mosquito HXJ Chen. Notícias relacionadas: Anvisa proíbe venda de produto antimofo, sem registro s <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713156&o=rss\" alt=\"Anvisa proíbe venda de incensos, cosméticos e produto médico\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713156&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Brasileira se torna primeira mestra surdocega da América Latina",
-      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/brasileira-se-torna-primeira-mestra-surdocega-da-america-latina",
-      "pub_date": "Tue, 22 Dec 2026 16:54:00 -0300",
-      "description": "O ano era 1992, a cidade era Itabuna, no sul da Bahia. Grávida de seis meses, Sandra Farias deu à luz duas meninas, Janinne e Jéssica. Em decorrência da prematuridade do parto, Janinne ficou surdocega. Em busca de profissionais que ajudassem no desenvolvimento da criança, a família se mudou para Salvador. Essa mudança selou o destino de toda a família. Trinta e quatro anos depois, Janinne Pires Farias se tornaria a primeira pessoa surdocega congênita total da América Latina a obter o título de m <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713149&o=rss\" alt=\"Brasileira se torna primeira mestra surdocega da América Latina\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713149&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
-      "pub_date": "Tue, 22 Dec 2026 14:33:00 -0300",
-      "description": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas. Cinco pessoas morreram: três no Rio de Janeiro e duas em São Paulo. Os dados foram divulgados pelo Ministério da Saúde nesta terça-feira (22). Segundo a pasta, 94,3% das pessoas que adoeceram são do sexo masculino e 44,8% têm entre 30 e 39 anos. Além disso, 33% das pessoas infectadas vivem com HIV e 24% estão imunocompr <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713147&o=rss\" alt=\"Com 3.379 casos de Mpox, Brasil reforça importância da vacinação\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713147&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Seis em cada dez roubos na capital paulista têm celulares como alvo",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo",
-      "pub_date": "Tue, 22 Dec 2026 14:01:00 -0300",
-      "description": "Um levantamento do Instituto Sou da Paz, com base em dados da Secretaria de Segurança Pública, mostrou que o roubo de celulares representou 60,9% do total de crimes de roubo de rua na cidade de São Paulo, de janeiro a outubro deste ano. A proporção se manteve estável e é similar às observadas nos dois anos anteriores: 60,4% em 2025 e 60,2% em 2024. Notícias relacionadas: Mais de 500 celulares são recuperados em operação no Rio. Estado de SP tem queda em roubos de celulares entre janeiro e setemb <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713145&o=rss\" alt=\"Seis em cada dez roubos na capital paulista têm celulares como alvo\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713145&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,

@@ -3,10 +3,10 @@
   "source_id": "bluesky_public_search",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-22T22:28:40.519248+00:00",
-  "total_unique_posts": 64,
-  "posts_with_images_or_video": 7,
-  "posts_with_external_cards": 45,
+  "observed_at": "2026-12-22T23:34:05.947046+00:00",
+  "total_unique_posts": 57,
+  "posts_with_images_or_video": 6,
+  "posts_with_external_cards": 41,
   "queries_executed": 11,
   "alert_level_set": false,
   "verification_state_set": false,
@@ -28,10 +28,9 @@
     },
     {
       "query": "Taiwan Strait semiconductor TSMC",
-      "http_status": 200,
-      "parse_status": "SUCCESS",
-      "items_fetched": 7,
-      "media_items_fetched": 6
+      "http_status": 500,
+      "parse_status": "HTTP_ERROR",
+      "items_fetched": 0
     },
     {
       "query": "Panama Canal shipping drought",
@@ -87,7 +86,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_fetched": 8,
-      "media_items_fetched": 5
+      "media_items_fetched": 6
     }
   ],
   "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
