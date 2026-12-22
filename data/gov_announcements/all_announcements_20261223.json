@@ -1519,6 +1519,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Pezeshkian proposes EAEU-ECO cooperation mechanism",
+    "link": "https://en.irna.ir/news/86357102/Pezeshkian-proposes-EAEU-ECO-cooperation-mechanism",
+    "pub_date": "Tue, 22 Dec 2026 18:56:40 GMT",
+    "description": "Tehran – Iranian President Masoud Pezeshkian has proposed a cooperation mechanism between the Eurasian Economic Union and the ECO in trade, transport and transit, and expressed readiness to host the first joint meeting of the two organizations. <img src=\"https://img9.irna.ir/d/r2/2026/12/22/4/173320194.jpg\" alt=\"Pezeshkian proposes EAEU-ECO cooperation mechanism\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/22/4/173320194.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "IRGC: Anti-Islamic Revolution groups’ dreams of border infiltration will never come true",
     "link": "https://en.irna.ir/news/86357042/IRGC-Anti-Islamic-Revolution-groups-dreams-of-border-infiltration",
     "pub_date": "Tue, 22 Dec 2026 16:50:31 GMT",
@@ -1907,25 +1920,68 @@
     "title": "Tehran residents prepare for Yalda Night",
     "link": "https://en.irna.ir/photo/86356076/Tehran-residents-prepare-for-Yalda-Night",
     "pub_date": "Mon, 21 Dec 2026 11:53:59 GMT",
-    "description": "People shop for fruit, nuts, and other essentials at markets in Tehran ahead of Yalda Night, the ancient Iranian festival marking the longest night of the year, which families celebrate by gathering together on the last night of autumn. <img src=\"https://www.irna.ir/sd/cbc905357a7c804f07f332c9e55754579f30c81c57631ed9fb1cb89eb02b1eb976a3ae037116c6fc047917f4dedb9cba.jpg\" alt=\"Tehran residents prepare for Yalda Night\">",
-    "media_url": "https://www.irna.ir/sd/cbc905357a7c804f07f332c9e55754579f30c81c57631ed9fb1cb89eb02b1eb976a3ae037116c6fc047917f4dedb9cba.jpg",
+    "description": "People shop for fruit, nuts, and other essentials at markets in Tehran ahead of Yalda Night, the ancient Iranian festival marking the longest night of the year, which families celebrate by gathering together on the last night of autumn. <img src=\"https://www.irna.ir/sd/77b7d967e9a3ebd2ba68bc3e5991f2bfda11397a6dac75096a7e436ea4af54008e446b14dcda15dd6e81a434419a9cf9.jpg\" alt=\"Tehran residents prepare for Yalda Night\">",
+    "media_url": "https://www.irna.ir/sd/77b7d967e9a3ebd2ba68bc3e5991f2bfda11397a6dac75096a7e436ea4af54008e446b14dcda15dd6e81a434419a9cf9.jpg",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Chelleh: The Festival of the Longest Night",
-    "link": "https://en.irna.ir/news/86355238/Chelleh-The-Festival-of-the-Longest-Night",
-    "pub_date": "Mon, 21 Dec 2026 11:44:00 GMT",
-    "description": "Chelleh, also known as Yalda, is an ancient Iranian celebration marking the winter equinox and the longest night of the year. Families and friends gather to share pomegranates, watermelons, nuts, poetry, and stories, celebrating warmth, togetherness, and the triumph of light over darkness. <img src=\"https://img9.irna.ir/d/r2/2026/12/20/4/173316078.jpg\" alt=\"Chelleh: The Festival of the Longest Night\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/20/4/173316078.jpg",
+    "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+    "link": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+    "pub_date": "Tue, 22 Dec 2026 18:38:08 +0000",
+    "description": "The former president has suggested he could be arrested too after several of his allies were detained.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
     "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+    "link": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+    "pub_date": "Tue, 22 Dec 2026 18:34:17 +0000",
+    "description": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation &#039;corrupt&#039;.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "France’s Macron proposes new multinational force in Lebanon",
+    "link": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+    "pub_date": "Tue, 22 Dec 2026 18:29:48 +0000",
+    "description": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+    "link": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
+    "pub_date": "Tue, 22 Dec 2026 17:50:37 +0000",
+    "description": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
   },
   {
     "source": "Al Jazeera",
@@ -2229,62 +2285,6 @@
     ]
   },
   {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
-    "pub_date": "Tue, 22 Dec 2026 12:15:54 +0000",
-    "description": "A migrant rescued from an uninhabited Thai island told Al Jazeera they were kidnapped, beaten and held for ransom.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
-    "link": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
-    "pub_date": "Tue, 22 Dec 2026 12:15:24 +0000",
-    "description": "The ex-England all-rounder will lead KKR as he returns to the Indian Premier League for the first time since 2023.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "India_Pakistan"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
-    "link": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
-    "pub_date": "Tue, 22 Dec 2026 12:13:59 +0000",
-    "description": "Across enemy lines, two brothers maintain family ties despite fighting for opposing sides in Yemen&#039;s war.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
-    "link": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
-    "pub_date": "Tue, 22 Dec 2026 12:12:37 +0000",
-    "description": "Residents fear mass displacement as soldiers seize homes.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
-  },
-  {
     "source": "영국 FCDO (외교·영연방·개발부)",
     "source_type": "official_statement",
     "title": "The International Residual Mechanism for Criminal Tribunals must transition towards a substantially smaller, more efficient framework: UK Explanation of Vote at the UN Security Council",
@@ -2559,6 +2559,21 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+    "pub_date": "Tue, 22 Dec 2026 14:33:00 -0300",
+    "description": "O Brasil já contabilizou 3.379 casos de mpox em 2026. Desse total, 351 pessoas diagnosticadas com a doença infecciosa causada pelo Monkeypox virus tiveram que ser hospitalizadas. Cinco pessoas morreram: três no Rio de Janeiro e duas em São Paulo. Os dados foram divulgados pelo Ministério da Saúde nesta terça-feira (22). Segundo a pasta, 94,3% das pessoas que adoeceram são do sexo masculino e 44,8% têm entre 30 e 39 anos. Além disso, 33% das pessoas infectadas vivem com HIV e 24% estão imunocompr <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713147&o=rss\" alt=\"Com 3.379 casos de Mpox, Brasil reforça importância da vacinação\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713147&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Seis em cada dez roubos na capital paulista têm celulares como alvo",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo",
     "pub_date": "Tue, 22 Dec 2026 14:01:00 -0300",
@@ -2589,11 +2604,11 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
-    "title": "Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste",
+    "title": "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo",
     "pub_date": "Tue, 22 Dec 2026 12:19:00 -0300",
-    "description": "As regiões Sul, Norte e parte do Centro-Oeste e Sudeste terão uma semana de Natal de muita chuva, especialmente o sudeste gaúcho, onde os volumes podem ficar muito acima da média diária até o dia 28 de dezembro, informa o Instituto Nacional de Meteorologia (Inmet). Já na Região Nordeste e em grande parte do Centro-Oeste do país o calor e poucas chuvas devem prevalecer nos próximos dias, especialmente no interior do país. Chuvas Notícias relacionadas: Verão sob efeito do El Niño terá calor excess <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713136&o=rss\" alt=\"Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713136&o=rss",
+    "description": "O novo Arcebispo Metropolitano de São Paulo, o cardeal Sergio da Rocha, foi nomeado pelo papa Leão XIV nesta terça-feira (22). Até então, ele ocupava a função de Arcebispo Metropolitano de São Salvador da Bahia e Primaz do Brasil. Dom Sergio sucederá o cardeal Odilo Pedro Scherer, que conduzia a Arquidiocese desde 2007. Após completar 75 anos, em setembro de 2024, dom Odilo havia apresentado ao Papa sua renúncia ao governo pastoral da Arquidiocese, conforme prevê o Código de Direito Canônico. No <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713137&o=rss\" alt=\"Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713137&o=rss",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,
@@ -2604,11 +2619,11 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
-    "title": "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo",
+    "title": "Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste",
     "pub_date": "Tue, 22 Dec 2026 12:19:00 -0300",
-    "description": "O novo Arcebispo Metropolitano de São Paulo, o cardeal Sergio da Rocha, foi nomeado pelo papa Leão XIV nesta terça-feira (22). Até então, ele ocupava a função de Arcebispo Metropolitano de São Salvador da Bahia e Primaz do Brasil. Dom Sergio sucederá o cardeal Odilo Pedro Scherer, que conduzia a Arquidiocese desde 2007. Após completar 75 anos, em setembro de 2024, dom Odilo havia apresentado ao Papa sua renúncia ao governo pastoral da Arquidiocese, conforme prevê o Código de Direito Canônico. No <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713137&o=rss\" alt=\"Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713137&o=rss",
+    "description": "As regiões Sul, Norte e parte do Centro-Oeste e Sudeste terão uma semana de Natal de muita chuva, especialmente o sudeste gaúcho, onde os volumes podem ficar muito acima da média diária até o dia 28 de dezembro, informa o Instituto Nacional de Meteorologia (Inmet). Já na Região Nordeste e em grande parte do Centro-Oeste do país o calor e poucas chuvas devem prevalecer nos próximos dias, especialmente no interior do país. Chuvas Notícias relacionadas: Verão sob efeito do El Niño terá calor excess <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713136&o=rss\" alt=\"Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713136&o=rss",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,
@@ -2686,21 +2701,6 @@
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713123&o=rss",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz",
-    "pub_date": "Tue, 22 Dec 2026 09:21:00 -0300",
-    "description": "Policiais federais cumprem nesta terça-feira (21) mandados judiciais contra suspeitos de envolvimento em esquema de lavagem de dinheiro de apostas esportivas. Entre os alvos estão endereços ligados ao senador Flávio Bolsonaro (PL-RJ) e ao advogado Willer Tomaz. A operação Aposta Fugaz cumpre 16 mandados de busca e apreensão e cinco de busca pessoal, expedidos pelo Supremo Tribunal Federal (STF), no Distrito Federal e nos estados do Rio de Janeiro, São Paulo e Paraná, de acordo com a Polícia Fede <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713120&o=rss\" alt=\"Polícia Federal - PF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro. Foto: PF/Divulgação\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713120&o=rss",
-    "pdf_url": "",
-    "alt_text": "Polícia Federal - PF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro. Foto: PF/Divulgação",
     "has_media": true,
     "matched_issues": [
       "Brazil_Politics"
