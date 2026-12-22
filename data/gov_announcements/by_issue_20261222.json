@@ -315,6 +315,36 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+      "link": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 05:30:27 +0000",
+      "description": "In its first full week, Israel&#039;s new government pledged restraint. But arrests, settlement approvals, killings carry on.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+      "link": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 05:00:41 +0000",
+      "description": "Israel&#039;s new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Palestinian man saves puppy after Israeli demolition",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
       "pub_date": "Tue, 22 Dec 2026 03:58:42 +0000",
@@ -334,21 +364,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
       "pub_date": "Tue, 22 Dec 2026 02:26:20 +0000",
       "description": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-      "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-      "pub_date": "Mon, 21 Dec 2026 21:21:22 +0000",
-      "description": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1632,23 +1647,6 @@
       "has_media": true,
       "matched_issues": [
         "Sudan_Conflict"
-      ]
-    }
-  ],
-  "Venezuela_Crisis": [
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-      "pub_date": "Mon, 21 Dec 2026 21:37:11 +0000",
-      "description": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Venezuela_Crisis"
       ]
     }
   ],

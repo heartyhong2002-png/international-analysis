@@ -3,8 +3,8 @@
   "source_id": "telegram_osint_public",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-22T05:02:59.094376+00:00",
-  "total_items_collected": 49,
+  "observed_at": "2026-12-22T06:08:53.611938+00:00",
+  "total_items_collected": 48,
   "total_media_items_collected": 18,
   "alert_level_set": false,
   "verification_state_set": false,
@@ -15,7 +15,7 @@
       "source_url": "https://t.me/s/rybar",
       "http_status": 200,
       "parse_status": "SUCCESS",
-      "items_collected": 9,
+      "items_collected": 8,
       "media_items_collected": 3
     },
     {
