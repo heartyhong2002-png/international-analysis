@@ -17,21 +17,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Famine to hit several areas of South Sudan imminently, experts warn",
-      "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 07:43:20 +0000",
-      "description": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Sudan_Conflict"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict’s front lines: UK statement at the UN Security Council",
@@ -402,6 +387,36 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Israeli students shave heads in solidarity with detained Palestinian",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 13:36:17 +0000",
+      "description": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Israeli drone strike kills three in central Gaza",
+      "link": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 13:36:01 +0000",
+      "description": "Israeli attacks have killed five people in Gaza since dawn on Tuesday.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
       "matched_issues": [
         "Israel_Palestine"
       ]
@@ -1234,6 +1249,21 @@
     {
       "source": "IRNA (이란 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "UK-based Persia International Bank makes petition to enter into administration",
+      "link": "https://en.irna.ir/news/86356953/UK-based-Persia-International-Bank-makes-petition-to-enter-into",
+      "pub_date": "Tue, 22 Dec 2026 14:22:52 GMT",
+      "description": "London, IRNA – London-based Persia International Bank (PIB) has initiated administration proceedings to protect its assets and preserve its capacity to resume operations, after British sanctions restricted its access to its own financial resources. <img src=\"https://img9.irna.ir/d/r2/2026/12/22/4/173319847.jpg\" alt=\"UK-based Persia International Bank makes petition to enter into administration\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/22/4/173319847.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Iran Parliament approves agreement with Russia to recognize authorized economic operators",
       "link": "https://en.irna.ir/news/86355996/Iran-Parliament-approves-agreement-with-Russia-to-recognize-authorized",
       "pub_date": "Mon, 21 Dec 2026 09:33:32 GMT",
@@ -1242,6 +1272,21 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
+      "matched_issues": [
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+      "link": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 13:45:41 +0000",
+      "description": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
       "matched_issues": [
         "EU_Russia"
       ]
@@ -1463,21 +1508,6 @@
       "matched_issues": [
         "Baltic_Security"
       ]
-    },
-    {
-      "source": "영국 FCDO (외교·영연방·개발부)",
-      "source_type": "official_statement",
-      "title": "Syria has made substantial progress towards eliminating the Assad regime's chemical weapons programme: UK statement at the UN Security Council",
-      "link": "https://www.gov.uk/government/speeches/syria-has-made-substantial-progress-towards-eliminating-the-assad-regimes-chemical-weapons-programme-uk-statement-at-the-un-security-council",
-      "pub_date": "2026-12-15T15:50:00+00:00",
-      "description": "Statement by Jess Jambert-Gray, Deputy Political Coordinator, at the UN Security Council meeting on Syria.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Baltic_Security"
-      ]
     }
   ],
   "South_China_Sea": [
@@ -1680,6 +1710,21 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "André Mendonça suspende julgamento de decisões monocráticas",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
+      "pub_date": "Tue, 22 Dec 2026 10:17:00 -0300",
+      "description": "O ministro do Supremo Tribunal Federal (STF), André Mendonça, solicitou prazo maior, por meio de pedido de vista, para votar sobre os limites das decisões monocráticas, que permitem aos juízes tomar decisões individuais contrárias às decisões anteriores, sem consultar a Corte. Com o pedido de Mendonça, o julgamento iniciado nesta segunda-feira (21) foi suspenso por até 90 dias, com o início da contagem a partir do dia 1º de fevereiro, quando termina o recesso do Judiciário. Notícias relacionadas <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713127&o=rss\" alt=\"André Mendonça suspende julgamento de decisões monocráticas\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713127&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Defesa Civil de São Paulo alerta para temporais em partes do estado",
       "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado",
       "pub_date": "Tue, 22 Dec 2026 09:33:00 -0300",
@@ -1805,21 +1850,6 @@
       "pub_date": "Tue, 22 Dec 2026 06:54:00 -0300",
       "description": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco podem saber se receberão restituição. A Receita Federal libera, às 10h desta terça-feira (22), a consulta ao lote da malha fina de dezembro. O lote também contempla restituições residuais de anos anteriores. Ao todo, 141.594 contribuintes receberão R$ 498,5 milhões. Desse total, R$ 332,27 milhões irão para contribuintes com prioridade legal no reembolso. As restituições estão distribuídas da seguint <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713046&o=rss\" alt=\"Receita abre consulta a lote da malha fina do Imposto de renda\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713046&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Motta diz que inquérito no caso Master comprovará correção de conduta",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
-      "pub_date": "Mon, 21 Dec 2026 22:10:00 -0300",
-      "description": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta segunda-feira (21), por meio de nota, que não teme investigação da Polícia Federal (PF) sobre suas relações com Daniel Vorcaro , ex-dono do Banco Master, preso desde março sob acusação de ter comandado um grande esquema de fraudes financeiras, corrupção e outros crimes. A abertura de inquérito foi autorizada pelo ministro André Mendonça, do Supremo Tribunal Federal (STF), relator da principal investigação sobre o c <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713107&o=rss\" alt=\"Motta diz que inquérito no caso Master comprovará correção de conduta\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713107&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,

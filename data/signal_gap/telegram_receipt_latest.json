@@ -3,7 +3,7 @@
   "source_id": "telegram_osint_public",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-22T13:46:11.014477+00:00",
+  "observed_at": "2026-12-22T14:51:14.197562+00:00",
   "total_items_collected": 48,
   "total_media_items_collected": 19,
   "alert_level_set": false,
@@ -34,7 +34,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 10,
-      "media_items_collected": 7
+      "media_items_collected": 8
     },
     {
       "region": "Saudi_AlArabiya",
@@ -52,7 +52,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 10,
-      "media_items_collected": 2
+      "media_items_collected": 1
     }
   ],
   "license_access_note": "Public Telegram web preview (t.me/s/) only; 0-byte metadata extraction (Photo_URL/Video_URL without binary download)."
