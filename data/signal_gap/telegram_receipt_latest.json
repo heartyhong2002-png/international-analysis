@@ -3,9 +3,9 @@
   "source_id": "telegram_osint_public",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-22T11:35:54.490313+00:00",
+  "observed_at": "2026-12-22T12:41:07.337467+00:00",
   "total_items_collected": 48,
-  "total_media_items_collected": 18,
+  "total_media_items_collected": 20,
   "alert_level_set": false,
   "verification_state_set": false,
   "channels": [
@@ -16,7 +16,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 8,
-      "media_items_collected": 6
+      "media_items_collected": 5
     },
     {
       "region": "Ukraine_Live",
@@ -25,7 +25,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 10,
-      "media_items_collected": 4
+      "media_items_collected": 6
     },
     {
       "region": "Iran_IRGC_Proxy",
@@ -34,7 +34,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 10,
-      "media_items_collected": 5
+      "media_items_collected": 7
     },
     {
       "region": "Saudi_AlArabiya",
@@ -52,7 +52,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 10,
-      "media_items_collected": 3
+      "media_items_collected": 2
     }
   ],
   "license_access_note": "Public Telegram web preview (t.me/s/) only; 0-byte metadata extraction (Photo_URL/Video_URL without binary download)."
