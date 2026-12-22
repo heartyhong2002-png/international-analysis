@@ -154,21 +154,6 @@
       "matched_issues": [
         "North_Korea_Nuclear"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "North Korea adopts new measures to strengthen nuclear arsenal",
-      "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-      "pub_date": "Mon, 21 Dec 2026 23:43:42 +0000",
-      "description": "Leader Kim Jong Un reaffirms stance that North&#039;s nuclear status is irreversible.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "North_Korea_Nuclear"
-      ]
     }
   ],
   "Japan_Korea": [
@@ -1592,6 +1577,21 @@
       "matched_issues": [
         "Middle_East_Energy",
         "South_China_Sea"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+      "link": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 09:07:35 +0000",
+      "description": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Middle_East_Energy"
       ]
     }
   ],
