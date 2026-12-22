@@ -373,21 +373,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "France’s foreign minister briefly visits Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
-      "pub_date": "Mon, 21 Dec 2026 16:47:53 +0000",
-      "description": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
@@ -716,6 +701,22 @@
       "has_media": false,
       "matched_issues": [
         "Ukraine_War"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Poland detains four suspected of Russia-linked arson plots",
+      "link": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 01:12:23 +0000",
+      "description": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a &#039;prepared ambush&#039;.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
+        "EU_Russia"
       ]
     },
     {
@@ -1136,6 +1137,22 @@
       "alt_text": "",
       "has_media": true,
       "matched_issues": [
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Poland detains four suspected of Russia-linked arson plots",
+      "link": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+      "pub_date": "Tue, 22 Dec 2026 01:12:23 +0000",
+      "description": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a &#039;prepared ambush&#039;.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
         "EU_Russia"
       ]
     },
@@ -1684,6 +1701,66 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Motta diz que inquérito no caso Master comprovará correção de conduta",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
+      "pub_date": "Mon, 21 Dec 2026 22:10:00 -0300",
+      "description": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou nesta segunda-feira (21), por meio de nota, que não teme investigação da Polícia Federal (PF) sobre suas relações com Daniel Vorcaro , ex-dono do Banco Master, preso desde março sob acusação de ter comandado um grande esquema de fraudes financeiras, corrupção e outros crimes. A abertura de inquérito foi autorizada pelo ministro André Mendonça, do Supremo Tribunal Federal (STF), relator da principal investigação sobre o c <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713107&o=rss\" alt=\"Motta diz que inquérito no caso Master comprovará correção de conduta\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713107&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Brasil encerra World Masters de Judô com um ouro e dois bronzes",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes",
+      "pub_date": "Mon, 21 Dec 2026 21:44:00 -0300",
+      "description": "O Brasil subiu ao pódio três vezes (um ouro e dois bronzes) no World Masters de Judô, última competição de 2026, com os atletas mais bem ranqueados de cada categoria de peso. No encerramento da disputa em Dushanbe (Tajiquistão) no domingo (20), o brasiliense Guilherme Schimidt garantiu a medalha de bronze na categoria até 90 quilos. Na véspera, a paulista Nauana Silva já havia conquistado o ouro nos 70 kg e Shirlen Nascimento o bronze nos 57 kg na sexta (18), primeiro dia de lutas. Os medalhista <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713105&o=rss\" alt=\"Brasil encerra World Masters de Judô com um ouro e dois bronzes\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713105&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+      "pub_date": "Mon, 21 Dec 2026 21:41:00 -0300",
+      "description": "Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a decisão do ministro Dias Toffoli de homologar o acordo. A análise será reiniciada no plenário físico da Corte, em data ainda a ser definida pelo presidente do tribunal, Edson Fachin . Antes da interrupção, três ministros haviam votado a favor <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713106&o=rss\" alt=\"Dino pede destaque, e STF levará reforma tributária ao plenário físico\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713106&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
+      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online",
+      "pub_date": "Mon, 21 Dec 2026 21:26:00 -0300",
+      "description": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da concessionária. A venda digital será encerrada às 18h do dia 31 ou antes, caso os bilhetes se esgotem. Somente passageiros que tiverem o passaporte (QR Code e pulseira de retorno) poderão embarcar no sistema durante a operação especial na noite do dia 31, a partir das 19h, respeitando o horário da faixa <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713103&o=rss\" alt=\"Réveillon no Rio: passaporte do metrô é vendido exclusivamente online\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713103&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "TSE vai apurar redução na frota de ônibus em Salvador durante eleição",
       "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
       "pub_date": "Mon, 21 Dec 2026 20:32:00 -0300",
@@ -1764,66 +1841,6 @@
       "pub_date": "Mon, 21 Dec 2026 19:30:00 -0300",
       "description": "O governo federal divulgou nesta segunda-feira (21) que mais de dois milhões de versões digitais da Carteira de Identidade Nacional (CIN) de crianças de até 6 anos de idade já foram incorporadas à carteira de documentos do Gov.br por mães, pais e responsáveis legais. A CIN digital é um dos serviços disponíveis no ambiente virtual Govinho , lançado oficialmente pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI) neste mês, como parte da Política Nacional Integrada da Primeira Infân <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713090&o=rss\" alt=\"Número de identidades digitais de crianças chega a 2 milhões no país\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713090&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos",
-      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-obtiveram-163-mais-medidas-protetivas-no-tj-rj-em-10-anos",
-      "pub_date": "Mon, 21 Dec 2026 19:10:00 -0300",
-      "description": "O número de medidas protetivas concedidas a mulheres pelo Poder Judiciário fluminense teve um aumento de 163% nos últimos dez anos, segundo o Observatório Judicial da Violência Doméstica e Familiar contra a Mulher do Tribunal de Justiça do Estado do Rio de Janeiro (TJ-RJ). Entre 2016 e 2026, essas decisões judiciais previstas na Lei Maria da Penha cresceram de 34.413 para 90.429. Para a juíza Luciana Fiala, o acréscimo se deve ao fato de as mulheres estarem mais cientes de seus direitos e, por c <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713088&o=rss\" alt=\"Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713088&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP",
-      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ouvidor-da-policia-cobra-acionamento-automatico-de-cameras-da-pm-de-sp",
-      "pub_date": "Mon, 21 Dec 2026 19:04:00 -0300",
-      "description": "A Ouvidoria da Polícia do Estado de São Paulo criticou o modelo de utilização das câmeras operacionais portáteis (COP) pelos policiais militares durante ocorrências, já que elas dependem de um acionamento do Centro de Operações da Polícia Militar (Copom) ou do próprio policial. Com isso, em diversos casos de denúncias contra policiais, as imagens não existem. O ouvidor do órgão, Mauro Caseri, destacou a necessidade de que haja o acionamento remoto ou automático das câmeras em todos os atendiment <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713087&o=rss\" alt=\"Ouvidor da Polícia cobra acionamento automático de câmeras da PM de SP\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713087&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Gilmar Mendes vota contra guerra de decisões monocráticas no STF",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/gilmar-mendes-vota-contra-guerra-de-decisoes-monocraticas-no-stf",
-      "pub_date": "Mon, 21 Dec 2026 18:57:00 -0300",
-      "description": "O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes votou contra decisões monocráticas que cassem decisões anteriores de outros ministros da Corte. O julgamento sobre os limites das decisões monocráticas – decisão tomada por um ministro, sem apreciação do colegiado – teve início na tarde desta segunda-feira (21). Notícias relacionadas: Começa hoje julgamento sobre decisões monocráticas no STF. Fachin faz apelo para TSE definir situação de Dallagnol. Ele foi o primeiro a votar em um julgam <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713086&o=rss\" alt=\"Gilmar Mendes vota contra guerra de decisões monocráticas no STF\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713086&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Governo aponta redução de óleo no litoral de três estados do Nordeste",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-aponta-reducao-de-oleo-no-litoral-de-tres-estados-do-nordeste",
-      "pub_date": "Mon, 21 Dec 2026 18:39:00 -0300",
-      "description": "Equipes que monitoram a presença de óleo no litoral de estados do Nordeste identificaram no último domingo (20) uma redução do material disperso, informou nesta segunda-feira (21) o Ministério do Meio Ambiente e Mudança do Clima. O problema afeta a costa da Paraíba, de Pernambuco e do Rio Grande do Norte. Em nota, a pasta afirma que não foram mais identificadas manchas de óleo no mar . Nas vistorias, os servidores de diferentes órgãos públicos federais, estaduais e municipais encontraram apenas  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713085&o=rss\" alt=\"Governo aponta redução de óleo no litoral de três estados do Nordeste\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713085&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
