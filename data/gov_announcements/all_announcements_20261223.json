@@ -1934,6 +1934,32 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
+    "title": "UK man filmed threatening to ‘go to mosque and kill’",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 04:38:18 +0000",
+    "description": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Clint Eastwood dead at 96",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 04:34:14 +0000",
+    "description": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
     "title": "Plane’s dicey landing in Las Vegas",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
     "pub_date": "Wed, 23 Dec 2026 03:10:49 +0000",
@@ -2076,7 +2102,7 @@
     "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
     "pub_date": "Wed, 23 Dec 2026 00:00:00 +0000",
-    "description": "Trump says US has &#039;no immediate plan&#039; on Iran after Eisenkot talks, but a decision looms if Tehran does not surrender.",
+    "description": "Trump says no immediate new action on Iran after Eisenkot talks, but a decision looms if Tehran does not surrender.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2254,34 +2280,6 @@
     "alt_text": "",
     "has_media": false,
     "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Trump picks energy official Jarrod Agen as new White House comms director",
-    "link": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
-    "pub_date": "Tue, 22 Dec 2026 20:57:10 +0000",
-    "description": "White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
-    "pub_date": "Tue, 22 Dec 2026 20:27:52 +0000",
-    "description": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
@@ -2558,6 +2556,22 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Brasil aceita embaixador dos EUA e países fecham acordo",
+    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+    "pub_date": "Tue, 22 Dec 2026 21:50:00 -0300",
+    "description": "O governo brasileiro divulgou, nesta terça (22), que vai conceder o aval (agrément ) para que o embaixador Daniel Perez, indicado pelos Estados Unidos, atue em Brasília. Com a decisão, os países entraram em acordo para que o visto diplomático da embaixadora Maria Luiza Viotti fosse restaurado para trabalhar em Washington. Acordo por telefone Notícias relacionadas: Jazida de ouro na Venezuela é objeto de disputa no governo Trump. China adverte EUA para que não prejudiquem relações com América Lat <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713210&o=rss\" alt=\"Brasil aceita embaixador dos EUA e países fecham acordo\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713210&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Venezuela_Crisis",
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
     "pub_date": "Tue, 22 Dec 2026 20:39:00 -0300",
@@ -2685,21 +2699,6 @@
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713191&o=rss",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
-    "pub_date": "Tue, 22 Dec 2026 17:47:00 -0300",
-    "description": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro. A espera do público era para acompanhar a inauguração da exposição gratuita Picasso ─ A Construção de um Gênio , organizada pelo Serviço Social do Comércio (Sesc) para receber visitantes na capital fluminense até 14 de fevereiro. Os ingressos são gratuitos, mas precisam ser retir <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713158&o=rss\" alt=\"Rio de Janeiro (RJ), 22/12/2026 – Exposição Picasso - A Construção de um Gênio, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ.  Foto: Fernando Frazão/Agência Brasil\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713158&o=rss",
-    "pdf_url": "",
-    "alt_text": "Rio de Janeiro (RJ), 22/12/2026 – Exposição Picasso - A Construção de um Gênio, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ.  Foto: Fernando Frazão/Agência Brasil",
     "has_media": true,
     "matched_issues": [
       "Brazil_Politics"

@@ -467,21 +467,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 20:27:52 +0000",
-      "description": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
@@ -1234,6 +1219,22 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Brasil aceita embaixador dos EUA e países fecham acordo",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+      "pub_date": "Tue, 22 Dec 2026 21:50:00 -0300",
+      "description": "O governo brasileiro divulgou, nesta terça (22), que vai conceder o aval (agrément ) para que o embaixador Daniel Perez, indicado pelos Estados Unidos, atue em Brasília. Com a decisão, os países entraram em acordo para que o visto diplomático da embaixadora Maria Luiza Viotti fosse restaurado para trabalhar em Washington. Acordo por telefone Notícias relacionadas: Jazida de ouro na Venezuela é objeto de disputa no governo Trump. China adverte EUA para que não prejudiquem relações com América Lat <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713210&o=rss\" alt=\"Brasil aceita embaixador dos EUA e países fecham acordo\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713210&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Venezuela_Crisis",
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
       "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
       "pub_date": "Tue, 22 Dec 2026 20:39:00 -0300",
@@ -1361,21 +1362,6 @@
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713191&o=rss",
       "pdf_url": "",
       "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
-      "pub_date": "Tue, 22 Dec 2026 17:47:00 -0300",
-      "description": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro. A espera do público era para acompanhar a inauguração da exposição gratuita Picasso ─ A Construção de um Gênio , organizada pelo Serviço Social do Comércio (Sesc) para receber visitantes na capital fluminense até 14 de fevereiro. Os ingressos são gratuitos, mas precisam ser retir <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713158&o=rss\" alt=\"Rio de Janeiro (RJ), 22/12/2026 – Exposição Picasso - A Construção de um Gênio, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ.  Foto: Fernando Frazão/Agência Brasil\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713158&o=rss",
-      "pdf_url": "",
-      "alt_text": "Rio de Janeiro (RJ), 22/12/2026 – Exposição Picasso - A Construção de um Gênio, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ.  Foto: Fernando Frazão/Agência Brasil",
       "has_media": true,
       "matched_issues": [
         "Brazil_Politics"
@@ -1936,6 +1922,24 @@
       "has_media": false,
       "matched_issues": [
         "Argentina_Economy"
+      ]
+    }
+  ],
+  "Venezuela_Crisis": [
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Brasil aceita embaixador dos EUA e países fecham acordo",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+      "pub_date": "Tue, 22 Dec 2026 21:50:00 -0300",
+      "description": "O governo brasileiro divulgou, nesta terça (22), que vai conceder o aval (agrément ) para que o embaixador Daniel Perez, indicado pelos Estados Unidos, atue em Brasília. Com a decisão, os países entraram em acordo para que o visto diplomático da embaixadora Maria Luiza Viotti fosse restaurado para trabalhar em Washington. Acordo por telefone Notícias relacionadas: Jazida de ouro na Venezuela é objeto de disputa no governo Trump. China adverte EUA para que não prejudiquem relações com América Lat <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713210&o=rss\" alt=\"Brasil aceita embaixador dos EUA e países fecham acordo\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713210&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Venezuela_Crisis",
+        "Brazil_Politics"
       ]
     }
   ]
