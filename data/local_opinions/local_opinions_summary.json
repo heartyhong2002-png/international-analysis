@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T07:23:09.986109",
-  "total_count": 71,
+  "generated_at": "2026-12-24T08:26:57.087442",
+  "total_count": 76,
   "by_platform": {
     "PTT_Military": 4,
-    "PTT_Gossiping": 5,
+    "PTT_Gossiping": 10,
     "Bluesky_Social": 15,
     "GoogleNews_TW": 10,
     "GoogleNews_RU": 10,
@@ -12,7 +12,7 @@
     "Telegram_@rybar": 7
   },
   "by_region": {
-    "TW": 19,
+    "TW": 24,
     "GLOBAL": 15,
     "RU": 17,
     "BR": 10,
@@ -28,7 +28,7 @@
       "published_at": "2026-12-24",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-24 07:23:09"
+      "collected_at": "2026-12-24 08:26:57"
     },
     {
       "source_platform": "PTT_Military",
@@ -39,7 +39,7 @@
       "published_at": "2026-12-24",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-24 07:23:09"
+      "collected_at": "2026-12-24 08:26:57"
     },
     {
       "source_platform": "PTT_Military",
@@ -50,7 +50,7 @@
       "published_at": "2026-12-24",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-24 07:23:09"
+      "collected_at": "2026-12-24 08:26:57"
     },
     {
       "source_platform": "PTT_Military",
@@ -61,7 +61,7 @@
       "published_at": "2026-12-24",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-24 07:23:09"
+      "collected_at": "2026-12-24 08:26:57"
     },
     {
       "source_platform": "PTT_Gossiping",
@@ -72,7 +72,7 @@
       "published_at": "2026-12-24",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-24 07:23:09"
+      "collected_at": "2026-12-24 08:26:57"
     },
     {
       "source_platform": "PTT_Gossiping",
@@ -83,7 +83,7 @@
       "published_at": "2026-12-24",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-24 07:23:09"
+      "collected_at": "2026-12-24 08:26:57"
     },
     {
       "source_platform": "PTT_Gossiping",
@@ -94,7 +94,7 @@
       "published_at": "2026-12-24",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-24 07:23:09"
+      "collected_at": "2026-12-24 08:26:57"
     },
     {
       "source_platform": "PTT_Gossiping",
@@ -105,7 +105,7 @@
       "published_at": "2026-12-24",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-24 07:23:09"
+      "collected_at": "2026-12-24 08:26:57"
     },
     {
       "source_platform": "PTT_Gossiping",
@@ -116,40 +116,40 @@
       "published_at": "2026-12-24",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-24 07:23:09"
+      "collected_at": "2026-12-24 08:26:57"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "Taiwan's TSMC to sell TWD6.9bn in green bonds: Taiwan Semiconductor Manufacturing Co (TWSE: 2330, NYSE: TSM) will raise TWD6.9bn ($208mn) through a green bond sale to pay for green buildings. Bne Inte",
-      "url": "https://bsky.app/profile/intellinews.com/post/3n5egzyeqzc2a",
-      "author": "@intellinews.com",
-      "published_at": "2026-12-23",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-24 07:23:09"
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[新聞] 同居男友大便用蓮蓬頭洗屁股 女友氣炸飆罵：我拿它漱口 一票",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798064962.A.1B6.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-24",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-24 08:26:57"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "Source: www.digitimes.com/news/a20261...",
-      "url": "https://bsky.app/profile/riccinov.bsky.social/post/3n5eggbag322h",
-      "author": "@riccinov.bsky.social",
-      "published_at": "2026-12-23",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-24 07:23:09"
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "Re: [問卦] 台股夜盤大漲 是發生什麼大事？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798065421.A.819.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-24",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-24 08:26:57"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "$TSM Taiwan Semiconductor: The 'Silicon Central Bank' Correction; A Rare Entry Point  https://www.rankedstocks.com/stocks/TSM",
-      "url": "https://bsky.app/profile/rankedstocks.bsky.social/post/3n5e7is4q2z27",
-      "author": "@rankedstocks.bsky.social",
-      "published_at": "2026-12-23",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-24 07:23:09"
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[新聞] 白沙屯媽祖25日南下屏東！連假遶境撞聖",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798065490.A.F4A.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-24",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-24 08:26:57"
     }
   ]
 }
