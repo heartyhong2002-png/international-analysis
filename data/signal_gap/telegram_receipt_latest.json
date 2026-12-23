@@ -3,7 +3,7 @@
   "source_id": "telegram_osint_public",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-23T07:06:55.678364+00:00",
+  "observed_at": "2026-12-23T08:11:59.579572+00:00",
   "total_items_collected": 48,
   "total_media_items_collected": 16,
   "alert_level_set": false,
@@ -16,7 +16,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 8,
-      "media_items_collected": 6
+      "media_items_collected": 7
     },
     {
       "region": "Ukraine_Live",
@@ -25,7 +25,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 10,
-      "media_items_collected": 1
+      "media_items_collected": 0
     },
     {
       "region": "Iran_IRGC_Proxy",

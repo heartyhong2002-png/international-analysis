@@ -1521,6 +1521,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Iran, Afghanistan discuss strengthening mutual ties",
+    "link": "https://en.irna.ir/news/86357270/Iran-Afghanistan-discuss-strengthening-mutual-ties",
+    "pub_date": "Wed, 23 Dec 2026 07:56:33 GMT",
+    "description": "Tehran, IRNA – Mohammadreza Bahrami, Director General for South Asian Affairs at Iran’s Ministry of Foreign Affairs, has met with Afghan Foreign Minister Amir Khan Muttaqi in Kabul. <img src=\"https://img9.irna.ir/d/r2/2026/12/23/4/173320391.jpg\" alt=\"Iran, Afghanistan discuss strengthening mutual ties\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/23/4/173320391.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Third violating tanker catches fire in Strait of Hormuz: Iranian Navy",
     "link": "https://en.irna.ir/news/86357217/Third-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
     "pub_date": "Wed, 23 Dec 2026 06:17:36 GMT",
@@ -1917,17 +1930,88 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "In photos: Snowy fun in Kiasar",
-    "link": "https://en.irna.ir/photo/86356056/In-photos-Snowy-fun-in-Kiasar",
-    "pub_date": "Mon, 21 Dec 2026 13:20:13 GMT",
-    "description": "Winter snowfall has blanketed Kiasar in white, transforming the region's landscape into a striking winter scene. In recent days, the town, located about 70 kilometers south of Sari, has been attracting visitors from near and far, who flock there to play in the snow, enjoy outdoor activities, and take in the scenic winter views, bringing a festive atmosphere and renewed activity to the area. <img src=\"https://img9.irna.ir/d/r2/2026/12/21/4/173317981.jpg\" alt=\"In photos: Snowy fun in Kiasar\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/21/4/173317981.jpg",
+    "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 07:55:34 +0000",
+    "description": "The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
     "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 07:55:25 +0000",
+    "description": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+    "link": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 07:23:19 +0000",
+    "description": "Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Pakistan launches deadly air raids on Afghanistan",
+    "link": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 07:05:53 +0000",
+    "description": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "India_Pakistan"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+    "link": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 06:49:52 +0000",
+    "description": "Rights groups say US&#039;s continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Mexican fisherman says SpaceX is hurting his catch",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 06:43:04 +0000",
+    "description": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "US_Mexico_Migration"
+    ]
   },
   {
     "source": "Al Jazeera",
@@ -1963,7 +2047,7 @@
     "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
     "link": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
     "pub_date": "Wed, 23 Dec 2026 06:07:12 +0000",
-    "description": "This is a breaking news story.",
+    "description": "Coordinated roadblocks lead to near-total paralysis of traffic in the capital, shutting down bridges and highways.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2084,7 +2168,7 @@
     "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
     "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
     "pub_date": "Wed, 23 Dec 2026 01:49:45 +0000",
-    "description": "US president says there is no immediate plan for military action on Iran after meeting Israel&#039;s new prime minister.",
+    "description": "US president says there is no immediate plan for military action against Iran after meeting Israel&#039;s new prime minister.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2190,94 +2274,6 @@
     "alt_text": "",
     "has_media": false,
     "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-    "pub_date": "Tue, 22 Dec 2026 22:55:17 +0000",
-    "description": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-    "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-    "pub_date": "Tue, 22 Dec 2026 22:36:31 +0000",
-    "description": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Middle_East_Energy"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Crane falls onto six-storey apartment building in Istanbul",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-    "pub_date": "Tue, 22 Dec 2026 22:17:06 +0000",
-    "description": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-    "pub_date": "Tue, 22 Dec 2026 22:13:39 +0000",
-    "description": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "US_Mexico_Migration"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "More than 70 quarantined in Swiss border city after measles outbreak",
-    "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-    "pub_date": "Tue, 22 Dec 2026 22:06:12 +0000",
-    "description": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "US_Mexico_Migration"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Maradona’s medical team sentenced over football legend’s death",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-    "pub_date": "Tue, 22 Dec 2026 21:34:26 +0000",
-    "description": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Argentina_Economy"
-    ]
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
