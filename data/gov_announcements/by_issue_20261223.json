@@ -34,6 +34,21 @@
     {
       "source": "UN News (유엔 공식 뉴스)",
       "source_type": "official_statement",
+      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+      "pub_date": "Wed, 23 Dec 2026 12:00:00 +0000",
+      "description": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg\" alt=\"Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs\">",
+      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Sudan_Conflict"
+      ]
+    },
+    {
+      "source": "UN News (유엔 공식 뉴스)",
+      "source_type": "official_statement",
       "title": "Famine projected in three areas of South Sudan by March",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
       "pub_date": "Mon, 21 Dec 2026 12:00:00 +0000",
@@ -249,6 +264,21 @@
       "matched_issues": [
         "Japan_Korea"
       ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Japan’s Akira Santillan given record seven-year tennis doping ban",
+      "link": "https://www.aljazeera.com/sports/2026/12/23/japans-akira-santillan-given-record-seven-year-tennis-doping-ban?traffic_source=rss",
+      "pub_date": "Wed, 23 Dec 2026 13:10:37 +0000",
+      "description": "The ban expires in December 2033 and is the largest suspension given by the ITIA for anti-doping violations.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Japan_Korea"
+      ]
     }
   ],
   "Israel_Palestine": [
@@ -359,6 +389,51 @@
       "matched_issues": [
         "Israel_Palestine",
         "India_Pakistan"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+      "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+      "pub_date": "Wed, 23 Dec 2026 12:58:12 +0000",
+      "description": "Prime Minister Shah honours the fallen soldiers at Kathmandu airport, draping national flags over their coffins.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+      "link": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
+      "pub_date": "Wed, 23 Dec 2026 12:55:20 +0000",
+      "description": "Analysts say new Israeli prime minister set for predecessor&#039;s policy continuity, with likely exception of Syria.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+      "link": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
+      "pub_date": "Wed, 23 Dec 2026 12:42:18 +0000",
+      "description": "Palestinian Prisoners Club says the arrest campaign targeted released prisoners and other citizens.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
       ]
     },
     {
@@ -739,7 +814,7 @@
       "title": "Pakistan launches deadly air raids on Afghanistan",
       "link": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
       "pub_date": "Wed, 23 Dec 2026 07:05:53 +0000",
-      "description": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.",
+      "description": "Pakistan says military hit two sites in Afghanistan&#039;s Paktika province, killing 19 members of armed groups.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -812,21 +887,6 @@
       "matched_issues": [
         "Ukraine_War",
         "EU_Russia"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-      "link": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
-      "pub_date": "Wed, 23 Dec 2026 05:14:58 +0000",
-      "description": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Ukraine_War"
       ]
     },
     {
@@ -1048,21 +1108,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "US says all Somali refugees must leave by February 15 or face deportation",
-      "link": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-      "pub_date": "Wed, 23 Dec 2026 04:54:18 +0000",
-      "description": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration"
-      ]
-    },
-    {
       "source": "APEC (아시아태평양경제협력체)",
       "source_type": "official_statement",
       "title": "Customs and Businesses Join Forces to Tackle Trade Bottlenecks",
@@ -1173,6 +1218,51 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
+      "pub_date": "Wed, 23 Dec 2026 10:00:00 -0300",
+      "description": "As Forças Armadas dos Estados Unidos (EUA) informaram, nessa terça-feira (22), que duas pessoas morreram em ataque a uma embarcação no Caribe. É o mais recente de uma série de ataques que, segundo Washington, têm como alvo “narcoterroristas”, mas que especialistas em direitos humanos condenam como execuções extrajudiciais. O Comando Sul dos EUA disse, na rede social X, que “executou um ataque letal e cinético contra uma embarcação veloz que operava ao longo de rotas estabelecidas de narcotráfico <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713230&o=rss\" alt=\"Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713230&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Operação busca prevenir ataques durante posse presidencial",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-prevenir-ataques-durante-posse-presidencial",
+      "pub_date": "Wed, 23 Dec 2026 09:31:00 -0300",
+      "description": "A Polícia Civil do Distrito Federal faz nesta quarta-feira (23) uma operação contra 15 suspeitos de se mobilizar e planejar ataques em período próximo à posse do presidente Luiz Inácio Lula da Silva, em janeiro de 2027. Os mandados da operação Anti Impetum estão sendo cumpridos em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso. A Divisão de Prevenção e Combate ao Extremismo Violento (DPCEV) da Polícia Civil do DF investiga uma rede  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713228&o=rss\" alt=\"Operação busca prevenir ataques durante posse presidencial\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713228&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Superlua na antevéspera de Natal será a maior desde fevereiro de 2019",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019",
+      "pub_date": "Wed, 23 Dec 2026 09:12:00 -0300",
+      "description": "Os observadores da Lua vão perceber nesta antevéspera de Natal (23) um fenômeno que o Observatório Nacional tem chamado de “presente de Natal”. A superlua na noite desta quarta-feira, que avançará para a madrugada da véspera de Natal (24), será a maior desde fevereiro de 2019, de acordo com a instituição, vinculada ao Ministério da Ciência, Tecnologia e Inovação (MCTI). Trajetória explica Notícias relacionadas: Entenda o solstício de verão, fenômeno que marca o início da estação. Nasa lança novo <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713227&o=rss\" alt=\"Superlua na antevéspera de Natal será a maior desde fevereiro de 2019\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713227&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Polícia investiga morte durante abordagem da Guarda Civil de São Paulo",
       "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo",
       "pub_date": "Wed, 23 Dec 2026 08:28:00 -0300",
@@ -1271,51 +1361,6 @@
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713203&o=rss",
       "pdf_url": "",
       "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "BC comunica exposição de dados de 471 mil chaves Pix",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
-      "pub_date": "Tue, 22 Dec 2026 19:49:00 -0300",
-      "description": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. Segundo o BC, a exposição ocorreu de 1º de agosto a 27 de novembro e abrangeu as seguintes informações: nome do usuário; CPF; instituição de relacionamento; número da agência; número e tipo da conta; estatísticas de fraude  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713200&o=rss\" alt=\"BC comunica exposição de dados de 471 mil chaves Pix\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713200&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Governo não encontra novas manchas de óleo no mar do Nordeste",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
-      "pub_date": "Tue, 22 Dec 2026 18:58:00 -0300",
-      "description": "As equipes federais não identificaram novas manchas de óleo no mar nas áreas monitoradas do litoral da Paraíba, de Pernambuco e do Rio Grande do Norte. Apesar da ausência de novos registros na água, equipes ainda encontraram pequenos fragmentos do material espalhados pela areia. Nas vistorias realizadas na segunda-feira (21), os resíduos ocupavam menos de 1% da faixa de areia nos trechos atingidos. Notícias relacionadas: Novas manchas de óleo devem chegar ao litoral da Paraíba. Satélites indicam <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713196&o=rss\" alt=\"Governo não encontra novas manchas de óleo no mar do Nordeste\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713196&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
-      "pub_date": "Tue, 22 Dec 2026 18:47:00 -0300",
-      "description": "A cidade do Rio de Janeiro deve receber 1,1 milhão de turistas nas próximas duas semanas, quando ocorrem as festividades de Natal e Ano Novo. A estimativa foi divulgada nesta terça-feira (22) pela prefeitura, que apresentou o plano operacional para o período. A previsão para o período de 23 de dezembro a 3 de janeiro representa um aumento de 7,4% de visitantes nacionais e de 8,2% de internacionais . Notícias relacionadas: Mostra com 80 obras de Picasso circula pelo país e chega ao Rio. Turistas  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713195&o=rss\" alt=\"Rio de Janeiro (RJ), 01/01/2026 - Vista do Cristo Redentor durante queima de fogos na virada do ano novo do réveillon em Copacabana. Foto: Fernando Maia/Prefeitura do Rio\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713195&o=rss",
-      "pdf_url": "",
-      "alt_text": "Rio de Janeiro (RJ), 01/01/2026 - Vista do Cristo Redentor durante queima de fogos na virada do ano novo do réveillon em Copacabana. Foto: Fernando Maia/Prefeitura do Rio",
       "has_media": true,
       "matched_issues": [
         "Brazil_Politics"

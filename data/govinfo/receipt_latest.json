@@ -3,11 +3,11 @@
   "source_id": "us_govinfo_api",
   "relationship_role": "domestic_us",
   "packet": "A",
-  "observed_at": "2026-12-23T12:36:42.232123+00:00",
-  "total_items_collected": 85,
+  "observed_at": "2026-12-23T13:42:42.444273+00:00",
+  "total_items_collected": 84,
   "status": "SUCCESS",
   "min_publication_date": "2024-01-01",
-  "skipped_pre_min_date_total": 2,
+  "skipped_pre_min_date_total": 3,
   "collections": [
     {
       "collection": "GAOREPORTS",
@@ -21,8 +21,8 @@
       "collection": "CHRG",
       "http_status": 200,
       "status": "SUCCESS",
-      "items": 14,
-      "skipped_pre_2024": 2,
+      "items": 13,
+      "skipped_pre_2024": 3,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "http_status": 200,
       "status": "SUCCESS",
       "items": 15,
-      "skipped_pre_2024": 2,
+      "skipped_pre_2024": 3,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "http_status": 200,
       "status": "SUCCESS",
       "items": 11,
-      "skipped_pre_2024": 2,
+      "skipped_pre_2024": 3,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "http_status": 200,
       "status": "SUCCESS",
       "items": 15,
-      "skipped_pre_2024": 2,
+      "skipped_pre_2024": 3,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "http_status": 200,
       "status": "SUCCESS",
       "items": 15,
-      "skipped_pre_2024": 2,
+      "skipped_pre_2024": 3,
       "error": null
     },
     {
