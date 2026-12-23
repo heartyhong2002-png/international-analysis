@@ -3,9 +3,9 @@
   "source_id": "telegram_osint_public",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-23T16:56:25.781250+00:00",
-  "total_items_collected": 49,
-  "total_media_items_collected": 24,
+  "observed_at": "2026-12-23T18:01:33.003363+00:00",
+  "total_items_collected": 44,
+  "total_media_items_collected": 22,
   "alert_level_set": false,
   "verification_state_set": false,
   "channels": [
@@ -15,8 +15,8 @@
       "source_url": "https://t.me/s/rybar",
       "http_status": 200,
       "parse_status": "SUCCESS",
-      "items_collected": 9,
-      "media_items_collected": 8
+      "items_collected": 4,
+      "media_items_collected": 3
     },
     {
       "region": "Ukraine_Live",
@@ -25,7 +25,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 10,
-      "media_items_collected": 7
+      "media_items_collected": 10
     },
     {
       "region": "Iran_IRGC_Proxy",

@@ -3,10 +3,10 @@
   "source_id": "bluesky_public_search",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-23T16:56:24.343870+00:00",
+  "observed_at": "2026-12-23T18:01:31.546714+00:00",
   "total_unique_posts": 65,
-  "posts_with_images_or_video": 11,
-  "posts_with_external_cards": 44,
+  "posts_with_images_or_video": 10,
+  "posts_with_external_cards": 46,
   "queries_executed": 11,
   "alert_level_set": false,
   "verification_state_set": false,
@@ -87,7 +87,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_fetched": 8,
-      "media_items_fetched": 4
+      "media_items_fetched": 5
     }
   ],
   "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."

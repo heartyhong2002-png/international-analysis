@@ -394,6 +394,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+      "pub_date": "Wed, 23 Dec 2026 16:34:23 +0000",
+      "description": "Masked settler attacks, home demolitions and &#039;Greater Jerusalem&#039; settlement plans squeeze West Bank Palestinians.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
       "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
       "pub_date": "Wed, 23 Dec 2026 16:12:58 +0000",
@@ -488,21 +503,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
       "pub_date": "Wed, 23 Dec 2026 12:42:18 +0000",
       "description": "Palestinian Prisoners Club says the arrest campaign targeted released prisoners and other citizens.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Israeli attacks kill at least five people in Gaza",
-      "link": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-      "pub_date": "Wed, 23 Dec 2026 10:39:05 +0000",
-      "description": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -774,21 +774,6 @@
       "has_media": true,
       "matched_issues": [
         "Israel_Palestine",
-        "India_Pakistan"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-      "pub_date": "Wed, 23 Dec 2026 10:27:45 +0000",
-      "description": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
         "India_Pakistan"
       ]
     }
@@ -1204,7 +1189,7 @@
       "title": "Paraguai declara catástrofe climática em todo o país",
       "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
       "pub_date": "Wed, 23 Dec 2026 11:48:00 -0300",
-      "description": "O presidente do Paraguai, Pedro Alliana, declarou nesta quarta-feira (23) uma catástrofe climática em todo o país. A medida que, segundo ele, permitirá ao governo mobilizar as Forças Armadas para auxiliar nos trabalhos de retirada e resgate em meio a inundações generalizadas. O El Niño mais intenso já registrado está provocando fortes chuvas em grande parte da América do Sul e causou graves inundações no Paraguai. Notícias relacionadas: Verão sob efeito do El Niño terá calor excessivo e chuvas e <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713247&o=rss\" alt=\"Paraguai declara catástrofe climática em todo o país\">",
+      "description": "O presidente do Paraguai, Pedro Alliana, declarou nesta quarta-feira (23) uma catástrofe climática em todo o país. A medida, segundo ele, permitirá ao governo mobilizar as Forças Armadas para auxiliar nos trabalhos de retirada e resgate em meio a inundações generalizadas. O El Niño mais intenso já registrado está provocando fortes chuvas em grande parte da América do Sul e causou graves inundações no Paraguai. Notícias relacionadas: Verão sob efeito do El Niño terá calor excessivo e chuvas extre <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713247&o=rss\" alt=\"Paraguai declara catástrofe climática em todo o país\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713247&o=rss",
       "pdf_url": "",
       "alt_text": "",
@@ -1319,22 +1304,115 @@
       ]
     }
   ],
-  "EU_Russia": [
+  "Baltic_Security": [
     {
-      "source": "US State Dept - Press Releases",
+      "source": "US State Dept - Europe & Eurasia",
       "source_type": "official_statement",
-      "title": "Further Sanctions on the Cuban Regime’s Financial Facilitators and Economic Enablers",
-      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/further-sanctions-on-the-cuban-regimes-financial-facilitators-and-economic-enablers/",
-      "pub_date": "Fri, 18 Dec 2026 20:30:13 +0000",
-      "description": "Marco Rubio, Secretary of State Further Sanctions on the Cuban Regime’s Financial Facilitators and Economic Enablers Press Statement December 18, 2026 Today, pursuant to President Trump’s Executive Order (E.O.) 14404, “Imposing Sanctions on Those Responsible for Repression in Cuba and for Threats to United States National Security and Foreign Policy,” I am sanctioning five individuals and 11 entities whose activities perpetuate the regime’s control over Cuba’s financial services, industrial manu",
+      "title": "Secretary Rubio’s Call with Romania Foreign Minister Neculăescu",
+      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-romania-foreign-minister-neculaescu/",
+      "pub_date": "Tue, 08 Dec 2026 18:43:51 +0000",
+      "description": "Office of the Spokesman Secretary Rubio’s Call with Romania Foreign Minister Neculăescu Readout December 8, 2026 Secretary of State Marco Rubio spoke with Romania Foreign Minister Dan Neculăescu to welcome him to office and to extend appreciation for Romania’s continued support as a reliable NATO ally. The Secretary and Foreign Minister also discussed regional security and reviewed opportunities to further expand bilateral cooperation in defense, energy, infrastructure, and critical minerals. Of",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
-        "EU_Russia"
+        "Baltic_Security"
       ]
     },
+    {
+      "source": "US State Dept - Europe & Eurasia",
+      "source_type": "official_statement",
+      "title": "Secretary of State Marco Rubio with Andrea Mitchell of NBC News",
+      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-with-andrea-mitchell-of-nbc-news/",
+      "pub_date": "Thu, 03 Dec 2026 01:45:40 +0000",
+      "description": "Marco Rubio, Secretary of State Brussels, Belgium NATO Headquarters Secretary of State Marco Rubio with Andrea Mitchell of NBC News Interview December 2, 2026 QUESTION: Mr. Secretary, while we’ve been here at NATO, Washington and the world is focused on Jensen Huang and on what happened in Capitol Hill. And I know you weren’t there, but you said – you told us yesterday that the possibility of national security damage has to be investigated. You were the first to warn of that possibility, of the ",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Baltic_Security"
+      ]
+    },
+    {
+      "source": "US State Dept - Europe & Eurasia",
+      "source_type": "official_statement",
+      "title": "Secretary of State Marco Rubio Remarks to the Press",
+      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-25/",
+      "pub_date": "Wed, 02 Dec 2026 19:33:15 +0000",
+      "description": "Marco Rubio, Secretary of State Brussels, Belgium NATO Headquarters Secretary of State Marco Rubio Remarks to the Press Remarks December 2, 2026 SECRETARY RUBIO: All right. Figure I’d get you guys in early so you can file – and you can then go home. Let’s go, come on. QUESTION: Mr. Secretary, you just warned that the risk of spillover is growing alarmedly. Does that mean that you’re sort of pulling back troops from Europe, U.S. actually should reinforce a front line? SECRETARY RUBIO: Well, who’s",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Baltic_Security"
+      ]
+    },
+    {
+      "source": "US State Dept - Europe & Eurasia",
+      "source_type": "official_statement",
+      "title": "Secretary of State Marco Rubio and NATO Secretary General Mark Rutte After Their Meeting",
+      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-and-nato-secretary-general-mark-rutte-after-their-meeting-2/",
+      "pub_date": "Wed, 02 Dec 2026 10:43:28 +0000",
+      "description": "Marco Rubio, Secretary of State Brussels, Belgium NATO Headquarters Secretary of State Marco Rubio and NATO Secretary General Mark Rutte After Their Meeting Remarks December 2, 2026 SECRETARY GENERAL RUTTE: Well, good morning. I really want to welcome Marco Rubio, Secretary of State, to the NATO building. He’s a great friend of NATO. Let me assure you, Marco, again that the successful summit in The Hague and Ankara when it comes to spending the money in Europe, ramping up defense budgets, rampin <img src=\"https://www.youtube.com/embed/dBe-IWdoMY8?feature=oembed\" alt=\"Secretary of State Marco Rubio and NATO Secretary General Mark Rutte After Their Meeting\">",
+      "media_url": "https://www.youtube.com/embed/dBe-IWdoMY8?feature=oembed",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Baltic_Security"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Is NATO still fit for purpose? Military chief on a changing threat",
+      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+      "pub_date": "Wed, 23 Dec 2026 17:00:00 +0000",
+      "description": "NATO&#039;s military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Baltic_Security"
+      ]
+    },
+    {
+      "source": "영국 FCDO (외교·영연방·개발부)",
+      "source_type": "official_statement",
+      "title": "UK-China Cooperation on Intellectual Property",
+      "link": "https://www.gov.uk/government/case-studies/uk-china-cooperation-on-intellectual-property",
+      "pub_date": "2026-12-21T09:08:54+00:00",
+      "description": "The UK aims to promote the non-discriminatory and transparent application of IP rules within national IP regimes.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Baltic_Security"
+      ]
+    },
+    {
+      "source": "UN News (유엔 공식 뉴스)",
+      "source_type": "official_statement",
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+      "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "description": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg\" alt=\"Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN\">",
+      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Baltic_Security",
+        "Israel_Palestine"
+      ]
+    }
+  ],
+  "EU_Russia": [
     {
       "source": "US State Dept - Near East",
       "source_type": "official_statement",
@@ -1518,99 +1596,6 @@
       "matched_issues": [
         "Ukraine_War",
         "EU_Russia"
-      ]
-    }
-  ],
-  "Baltic_Security": [
-    {
-      "source": "US State Dept - Europe & Eurasia",
-      "source_type": "official_statement",
-      "title": "Secretary Rubio’s Call with Romania Foreign Minister Neculăescu",
-      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-romania-foreign-minister-neculaescu/",
-      "pub_date": "Tue, 08 Dec 2026 18:43:51 +0000",
-      "description": "Office of the Spokesman Secretary Rubio’s Call with Romania Foreign Minister Neculăescu Readout December 8, 2026 Secretary of State Marco Rubio spoke with Romania Foreign Minister Dan Neculăescu to welcome him to office and to extend appreciation for Romania’s continued support as a reliable NATO ally. The Secretary and Foreign Minister also discussed regional security and reviewed opportunities to further expand bilateral cooperation in defense, energy, infrastructure, and critical minerals. Of",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Baltic_Security"
-      ]
-    },
-    {
-      "source": "US State Dept - Europe & Eurasia",
-      "source_type": "official_statement",
-      "title": "Secretary of State Marco Rubio with Andrea Mitchell of NBC News",
-      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-with-andrea-mitchell-of-nbc-news/",
-      "pub_date": "Thu, 03 Dec 2026 01:45:40 +0000",
-      "description": "Marco Rubio, Secretary of State Brussels, Belgium NATO Headquarters Secretary of State Marco Rubio with Andrea Mitchell of NBC News Interview December 2, 2026 QUESTION: Mr. Secretary, while we’ve been here at NATO, Washington and the world is focused on Jensen Huang and on what happened in Capitol Hill. And I know you weren’t there, but you said – you told us yesterday that the possibility of national security damage has to be investigated. You were the first to warn of that possibility, of the ",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Baltic_Security"
-      ]
-    },
-    {
-      "source": "US State Dept - Europe & Eurasia",
-      "source_type": "official_statement",
-      "title": "Secretary of State Marco Rubio Remarks to the Press",
-      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-25/",
-      "pub_date": "Wed, 02 Dec 2026 19:33:15 +0000",
-      "description": "Marco Rubio, Secretary of State Brussels, Belgium NATO Headquarters Secretary of State Marco Rubio Remarks to the Press Remarks December 2, 2026 SECRETARY RUBIO: All right. Figure I’d get you guys in early so you can file – and you can then go home. Let’s go, come on. QUESTION: Mr. Secretary, you just warned that the risk of spillover is growing alarmedly. Does that mean that you’re sort of pulling back troops from Europe, U.S. actually should reinforce a front line? SECRETARY RUBIO: Well, who’s",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Baltic_Security"
-      ]
-    },
-    {
-      "source": "US State Dept - Europe & Eurasia",
-      "source_type": "official_statement",
-      "title": "Secretary of State Marco Rubio and NATO Secretary General Mark Rutte After Their Meeting",
-      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-and-nato-secretary-general-mark-rutte-after-their-meeting-2/",
-      "pub_date": "Wed, 02 Dec 2026 10:43:28 +0000",
-      "description": "Marco Rubio, Secretary of State Brussels, Belgium NATO Headquarters Secretary of State Marco Rubio and NATO Secretary General Mark Rutte After Their Meeting Remarks December 2, 2026 SECRETARY GENERAL RUTTE: Well, good morning. I really want to welcome Marco Rubio, Secretary of State, to the NATO building. He’s a great friend of NATO. Let me assure you, Marco, again that the successful summit in The Hague and Ankara when it comes to spending the money in Europe, ramping up defense budgets, rampin <img src=\"https://www.youtube.com/embed/dBe-IWdoMY8?feature=oembed\" alt=\"Secretary of State Marco Rubio and NATO Secretary General Mark Rutte After Their Meeting\">",
-      "media_url": "https://www.youtube.com/embed/dBe-IWdoMY8?feature=oembed",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Baltic_Security"
-      ]
-    },
-    {
-      "source": "영국 FCDO (외교·영연방·개발부)",
-      "source_type": "official_statement",
-      "title": "UK-China Cooperation on Intellectual Property",
-      "link": "https://www.gov.uk/government/case-studies/uk-china-cooperation-on-intellectual-property",
-      "pub_date": "2026-12-21T09:08:54+00:00",
-      "description": "The UK aims to promote the non-discriminatory and transparent application of IP rules within national IP regimes.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Baltic_Security"
-      ]
-    },
-    {
-      "source": "UN News (유엔 공식 뉴스)",
-      "source_type": "official_statement",
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-      "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
-      "description": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg\" alt=\"Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN\">",
-      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Baltic_Security",
-        "Israel_Palestine"
       ]
     }
   ],
