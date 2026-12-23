@@ -3,9 +3,9 @@
   "source_id": "telegram_osint_public",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-23T20:13:11.061113+00:00",
-  "total_items_collected": 45,
-  "total_media_items_collected": 17,
+  "observed_at": "2026-12-23T21:18:41.975352+00:00",
+  "total_items_collected": 47,
+  "total_media_items_collected": 16,
   "alert_level_set": false,
   "verification_state_set": false,
   "channels": [
@@ -15,7 +15,7 @@
       "source_url": "https://t.me/s/rybar",
       "http_status": 200,
       "parse_status": "SUCCESS",
-      "items_collected": 6,
+      "items_collected": 7,
       "media_items_collected": 4
     },
     {
@@ -25,7 +25,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 10,
-      "media_items_collected": 5
+      "media_items_collected": 4
     },
     {
       "region": "Iran_IRGC_Proxy",
@@ -33,7 +33,7 @@
       "source_url": "https://t.me/s/sepah_pasdaran",
       "http_status": 200,
       "parse_status": "SUCCESS",
-      "items_collected": 9,
+      "items_collected": 10,
       "media_items_collected": 7
     },
     {

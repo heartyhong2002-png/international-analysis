@@ -1515,6 +1515,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Two more oil tankers catch fire after hitting sea mines in Strait of Hormuz: IRGC",
+    "link": "https://en.irna.ir/news/86357761/Two-more-oil-tankers-catch-fire-after-hitting-sea-mines-in-Strait",
+    "pub_date": "Wed, 23 Dec 2026 20:59:38 GMT",
+    "description": "Tehran, IRNA — The Islamic Revolution Guards Corps (IRGC) Navy says two more oil tankers have caught fire after hitting sea mines in the Strait of Hormuz, bringing to four the number of vessels that caught fire while attempting to transfer oil illegally in the strategic waterway. <img src=\"https://img9.irna.ir/d/r2/2026/12/24/4/173321830.jpg\" alt=\"Two more oil tankers catch fire after hitting sea mines in Strait of Hormuz: IRGC\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/24/4/173321830.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "IRGC takes Leader’s message as its guiding principle: Top commander",
     "link": "https://en.irna.ir/news/86357659/IRGC-takes-Leader-s-message-as-its-guiding-principle-Top-commander",
     "pub_date": "Wed, 23 Dec 2026 16:42:14 GMT",
@@ -1909,16 +1922,89 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Iran’s security chief vows painful retaliation against enemies",
-    "link": "https://en.irna.ir/news/86356691/Iran-s-security-chief-vows-painful-retaliation-against-enemies",
-    "pub_date": "Tue, 22 Dec 2026 09:15:52 GMT",
-    "description": "Tehran, IRNA – Secretary of Iran’s Supreme National Security Council (SNSC), Major General Mohsen Rezaei, says the country’s enemies, having suffered defeats on the battlefield and failed to achieve their objectives through economic blockade, have resorted to hasty assassinations, warning that a painful retaliation awaits them. <img src=\"https://img9.irna.ir/d/r2/2026/12/22/4/173319603.jpg\" alt=\"Iran’s security chief vows painful retaliation against enemies\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/22/4/173319603.jpg",
+    "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 20:45:07 +0000",
+    "description": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
+    "matched_issues": [
+      "Ukraine_War",
+      "EU_Russia"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+    "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 20:42:49 +0000",
+    "description": "Canada summons Moscow&#039;s ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "US_Canada_Trade",
+      "EU_Russia"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Is Iran’s influence in the Middle East waning?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 20:29:35 +0000",
+    "description": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "‘Toyflation’ hits Christmas gift prices in US",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 20:01:07 +0000",
+    "description": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Trump_Economy"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+    "link": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 19:50:40 +0000",
+    "description": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Dozens dead in second landslide to hit Peru in a week",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 19:48:32 +0000",
+    "description": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
     "matched_issues": []
   },
   {
@@ -2184,90 +2270,6 @@
     "alt_text": "",
     "has_media": false,
     "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 15:03:08 +0000",
-    "description": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Argentine president mocks opposition members of parliament",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 14:39:57 +0000",
-    "description": "Argentina’s President Javier Milei mocked opposition lawmakers with fake crying gestures in parliament",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Argentina_Economy"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Man United’s Lammens says Forest game is ‘most important of our lives’",
-    "link": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 14:27:33 +0000",
-    "description": "Manchester United goalkeeper Senne Lammens supercharges Sunday&#039;s Premier League relegation scrap with Nottingham Forest.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 14:16:50 +0000",
-    "description": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
-    "link": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 14:03:45 +0000",
-    "description": "Italy&#039;s Gianluigi Donnarumma has made five errors ​leading directly to goals this season, threatening City&#039;s title tilt.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
-    "link": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 14:03:25 +0000",
-    "description": "Some fans wanted tougher sentences for members of Maradona&#039;s medical team convicted on charges related to his death.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Argentina_Economy"
-    ]
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
@@ -2544,6 +2546,66 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros",
+    "pub_date": "Wed, 23 Dec 2026 17:19:00 -0300",
+    "description": "O Palácio do Planalto anunciou nesta quarta-feira (23) novos nomes de ministros que farão parte do próximo governo do presidente Luiz Inácio Lula da Silva, a partir de janeiro de 2027. A lista inclui principalmente lideranças petistas, como o senador Camilo Santana (PT-CE), que assumirá a Casa Civil; a deputada federal Gleisi Hoffmann (PT-PR), que será titular do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome; e o deputado federal Reginaldo Lopes (PT-MG), indicado p <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713280&o=rss\" alt=\"Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713280&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus",
+    "pub_date": "Wed, 23 Dec 2026 16:55:00 -0300",
+    "description": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender aproximadamente 10 mil pacientes que tratam cinco tipos de câncer. A estimativa foi anunciada, nesta quarta-feira (23), pelo ministro da Saúde, Alexandre Padilha. Notícias relacionadas: Saúde abre consulta pública sobre inclusão de remédio contra câncer. Ele fez o anúncio ao encerrar a primeira rodada do Comitê de Negociaç <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713278&o=rss\" alt=\"Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713278&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Governo e Justiça reconhecem erro na prisão de chineses na ditadura",
+    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura",
+    "pub_date": "Wed, 23 Dec 2026 16:50:00 -0300",
+    "description": "Apenas três dias depois do Brasil mergulhar nas trevas que durariam mais de 20 anos, nove cidadãos chineses sentiram a mão pesada da ditadura militar instaurada no país. Eram comerciantes, jornalistas e economistas, todos vivendo regularmente no Brasil. Mas isso não impediu o governo recém imposto de prendê-los e julgá-los sem respeitar o processo legal. Wang Weizhen, Ju Qingdong, Hou Fazeng, Wang Zhi, Su Ziping, Zhang Baosheng, Wang Yaoting, Ma Yaozeng e Song Guibao foram arrancados das própria <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713277&o=rss\" alt=\"Governo e Justiça reconhecem erro na prisão de chineses na ditadura\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713277&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Radialista Mara Régia entra para galeria do Museu da Imagem e do Som",
+    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
+    "pub_date": "Wed, 23 Dec 2026 16:33:00 -0300",
+    "description": "A jornalista e radialista da Empresa Brasil de Comunicação (EBC) Mara Régia vai integrar a galeria do tradicional projeto “Depoimentos para a Posteridade”, promovido pela Fundação Museu da Imagem e do Som do Rio de Janeiro (MIS-RJ). A honraria marca um momento simbólico na carreira da comunicadora, coincidindo com a celebração dos 45 anos do programa Viva Maria , apresentado por Mara Régia na Rádio Nacional. Criada com o objetivo de preservar a memória cultural do Brasil, a série “Depoimentos pa <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713274&o=rss\" alt=\"Radialista Mara Régia entra para galeria do Museu da Imagem e do Som\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713274&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Alerta sonoro sobre calor extremo foi o primeiro já emitido no Rio",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/alerta-sonoro-sobre-calor-extremo-foi-o-primeiro-ja-emitido-no-rio",
     "pub_date": "Wed, 23 Dec 2026 16:25:00 -0300",
@@ -2625,66 +2687,6 @@
     "pub_date": "Wed, 23 Dec 2026 15:41:00 -0300",
     "description": "Mesmo durante o recesso de Natal e Ano-Novo, o Judiciário fluminense terá plantão para atendimento às mulheres vítimas de violência doméstica e familiar. O recesso começou no último dia 20 e vai até o dia 6 de janeiro de 2027. Durante esse período, a apreciação dos pedidos de medidas protetivas de urgência, o atendimento às mulheres em situação de risco e o encaminhamento à rede de proteção estão mantidos. Notícias relacionadas: Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713269&o=rss\" alt=\"Natal no RJ: Plantão Judiciário atenderá mulheres vítimas de violência\">",
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713269&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia",
-    "pub_date": "Wed, 23 Dec 2026 15:36:00 -0300",
-    "description": "O senador eleito Rui Costa será o próximo ministro de Minas e Energia (MME) do governo federal, a partir de janeiro de 2027. O anúncio foi oficializado nesta quarta-feira (23), após reunião do presidente Luiz Inácio Lula da Silva com Costa e o atual ministro de Minas e Energia, Alexandre Silveira, ocorrida no Palácio da Alvorada. Notícias relacionadas: Planalto afirma que segurança para a posse de Lula está garantida. Trabuco anuncia equipe econômica do Ministério da Fazenda. Ministro defende fr <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713267&o=rss\" alt=\"Lula anuncia Rui Costa no Ministério de Minas e Energia\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713267&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "PF indicia Paulo Guedes por suspeita de fraude com criptomoedas",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas",
-    "pub_date": "Wed, 23 Dec 2026 15:34:00 -0300",
-    "description": "A Polícia Federal (PF) indiciou nesta quarta-feira (23) o ex-ministro da Economia Paulo Guedes por oferta irregular de valores mobiliários. O economista é alvo da Operação Iznop, que investiga uma organização criminosa suspeita de cometer crimes contra o Sistema Financeiro Nacional . Esse grupo estaria captando de forma fraudulenta recursos de investidores em criptomoedas. Notícias relacionadas: PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz. Moraes arquiva inquérito sobr <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713266&o=rss\" alt=\"PF indicia Paulo Guedes por suspeita de fraude com criptomoedas\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713266&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
-    "pub_date": "Wed, 23 Dec 2026 15:22:00 -0300",
-    "description": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva. A composição reúne profissionais com experiência no setor público, no mercado financeiro e na pesquisa acadêmica, além de diferentes perspectivas sobre a política fiscal e o papel do Estado na economia . Notícias relacionadas: Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN. Trabuco defende ajustes <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713264&o=rss\" alt=\"Trabuco anuncia equipe econômica do Ministério da Fazenda\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713264&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo",
-    "pub_date": "Wed, 23 Dec 2026 15:10:00 -0300",
-    "description": "Um integrante do grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23). Segundo a Polícia Civil do Distrito Federal (PCDF), com o homem - cujo nome não foi divulgado - foram encontrados um fuzil e artefatos explosivos que poderiam ser empregados em eventual atentado político no dia da posse presidencial. Notícias relacionadas: Operação busca 15 suspeitos de planejar <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713262&o=rss\" alt=\"Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713262&o=rss",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,
