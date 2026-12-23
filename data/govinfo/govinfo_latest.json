@@ -3,6 +3,29 @@
     "source_id": "us_govinfo_api",
     "relationship_role": "domestic_us",
     "packet": "A",
+    "package_id": "CHRG-119hhrg64625",
+    "collection_code": "CHRG",
+    "doc_type": "congressional_hearing",
+    "doc_class": "HHRG",
+    "congress": "119",
+    "title": "The International Criminal Court's Threat to the Sovereignty of the United States and Its Allies",
+    "publication_date": "2026-09-15",
+    "last_modified": "2026-12-23T10:46:13Z",
+    "summary": "[CHRG | 미국 의회 청문회] Issued: 2026-09-15 | Package: CHRG-119hhrg64625",
+    "source_url": "https://www.govinfo.gov/app/details/CHRG-119hhrg64625",
+    "canonical_url": "https://www.govinfo.gov/app/details/CHRG-119hhrg64625",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg64625/pdf/CHRG-119hhrg64625.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CHRG-119hhrg64625/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Gov_Document",
+    "content_hash": "ef209f379e78b1e3",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
     "package_id": "CHRG-119hhrg64595",
     "collection_code": "CHRG",
     "doc_type": "congressional_hearing",
@@ -19,7 +42,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "f144524f2be1daa7",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -42,7 +65,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "70160a780670a4dd",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -65,7 +88,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "c6bc4935cbbc0dd0",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -88,7 +111,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "0da42fa55a86087e",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -111,7 +134,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "5ea4637dee06cc5c",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -134,7 +157,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "77cbc80daad86939",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -157,7 +180,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "22cf48cea1ba5d5b",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -180,7 +203,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "5e245567dd2d4adb",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -203,7 +226,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "238df5bf193cce94",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -226,7 +249,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "55aa2d3ee4ed4bd9",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -249,7 +272,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "c7c24de2dac88502",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -272,30 +295,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "d1cf87586b164def",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
-    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
-  },
-  {
-    "source_id": "us_govinfo_api",
-    "relationship_role": "domestic_us",
-    "packet": "A",
-    "package_id": "CHRG-119hhrg65591",
-    "collection_code": "CHRG",
-    "doc_type": "congressional_hearing",
-    "doc_class": "HHRG",
-    "congress": "119",
-    "title": "Building an AI-Ready America: Safer Workplaces Through Smarter Technology",
-    "publication_date": "2026-02-11",
-    "last_modified": "2026-12-22T16:10:56Z",
-    "summary": "[CHRG | 미국 의회 청문회] Issued: 2026-02-11 | Package: CHRG-119hhrg65591",
-    "source_url": "https://www.govinfo.gov/app/details/CHRG-119hhrg65591",
-    "canonical_url": "https://www.govinfo.gov/app/details/CHRG-119hhrg65591",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg65591/pdf/CHRG-119hhrg65591.pdf",
-    "api_url": "https://api.govinfo.gov/packages/CHRG-119hhrg65591/summary",
-    "raw_ref": "data/govinfo/govinfo_latest.json",
-    "issue_tags": "US_Export_Control",
-    "content_hash": "7061ade9cd70cc75",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -318,7 +318,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "d56a52f80506b97b",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -341,7 +341,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "d03f2511737d3005",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -364,7 +364,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "9b70f49d6a5bde1b",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -387,7 +387,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "c26dbd2516cb69cb",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -410,7 +410,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "9db583785d521c46",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -433,7 +433,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "ec02edb687817222",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -456,7 +456,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "ccd8b2de94ead186",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -479,7 +479,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "cd012a157a663ebf",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -502,7 +502,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "19ede44e292d6838",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -525,7 +525,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Defense_Security",
     "content_hash": "85a9f44130f98576",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -548,7 +548,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "5267842a8f1c5a48",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -571,7 +571,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "67dbf284dc5033bf",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -594,7 +594,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "a7e1c2033ee745f0",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -617,7 +617,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "b08f65162cc35ae1",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -640,7 +640,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "63228b2768d9cbb9",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -663,7 +663,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "13aacc276b117b2f",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -686,7 +686,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "5f28df5e16146570",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -709,7 +709,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "df4817b1c0a0b28d",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -732,7 +732,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "62635fb035037ce1",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -755,7 +755,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "79924ce5dc64e3bc",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -778,7 +778,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "027d36d4ab9bbd54",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -801,7 +801,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "44703e86dda789ed",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -824,7 +824,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "eb90a7a76f3382d9",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -847,7 +847,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "256a5d036a19fd06",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -870,7 +870,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "c17dff391dd7a81c",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -893,7 +893,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "c40a4180e494d7a0",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -916,7 +916,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "2539a8f02dd3391b",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -939,7 +939,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "af0eb6e010776620",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -962,7 +962,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "0ed6762e9580cfa8",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -985,7 +985,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "f64f251747176de2",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1008,7 +1008,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "b72eb63fae578219",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1031,7 +1031,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "7482ed5c33e45e7a",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1054,7 +1054,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "1fda888ff7445e84",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1077,7 +1077,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "eaec7148e8fbbd08",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1100,7 +1100,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "5872b155d51c0a78",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1123,7 +1123,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "4190eca0df079a11",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1146,7 +1146,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "38db226a35a2b354",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1169,7 +1169,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "a8c0780243122bba",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1192,7 +1192,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "ca70671e6baa628e",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1215,7 +1215,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "cc8c21f2ec9629d7",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1238,7 +1238,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "4c9fd1ae7db6b34e",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1261,7 +1261,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "fb3eec0d9f252d72",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1284,7 +1284,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "92d1074492281555",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1307,7 +1307,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "917f1b771a99405a",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1330,7 +1330,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "e7326138f18a4854",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1353,7 +1353,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "1197b9571f586b38",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1376,7 +1376,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "a768248d0f1bd64e",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1399,7 +1399,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "2dabe8638350aada",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1422,7 +1422,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "57f38ff1dcf0a4a8",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1445,7 +1445,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "3d83d23b4e6ac21a",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1468,7 +1468,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "d78b872dc094054c",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1491,7 +1491,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "6a73aa6c4b0a8f66",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1514,7 +1514,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "78d6482fad9d6d44",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1537,7 +1537,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "b2b977fd806167e3",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1560,7 +1560,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "f63076259c562ebb",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1583,7 +1583,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "79eaf5fada25500c",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1606,7 +1606,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "a99df08ab21f1943",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1629,7 +1629,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "429bdff94788e6ef",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1652,7 +1652,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "683890ed615393aa",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1675,7 +1675,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "1f5c4e606ed368b8",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1698,7 +1698,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "8877255d20bda0ac",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1721,7 +1721,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "300be0a72e6946dd",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1744,7 +1744,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "4414270a9101952b",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1767,7 +1767,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "dc29dcc8c7257b9a",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1790,7 +1790,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control;US_Defense_Security",
     "content_hash": "d2dcecbba4a6d786",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1813,7 +1813,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "dce74742c453bafc",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1836,7 +1836,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "9a1ac71ddcaaeeb7",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1859,7 +1859,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "b4637a0e638f3e3e",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1882,7 +1882,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "28fb3b467502a714",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1905,7 +1905,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "0dab3151c95de154",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1928,7 +1928,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "c16f4da005758874",
-    "observed_at": "2026-12-23T10:25:25.156409+00:00",
+    "observed_at": "2026-12-23T11:30:41.478819+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   }
 ]
