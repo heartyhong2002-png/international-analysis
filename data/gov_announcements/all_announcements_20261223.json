@@ -1519,6 +1519,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Iran strongly condemns US threats against Cuba",
+    "link": "https://en.irna.ir/news/86357559/Iran-strongly-condemns-US-threats-against-Cuba",
+    "pub_date": "Wed, 23 Dec 2026 13:42:30 GMT",
+    "description": "Tehran, IRNA – Iran’s Ministry of Foreign Affairs has strongly condemned escalating US military threats and economic pressures against Cuba. <img src=\"https://img9.irna.ir/d/r1/2026/08/10/4/173030793.jpg\" alt=\"Iran strongly condemns US threats against Cuba\">",
+    "media_url": "https://img9.irna.ir/d/r1/2026/08/10/4/173030793.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Three more violating tankers catch fire east of Strait of Hormuz",
     "link": "https://en.irna.ir/news/86357526/Three-more-violating-tankers-catch-fire-east-of-Strait-of-Hormuz",
     "pub_date": "Wed, 23 Dec 2026 12:48:25 GMT",
@@ -1915,16 +1928,115 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Iran Army shoots down US MQ-1 drone over Strait of Hormuz",
-    "link": "https://en.irna.ir/news/86356552/Iran-Army-shoots-down-US-MQ-1-drone-over-Strait-of-Hormuz",
-    "pub_date": "Tue, 22 Dec 2026 06:07:50 GMT",
-    "description": "Tehran, IRNA – The Iranian Army’s Air Defense Force has shot down a US MQ-1 drone over the eastern Strait of Hormuz, the Army’s Public Relations Office says. <img src=\"https://img9.irna.ir/d/r2/2026/12/22/4/173319433.jpg\" alt=\"Iran Army shoots down US MQ-1 drone over Strait of Hormuz\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/22/4/173319433.jpg",
+    "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 14:16:50 +0000",
+    "description": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
+    "link": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 14:03:45 +0000",
+    "description": "Italy&#039;s Gianluigi Donnarumma has made five errors ​leading directly to goals this season, threatening City&#039;s title tilt.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
+    "link": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 14:03:25 +0000",
+    "description": "Some fans wanted tougher sentences for members of Maradona&#039;s medical team convicted on charges related to his death.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Argentina_Economy"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+    "link": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 13:53:39 +0000",
+    "description": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
+    "link": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 13:47:47 +0000",
+    "description": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 13:27:48 +0000",
+    "description": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Kenya’s all-female biker group raise road safety awareness",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 13:21:50 +0000",
+    "description": "An all-female biker group in Kenya is challenging stereotypes that only men enjoy motorcycles.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Jake Paul and his titanium jaw ready for boxing return",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 13:19:08 +0000",
+    "description": "Jake Paul has said he will quit boxing if he loses Thursday’s fight against Cedric Doumbe of France.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
     "matched_issues": []
   },
   {
@@ -2173,116 +2285,6 @@
     "matched_issues": [
       "Israel_Palestine"
     ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
-    "link": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 07:23:19 +0000",
-    "description": "Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Pakistan launches deadly air raids on Afghanistan",
-    "link": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 07:05:53 +0000",
-    "description": "Pakistan says military hit two sites in Afghanistan&#039;s Paktika province, killing 19 members of armed groups.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "India_Pakistan"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-    "link": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 06:49:52 +0000",
-    "description": "Rights groups say US&#039;s continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Mexican fisherman says SpaceX is hurting his catch",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 06:43:04 +0000",
-    "description": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "US_Mexico_Migration"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
-    "link": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 06:18:09 +0000",
-    "description": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "EU_Russia"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Why ancient Greece and Rome still matter to the European far right",
-    "link": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 06:14:47 +0000",
-    "description": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
-    "link": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 06:07:12 +0000",
-    "description": "Coordinated roadblocks lead to near-total paralysis of traffic in the capital, shutting bridges and highways.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-    "link": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 05:32:08 +0000",
-    "description": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
@@ -2559,6 +2561,51 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Bombeiros confirmam morte em imóvel que desabou na Grande SP",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-confirmam-morte-em-imovel-que-desabou-na-grande-sp",
+    "pub_date": "Wed, 23 Dec 2026 10:49:00 -0300",
+    "description": "O Corpo de Bombeiros localizou o corpo de uma mulher no imóvel de três andares que desabou em Franco da Rocha, na Grande São Paulo, na madrugada desta quarta-feira (23). Os bombeiros continuam buscando mais duas pessoas que estão desaparecidas. Mais cedo, uma adolescente foi resgatada com vida dos escombros . Mais três pessoas estariam no imóvel no momento do desabamento: o pai, a mãe e a avó da jovem. Notícias relacionadas: Casa de três andares desaba na Grande São Paulo. Por enquanto, os bombe <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713239&o=rss\" alt=\"Bombeiros confirmam morte em imóvel que desabou na Grande SP\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713239&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira",
+    "pub_date": "Wed, 23 Dec 2026 10:42:00 -0300",
+    "description": "A Polícia Rodoviária Federal (PRF) inicia à zero hora desta quinta-feira (24) a Operação Natal, nas rodovias federais do país. Com reforço do efetivo de policiais e maior fiscalização, a ação vai até o dia 27 de dezembro. Durante o período, os policiais atuarão em pontos estratégicos das rodovias, equipados com viaturas, etilômetros para identificar o consumo de álcool pelos motoristas, além de radares portáteis. Notícias relacionadas: Ministério da Segurança Pública fica com PF e PRF; Abin vai  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713237&o=rss\" alt=\"Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713237&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+    "pub_date": "Wed, 23 Dec 2026 10:36:00 -0300",
+    "description": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Notícias relacionadas: Anac amplia presença de fiscais em 19 aeroportos do país. BC comunica exposição de dados de 471 mil chaves Pix. Celina envia à C <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713234&o=rss\" alt=\"Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713234&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
     "pub_date": "Wed, 23 Dec 2026 10:00:00 -0300",
@@ -2574,10 +2621,10 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
-    "title": "Operação busca prevenir ataques durante posse presidencial",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-prevenir-ataques-durante-posse-presidencial",
+    "title": "Operação busca 15 suspeitos de planejar ataques em Brasília",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia",
     "pub_date": "Wed, 23 Dec 2026 09:31:00 -0300",
-    "description": "A Polícia Civil do Distrito Federal faz nesta quarta-feira (23) uma operação contra 15 suspeitos de se mobilizar e planejar ataques em período próximo à posse do presidente Luiz Inácio Lula da Silva, em janeiro de 2027. Os mandados da operação Anti Impetum estão sendo cumpridos em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso. A Divisão de Prevenção e Combate ao Extremismo Violento (DPCEV) da Polícia Civil do DF investiga uma rede  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713228&o=rss\" alt=\"Operação busca prevenir ataques durante posse presidencial\">",
+    "description": "A Polícia Civil do Distrito Federal faz nesta quarta-feira (23) uma operação contra 15 suspeitos de se mobilizar e planejar ataques em período próximo à posse do presidente Luiz Inácio Lula da Silva, em janeiro de 2027. Os mandados da operação Anti Impetum estão sendo cumpridos em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso. A Divisão de Prevenção e Combate ao Extremismo Violento (DPCEV) da Polícia Civil do DF investiga uma rede  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713228&o=rss\" alt=\"Operação busca 15 suspeitos de planejar ataques em Brasília\">",
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713228&o=rss",
     "pdf_url": "",
     "alt_text": "",
@@ -2659,51 +2706,6 @@
     "has_media": true,
     "matched_issues": [
       "Venezuela_Crisis",
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
-    "pub_date": "Tue, 22 Dec 2026 20:39:00 -0300",
-    "description": "O ministro Cristiano Zanin antecipou voto nesta terça-feira (22) e acompanhou o entendimento de Gilmar Mendes a favor de limitar decisões monocráticas (decisões individuais de ministros) no Supremo Tribunal Federal (STF). Com a manifestação, o placar passou a ser de 2 a 1 pela proposta que busca impedir que um ministro suspenda ou derrube, individualmente, decisões de outro integrante da Corte em processos diferentes. Notícias relacionadas: Gilmar Mendes vota contra guerra de decisões monocrátic <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713207&o=rss\" alt=\"Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713207&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Anac amplia presença de fiscais em 19 aeroportos do país",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
-    "pub_date": "Tue, 22 Dec 2026 20:12:00 -0300",
-    "description": "Com os aeroportos brasileiros mais movimentados no final de ano, a Agência Nacional de Aviação Civil (Anac) vai ampliar a presença de fiscais em 19 terminais aéreos até o dia 6 de janeiro. O objetivo da operação batizada de Fim de Ano é verificar o cumprimento das normas que garantem os direitos dos passageiros, as condições de acessibilidade e a qualidade dos serviços das empresas. Irregularidades como atrasos e cancelamentos de voos que afetem um “grande número de passageiros” serão notificada <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713204&o=rss\" alt=\"Anac amplia presença de fiscais em 19 aeroportos do país\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713204&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos",
-    "pub_date": "Tue, 22 Dec 2026 20:11:00 -0300",
-    "description": "Os termômetros podem superar os 40 graus Celsius (ºC) na cidade do Rio de Janeiro nos próximos três dias. A capital fluminense entrou nesta terça-feira (22) no nível de Calor 4, acionado pela prefeitura quando há previsão de permanência ou aumento de temperatura já muito alta, entre 40ºC e 44ºC, por ao menos três dias consecutivos. Por volta das 13h30, a Defesa Civil municipal enviou um alerta severo aos celulares da cidade para recomendar que a população se hidrate, evite exercícios nos horário <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713203&o=rss\" alt=\"Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713203&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
       "Brazil_Politics"
     ]
   },
