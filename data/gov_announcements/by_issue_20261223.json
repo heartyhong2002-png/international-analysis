@@ -497,21 +497,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "France’s Macron proposes new multinational force in Lebanon",
-      "link": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 18:29:48 +0000",
-      "description": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
@@ -873,6 +858,22 @@
       ]
     },
     {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "pub_date": "Wed, 23 Dec 2026 00:18:25 +0000",
+      "description": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
+        "EU_Russia"
+      ]
+    },
+    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE",
@@ -1214,6 +1215,203 @@
       ]
     }
   ],
+  "Brazil_Politics": [
+    {
+      "source": "US State Dept - Press Releases",
+      "source_type": "official_statement",
+      "title": "Secretary Rubio’s Call with Brazilian Foreign Minister Vieira",
+      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2/",
+      "pub_date": "Tue, 22 Dec 2026 22:54:40 +0000",
+      "description": "Office of the Spokesman Secretary Rubio’s Call with Brazilian Foreign Minister Vieira Readout December 22, 2026 Today, Secretary of State Marco Rubio and Brazilian Foreign Minister Mauro Vieira spoke. They agreed that Brazil will grant agrément and issue a visa for the U.S. ambassador-designate, and that the United States will restore the visa of Brazil’s ambassador to Washington. They also agreed to work to build deeper commercial ties, cooperate against transnational criminals, and address oth",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "US State Dept - Western Hemisphere",
+      "source_type": "official_statement",
+      "title": "Secretary Rubio’s Call with Brazilian Foreign Minister Vieira",
+      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2/",
+      "pub_date": "Tue, 22 Dec 2026 22:54:40 +0000",
+      "description": "Office of the Spokesman Secretary Rubio’s Call with Brazilian Foreign Minister Vieira Readout December 22, 2026 Today, Secretary of State Marco Rubio and Brazilian Foreign Minister Mauro Vieira spoke. They agreed that Brazil will grant agrément and issue a visa for the U.S. ambassador-designate, and that the United States will restore the visa of Brazil’s ambassador to Washington. They also agreed to work to build deeper commercial ties, cooperate against transnational criminals, and address oth",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+      "pub_date": "Tue, 22 Dec 2026 20:39:00 -0300",
+      "description": "O ministro Cristiano Zanin antecipou voto nesta terça-feira (22) e acompanhou o entendimento de Gilmar Mendes a favor de limitar decisões monocráticas (decisões individuais de ministros) no Supremo Tribunal Federal (STF). Com a manifestação, o placar passou a ser de 2 a 1 pela proposta que busca impedir que um ministro suspenda ou derrube, individualmente, decisões de outro integrante da Corte em processos diferentes. Notícias relacionadas: Gilmar Mendes vota contra guerra de decisões monocrátic <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713207&o=rss\" alt=\"Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713207&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Anac amplia presença de fiscais em 19 aeroportos do país",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
+      "pub_date": "Tue, 22 Dec 2026 20:12:00 -0300",
+      "description": "Com os aeroportos brasileiros mais movimentados no final de ano, a Agência Nacional de Aviação Civil (Anac) vai ampliar a presença de fiscais em 19 terminais aéreos até o dia 6 de janeiro. O objetivo da operação batizada de Fim de Ano é verificar o cumprimento das normas que garantem os direitos dos passageiros, as condições de acessibilidade e a qualidade dos serviços das empresas. Irregularidades como atrasos e cancelamentos de voos que afetem um “grande número de passageiros” serão notificada <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713204&o=rss\" alt=\"Anac amplia presença de fiscais em 19 aeroportos do país\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713204&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos",
+      "pub_date": "Tue, 22 Dec 2026 20:11:00 -0300",
+      "description": "Os termômetros podem superar os 40 graus Celsius (ºC) na cidade do Rio de Janeiro nos próximos três dias. A capital fluminense entrou nesta terça-feira (22) no nível de Calor 4, acionado pela prefeitura quando há previsão de permanência ou aumento de temperatura já muito alta, entre 40ºC e 44ºC, por ao menos três dias consecutivos. Por volta das 13h30, a Defesa Civil municipal enviou um alerta severo aos celulares da cidade para recomendar que a população se hidrate, evite exercícios nos horário <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713203&o=rss\" alt=\"Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713203&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "BC comunica exposição de dados de 471 mil chaves Pix",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+      "pub_date": "Tue, 22 Dec 2026 19:49:00 -0300",
+      "description": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. Segundo o BC, a exposição ocorreu de 1º de agosto a 27 de novembro e abrangeu as seguintes informações: nome do usuário; CPF; instituição de relacionamento; número da agência; número e tipo da conta; estatísticas de fraude  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713200&o=rss\" alt=\"BC comunica exposição de dados de 471 mil chaves Pix\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713200&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Governo não encontra novas manchas de óleo no mar do Nordeste",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
+      "pub_date": "Tue, 22 Dec 2026 18:58:00 -0300",
+      "description": "As equipes federais não identificaram novas manchas de óleo no mar nas áreas monitoradas do litoral da Paraíba, de Pernambuco e do Rio Grande do Norte. Apesar da ausência de novos registros na água, equipes ainda encontraram pequenos fragmentos do material espalhados pela areia. Nas vistorias realizadas na segunda-feira (21), os resíduos ocupavam menos de 1% da faixa de areia nos trechos atingidos. Notícias relacionadas: Novas manchas de óleo devem chegar ao litoral da Paraíba. Satélites indicam <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713196&o=rss\" alt=\"Governo não encontra novas manchas de óleo no mar do Nordeste\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713196&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
+      "pub_date": "Tue, 22 Dec 2026 18:47:00 -0300",
+      "description": "A cidade do Rio de Janeiro deve receber 1,1 milhão de turistas nas próximas duas semanas, quando ocorrem as festividades de Natal e Ano Novo. A estimativa foi divulgada nesta terça-feira (22) pela prefeitura, que apresentou o plano operacional para o período. A previsão para o período de 23 de dezembro a 3 de janeiro representa um aumento de 7,4% de visitantes nacionais e de 8,2% de internacionais . Notícias relacionadas: Mostra com 80 obras de Picasso circula pelo país e chega ao Rio. Turistas  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713195&o=rss\" alt=\"Rio de Janeiro (RJ), 01/01/2026 - Vista do Cristo Redentor durante queima de fogos na virada do ano novo do réveillon em Copacabana. Foto: Fernando Maia/Prefeitura do Rio\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713195&o=rss",
+      "pdf_url": "",
+      "alt_text": "Rio de Janeiro (RJ), 01/01/2026 - Vista do Cristo Redentor durante queima de fogos na virada do ano novo do réveillon em Copacabana. Foto: Fernando Maia/Prefeitura do Rio",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
+      "pub_date": "Tue, 22 Dec 2026 18:02:00 -0300",
+      "description": "Quatro policiais militares do Batalhão de Operações Policiais Especiais (Bope) do Rio de Janeiro foram denunciados por impedirem as câmeras corporais de registrarem a incursão na área de mata do Complexo da Penha, durante a Operação Contenção. Dezenas de corpos foram retirados do local por moradores no dia seguinte à ação . O Ministério Público do Estado do Rio de Janeiro (MP-RJ) pediu que a Justiça torne os militares réus por desobediência a ordens superiores, por retirarem ou obstruírem delibe <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713153&o=rss\" alt=\"Policiais são denunciados por obstruir câmeras na Operação Contenção\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713153&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Celina envia à Câmara projeto para executar reestruturação do BRB",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+      "pub_date": "Tue, 22 Dec 2026 18:01:00 -0300",
+      "description": "A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo do DF e a União para enfrentar a crise financeira do Banco de Brasília (BRB). A proposta foi enviada em regime de urgência e deve ser votada pelos deputados distritais nesta quarta-feira (23). O acordo foi homologado pelo ministro Luiz Fux , do Supremo Tribunal Federal (STF), em 18 de dezembro. Entre  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713192&o=rss\" alt=\"Celina envia à Câmara projeto para executar reestruturação do BRB\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713192&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+      "pub_date": "Tue, 22 Dec 2026 18:00:00 -0300",
+      "description": "A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado. Com isso, somam-se seis mortes em todo o país, com três no Rio de Janeiro e duas em São Paulo. Goiás tem 41 casos confirmados e 26 casos em investigação. A Mpox é especialmente perigosa para pessoas imunossuprimidas, ou seja, com a imunidade mais baixa. Um exemplo são pacientes com HIV. O óbito registrado em Goiás foi, inclusive, com paciente portador do HIV. Notícias relacionadas: Com 3.379 ca <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713191&o=rss\" alt=\"Goiás registra primeira morte por Mpox; 26 casos são investigados\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713191&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
+      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
+      "pub_date": "Tue, 22 Dec 2026 17:47:00 -0300",
+      "description": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro. A espera do público era para acompanhar a inauguração da exposição gratuita Picasso ─ A Construção de um Gênio , organizada pelo Serviço Social do Comércio (Sesc) para receber visitantes na capital fluminense até 14 de fevereiro. Os ingressos são gratuitos, mas precisam ser retir <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713158&o=rss\" alt=\"Rio de Janeiro (RJ), 22/12/2026 – Exposição Picasso - A Construção de um Gênio, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ.  Foto: Fernando Frazão/Agência Brasil\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713158&o=rss",
+      "pdf_url": "",
+      "alt_text": "Rio de Janeiro (RJ), 22/12/2026 – Exposição Picasso - A Construção de um Gênio, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ.  Foto: Fernando Frazão/Agência Brasil",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "WTO (세계무역기구)",
+      "source_type": "official_statement",
+      "title": "Panel to review additional duties imposed by the United States on products from Brazil",
+      "link": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
+      "pub_date": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "description": "The Dispute Settlement Body (DSB) agreed at its meeting on 17 December to a request from Brazil for the establishment of a panel to review additional US duties on products originating in Brazil as a result of two investigations by the United States under Section 301 of the US Trade Act of 1974.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    }
+  ],
   "EU_Russia": [
     {
       "source": "US State Dept - Press Releases",
@@ -1356,6 +1554,22 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "pub_date": "Wed, 23 Dec 2026 00:18:25 +0000",
+      "description": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
       "link": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
       "pub_date": "Tue, 22 Dec 2026 19:15:10 +0000",
@@ -1398,86 +1612,6 @@
       "matched_issues": [
         "Ukraine_War",
         "EU_Russia"
-      ]
-    }
-  ],
-  "Congo_Minerals": [
-    {
-      "source": "US State Dept - Press Releases",
-      "source_type": "official_statement",
-      "title": "Strengthening U.S. Open Skies Civil Aviation Partnerships in Africa",
-      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/strengthening-u-s-open-skies-civil-aviation-partnerships-in-africa/",
-      "pub_date": "Fri, 18 Dec 2026 16:22:01 +0000",
-      "description": "Office of the Spokesman Strengthening U.S. Open Skies Civil Aviation Partnerships in Africa Media Note December 18, 2026 The U.S. delegation to the eighteenth International Civil Aviation Organization (ICAO) Air Services Negotiation Event (ICAN2026) expanded the network of U.S. Open Skies partners in Africa by initialing new Open Skies agreements with the Kingdom of Eswatini and the Republic of Zimbabwe. The delegation also signed Records of Discussion with the Democratic Republic of the Congo a",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Congo_Minerals"
-      ]
-    },
-    {
-      "source": "US State Dept - Africa",
-      "source_type": "official_statement",
-      "title": "Strengthening U.S. Open Skies Civil Aviation Partnerships in Africa",
-      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/strengthening-u-s-open-skies-civil-aviation-partnerships-in-africa/",
-      "pub_date": "Fri, 18 Dec 2026 16:22:01 +0000",
-      "description": "Office of the Spokesman Strengthening U.S. Open Skies Civil Aviation Partnerships in Africa Media Note December 18, 2026 The U.S. delegation to the eighteenth International Civil Aviation Organization (ICAO) Air Services Negotiation Event (ICAN2026) expanded the network of U.S. Open Skies partners in Africa by initialing new Open Skies agreements with the Kingdom of Eswatini and the Republic of Zimbabwe. The delegation also signed Records of Discussion with the Democratic Republic of the Congo a",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Congo_Minerals"
-      ]
-    },
-    {
-      "source": "US State Dept - Africa",
-      "source_type": "official_statement",
-      "title": "Joint Statement from the International Contact Group for the Great Lakes Region",
-      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-from-the-international-contact-group-for-the-great-lakes-region/",
-      "pub_date": "Sat, 05 Dec 2026 17:23:07 +0000",
-      "description": "Office of the Spokesman Joint Statement from the International Contact Group for the Great Lakes Region Media Note December 5, 2026 The United States, Belgium, Canada, Denmark, the European Union, France, Germany, the Netherlands, Sweden, Switzerland, and the United Kingdom, as members of the International Contact Group (ICG) for the Great Lakes region, chaired by France, issue the following statement on the situ ation in the Democratic Republic of the Congo: Begin text. The International Contac",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Canada_Trade",
-        "EU_Russia",
-        "Congo_Minerals"
-      ]
-    },
-    {
-      "source": "UN News (유엔 공식 뉴스)",
-      "source_type": "official_statement",
-      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-      "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
-      "description": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg\" alt=\"World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Co\">",
-      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Ukraine_War",
-        "Congo_Minerals"
-      ]
-    },
-    {
-      "source": "UN News (유엔 공식 뉴스)",
-      "source_type": "official_statement",
-      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-      "pub_date": "Sun, 20 Dec 2026 12:00:00 +0000",
-      "description": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg\" alt=\"‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo\">",
-      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Congo_Minerals"
       ]
     }
   ],
@@ -1640,6 +1774,71 @@
       ]
     }
   ],
+  "Congo_Minerals": [
+    {
+      "source": "US State Dept - Africa",
+      "source_type": "official_statement",
+      "title": "Strengthening U.S. Open Skies Civil Aviation Partnerships in Africa",
+      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/strengthening-u-s-open-skies-civil-aviation-partnerships-in-africa/",
+      "pub_date": "Fri, 18 Dec 2026 16:22:01 +0000",
+      "description": "Office of the Spokesman Strengthening U.S. Open Skies Civil Aviation Partnerships in Africa Media Note December 18, 2026 The U.S. delegation to the eighteenth International Civil Aviation Organization (ICAO) Air Services Negotiation Event (ICAN2026) expanded the network of U.S. Open Skies partners in Africa by initialing new Open Skies agreements with the Kingdom of Eswatini and the Republic of Zimbabwe. The delegation also signed Records of Discussion with the Democratic Republic of the Congo a",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Congo_Minerals"
+      ]
+    },
+    {
+      "source": "US State Dept - Africa",
+      "source_type": "official_statement",
+      "title": "Joint Statement from the International Contact Group for the Great Lakes Region",
+      "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-from-the-international-contact-group-for-the-great-lakes-region/",
+      "pub_date": "Sat, 05 Dec 2026 17:23:07 +0000",
+      "description": "Office of the Spokesman Joint Statement from the International Contact Group for the Great Lakes Region Media Note December 5, 2026 The United States, Belgium, Canada, Denmark, the European Union, France, Germany, the Netherlands, Sweden, Switzerland, and the United Kingdom, as members of the International Contact Group (ICG) for the Great Lakes region, chaired by France, issue the following statement on the situ ation in the Democratic Republic of the Congo: Begin text. The International Contac",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "US_Canada_Trade",
+        "EU_Russia",
+        "Congo_Minerals"
+      ]
+    },
+    {
+      "source": "UN News (유엔 공식 뉴스)",
+      "source_type": "official_statement",
+      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
+      "description": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg\" alt=\"World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Co\">",
+      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/17-12-2026-WFP-Ukraine.jpg/image560x340cropped.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Ukraine_War",
+        "Congo_Minerals"
+      ]
+    },
+    {
+      "source": "UN News (유엔 공식 뉴스)",
+      "source_type": "official_statement",
+      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+      "pub_date": "Sun, 20 Dec 2026 12:00:00 +0000",
+      "description": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg\" alt=\"‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo\">",
+      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Congo_Minerals"
+      ]
+    }
+  ],
   "Ethiopia_Crisis": [
     {
       "source": "US State Dept - Africa",
@@ -1767,173 +1966,6 @@
       "has_media": false,
       "matched_issues": [
         "Argentina_Economy"
-      ]
-    }
-  ],
-  "Brazil_Politics": [
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "BC comunica exposição de dados de 471 mil chaves Pix",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
-      "pub_date": "Tue, 22 Dec 2026 19:49:00 -0300",
-      "description": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. Segundo o BC, a exposição ocorreu de 1º de agosto a 27 de novembro e abrangeu as seguintes informações: nome do usuário; CPF; instituição de relacionamento; número da agência; número e tipo da conta; estatísticas de fraude  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713200&o=rss\" alt=\"BC comunica exposição de dados de 471 mil chaves Pix\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713200&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Governo não encontra novas manchas de óleo no mar do Nordeste",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
-      "pub_date": "Tue, 22 Dec 2026 18:58:00 -0300",
-      "description": "As equipes federais não identificaram novas manchas de óleo no mar nas áreas monitoradas do litoral da Paraíba, de Pernambuco e do Rio Grande do Norte. Apesar da ausência de novos registros na água, equipes ainda encontraram pequenos fragmentos do material espalhados pela areia. Nas vistorias realizadas na segunda-feira (21), os resíduos ocupavam menos de 1% da faixa de areia nos trechos atingidos. Notícias relacionadas: Novas manchas de óleo devem chegar ao litoral da Paraíba. Satélites indicam <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713196&o=rss\" alt=\"Governo não encontra novas manchas de óleo no mar do Nordeste\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713196&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
-      "pub_date": "Tue, 22 Dec 2026 18:47:00 -0300",
-      "description": "A cidade do Rio de Janeiro deve receber 1,1 milhão de turistas nas próximas duas semanas, quando ocorrem as festividades de Natal e Ano Novo. A estimativa foi divulgada nesta terça-feira (22) pela prefeitura, que apresentou o plano operacional para o período. A previsão para o período de 23 de dezembro a 3 de janeiro representa um aumento de 7,4% de visitantes nacionais e de 8,2% de internacionais . Notícias relacionadas: Mostra com 80 obras de Picasso circula pelo país e chega ao Rio. Turistas  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713195&o=rss\" alt=\"Rio de Janeiro (RJ), 01/01/2026 - Vista do Cristo Redentor durante queima de fogos na virada do ano novo do réveillon em Copacabana. Foto: Fernando Maia/Prefeitura do Rio\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713195&o=rss",
-      "pdf_url": "",
-      "alt_text": "Rio de Janeiro (RJ), 01/01/2026 - Vista do Cristo Redentor durante queima de fogos na virada do ano novo do réveillon em Copacabana. Foto: Fernando Maia/Prefeitura do Rio",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
-      "pub_date": "Tue, 22 Dec 2026 18:02:00 -0300",
-      "description": "Quatro policiais militares do Batalhão de Operações Policiais Especiais (Bope) do Rio de Janeiro foram denunciados por impedirem as câmeras corporais de registrarem a incursão na área de mata do Complexo da Penha, durante a Operação Contenção. Dezenas de corpos foram retirados do local por moradores no dia seguinte à ação . O Ministério Público do Estado do Rio de Janeiro (MP-RJ) pediu que a Justiça torne os militares réus por desobediência a ordens superiores, por retirarem ou obstruírem delibe <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713153&o=rss\" alt=\"Policiais são denunciados por obstruir câmeras na Operação Contenção\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713153&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Celina envia à Câmara projeto para executar reestruturação do BRB",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
-      "pub_date": "Tue, 22 Dec 2026 18:01:00 -0300",
-      "description": "A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo do DF e a União para enfrentar a crise financeira do Banco de Brasília (BRB). A proposta foi enviada em regime de urgência e deve ser votada pelos deputados distritais nesta quarta-feira (23). O acordo foi homologado pelo ministro Luiz Fux , do Supremo Tribunal Federal (STF), em 18 de dezembro. Entre  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713192&o=rss\" alt=\"Celina envia à Câmara projeto para executar reestruturação do BRB\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713192&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
-      "pub_date": "Tue, 22 Dec 2026 18:00:00 -0300",
-      "description": "A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado. Com isso, somam-se seis mortes em todo o país, com três no Rio de Janeiro e duas em São Paulo. Goiás tem 41 casos confirmados e 26 casos em investigação. A Mpox é especialmente perigosa para pessoas imunossuprimidas, ou seja, com a imunidade mais baixa. Um exemplo são pacientes com HIV. O óbito registrado em Goiás foi, inclusive, com paciente portador do HIV. Notícias relacionadas: Com 3.379 ca <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713191&o=rss\" alt=\"Goiás registra primeira morte por Mpox; 26 casos são investigados\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713191&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
-      "pub_date": "Tue, 22 Dec 2026 17:47:00 -0300",
-      "description": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro. A espera do público era para acompanhar a inauguração da exposição gratuita Picasso ─ A Construção de um Gênio , organizada pelo Serviço Social do Comércio (Sesc) para receber visitantes na capital fluminense até 14 de fevereiro. Os ingressos são gratuitos, mas precisam ser retir <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713158&o=rss\" alt=\"Rio de Janeiro (RJ), 22/12/2026 – Exposição Picasso - A Construção de um Gênio, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ.  Foto: Fernando Frazão/Agência Brasil\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713158&o=rss",
-      "pdf_url": "",
-      "alt_text": "Rio de Janeiro (RJ), 22/12/2026 – Exposição Picasso - A Construção de um Gênio, na Galeria VÃO do Centro de Ciências e Culturas do SESC RJ.  Foto: Fernando Frazão/Agência Brasil",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília",
-      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia",
-      "pub_date": "Tue, 22 Dec 2026 17:25:00 -0300",
-      "description": "Flamengo e Palmeiras disputarão a Supercopa Rei, o primeiro título de 2027, em 24 de janeiro (um domingo), no Estádio Mané Garricha, em Brasília (DF). O anúncio foi feito nesta terça-feira (22) pela CBF. A decisão em jogo único colocará frente a frente os rubro-negros, campeões brasileiros, e os alviverdes, vencedores da Copa do Brasil. A partida terá início às 16h (horário de Brasília). Será a terceira vez que os clubes decidirão o torneio na capital do país. Em 2021, os cariocas faturam o títu <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713155&o=rss\" alt=\"Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713155&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-349degc-sao-paulo-tem-recorde-de-calor-do-ano-nesta-terca-feira",
-      "pub_date": "Tue, 22 Dec 2026 17:21:00 -0300",
-      "description": "A temperatura na cidade de São Paulo chegou a 34,9°C nesta terça-feira (22) e é recorde de calor neste ano de 2026. A marca foi registrada no Mirante de Santana, estação meteorológica do Instituto Nacional de Meteorologia (Inmet), às 15h. O índice máximo anterior era de 34,6°C, aferido no dia 10 de janeiro. Notícias relacionadas: Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste. Defesa Civil de São Paulo alerta para temporais em partes do estado. Lei da Mata Atlântica comple <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713157&o=rss\" alt=\"Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713157&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico",
-      "pub_date": "Tue, 22 Dec 2026 17:16:00 -0300",
-      "description": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou, nesta terça-feira (22), a proibição de produtos como incensos, cosméticos e dispositivo médico. Ausência de regularização e fórmulas diferentes das aprovadas são alguns dos problemas. O órgão determinou a apreensão dos seguintes produtos: Incenso HXJ Chen, Incenso Aromatizador de Ambiente HXJ Chen e Aromatizador de Ambiente Repelente de Mosquito HXJ Chen. Notícias relacionadas: Anvisa proíbe venda de produto antimofo, sem registro s <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713156&o=rss\" alt=\"Anvisa proíbe venda de incensos, cosméticos e produto médico\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713156&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "WTO (세계무역기구)",
-      "source_type": "official_statement",
-      "title": "Panel to review additional duties imposed by the United States on products from Brazil",
-      "link": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
-      "pub_date": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "description": "The Dispute Settlement Body (DSB) agreed at its meeting on 17 December to a request from Brazil for the establishment of a panel to review additional US duties on products originating in Brazil as a result of two investigations by the United States under Section 301 of the US Trade Act of 1974.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Brazil_Politics"
       ]
     }
   ]
