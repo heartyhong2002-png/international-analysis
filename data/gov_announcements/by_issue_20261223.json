@@ -452,21 +452,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-      "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-      "pub_date": "Tue, 22 Dec 2026 21:09:30 +0000",
-      "description": "UN boosts 2027 request to $4.6bn for the occupied West Bank and Gaza as Israeli restrictions drive up aid costs.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
@@ -830,6 +815,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+      "link": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+      "pub_date": "Wed, 23 Dec 2026 05:14:58 +0000",
+      "description": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
       "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
       "pub_date": "Wed, 23 Dec 2026 00:18:25 +0000",
@@ -1058,6 +1058,21 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
+      "matched_issues": [
+        "US_Mexico_Migration"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "US says all Somali refugees must leave by February 15 or face deportation",
+      "link": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+      "pub_date": "Wed, 23 Dec 2026 04:54:18 +0000",
+      "description": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
       "matched_issues": [
         "US_Mexico_Migration"
       ]
