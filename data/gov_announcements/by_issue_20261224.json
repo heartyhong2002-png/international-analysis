@@ -379,40 +379,25 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "International force to deploy to Gaza by February: Board of Peace official",
+      "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+      "pub_date": "Wed, 23 Dec 2026 21:43:13 +0000",
+      "description": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has &#039;concrete timeline&#039;.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
       "pub_date": "Wed, 23 Dec 2026 19:10:14 +0000",
       "description": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-      "pub_date": "Wed, 23 Dec 2026 16:34:23 +0000",
-      "description": "Masked settler attacks, home demolitions and &#039;Greater Jerusalem&#039; settlement plans squeeze West Bank Palestinians.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-      "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-      "pub_date": "Wed, 23 Dec 2026 16:12:58 +0000",
-      "description": "The country is the third to boycott next year&#039;s competition after Ireland and the Netherlands.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -494,22 +479,6 @@
       "alt_text": "",
       "has_media": true,
       "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "UN News (유엔 공식 뉴스)",
-      "source_type": "official_statement",
-      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-      "pub_date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "description": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-04.jpg/image560x340cropped.jpg\" alt=\"Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan\">",
-      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-04.jpg/image560x340cropped.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "US_Mexico_Migration",
         "Israel_Palestine"
       ]
     }
@@ -1031,22 +1000,6 @@
       "matched_issues": [
         "US_Mexico_Migration"
       ]
-    },
-    {
-      "source": "UN News (유엔 공식 뉴스)",
-      "source_type": "official_statement",
-      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-      "pub_date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "description": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-04.jpg/image560x340cropped.jpg\" alt=\"Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan\">",
-      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-04.jpg/image560x340cropped.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "Israel_Palestine"
-      ]
     }
   ],
   "Brazil_Politics": [
@@ -1076,6 +1029,51 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": false,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Receita apreende produtos com indícios de irregularidades no Rio",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
+      "pub_date": "Wed, 23 Dec 2026 18:06:00 -0300",
+      "description": "A Receita Federal apreendeu nesta semana cinco contêineres com 111 toneladas de mercadorias durante ações de fiscalização no Porto do Rio de Janeiro. As cargas, avaliadas em R$ 50 milhões e provenientes da China, apresentavam indícios de falsa declaração de conteúdo e violações de direitos de propriedade intelectual . Notícias relacionadas: Receita abre consulta a lote da malha fina do Imposto de renda. PF indicia Paulo Guedes por suspeita de fraude com criptomoedas. PF faz operação em endereços <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713285&o=rss\" alt=\"Receita apreende produtos com indícios de irregularidades no Rio\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713285&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos",
+      "pub_date": "Wed, 23 Dec 2026 17:55:00 -0300",
+      "description": "Os investigados na Operação Anti Impetum, que a Polícia Civil do Distrito Federal (PCDF) deflagrou nesta quarta-feira (23), mantinham uma espécie de “banco de talentos” informal para catalogar as habilidades de integrantes dos grupos de trocas de mensagens em que planejavam ataques contra autoridades e prédios públicos em Brasília (DF). “Eles cadastravam o talento de cada um. 'O que você sabe fazer? Você sabe manusear arma de fogo? Sabe fazer coquetel molotov?'”, detalhou o coordenador de Inteli <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713284&o=rss\" alt=\"Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713284&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Lula assina indulto de Natal que exclui crimes contra a democracia",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
+      "pub_date": "Wed, 23 Dec 2026 17:39:00 -0300",
+      "description": "O presidente Luiz Inácio Lula da Silva assinou o decreto de indulto natalino de 2026. O ato, publicado no Diário Oficial da União (DOU) desta quarta-feira (23), concede perdão ou redução de pena para quem se enquadra em critérios específicos. Este ano, a medida não será aplicada a quem cumpre pena por crimes hediondos, enquadrados na Lei Antifacção, estupro, feminicídio, violência contra a mulher e por atentados ao Estado Democrático de Direito, entre outros. O indulto natalino é um benefício co <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713282&o=rss\" alt=\"Lula assina indulto de Natal que exclui crimes contra a democracia\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713282&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
       "matched_issues": [
         "Brazil_Politics"
       ]
@@ -1184,51 +1182,6 @@
       "matched_issues": [
         "Brazil_Politics",
         "Baltic_Security"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Governo do Rio alerta municípios para cuidados com calor extremo",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-do-rio-alerta-municipios-para-cuidados-com-calor-extremo",
-      "pub_date": "Wed, 23 Dec 2026 15:54:00 -0300",
-      "description": "O Centro de Informações Estratégicas de Vigilância em Saúde (Cievs) emitiu um alerta aos 92 municípios fluminenses sobre os riscos à saúde provocados pelo excesso de calor. Com a proximidade do Natal e a previsão de temperaturas elevadas, a Secretaria de Estado de Saúde (SES-RJ) pede que os cuidados com a população sejam reforçados, sobretudo com os grupos mais vulneráveis e quem trabalha exposto ao sol. O documento orienta gestores e profissionais de saúde a prepararem os serviços para o possív <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713268&o=rss\" alt=\"Governo do Rio alerta municípios para cuidados com calor extremo\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713268&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Onda de calor: DF e 15 estados devem esquentar 5ºC acima da média",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/onda-de-calor-df-e-15-estados-devem-esquentar-5oc-acima-da-media",
-      "pub_date": "Wed, 23 Dec 2026 15:52:00 -0300",
-      "description": "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de grande perigo nesta quarta-feira (23) para uma onda de calor que atinge áreas do Nordeste, do Centro-Oeste e do Sudeste do Brasil. As temperaturas elevadas representam riscos à saúde. O alerta é o mais alto na escala de risco adotada pelo instituto. A previsão é de temperaturas 5 graus Celsius (°C) acima da média, por um período maior do que cinco dias. Notícias relacionadas: Prefeitura do Rio prevê calor de 40ºC por ao menos três  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713270&o=rss\" alt=\"Alerta de temperatura do Inmet. Foto: Inmet/Divulgação\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713270&o=rss",
-      "pdf_url": "",
-      "alt_text": "Alerta de temperatura do Inmet. Foto: Inmet/Divulgação",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Natal no RJ: Plantão Judiciário atenderá mulheres vítimas de violência",
-      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/natal-no-rj-plantao-judiciario-atendera-mulheres-vitimas-de-violencia",
-      "pub_date": "Wed, 23 Dec 2026 15:41:00 -0300",
-      "description": "Mesmo durante o recesso de Natal e Ano-Novo, o Judiciário fluminense terá plantão para atendimento às mulheres vítimas de violência doméstica e familiar. O recesso começou no último dia 20 e vai até o dia 6 de janeiro de 2027. Durante esse período, a apreciação dos pedidos de medidas protetivas de urgência, o atendimento às mulheres em situação de risco e o encaminhamento à rede de proteção estão mantidos. Notícias relacionadas: Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713269&o=rss\" alt=\"Natal no RJ: Plantão Judiciário atenderá mulheres vítimas de violência\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713269&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
       ]
     },
     {
@@ -1529,7 +1482,7 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+      "title": "Russian strikes kill at least 20 in Kyiv hours before Christmas ceasefire",
       "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
       "pub_date": "Wed, 23 Dec 2026 20:42:49 +0000",
       "description": "Canada summons Moscow&#039;s ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building.",
@@ -1555,21 +1508,6 @@
       "has_media": false,
       "matched_issues": [
         "Ukraine_War",
-        "EU_Russia"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Iran’s strategy for a wider war and building economic resilience",
-      "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-      "pub_date": "Wed, 23 Dec 2026 15:43:05 +0000",
-      "description": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
         "EU_Russia"
       ]
     },
@@ -1807,7 +1745,7 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+      "title": "Russian strikes kill at least 20 in Kyiv hours before Christmas ceasefire",
       "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
       "pub_date": "Wed, 23 Dec 2026 20:42:49 +0000",
       "description": "Canada summons Moscow&#039;s ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building.",
