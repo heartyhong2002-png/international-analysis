@@ -1,8 +1,8 @@
 {
   "node_type": "Galaxy S20 Ultra (Termux Edge Collector)",
-  "round": 60,
-  "started_at": "2026-12-24T04:44:52.751465+00:00",
-  "finished_at": "2026-12-24T04:48:30.900239+00:00",
+  "round": 61,
+  "started_at": "2026-12-24T05:48:36.607982+00:00",
+  "finished_at": "2026-12-24T05:52:56.926185+00:00",
   "total_collectors": 10,
   "success_count": 10,
   "failed_count": 0,
@@ -11,7 +11,7 @@
       "id": "maritime_chokepoints",
       "name": "해협·항만 병목 및 운임·에너지 센서",
       "status": "SUCCESS",
-      "duration_sec": 3.95,
+      "duration_sec": 3.77,
       "error": null
     },
     {
@@ -32,49 +32,49 @@
       "id": "gov_announcements",
       "name": "주요국 공식 정부 발표문 (MOFA/State/FCDO 등)",
       "status": "SUCCESS",
-      "duration_sec": 41.68,
+      "duration_sec": 44.28,
       "error": null
     },
     {
       "id": "signal_gap_rss",
       "name": "4대 권역 신호 괴리 RSS (공식 vs 독립 언론)",
       "status": "SUCCESS",
-      "duration_sec": 51.83,
+      "duration_sec": 56.82,
       "error": null
     },
     {
       "id": "bluesky_public",
       "name": "블루스카이(Bluesky AT Protocol) 8대 지정학·공급망 신호",
       "status": "SUCCESS",
-      "duration_sec": 14.65,
+      "duration_sec": 15.45,
       "error": null
     },
     {
       "id": "telegram_osint",
       "name": "텔레그램 공개 채널 5대 군사·분쟁 OSINT",
       "status": "SUCCESS",
-      "duration_sec": 6.17,
+      "duration_sec": 6.09,
       "error": null
     },
     {
       "id": "local_opinions",
       "name": "로컬 포럼 및 대안 여론 센서 (PTT/핀충/로컬뉴스)",
       "status": "SUCCESS",
-      "duration_sec": 20.81,
+      "duration_sec": 19.29,
       "error": null
     },
     {
       "id": "congress_gov",
       "name": "미국 의회(Congress.gov) 입법·법안·CRS 보고서",
       "status": "SUCCESS",
-      "duration_sec": 60.68,
+      "duration_sec": 96.52,
       "error": null
     },
     {
       "id": "govinfo",
       "name": "미국 정부 간행물(GovInfo) GAO·청문회·공법",
       "status": "SUCCESS",
-      "duration_sec": 5.28,
+      "duration_sec": 5.01,
       "error": null
     }
   ],

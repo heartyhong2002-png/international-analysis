@@ -1515,6 +1515,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Araghchi leaves Tehran to visit Uzbekistan",
+    "link": "https://en.irna.ir/news/86357827/Iranian-FM-Araghchi-leaves-Tehran-to-visit-Uzbekistan",
+    "pub_date": "Thu, 24 Dec 2026 05:00:32 GMT",
+    "description": "Tehran, IRNA – Iran’s Foreign Minister Abbas Araghchi has departed for Tashkent for an official visit to Uzbekistan. <img src=\"https://img9.irna.ir/d/r2/2026/12/24/4/173321882.jpg\" alt=\"Araghchi leaves Tehran to visit Uzbekistan\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/24/4/173321882.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Baqaei felicitates birth anniversary of Imam Ali (AS) and Father’s Day",
     "link": "https://en.irna.ir/news/86357781/Baqaei-felicitates-birth-anniversary-of-Imam-Ali-AS-and-Father-s",
     "pub_date": "Wed, 23 Dec 2026 23:26:58 GMT",
@@ -1906,20 +1919,17 @@
     ]
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Pakistanis hold gathering in support of Iran’s Leader, Palestine",
-    "link": "https://en.irna.ir/news/86356783/Pakistanis-hold-gathering-in-support-of-Iran-s-Leader-Palestine",
-    "pub_date": "Tue, 22 Dec 2026 10:25:53 GMT",
-    "description": "Islamabad, IRNA – A gathering has been held in Pakistan to reaffirm allegiance to Ayatollah Sayyid Mojtaba Hosseini Khamenei, the Leader of the Islamic Revolution, and express solidarity with the oppressed peoples of the region, particularly the Palestinian people in Gaza. <img src=\"https://img9.irna.ir/d/r2/2026/12/22/4/173319792.jpg\" alt=\"Pakistanis hold gathering in support of Iran’s Leader, Palestine\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/22/4/173319792.jpg",
+    "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+    "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+    "pub_date": "Thu, 24 Dec 2026 05:21:14 +0000",
+    "description": "Student movement that won October&#039;s election names Soskic its prime minister designate.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Israel_Palestine",
-      "India_Pakistan"
-    ]
+    "has_media": false,
+    "matched_issues": []
   },
   {
     "source": "Al Jazeera",
@@ -2246,23 +2256,6 @@
     "alt_text": "",
     "has_media": false,
     "matched_issues": [
-      "Ukraine_War",
-      "EU_Russia"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-    "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 20:42:49 +0000",
-    "description": "Canada summons Moscow&#039;s ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "US_Canada_Trade",
       "Ukraine_War",
       "EU_Russia"
     ]

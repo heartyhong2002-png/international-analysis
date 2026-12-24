@@ -109,22 +109,6 @@
       ]
     },
     {
-      "source": "IRNA (이란 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Pakistanis hold gathering in support of Iran’s Leader, Palestine",
-      "link": "https://en.irna.ir/news/86356783/Pakistanis-hold-gathering-in-support-of-Iran-s-Leader-Palestine",
-      "pub_date": "Tue, 22 Dec 2026 10:25:53 GMT",
-      "description": "Islamabad, IRNA – A gathering has been held in Pakistan to reaffirm allegiance to Ayatollah Sayyid Mojtaba Hosseini Khamenei, the Leader of the Islamic Revolution, and express solidarity with the oppressed peoples of the region, particularly the Palestinian people in Gaza. <img src=\"https://img9.irna.ir/d/r2/2026/12/22/4/173319792.jpg\" alt=\"Pakistanis hold gathering in support of Iran’s Leader, Palestine\">",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/22/4/173319792.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Israel_Palestine",
-        "India_Pakistan"
-      ]
-    },
-    {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
       "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
@@ -639,22 +623,6 @@
         "India_Pakistan",
         "Japan_Korea"
       ]
-    },
-    {
-      "source": "IRNA (이란 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Pakistanis hold gathering in support of Iran’s Leader, Palestine",
-      "link": "https://en.irna.ir/news/86356783/Pakistanis-hold-gathering-in-support-of-Iran-s-Leader-Palestine",
-      "pub_date": "Tue, 22 Dec 2026 10:25:53 GMT",
-      "description": "Islamabad, IRNA – A gathering has been held in Pakistan to reaffirm allegiance to Ayatollah Sayyid Mojtaba Hosseini Khamenei, the Leader of the Islamic Revolution, and express solidarity with the oppressed peoples of the region, particularly the Palestinian people in Gaza. <img src=\"https://img9.irna.ir/d/r2/2026/12/22/4/173319792.jpg\" alt=\"Pakistanis hold gathering in support of Iran’s Leader, Palestine\">",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/22/4/173319792.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Israel_Palestine",
-        "India_Pakistan"
-      ]
     }
   ],
   "Myanmar_Crisis": [
@@ -748,23 +716,6 @@
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
-        "Ukraine_War",
-        "EU_Russia"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-      "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-      "pub_date": "Wed, 23 Dec 2026 20:42:49 +0000",
-      "description": "Canada summons Moscow&#039;s ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Canada_Trade",
         "Ukraine_War",
         "EU_Russia"
       ]
@@ -1494,23 +1445,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-      "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-      "pub_date": "Wed, 23 Dec 2026 20:42:49 +0000",
-      "description": "Canada summons Moscow&#039;s ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Canada_Trade",
-        "Ukraine_War",
-        "EU_Russia"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE",
@@ -1754,23 +1688,6 @@
       "has_media": false,
       "matched_issues": [
         "US_Canada_Trade"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-      "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-      "pub_date": "Wed, 23 Dec 2026 20:42:49 +0000",
-      "description": "Canada summons Moscow&#039;s ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Canada_Trade",
-        "Ukraine_War",
-        "EU_Russia"
       ]
     }
   ],
