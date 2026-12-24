@@ -34,21 +34,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "US and China extend trade truce by 6 months",
-      "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-      "pub_date": "Thu, 24 Dec 2026 00:30:20 +0000",
-      "description": "Washington and Beijing agree to extend pause in US-China trade war to July 10, 2027.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Trump_Economy"
-      ]
-    },
-    {
       "source": "APEC (아시아태평양경제협력체)",
       "source_type": "official_statement",
       "title": "New Trade Tool Helps Small Businesses Navigate Tariffs, Supply Chain Risks",
@@ -218,6 +203,22 @@
       "alt_text": "",
       "has_media": true,
       "matched_issues": [
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+      "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+      "pub_date": "Thu, 24 Dec 2026 10:34:32 +0000",
+      "description": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
         "EU_Russia"
       ]
     },
@@ -586,6 +587,36 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+      "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+      "pub_date": "Thu, 24 Dec 2026 10:46:42 +0000",
+      "description": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "International Stabilisation Force to deploy in Gaza by February",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+      "pub_date": "Thu, 24 Dec 2026 10:44:22 +0000",
+      "description": "International Stabilisation Force to deploy in Gaza by February",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
       "matched_issues": [
         "Israel_Palestine"
       ]
@@ -1011,6 +1042,22 @@
       "has_media": false,
       "matched_issues": [
         "Ukraine_War"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+      "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+      "pub_date": "Thu, 24 Dec 2026 10:34:32 +0000",
+      "description": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
+        "EU_Russia"
       ]
     },
     {
