@@ -1515,6 +1515,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "More tankers catch fire after striking sea mines in Strait of Hormuz: Iran’s Army",
+    "link": "https://en.irna.ir/news/86357858/More-tankers-catch-fire-after-striking-sea-mines-in-Strait-of",
+    "pub_date": "Thu, 24 Dec 2026 06:15:57 GMT",
+    "description": "Tehran, IRNA – Iran’s Army has announced that four more tankers caught fire after striking sea mines in a restricted area east of the Strait of Hormuz between Wednesday night and early Thursday. <img src=\"https://img9.irna.ir/d/r2/2026/12/24/4/173321888.jpg\" alt=\"More tankers catch fire after striking sea mines in Strait of Hormuz: Iran’s Army\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/24/4/173321888.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Araghchi leaves Tehran to visit Uzbekistan",
     "link": "https://en.irna.ir/news/86357827/Iranian-FM-Araghchi-leaves-Tehran-to-visit-Uzbekistan",
     "pub_date": "Thu, 24 Dec 2026 05:00:32 GMT",
@@ -1904,18 +1917,19 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Spokesperson: Army vigilant, fully ready against threats",
-    "link": "https://en.irna.ir/news/86356845/Spokesperson-Army-vigilant-fully-ready-against-threats",
-    "pub_date": "Tue, 22 Dec 2026 11:31:38 GMT",
-    "description": "Tehran, IRNA — The spokesperson for the Iranian Army says that the Army and other armed forces are standing fully prepared to confront threats across all borders — land, air, and sea. <img src=\"https://img9.irna.ir/d/r2/2026/12/22/4/173319782.jpg\" alt=\"Spokesperson: Army vigilant, fully ready against threats\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/22/4/173319782.jpg",
+    "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+    "pub_date": "Thu, 24 Dec 2026 05:45:04 +0000",
+    "description": "Trump calls the 48-hour truce a step towards peace and urges both sides to &#039;fully honor their commitments&#039;.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
     "matched_issues": [
-      "US_Mexico_Migration"
+      "Ukraine_War",
+      "EU_Russia"
     ]
   },
   {
@@ -1937,7 +1951,7 @@
     "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
     "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
     "pub_date": "Thu, 24 Dec 2026 04:36:40 +0000",
-    "description": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz.",
+    "description": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2042,15 +2056,17 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "US and China extend trade truce by 6 months, Trump administration says",
+    "title": "US and China extend trade truce by 6 months",
     "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
     "pub_date": "Thu, 24 Dec 2026 00:30:20 +0000",
-    "description": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+    "description": "Washington and Beijing agree to extend pause in US-China trade war to July 10, 2027.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
     "has_media": false,
-    "matched_issues": []
+    "matched_issues": [
+      "Trump_Economy"
+    ]
   },
   {
     "source": "Al Jazeera",
@@ -2068,10 +2084,10 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+    "title": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
     "pub_date": "Thu, 24 Dec 2026 00:00:00 +0000",
-    "description": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+    "description": "Saudi Arabia says its forces down a Houthi missile and drones as the group claims attacks on three energy sites.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2243,22 +2259,6 @@
     "alt_text": "",
     "has_media": false,
     "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 20:45:07 +0000",
-    "description": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Ukraine_War",
-      "EU_Russia"
-    ]
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
