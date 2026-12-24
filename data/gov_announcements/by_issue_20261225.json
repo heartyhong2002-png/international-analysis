@@ -253,21 +253,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Turkiye begins transfer of Russian S-400 missile systems",
-      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-      "pub_date": "Thu, 24 Dec 2026 11:43:44 +0000",
-      "description": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "EU_Russia"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE",
@@ -509,21 +494,6 @@
       "matched_issues": [
         "India_Pakistan"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "India beat Sri Lanka by 30 runs LIVE: Second T20 cricket international",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
-      "pub_date": "Thu, 24 Dec 2026 11:32:38 +0000",
-      "description": "Updates with reaction and interview coverage following our live text commentary stream as Ishan Kishan headlined.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "India_Pakistan"
-      ]
     }
   ],
   "Israel_Palestine": [
@@ -611,7 +581,7 @@
       "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
       "link": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
       "pub_date": "Thu, 24 Dec 2026 13:35:54 +0000",
-      "description": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who is due to lead Midnight Mass.",
+      "description": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who will lead Midnight Mass.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1301,6 +1271,21 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
+      "pub_date": "Thu, 24 Dec 2026 15:32:00 -0300",
+      "description": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o imediato recolhimento de todos os lotes de um alvejante, um esmalte e um finalizador para cabelos fabricados ou já distribuídos para venda. Motivadas por irregularidades sanitárias e de rotulagem, as medidas preventivas constam de três resoluções da Gerência-Geral de Inspeção e Fiscalização Sanitária, publicadas no Diário Oficial da União desta quinta-feira (24). Persódio Bella Donna Notícias relacionadas: Anvisa proíbe venda de in <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713374&o=rss\" alt=\"Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713374&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
       "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
       "pub_date": "Thu, 24 Dec 2026 14:51:00 -0300",
@@ -1428,21 +1413,6 @@
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713320&o=rss",
       "pdf_url": "",
       "alt_text": "Onda de calor. Foto: Inmet/Divulgação",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Bombeiros encontram terceiro corpo em desabamento na Grande SP",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-encontram-terceiro-corpo-em-desabamento-na-grande-sp",
-      "pub_date": "Thu, 24 Dec 2026 10:41:00 -0300",
-      "description": "O Corpo de Bombeiros encontrou, na madrugada desta quinta-feira (24), o corpo da terceira pessoa que perdeu a vida do desabamento ocorrido em Franco da Rocha, na Grande São Paulo. A vítima é um homem adulto. Os corpos de duas mulheres já tinham sido resgatados na própria quarta-feira (23), dia do incidente. As vítimas são parte de uma mesma família, que morava em uma casa de três andares. Uma adolescente de 17 anos foi resgatada com vida. Os mortos seriam o pai, a mãe e a avó da jovem. Notícias  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713317&o=rss\" alt=\"Bombeiros encontram terceiro corpo em desabamento na Grande SP\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713317&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
       "has_media": true,
       "matched_issues": [
         "Brazil_Politics"
