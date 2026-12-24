@@ -237,22 +237,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-      "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-      "pub_date": "Thu, 24 Dec 2026 13:00:19 +0000",
-      "description": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "EU_Russia",
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE",
@@ -587,22 +571,6 @@
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-      "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-      "pub_date": "Thu, 24 Dec 2026 13:00:19 +0000",
-      "description": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "EU_Russia",
         "Israel_Palestine"
       ]
     },
@@ -959,6 +927,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+      "pub_date": "Thu, 24 Dec 2026 20:19:29 +0000",
+      "description": "Zelenskyy and EU call for short pauses to become long-term peace.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
       "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
       "pub_date": "Thu, 24 Dec 2026 14:36:36 +0000",
@@ -1271,6 +1254,36 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Santarém volta a registrar fumaça e baixa qualidade do ar",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
+      "pub_date": "Thu, 24 Dec 2026 17:00:00 -0300",
+      "description": "A cidade de Santarém, no oeste do Pará, voltou a registrar alta concentração de fumaça, nesta quinta-feira (24), véspera de Natal, em decorrência dos incêndios florestais recorrentes nos últimos meses na região. De acordo com o painel de acompanhamento da qualidade do ar da Universidade Federal do Oeste do Pará (Ufopa), FioAres Ar , durante a maior parte do dia a cidade manteve o nível roxo na escala de classificação, equivalente a muito prejudicial à saúde. Notícias relacionadas: Morre primeira <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713385&o=rss\" alt=\"Santarém volta a registrar fumaça e baixa qualidade do ar\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713385&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
+      "pub_date": "Thu, 24 Dec 2026 16:16:00 -0300",
+      "description": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24). Em uma das esquinas do centro da cidade, ele improvisa uma lona para ter sombra ao lado da barraquinha na qual vende alguns alimentos e bebidas. Notícias relacionadas: Rio registra 41°C e aciona nível Calor 5 pela 1ª vez. Onda de calor predomina em grande parte do país neste Natal . Alerta sonoro sobre calor extremo foi  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713378&o=rss\" alt=\"Rio de Janeiro (RJ), 24/12/2026 – O vendedor ambulante Selmir Cerqueira trabalha durante onda de calor que leva a cidade ao nível 5 de calor, o mais alto do protocolo da Prefeitura. Foto: Fernando Fra\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713378&o=rss",
+      "pdf_url": "",
+      "alt_text": "Rio de Janeiro (RJ), 24/12/2026 – O vendedor ambulante Selmir Cerqueira trabalha durante onda de calor que leva a cidade ao nível 5 de calor, o mais alto do protocolo da Prefeitura. Foto: Fernando Fra",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo",
       "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-manda-recolher-alvejante-esmaltes-e-finalizador-de-cabelo",
       "pub_date": "Thu, 24 Dec 2026 15:32:00 -0300",
@@ -1383,36 +1396,6 @@
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713318&o=rss",
       "pdf_url": "",
       "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "PRF intensifica fiscalização nas rodovias que cortam o Rio",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio",
-      "pub_date": "Thu, 24 Dec 2026 11:43:00 -0300",
-      "description": "A fiscalização nas rodovias federais que cortam o estado do Rio de Janeiro durante o feriado de Natal é intensificada pela Polícia Rodoviária Federal (PRF). A Operação Natal, que começou nesta quinta-feira (24), vai atér domingo (27), período em que a expectativa é de aumento no fluxo de veículos em razão das viagens e confraternizações de fim de ano. Entre as as prioridades da fiscalização está o uso obrigatório do cinto de segurança por todos os ocupantes dos veículos, inclusive no banco trase <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713323&o=rss\" alt=\"PRF intensifica fiscalização nas rodovias que cortam o Rio\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713323&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Onda de calor predomina em grande parte do país neste Natal",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais",
-      "pub_date": "Thu, 24 Dec 2026 11:22:00 -0300",
-      "description": "Altas temperaturas devem predominar em grande parte do país, especialmente nas regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste. Nesses locais, o Instituto Nacional de Meteorologia (Inmet) anunciou aviso de grande perigo por conta da onda de calor que deve permanecer até segunda-feira (28). As temperaturas podem ficar até 5 °C acima da média para o período em alguns locais. Inmet emite aviso de grande perigo devido a onda de calor que atinge diversos estados do Brasil. Foto: Inmet/divul <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713320&o=rss\" alt=\"Onda de calor. Foto: Inmet/Divulgação\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713320&o=rss",
-      "pdf_url": "",
-      "alt_text": "Onda de calor. Foto: Inmet/Divulgação",
       "has_media": true,
       "matched_issues": [
         "Brazil_Politics"
