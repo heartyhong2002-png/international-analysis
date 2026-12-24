@@ -1515,6 +1515,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Iranian FM Araghchi meets Uzbek counterpart in Tashkent",
+    "link": "https://en.irna.ir/news/86357887/Iranian-FM-Araghchi-meets-Uzbek-counterpart-in-Tashkent",
+    "pub_date": "Thu, 24 Dec 2026 07:00:43 GMT",
+    "description": "Tehran, IRNA – Iranian Foreign Minister Abbas Araghchi has met with his Uzbek counterpart, Bakhtiyor Saidov, in Tashkent during an official visit to Uzbekistan. <img src=\"https://img9.irna.ir/d/r2/2026/12/24/4/173322041.jpg\" alt=\"Iranian FM Araghchi meets Uzbek counterpart in Tashkent\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/24/4/173322041.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "More tankers catch fire after striking sea mines in Strait of Hormuz: Iran’s Army",
     "link": "https://en.irna.ir/news/86357858/More-tankers-catch-fire-after-striking-sea-mines-in-Strait-of",
     "pub_date": "Thu, 24 Dec 2026 06:15:57 GMT",
@@ -1904,17 +1917,75 @@
     ]
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Leader condoles on passing of Ayatollah Kazem Haeri",
-    "link": "https://en.irna.ir/news/86356864/Leader-condoles-on-passing-of-Ayatollah-Kazem-Haeri",
-    "pub_date": "Tue, 22 Dec 2026 11:49:58 GMT",
-    "description": "Tehran, IRNA – The Leader of the Islamic Revolution, Ayatollah Sayyid Mojtaba Hosseini Khamenei, has sent a message of condolence on the passing of the scholar and distinguished jurist, Ayatollah Sayyid Kazem Haeri. <img src=\"https://img9.irna.ir/d/r2/2026/11/07/4/173224116.jpg\" alt=\"Leader condoles on passing of Ayatollah Kazem Haeri\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/11/07/4/173224116.jpg",
+    "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+    "link": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+    "pub_date": "Thu, 24 Dec 2026 07:33:27 +0000",
+    "description": "Refugees collected testimonies of Myanmar&#039;s atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
+    "matched_issues": [
+      "Myanmar_Crisis"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+    "link": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+    "pub_date": "Thu, 24 Dec 2026 07:13:41 +0000",
+    "description": "The Barisian Nasional faction&#039;s exit is PM Anwar’s greatest test of power since he took office in 2022.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
     "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Chilean police clash with protestors over copper mine spill",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
+    "pub_date": "Thu, 24 Dec 2026 06:55:16 +0000",
+    "description": "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Why I find little comfort in the Christmas truce in Ukraine",
+    "link": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+    "pub_date": "Thu, 24 Dec 2026 06:46:27 +0000",
+    "description": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Ukraine_War"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+    "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+    "pub_date": "Thu, 24 Dec 2026 06:29:52 +0000",
+    "description": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
   },
   {
     "source": "Al Jazeera",
@@ -1922,7 +1993,7 @@
     "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
     "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
     "pub_date": "Thu, 24 Dec 2026 05:45:04 +0000",
-    "description": "Trump calls the 48-hour truce a step towards peace and urges both sides to &#039;fully honor their commitments&#039;.",
+    "description": "Trump calls the 48-hour truce a step towards peace and urges both sides to &#039;fully honour their commitments&#039;.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2084,10 +2155,10 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Iran war live: Saudi Arabia downs Houthi missile, drones as fighting rages",
+    "title": "Iran war live: Saudi-led coalition says it downed Houthi missile, drones",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
     "pub_date": "Thu, 24 Dec 2026 00:00:00 +0000",
-    "description": "Saudi Arabia says its forces down a Houthi missile and drones as the group claims attacks on three energy sites.",
+    "description": "Saudi-led coalition says its forces down a Houthi missile and drones as the group claims attacks on three energy sites.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2187,73 +2258,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
     "pub_date": "Wed, 23 Dec 2026 21:43:40 +0000",
     "description": "Thousands of South Korean students protest the government&#039;s push to oust the Supreme Court chief justice.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "International force to deploy to Gaza by February: Board of Peace official",
-    "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 21:43:13 +0000",
-    "description": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has &#039;concrete timeline&#039;.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Borrowing to eat: How Yemeni families are surviving on credit",
-    "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 21:34:45 +0000",
-    "description": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Beirut port blast: Are victims’ families closer to justice?",
-    "link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 21:33:30 +0000",
-    "description": "A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Is Trump planning to invade Cuba? What we know",
-    "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 21:33:27 +0000",
-    "description": "US military drills near Guantanamo Bay raise tensions as Cuba&#039;s top envoy in Washington says Havana is &#039;not a threat&#039;.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-    "link": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 21:32:01 +0000",
-    "description": "Torrential rain inundates the region, leaving 34 Bolivian miners trapped, thousands displaced across Paraguay and Peru.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
