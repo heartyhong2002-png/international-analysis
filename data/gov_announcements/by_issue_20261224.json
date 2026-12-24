@@ -515,21 +515,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "‘Toyflation’ hits Christmas gift prices in US",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-      "pub_date": "Wed, 23 Dec 2026 20:01:07 +0000",
-      "description": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Trump_Economy"
-      ]
-    },
-    {
       "source": "APEC (아시아태평양경제협력체)",
       "source_type": "official_statement",
       "title": "New Trade Tool Helps Small Businesses Navigate Tariffs, Supply Chain Risks",
@@ -1082,6 +1067,21 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+      "pub_date": "Wed, 23 Dec 2026 21:56:00 -0300",
+      "description": "O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo quarto mês seguido. Segundo a Aneel, a manutenção da bandeira verde reflete as condições favoráveis de geração de energia no país, que torna menos necessário a geração de energia termelétrica, mais cara. Notícias relacionadas: Dólar cai para R$ 5,64 após confirmação de equipe econômica. Receita apreende produ <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713305&o=rss\" alt=\"Com bandeira tarifária verde, energia não terá custo extra em janeiro\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713305&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
       "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
       "pub_date": "Wed, 23 Dec 2026 21:38:00 -0300",
@@ -1207,21 +1207,6 @@
       "pub_date": "Wed, 23 Dec 2026 18:06:00 -0300",
       "description": "A Receita Federal apreendeu nesta semana cinco contêineres com 111 toneladas de mercadorias durante ações de fiscalização no Porto do Rio de Janeiro. As cargas, avaliadas em R$ 50 milhões e provenientes da China, apresentavam indícios de falsa declaração de conteúdo e violações de direitos de propriedade intelectual . Notícias relacionadas: Receita abre consulta a lote da malha fina do Imposto de renda. PF indicia Paulo Guedes por suspeita de fraude com criptomoedas. PF faz operação em endereços <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713285&o=rss\" alt=\"Receita apreende produtos com indícios de irregularidades no Rio\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713285&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos",
-      "pub_date": "Wed, 23 Dec 2026 17:55:00 -0300",
-      "description": "Os investigados na Operação Anti Impetum, que a Polícia Civil do Distrito Federal (PCDF) deflagrou nesta quarta-feira (23), mantinham uma espécie de “banco de talentos” informal para catalogar as habilidades de integrantes dos grupos de trocas de mensagens em que planejavam ataques contra autoridades e prédios públicos em Brasília (DF). “Eles cadastravam o talento de cada um. 'O que você sabe fazer? Você sabe manusear arma de fogo? Sabe fazer coquetel molotov?'”, detalhou o coordenador de Inteli <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713284&o=rss\" alt=\"Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713284&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
@@ -1606,6 +1591,21 @@
       "matched_issues": [
         "Middle_East_Energy",
         "South_China_Sea"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+      "pub_date": "Thu, 24 Dec 2026 04:36:40 +0000",
+      "description": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Middle_East_Energy"
       ]
     },
     {
