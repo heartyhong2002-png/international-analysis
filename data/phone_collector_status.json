@@ -1,8 +1,8 @@
 {
   "node_type": "Galaxy S20 Ultra (Termux Edge Collector)",
-  "round": 63,
-  "started_at": "2026-12-24T07:56:27.500679+00:00",
-  "finished_at": "2026-12-24T08:01:49.147741+00:00",
+  "round": 64,
+  "started_at": "2026-12-24T09:01:54.835185+00:00",
+  "finished_at": "2026-12-24T09:05:47.902800+00:00",
   "total_collectors": 10,
   "success_count": 10,
   "failed_count": 0,
@@ -11,70 +11,70 @@
       "id": "maritime_chokepoints",
       "name": "해협·항만 병목 및 운임·에너지 센서",
       "status": "SUCCESS",
-      "duration_sec": 5.46,
+      "duration_sec": 3.85,
       "error": null
     },
     {
       "id": "whitehouse_official",
       "name": "백악관 공식 성명 및 브리핑 RSS",
       "status": "SUCCESS",
-      "duration_sec": 0.83,
+      "duration_sec": 0.73,
       "error": null
     },
     {
       "id": "federal_register",
       "name": "연방관보(Federal Register) 정책·통상·수출통제 고시",
       "status": "SUCCESS",
-      "duration_sec": 2.32,
+      "duration_sec": 2.26,
       "error": null
     },
     {
       "id": "gov_announcements",
       "name": "주요국 공식 정부 발표문 (MOFA/State/FCDO 등)",
       "status": "SUCCESS",
-      "duration_sec": 44.89,
+      "duration_sec": 42.29,
       "error": null
     },
     {
       "id": "signal_gap_rss",
       "name": "4대 권역 신호 괴리 RSS (공식 vs 독립 언론)",
       "status": "SUCCESS",
-      "duration_sec": 53.94,
+      "duration_sec": 49.35,
       "error": null
     },
     {
       "id": "bluesky_public",
       "name": "블루스카이(Bluesky AT Protocol) 8대 지정학·공급망 신호",
       "status": "SUCCESS",
-      "duration_sec": 14.16,
+      "duration_sec": 14.35,
       "error": null
     },
     {
       "id": "telegram_osint",
       "name": "텔레그램 공개 채널 5대 군사·분쟁 OSINT",
       "status": "SUCCESS",
-      "duration_sec": 6.46,
+      "duration_sec": 8.23,
       "error": null
     },
     {
       "id": "local_opinions",
       "name": "로컬 포럼 및 대안 여론 센서 (PTT/핀충/로컬뉴스)",
       "status": "SUCCESS",
-      "duration_sec": 20.04,
+      "duration_sec": 19.49,
       "error": null
     },
     {
       "id": "congress_gov",
       "name": "미국 의회(Congress.gov) 입법·법안·CRS 보고서",
       "status": "SUCCESS",
-      "duration_sec": 158.17,
+      "duration_sec": 75.53,
       "error": null
     },
     {
       "id": "govinfo",
       "name": "미국 정부 간행물(GovInfo) GAO·청문회·공법",
       "status": "SUCCESS",
-      "duration_sec": 5.28,
+      "duration_sec": 6.92,
       "error": null
     }
   ],
