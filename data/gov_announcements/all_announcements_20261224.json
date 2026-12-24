@@ -1515,6 +1515,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Baqaei felicitates birth anniversary of Imam Ali (AS) and Father’s Day",
+    "link": "https://en.irna.ir/news/86357781/Baqaei-felicitates-birth-anniversary-of-Imam-Ali-AS-and-Father-s",
+    "pub_date": "Wed, 23 Dec 2026 23:26:58 GMT",
+    "description": "Tehran, IRNA — Foreign Ministry spokesperson Esmaeil Baqaei, in a message congratulating the auspicious birth anniversary of Imam Ali (AS) also observed as Father’s Day, emphasized that the memory of those father, who offered their lives as a shield for Iran and departed with love so that their children might flourish under the security of this land, will remain forever cherished and eternal. <img src=\"https://img9.irna.ir/d/r2/2026/12/24/4/173321867.jpg\" alt=\"Baqaei felicitates birth anniversary of Imam Ali (AS) and Father’s Day\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/24/4/173321867.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Two more oil tankers catch fire after hitting sea mines in Strait of Hormuz: IRGC",
     "link": "https://en.irna.ir/news/86357761/Two-more-oil-tankers-catch-fire-after-hitting-sea-mines-in-Strait",
     "pub_date": "Wed, 23 Dec 2026 20:59:38 GMT",
@@ -1909,17 +1922,75 @@
     ]
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Another offending tanker catches fire in Strait of Hormuz: Iranian Navy",
-    "link": "https://en.irna.ir/news/86356754/Another-offending-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
-    "pub_date": "Tue, 22 Dec 2026 09:39:09 GMT",
-    "description": "Tehran, IRNA – The Iranian Navy says another violating oil tanker caught fire after striking a naval mine east of the Strait of Hormuz. <img src=\"https://img9.irna.ir/d/r2/2026/12/22/4/173319718.jpg\" alt=\"Another offending tanker catches fire in Strait of Hormuz: Iranian Navy\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/22/4/173319718.jpg",
+    "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+    "link": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+    "pub_date": "Thu, 24 Dec 2026 00:01:20 +0000",
+    "description": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
     "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+    "pub_date": "Thu, 24 Dec 2026 00:00:00 +0000",
+    "description": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Middle_East_Energy"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+    "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 23:37:15 +0000",
+    "description": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Myanmar_Crisis"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+    "link": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 23:36:16 +0000",
+    "description": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "pub_date": "Wed, 23 Dec 2026 23:23:27 +0000",
+    "description": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "EU_Russia"
+    ]
   },
   {
     "source": "Al Jazeera",
@@ -2199,74 +2270,6 @@
     ]
   },
   {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
-    "link": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 19:01:05 +0000",
-    "description": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is &#039;surreal&#039;.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
-    "link": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 18:55:34 +0000",
-    "description": "The SpaceX CEO&#039;s net worth now stands at about $930bn as global wealth inequality continues to rise.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "US new home sales hit four-year low amid mortgage rate spike",
-    "link": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 18:53:07 +0000",
-    "description": "There are regional disparities in US housing market as sales tumble in Northeast, West and South but rise in Midwest.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "IBU ban on Russian athletes remains in place after CAS ruling",
-    "link": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 18:39:31 +0000",
-    "description": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Ukraine_War",
-      "EU_Russia"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-    "link": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-    "pub_date": "Wed, 23 Dec 2026 18:27:32 +0000",
-    "description": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
     "source": "영국 FCDO (외교·영연방·개발부)",
     "source_type": "official_statement",
     "title": "We are committed to continuing to work with Council members to ensure the legacy of the IRMCT as a cornerstone of international justice is maintained: UK Explanation of Vote at the UN Security Council",
@@ -2541,6 +2544,36 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-ameacas-membros-do-stf-afrontam-independencia-do-judiciario",
+    "pub_date": "Wed, 23 Dec 2026 20:26:00 -0300",
+    "description": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, repudiou nesta quarta-feira (23) planos de ações violentas contra autoridades e prédios públicos revelados a menos de um mês da posse presidencial, em 5 de janeiro. O planejamento foi desmontado pela Operação Anti Impetum, deflagrada em oito estados com a coordenação da Polícia Civil do Distrito Federal (PCDF) . \"A Presidência do STF ressalta que ameaças dirigidas a integrantes da Corte transcendem a esfera pessoal e constitu <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713299&o=rss\" alt=\"Fachin: ameaças a membros do STF afrontam independência do Judiciário\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713299&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+    "pub_date": "Wed, 23 Dec 2026 20:13:00 -0300",
+    "description": "O dólar fechou em leve baixa frente ao real nesta quarta-feira (23), e a bolsa encerrou o último pregão antes do Natal em alta. A confirmação dos nomes que integrarão a equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, contribuiu para o desempenho positivo dos ativos brasileiros. No exterior, o petróleo recuou cerca de 3,5%, interrompendo uma sequência de quatro sessões de valorização. O aumento dos estoques e declarações do presidente Donald Trump estimularam a queda. Princip <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713297&o=rss\" alt=\"Dólar cai para R$ 5,64 após confirmação de equipe econômica\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713297&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Wellington Dias deixará ministério para ser líder do governo no Senado",
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
     "pub_date": "Wed, 23 Dec 2026 19:44:00 -0300",
@@ -2651,36 +2684,6 @@
     "pub_date": "Wed, 23 Dec 2026 17:19:00 -0300",
     "description": "O Palácio do Planalto anunciou nesta quarta-feira (23) novos nomes de ministros que farão parte do próximo governo do presidente Luiz Inácio Lula da Silva, a partir de janeiro de 2027. A lista inclui principalmente lideranças petistas, como o senador Camilo Santana (PT-CE), que assumirá a Casa Civil; a deputada federal Gleisi Hoffmann (PT-PR), que será titular do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome; e o deputado federal Reginaldo Lopes (PT-MG), indicado p <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713280&o=rss\" alt=\"Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros\">",
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713280&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
-    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus",
-    "pub_date": "Wed, 23 Dec 2026 16:55:00 -0300",
-    "description": "O imunoterápico pembrolizumabe, que é de alto custo, pode chegar aos centros especializados de câncer do Sistema Único de Saúde (SUS) no primeiro semestre de 2027 para atender aproximadamente 10 mil pacientes que tratam cinco tipos de câncer. A estimativa foi anunciada, nesta quarta-feira (23), pelo ministro da Saúde, Alexandre Padilha. Notícias relacionadas: Saúde abre consulta pública sobre inclusão de remédio contra câncer. Ele fez o anúncio ao encerrar a primeira rodada do Comitê de Negociaç <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713278&o=rss\" alt=\"Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713278&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Governo e Justiça reconhecem erro na prisão de chineses na ditadura",
-    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura",
-    "pub_date": "Wed, 23 Dec 2026 16:50:00 -0300",
-    "description": "Apenas três dias depois do Brasil mergulhar nas trevas que durariam mais de 20 anos, nove cidadãos chineses sentiram a mão pesada da ditadura militar instaurada no país. Eram comerciantes, jornalistas e economistas, todos vivendo regularmente no Brasil. Mas isso não impediu o governo recém imposto de prendê-los e julgá-los sem respeitar o processo legal. Wang Weizhen, Ju Qingdong, Hou Fazeng, Wang Zhi, Su Ziping, Zhang Baosheng, Wang Yaoting, Ma Yaozeng e Song Guibao foram arrancados das própria <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713277&o=rss\" alt=\"Governo e Justiça reconhecem erro na prisão de chineses na ditadura\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713277&o=rss",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,

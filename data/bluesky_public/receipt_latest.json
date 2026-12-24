@@ -3,10 +3,10 @@
   "source_id": "bluesky_public_search",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-23T23:26:27.646162+00:00",
-  "total_unique_posts": 65,
+  "observed_at": "2026-12-24T00:30:22.915340+00:00",
+  "total_unique_posts": 66,
   "posts_with_images_or_video": 11,
-  "posts_with_external_cards": 48,
+  "posts_with_external_cards": 47,
   "queries_executed": 11,
   "alert_level_set": false,
   "verification_state_set": false,
@@ -17,7 +17,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_fetched": 8,
-      "media_items_fetched": 7
+      "media_items_fetched": 6
     },
     {
       "query": "Red Sea Houthi shipping",
@@ -51,7 +51,7 @@
       "query": "US export control tariff China semiconductor",
       "http_status": 200,
       "parse_status": "SUCCESS",
-      "items_fetched": 1,
+      "items_fetched": 2,
       "media_items_fetched": 1
     },
     {
