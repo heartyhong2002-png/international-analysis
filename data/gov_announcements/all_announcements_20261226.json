@@ -1923,6 +1923,19 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
+    "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+    "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+    "pub_date": "Fri, 25 Dec 2026 16:09:27 +0000",
+    "description": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
     "title": "Europe’s far right says it is saving Christmas; but from whom?",
     "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
     "pub_date": "Fri, 25 Dec 2026 15:11:51 +0000",
@@ -2269,19 +2282,17 @@
     "matched_issues": []
   },
   {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-    "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-    "pub_date": "Fri, 25 Dec 2026 07:47:58 +0000",
-    "description": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
+    "source": "영국 FCDO (외교·영연방·개발부)",
+    "source_type": "official_statement",
+    "title": "UK statement in support of Finland",
+    "link": "https://www.gov.uk/government/news/statement-in-support-of-finland",
+    "pub_date": "2026-12-25T16:41:00+00:00",
+    "description": "UK statement in support of Finland following the violation of its airspace on 23 December",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
     "has_media": false,
-    "matched_issues": [
-      "Japan_Korea"
-    ]
+    "matched_issues": []
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
@@ -2541,19 +2552,6 @@
       "Ukraine_War",
       "EU_Russia"
     ]
-  },
-  {
-    "source": "영국 FCDO (외교·영연방·개발부)",
-    "source_type": "official_statement",
-    "title": "The challenge before us is not simply to recognise young people's contribution to peace, but to support it: UK statement at the UN Security Council",
-    "link": "https://www.gov.uk/government/speeches/the-challenge-before-us-is-not-simply-to-recognise-young-peoples-contribution-to-peace-but-to-support-it-uk-statement-at-the-un-security-council",
-    "pub_date": "2026-12-15T21:18:27+00:00",
-    "description": "Statement by Ambassador Kate Foster, UK Deputy Permanent Representative to the UN, at the UN Security Council meeting on Youth, Peace, and Security.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
   },
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
