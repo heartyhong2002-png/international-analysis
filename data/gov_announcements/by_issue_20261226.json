@@ -429,6 +429,21 @@
         "Middle_East_Energy",
         "South_China_Sea"
       ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Air attack kills two at Yemen fuel port",
+      "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 17:51:58 +0000",
+      "description": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Middle_East_Energy"
+      ]
     }
   ],
   "India_Pakistan": [
@@ -577,6 +592,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 18:23:08 +0000",
+      "description": "Authorities had previously tightened controls for international media outlets",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "India_Pakistan"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
       "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
       "pub_date": "Fri, 25 Dec 2026 10:48:41 +0000",
@@ -713,6 +743,21 @@
       "has_media": true,
       "matched_issues": [
         "Argentina_Economy",
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 18:45:31 +0000",
+      "description": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
         "Israel_Palestine"
       ]
     },
@@ -1258,6 +1303,36 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas",
+      "pub_date": "Fri, 25 Dec 2026 15:14:00 -0300",
+      "description": "O El Niño tem mexido com o clima em todo o país. Se em alguns estados o sol forte e o calor intenso têm predominado, como no Rio de Janeiro, Minas Gerais e Bahia, no Mato Grosso do Sul o cenário é diferente. O estado passa o Natal debaixo d’água, com inundações em pelo menos 63 dos 79 municípios. Duas mortes foram confirmadas, ambas na cidade de Fátima do Sul. “Esse é o mais grave: a perda de vidas, a perda de pessoas. Isso não tem como reconstituir. Temos um profundo pesar por essas pessoas que <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713426&o=rss\" alt=\"Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713426&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Síndrome Respiratória Aguda Grave mantém aumento no país",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
+      "pub_date": "Fri, 25 Dec 2026 14:44:00 -0300",
+      "description": "A atualização do Boletim InfoGripe da Fiocruz mostra que os casos de Síndrome Respiratória Aguda Grave (SRAG) continuam com sinal de crescimento em todo o país. Divulgado nesta qunta-feira (24), o levantamento mostra que seis de 27 estados apresentam incidência de SRAG em nível alerta, risco ou alto risco, com tendência de crescimento no longo prazo. São eles: Pará, Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Santa Catarina. Notícias relacionadas: Covid-19: nova variante já se e <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713425&o=rss\" alt=\"Síndrome Respiratória Aguda Grave mantém aumento no país\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713425&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira",
       "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira",
       "pub_date": "Fri, 25 Dec 2026 14:25:00 -0300",
@@ -1368,36 +1443,6 @@
       "pub_date": "Thu, 24 Dec 2026 18:05:00 -0300",
       "description": "O cancelamento de voos na noite dessa quarta-feira (23) causou impactos no Aeroporto Internacional de Guarulhos, em São Paulo. Vídeos publicados nas redes sociais mostram filas e reclamações de passageiros no terminal aeroportuário. A Gol e a Latam, as duas companhias aéreas com maior número de voos no aeroporto, informaram, em nota, que os cancelamentos foram provocados por condições meteorológicas adversas. Notícias relacionadas: Anac amplia presença de fiscais em 19 aeroportos do país. Aeropo <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713395&o=rss\" alt=\"Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713395&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC",
-      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c",
-      "pub_date": "Thu, 24 Dec 2026 17:57:00 -0300",
-      "description": "A cidade de São Paulo registrou nesta quinta-feira (24) a temperatura mais alta do ano: 36,9ᵒC. A informação foi divulgada pela Defesa Civil estadual. O registro foi feito pela estação meteorológica de Interlagos. Em Mirante do Santana, que também registrou recorde para este ano, o termômetro registrou 36ᵒC. Notícias relacionadas: Com 34,9°C, São Paulo tem recorde de calor do ano nesta terça-feira. Defesa Civil de São Paulo alerta para temporais em partes do estado. Defesa Civil alerta para temp <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713394&o=rss\" alt=\"Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713394&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "PGR pede que Fachin reassuma relatoria do caso Master",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
-      "pub_date": "Thu, 24 Dec 2026 17:50:00 -0300",
-      "description": "O procurador-geral da República, Paulo Gonet, pediu ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que reassuma a supervisão de todas as investigações relacionadas ao caso Master. Gonet apresentou a solicitação a Fachin nesta quinta-feira (24), em caráter cautelar, por receio de que eventuais decisões individuais (monocráticas) expedidas durante o recesso do Poder Judiciário (que só retornará aos trabalhos regulares em fevereiro de 2027) comprometam a validade de toda a  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713393&o=rss\" alt=\"PGR pede que Fachin reassuma relatoria do caso Master\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713393&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
@@ -1947,38 +1992,6 @@
       "matched_issues": [
         "Argentina_Economy",
         "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-      "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-      "pub_date": "Fri, 25 Dec 2026 08:15:01 +0000",
-      "description": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Argentina_Economy"
-      ]
-    }
-  ],
-  "Venezuela_Crisis": [
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "A Christmas of grief for Venezuela families six months after earthquake",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-      "pub_date": "Fri, 25 Dec 2026 08:46:24 +0000",
-      "description": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Venezuela_Crisis"
       ]
     }
   ]

@@ -3,10 +3,10 @@
   "source_id": "bluesky_public_search",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-25T18:16:11.772036+00:00",
-  "total_unique_posts": 66,
+  "observed_at": "2026-12-25T19:20:15.393787+00:00",
+  "total_unique_posts": 67,
   "posts_with_images_or_video": 12,
-  "posts_with_external_cards": 49,
+  "posts_with_external_cards": 50,
   "queries_executed": 11,
   "alert_level_set": false,
   "verification_state_set": false,
@@ -86,8 +86,8 @@
       "query": "Nvidia export control China",
       "http_status": 200,
       "parse_status": "SUCCESS",
-      "items_fetched": 7,
-      "media_items_fetched": 7
+      "items_fetched": 8,
+      "media_items_fetched": 8
     }
   ],
   "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
