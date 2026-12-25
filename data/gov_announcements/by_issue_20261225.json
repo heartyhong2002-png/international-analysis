@@ -302,21 +302,6 @@
       ]
     },
     {
-      "source": "IRNA (이란 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Iran’s central bank chief arrives in Moscow",
-      "link": "https://en.irna.ir/news/86357379/Iran-s-central-bank-chief-arrives-in-Moscow",
-      "pub_date": "Wed, 23 Dec 2026 09:40:04 GMT",
-      "description": "Moscow, IRNA – Central Bank of Iran Governor Abdolnaser Hemmati has arrived in Moscow at the head of a delegation to strengthen monetary and banking ties between Iran and Russia. <img src=\"https://img9.irna.ir/d/r2/2026/12/23/4/173320601.jpg\" alt=\"Iran’s central bank chief arrives in Moscow\">",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/23/4/173320601.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "EU_Russia"
-      ]
-    },
-    {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
       "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
@@ -610,6 +595,22 @@
       ]
     },
     {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Iran slams Argentine president’s remarks justifying Israeli crimes",
+      "link": "https://en.irna.ir/news/86358468/Iran-slams-Argentine-president-s-remarks-justifying-Israeli-crimes",
+      "pub_date": "Fri, 25 Dec 2026 05:37:37 GMT",
+      "description": "Tehran, IRNA – Iranian Foreign Ministry spokesperson Esmaeil Baqaei has condemned Argentine President Javier Milei’s attempts to justify the Israeli regime’s aggression against Iran and its genocide of Palestinians, describing them as an immoral way of demonstrating closeness to an apartheid regime. <img src=\"https://img9.irna.ir/d/r2/2026/12/24/4/173322192.jpg\" alt=\"Iran slams Argentine president’s remarks justifying Israeli crimes\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/24/4/173322192.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Argentina_Economy",
+        "Israel_Palestine"
+      ]
+    },
+    {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
       "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
@@ -731,6 +732,21 @@
       "matched_issues": [
         "Sudan_Conflict",
         "North_Korea_Nuclear"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 05:28:55 +0000",
+      "description": "Scattered congregations make it hard for Christians returning to Sudan&#039;s capital to worship together again.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Sudan_Conflict"
       ]
     },
     {
@@ -921,21 +937,6 @@
       "matched_issues": [
         "Ukraine_War",
         "EU_Russia"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-      "pub_date": "Thu, 24 Dec 2026 20:19:29 +0000",
-      "description": "Zelenskyy and EU call for short pauses to become long-term peace.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Ukraine_War"
       ]
     },
     {
@@ -1687,6 +1688,22 @@
       "has_media": false,
       "matched_issues": [
         "Argentina_Economy"
+      ]
+    },
+    {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Iran slams Argentine president’s remarks justifying Israeli crimes",
+      "link": "https://en.irna.ir/news/86358468/Iran-slams-Argentine-president-s-remarks-justifying-Israeli-crimes",
+      "pub_date": "Fri, 25 Dec 2026 05:37:37 GMT",
+      "description": "Tehran, IRNA – Iranian Foreign Ministry spokesperson Esmaeil Baqaei has condemned Argentine President Javier Milei’s attempts to justify the Israeli regime’s aggression against Iran and its genocide of Palestinians, describing them as an immoral way of demonstrating closeness to an apartheid regime. <img src=\"https://img9.irna.ir/d/r2/2026/12/24/4/173322192.jpg\" alt=\"Iran slams Argentine president’s remarks justifying Israeli crimes\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/24/4/173322192.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Argentina_Economy",
+        "Israel_Palestine"
       ]
     }
   ]
