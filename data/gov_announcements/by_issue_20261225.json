@@ -107,6 +107,21 @@
       "matched_issues": [
         "Japan_Korea"
       ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+      "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 07:47:58 +0000",
+      "description": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Japan_Korea"
+      ]
     }
   ],
   "Trump_Economy": [
@@ -298,6 +313,22 @@
       "alt_text": "",
       "has_media": true,
       "matched_issues": [
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 07:26:31 +0000",
+      "description": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
         "EU_Russia"
       ]
     },
@@ -591,6 +622,21 @@
       "has_media": false,
       "matched_issues": [
         "EU_Russia",
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "In Christmas message to American people, IRGC calls for peace and justice",
+      "link": "https://en.irna.ir/news/86358528/In-Christmas-message-to-American-people-IRGC-calls-for-peace",
+      "pub_date": "Fri, 25 Dec 2026 07:57:23 GMT",
+      "description": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) has issued a message to the American people on the occasion of Christmas and the New Year, calling for an end to war, oppression and injustice and urging US political leaders to end their unconditional support for Israel and respect nations’ right to determine their own future. <img src=\"https://img9.irna.ir/d/r2/2026/12/24/4/173323258.jpg\" alt=\"In Christmas message to American people, IRGC calls for peace and justice\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/24/4/173323258.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
         "Israel_Palestine"
       ]
     },
@@ -906,6 +952,22 @@
       "has_media": false,
       "matched_issues": [
         "Ukraine_War"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 07:26:31 +0000",
+      "description": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
+        "EU_Russia"
       ]
     },
     {
