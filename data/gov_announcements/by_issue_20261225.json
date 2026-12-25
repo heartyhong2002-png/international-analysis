@@ -433,21 +433,6 @@
         "US_Canada_Trade",
         "India_Pakistan"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Two Indian crew missing after tankers struck off Oman coast",
-      "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-      "pub_date": "Thu, 24 Dec 2026 16:04:11 +0000",
-      "description": "Iran&#039;s military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "India_Pakistan"
-      ]
     }
   ],
   "Israel_Palestine": [
@@ -526,6 +511,21 @@
       "has_media": false,
       "matched_issues": [
         "EU_Russia",
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Gaza’s Christians mark fourth Christmas amid genocide",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 01:19:07 +0000",
+      "description": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
         "Israel_Palestine"
       ]
     },
