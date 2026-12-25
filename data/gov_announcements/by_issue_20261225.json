@@ -672,36 +672,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
-      "pub_date": "Fri, 25 Dec 2026 02:37:00 +0000",
-      "description": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi&#039;s home.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Gaza’s Christians mark fourth Christmas amid genocide",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-      "pub_date": "Fri, 25 Dec 2026 01:19:07 +0000",
-      "description": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
@@ -1751,6 +1721,38 @@
       "matched_issues": [
         "Argentina_Economy",
         "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+      "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 08:15:01 +0000",
+      "description": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Argentina_Economy"
+      ]
+    }
+  ],
+  "Venezuela_Crisis": [
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "A Christmas of grief for Venezuela families six months after earthquake",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 08:46:24 +0000",
+      "description": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Venezuela_Crisis"
       ]
     }
   ]
