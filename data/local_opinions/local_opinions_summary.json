@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T04:20:45.628042",
-  "total_count": 68,
+  "generated_at": "2026-12-26T05:24:52.928096",
+  "total_count": 70,
   "by_platform": {
     "PTT_Military": 3,
-    "PTT_Gossiping": 1,
+    "PTT_Gossiping": 3,
     "Bluesky_Social": 14,
     "GoogleNews_TW": 10,
     "GoogleNews_RU": 10,
@@ -12,7 +12,7 @@
     "Telegram_@rybar": 10
   },
   "by_region": {
-    "TW": 14,
+    "TW": 16,
     "GLOBAL": 14,
     "RU": 20,
     "BR": 10,
@@ -28,7 +28,7 @@
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 04:20:45"
+      "collected_at": "2026-12-26 05:24:52"
     },
     {
       "source_platform": "PTT_Military",
@@ -39,7 +39,7 @@
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 04:20:45"
+      "collected_at": "2026-12-26 05:24:52"
     },
     {
       "source_platform": "PTT_Military",
@@ -50,7 +50,7 @@
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 04:20:45"
+      "collected_at": "2026-12-26 05:24:52"
     },
     {
       "source_platform": "PTT_Gossiping",
@@ -61,7 +61,29 @@
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 04:20:45"
+      "collected_at": "2026-12-26 05:24:52"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 依親的越南人可以拿到身分證喔？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798228490.A.EA9.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-26",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-26 05:24:52"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "Re: [新聞] 238萬YTR來台拍片！高雄人行道「遭機車狂按喇叭10秒」逼",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798229907.A.B6E.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-26",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-26 05:24:52"
     },
     {
       "source_platform": "Bluesky_Social",
@@ -72,7 +94,7 @@
       "published_at": "2026-12-25",
       "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
       "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-26 04:20:45"
+      "collected_at": "2026-12-26 05:24:52"
     },
     {
       "source_platform": "Bluesky_Social",
@@ -83,7 +105,7 @@
       "published_at": "2026-12-25",
       "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
       "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-26 04:20:45"
+      "collected_at": "2026-12-26 05:24:52"
     },
     {
       "source_platform": "Bluesky_Social",
@@ -94,7 +116,7 @@
       "published_at": "2026-12-25",
       "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
       "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-26 04:20:45"
+      "collected_at": "2026-12-26 05:24:52"
     },
     {
       "source_platform": "Bluesky_Social",
@@ -105,7 +127,7 @@
       "published_at": "2026-12-24",
       "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
       "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-26 04:20:45"
+      "collected_at": "2026-12-26 05:24:52"
     },
     {
       "source_platform": "Bluesky_Social",
@@ -116,40 +138,18 @@
       "published_at": "2026-12-24",
       "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
       "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-26 04:20:45"
+      "collected_at": "2026-12-26 05:24:52"
     },
     {
       "source_platform": "Bluesky_Social",
       "country_or_region": "GLOBAL",
-      "title_or_text": "2 sources checked Consensus 25% | Language 7 of 100, Neutral  Most agreed (2 of 2): Saudi-led air strikes hit sites in Sanaa, including gas facilities, according to Houthi media.  Least agreed (1 of 2",
-      "url": "https://bsky.app/profile/bullernews.bsky.social/post/3n5345qndi2b2",
-      "author": "@bullernews.bsky.social",
+      "title_or_text": "Houthi-affiliated broadcaster says Red Sea fuel terminal strike killed two and wounded 10, blaming Saudi Arabia #Yemen #SaudiArabia #Houthis",
+      "url": "https://bsky.app/profile/sagire.online/post/3n5jcv73i4p2x",
+      "author": "@sagire.online",
       "published_at": "2026-12-25",
       "risk_theme": "글로벌 지정학 소셜 담론 (Houthi Red Sea)",
       "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-26 04:20:45"
-    },
-    {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "Yemen Seeks EU Military Aid as Houthis Threaten Red Sea Shipping",
-      "url": "https://bsky.app/profile/newsmax.com/post/3n5japmkudx2t",
-      "author": "@newsmax.com",
-      "published_at": "2026-12-25",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Houthi Red Sea)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-26 04:20:45"
-    },
-    {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "Iran Conflict Update 2: An air strike has hit a vessel at the Ras Isa fuel terminal on Yemen's Red Sea coast, where media affiliated with the Iran-aligned Houthi movement report two people have been k",
-      "url": "https://bsky.app/profile/warosintfella.bsky.social/post/3n5j7ltr7ac2a",
-      "author": "@warosintfella.bsky.social",
-      "published_at": "2026-12-25",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Houthi Red Sea)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-26 04:20:45"
+      "collected_at": "2026-12-26 05:24:52"
     }
   ]
 }
