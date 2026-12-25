@@ -562,6 +562,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 21:58:09 +0000",
+      "description": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "India_Pakistan"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
       "pub_date": "Fri, 25 Dec 2026 19:45:43 +0000",
@@ -778,21 +793,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-      "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-      "pub_date": "Fri, 25 Dec 2026 11:32:57 +0000",
-      "description": "Gaza&#039;s small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
@@ -886,22 +886,6 @@
         "Ukraine_War",
         "Israel_Palestine",
         "Sudan_Conflict"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-      "pub_date": "Fri, 25 Dec 2026 12:05:27 +0000",
-      "description": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Sudan_Conflict",
-        "Ethiopia_Crisis"
       ]
     },
     {
@@ -1807,22 +1791,6 @@
       "has_media": false,
       "matched_issues": [
         "US_Mexico_Migration",
-        "Ethiopia_Crisis"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-      "pub_date": "Fri, 25 Dec 2026 12:05:27 +0000",
-      "description": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Sudan_Conflict",
         "Ethiopia_Crisis"
       ]
     },
