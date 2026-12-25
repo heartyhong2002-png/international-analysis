@@ -1518,6 +1518,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Iran Army shoots down US MQM-170 drone over Strait of Hormuz",
+    "link": "https://en.irna.ir/news/86358441/Iran-Army-shoots-down-US-MQM-170-drone-over-Strait-of-Hormuz",
+    "pub_date": "Thu, 24 Dec 2026 23:07:14 GMT",
+    "description": "Tehran, IRNA – The Iranian Army’s Air Defense Force has shot down another US MQM-170 drone over the western part of the Strait of Hormuz using domestically developed air defense systems. <img src=\"https://img9.irna.ir/d/r2/2026/12/25/4/173323421.jpg\" alt=\"Iran Army shoots down US MQM-170 drone over Strait of Hormuz\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/25/4/173323421.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Iranian Navy: Another tanker ablaze after striking naval mine in restricted zone near Strait of Hormuz",
     "link": "https://en.irna.ir/news/86358422/Iranian-Navy-Another-tanker-ablaze-after-striking-naval-mine",
     "pub_date": "Thu, 24 Dec 2026 21:59:59 GMT",
@@ -1899,22 +1912,35 @@
     ]
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Two more violating tankers catch fire in Strait of Hormuz: IRGC Navy",
-    "link": "https://en.irna.ir/news/86357345/Two-more-violating-tankers-catch-fire-in-Strait-of-Hormuz-IRGC",
-    "pub_date": "Wed, 23 Dec 2026 09:07:31 GMT",
-    "description": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy announces that two oil tankers violating maritime regulations caught fire after striking naval mines north of Khasab and east of Musandam. <img src=\"https://img9.irna.ir/d/r2/2026/12/23/4/173320552.jpg\" alt=\"Two more violating tankers catch fire in Strait of Hormuz: IRGC Navy\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/23/4/173320552.jpg",
+    "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+    "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+    "pub_date": "Thu, 24 Dec 2026 23:37:00 +0000",
+    "description": "French president urges Tehran to stop &#039;hostile actions&#039; as Paris blames the IRGC for hacks on supermarket fridges.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
     "matched_issues": []
   },
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "What’s behind the record $1 trillion US holiday shopping spree?",
+    "title": "Libya’s eastern commander hands military command to son in succession move",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+    "pub_date": "Thu, 24 Dec 2026 23:28:18 +0000",
+    "description": "Eastern Libya&#039;s military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "What’s behind the $1 trillion US holiday shopping spree?",
     "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
     "pub_date": "Thu, 24 Dec 2026 22:08:21 +0000",
     "description": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
@@ -2226,36 +2252,6 @@
     "alt_text": "",
     "has_media": false,
     "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-    "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-    "pub_date": "Thu, 24 Dec 2026 14:39:19 +0000",
-    "description": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "EU_Russia"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-    "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-    "pub_date": "Thu, 24 Dec 2026 14:36:36 +0000",
-    "description": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Ukraine_War"
-    ]
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
