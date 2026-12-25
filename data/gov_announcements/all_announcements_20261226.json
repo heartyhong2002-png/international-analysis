@@ -1518,6 +1518,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "US’s war on Iran hits dead end: IRGC spokesman",
+    "link": "https://en.irna.ir/news/86358850/US-s-war-on-Iran-hits-dead-end-IRGC-spokesman",
+    "pub_date": "Fri, 25 Dec 2026 15:06:59 GMT",
+    "description": "Tehran, IRNA – The spokesperson for the Islamic Revolution Guards Corps (IRGC) has emphasized that the “war waged by the warmongering US rulers against Iran has completely reached a dead end” and that an economic blockade cannot bring Iran to its knees. <img src=\"https://img9.irna.ir/d/r2/2026/12/25/4/173323918.jpg\" alt=\"US’s war on Iran hits dead end: IRGC spokesman\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/25/4/173323918.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Iran condemns deadly terrorist attack in NW Pakistan",
     "link": "https://en.irna.ir/news/86358828/Iran-condemns-deadly-terrorist-attack-in-NW-Pakistan",
     "pub_date": "Fri, 25 Dec 2026 14:12:04 GMT",
@@ -1908,16 +1921,74 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Iranian FM Araghchi meets Uzbek counterpart in Tashkent",
-    "link": "https://en.irna.ir/news/86357887/Iranian-FM-Araghchi-meets-Uzbek-counterpart-in-Tashkent",
-    "pub_date": "Thu, 24 Dec 2026 07:00:43 GMT",
-    "description": "Tehran, IRNA – Iranian Foreign Minister Abbas Araghchi has met with his Uzbek counterpart, Bakhtiyor Saidov, in Tashkent during an official visit to Uzbekistan. <img src=\"https://img9.irna.ir/d/r2/2026/12/24/4/173322041.jpg\" alt=\"Iranian FM Araghchi meets Uzbek counterpart in Tashkent\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/24/4/173322041.jpg",
+    "title": "Europe’s far right says it is saving Christmas; but from whom?",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+    "pub_date": "Fri, 25 Dec 2026 15:11:51 +0000",
+    "description": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Finland says it likely shot down an armed Russian cruise missile",
+    "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+    "pub_date": "Fri, 25 Dec 2026 15:10:00 +0000",
+    "description": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "EU_Russia"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+    "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+    "pub_date": "Fri, 25 Dec 2026 15:02:20 +0000",
+    "description": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+    "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+    "pub_date": "Fri, 25 Dec 2026 14:29:32 +0000",
+    "description": "The pope also decries the threat of AI and people&#039;s &#039;thirst for profit and success&#039; instead of building together.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Ukraine_War",
+      "Israel_Palestine",
+      "Sudan_Conflict"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "China launches remote-sensing satellites",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+    "pub_date": "Fri, 25 Dec 2026 14:28:11 +0000",
+    "description": "China launches remote-sensing satellites",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
     "matched_issues": []
   },
   {
@@ -2213,74 +2284,6 @@
     ]
   },
   {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-    "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-    "pub_date": "Fri, 25 Dec 2026 07:26:31 +0000",
-    "description": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Ukraine_War",
-      "EU_Russia"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-    "link": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
-    "pub_date": "Fri, 25 Dec 2026 07:11:28 +0000",
-    "description": "Richarlison, who had six months remaining on his Tottenham contract, was the club&#039;s top scorer last season.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-    "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-    "pub_date": "Fri, 25 Dec 2026 06:55:02 +0000",
-    "description": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-    "link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-    "pub_date": "Fri, 25 Dec 2026 06:47:54 +0000",
-    "description": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Iraq’s prime minister says army to be deployed across country",
-    "link": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-    "pub_date": "Fri, 25 Dec 2026 06:40:04 +0000",
-    "description": "Al-Zaidi gov&#039;t working to bring all weapons under state control within six months amid efforts to uphold rule of law.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
     "source": "영국 FCDO (외교·영연방·개발부)",
     "source_type": "official_statement",
     "title": "We are committed to continuing to work with Council members to ensure the legacy of the IRMCT as a cornerstone of international justice is maintained: UK Explanation of Vote at the UN Security Council",
@@ -2555,6 +2558,51 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
+    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
+    "pub_date": "Fri, 25 Dec 2026 12:26:00 -0300",
+    "description": "Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma distribuição de arroz no Natal. O porta-voz da polícia do estado de Cross River, Sunday Akata, disse que os policiais visitaram hospitais para verificar o número de mortos, que incluiu 15 mulheres e quatro homens, sendo um deles menor de idade. Notícias relacionadas: EUA e China este <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713416&o=rss\" alt=\"Nigéria: tumulto mata 19 após boato sobre distribuição de comida\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713416&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
+    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+    "pub_date": "Fri, 25 Dec 2026 12:18:00 -0300",
+    "description": "Levantamento da Fiocruz, feito com base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmissor da covid-19) já se espalhou para todas as regiões do país. A variante, que chegou ao Brasil no final de agosto, está presente em 17 unidades da federação, incluindo todos os estados das regiões Sul, Sudeste e Centro-Oeste, Distrito Federal, Bahia, Sergipe, Paraíba, Pernambuco, Ceará e Rondônia. Notícias relacionadas: Anvisa manda recolher alveja <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713415&o=rss\" alt=\"Covid-19: nova variante já se espalhou para todas as regiões do Brasil\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713415&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "GDF cria estatal para administrar reestruturação do BRB",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+    "pub_date": "Fri, 25 Dec 2026 12:01:00 -0300",
+    "description": "A governadora do Distrito Federal, Celina Leão, sancionou lei que cria empresa responsável por reestruturar o Banco de Brasília (BRB). O banco estatal vive uma grave crise causada por operações fraudulentas do Banco Master, descobertas durante a Operação Compliance Zero , da Polícia Federal. Sancionada nesta quarta-feira (24), a lei prevê que a empresa será responsável por administrar e liquidar obrigações relacionadas aos depósitos judiciais, administrativos e precatórios mantidos no BRB. Notíc <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713413&o=rss\" alt=\"GDF cria estatal para administrar reestruturação do BRB\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713413&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Brincar com as crianças pode ser o melhor presente, diz pesquisadora",
     "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora",
     "pub_date": "Fri, 25 Dec 2026 11:01:00 -0300",
@@ -2650,51 +2698,6 @@
     "pub_date": "Thu, 24 Dec 2026 17:38:00 -0300",
     "description": "Em 2027, o governo vai precisar de menos dias para fazer os pagamentos a todos os beneficiários do programa Bolsa Família. Em 2026, os repasses foram feitos ao longo de dez dias úteis. No ano que vem, estarão concentrados em apenas quatro dias úteis. A mudança foi anunciada na última quarta-feira (23), por meio de portaria publicada em edição extra do Diário Oficial . Os pagamentos serão feitos a partir da terceira semana de cada mês. As datas continuarão a ser atreladas ao Número de Identificaç <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713391&o=rss\" alt=\"Governo divulga datas de pagamento do Bolsa Família 2027; confira\">",
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713391&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Mais 57 condenados pelos atos golpistas têm pena reduzida",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida",
-    "pub_date": "Thu, 24 Dec 2026 17:32:00 -0300",
-    "description": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), revisou, nesta quinta-feira (24), as penas de mais 57 condenados pelos atos golpistas de 8 de janeiro de 2023. Como relator das execuções penais, Moraes já revisou um total de 337 penas dos condenados pela invasão e depredação das sedes dos Três Poderes, em Brasília. Notícias relacionadas: Moraes inicia revisão de penas de condenados pelo 8 de janeiro. Fachin: ameaças a membros do STF afrontam independência do Judiciário. Moraes  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713390&o=rss\" alt=\"Mais 57 condenados pelos atos golpistas têm pena reduzida\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713390&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
-    "pub_date": "Thu, 24 Dec 2026 17:17:00 -0300",
-    "description": "A plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, sua capacidade nominal de produção, nesta quarta-feira (23), segundo informou a Petrobras. A unidade está instalada no campo de Búzios, na Bacia de Santos, e extrai óleo da camada pré-sal. O topo de produção foi obtido com a entrada em operação do quarto poço produtor, dois meses antes do prazo previsto inicialmente. A capacidade nominal de produção, no entanto, pode ser superada, como aconteceu com a P-78, também localizad <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713387&o=rss\" alt=\"Plataforma P-79 atinge topo de produção diária de 180 mil barris\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713387&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Santarém volta a registrar fumaça e baixa qualidade do ar",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-volta-registrar-muita-fumaca-e-baixa-qualidade-do-ar",
-    "pub_date": "Thu, 24 Dec 2026 17:00:00 -0300",
-    "description": "A cidade de Santarém, no oeste do Pará, voltou a registrar alta concentração de fumaça, nesta quinta-feira (24), véspera de Natal, em decorrência dos incêndios florestais recorrentes nos últimos meses na região. De acordo com o painel de acompanhamento da qualidade do ar da Universidade Federal do Oeste do Pará (Ufopa), FioAres Ar , durante a maior parte do dia a cidade manteve o nível roxo na escala de classificação, equivalente a muito prejudicial à saúde. Notícias relacionadas: Morre primeira <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713385&o=rss\" alt=\"Santarém volta a registrar fumaça e baixa qualidade do ar\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713385&o=rss",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,
@@ -3623,6 +3626,19 @@
   {
     "source": "UN News (유엔 공식 뉴스)",
     "source_type": "official_statement",
+    "title": "Yemen: Women forced into roadside births amid funding cuts",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+    "pub_date": "Fri, 25 Dec 2026 12:00:00 +0000",
+    "description": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg\" alt=\"Yemen: Women forced into roadside births amid funding cuts\">",
+    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/19-11-2026_UNFPA_Yemen-01.jpg/image560x340cropped.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "UN News (유엔 공식 뉴스)",
+    "source_type": "official_statement",
     "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
     "pub_date": "Thu, 24 Dec 2026 12:00:00 +0000",
@@ -4023,19 +4039,6 @@
     "pub_date": "Fri, 18 Dec 2026 12:00:00 +0000",
     "description": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image560x340cropped.jpg\" alt=\"Internet Governance Forum closes with call for inclusive, accountable AI\">",
     "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-DESA-Internet-Governance-04.jpg/image560x340cropped.jpg",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": []
-  },
-  {
-    "source": "UN News (유엔 공식 뉴스)",
-    "source_type": "official_statement",
-    "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-    "pub_date": "Fri, 18 Dec 2026 12:00:00 +0000",
-    "description": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-Antonio-Guterres.jpg/image560x340cropped.jpg\" alt=\"Guterres urges continued UN reform as he presents final UN80 progress report\">",
-    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026-UN-Antonio-Guterres.jpg/image560x340cropped.jpg",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,
