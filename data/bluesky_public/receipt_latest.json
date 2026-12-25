@@ -3,9 +3,9 @@
   "source_id": "bluesky_public_search",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-25T10:45:45.603514+00:00",
-  "total_unique_posts": 64,
-  "posts_with_images_or_video": 13,
+  "observed_at": "2026-12-25T11:50:16.958844+00:00",
+  "total_unique_posts": 65,
+  "posts_with_images_or_video": 14,
   "posts_with_external_cards": 45,
   "queries_executed": 11,
   "alert_level_set": false,
@@ -44,8 +44,8 @@
       "query": "Malacca Strait shipping tanker",
       "http_status": 200,
       "parse_status": "SUCCESS",
-      "items_fetched": 4,
-      "media_items_fetched": 4
+      "items_fetched": 5,
+      "media_items_fetched": 5
     },
     {
       "query": "US export control tariff China semiconductor",
