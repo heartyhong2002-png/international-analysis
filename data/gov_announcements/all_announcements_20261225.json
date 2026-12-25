@@ -1518,6 +1518,34 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Two tankers catch fire in Strait of Hormuz, north of Ghanam Island: IRGC",
+    "link": "https://en.irna.ir/news/86358665/Two-tankers-catch-fire-in-Strait-of-Hormuz-north-of-Ghanam-Island",
+    "pub_date": "Fri, 25 Dec 2026 10:20:53 GMT",
+    "description": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy has announced that two oil tankers caught fire following two separate explosions in waters east of the Strait of Hormuz and north of Ghannam Island. <img src=\"https://img9.irna.ir/d/r2/2026/10/31/4/173209104.jpg\" alt=\"Two tankers catch fire in Strait of Hormuz, north of Ghanam Island: IRGC\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/10/31/4/173209104.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Iran will not be deceived by US, Israeli officials’ public statements: Leader's advisor",
+    "link": "https://en.irna.ir/news/86358622/Iran-will-not-be-deceived-by-US-Israeli-officials-public-statements",
+    "pub_date": "Fri, 25 Dec 2026 09:57:14 GMT",
+    "description": "Tehran, IRNA – Ali Akbar Velayati, an international affairs adviser to the Leader of the Islamic Revolution, says Iran and the Resistance Front are closely monitoring behind-the-scenes coordination between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot and will not be misled by their public statements. <img src=\"https://img9.irna.ir/d/r2/2026/12/02/4/173281054.jpg\" alt=\"Iran will not be deceived by US, Israeli officials’ public statements: Leader's advisor\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/02/4/173281054.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Iran, Oman, Uzbekistan working to develop North–South Transit Corridor: Araghchi",
     "link": "https://en.irna.ir/news/86358574/Iran-Oman-Uzbekistan-working-to-develop-North-South-Transit",
     "pub_date": "Fri, 25 Dec 2026 09:18:57 GMT",
@@ -1889,29 +1917,48 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Punishment of those behind assassinations inevitable: Defense Ministry spox",
-    "link": "https://en.irna.ir/news/86357618/Punishment-of-those-behind-assassinations-inevitable-Defense",
-    "pub_date": "Wed, 23 Dec 2026 15:39:35 GMT",
-    "description": "Tehran, IRNA – The spokesperson for Iran’s Ministry of Defense has described recent assassinations targeting Iranian nationals as a sign of the US and the Zionist regime’s failure, saying the effective punishment of those who ordered and carried out these assassinations will certainly be pursued. <img src=\"https://img9.irna.ir/d/r2/2026/12/05/4/173285594.jpg\" alt=\"Punishment of those behind assassinations inevitable: Defense Ministry spox\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/05/4/173285594.jpg",
+    "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+    "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+    "pub_date": "Fri, 25 Dec 2026 10:04:12 +0000",
+    "description": "Sudan&#039;s army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
-    "matched_issues": []
+    "has_media": false,
+    "matched_issues": [
+      "US_Mexico_Migration",
+      "Sudan_Conflict",
+      "Ethiopia_Crisis"
+    ]
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Iran strongly condemns US threats against Cuba",
-    "link": "https://en.irna.ir/news/86357559/Iran-strongly-condemns-US-threats-against-Cuba",
-    "pub_date": "Wed, 23 Dec 2026 13:42:30 GMT",
-    "description": "Tehran, IRNA – Iran’s Ministry of Foreign Affairs has strongly condemned escalating US military threats and economic pressures against Cuba. <img src=\"https://img9.irna.ir/d/r1/2026/08/10/4/173030793.jpg\" alt=\"Iran strongly condemns US threats against Cuba\">",
-    "media_url": "https://img9.irna.ir/d/r1/2026/08/10/4/173030793.jpg",
+    "title": "Israeli army probe finds it killed its own soldier in Gaza",
+    "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+    "pub_date": "Fri, 25 Dec 2026 09:54:06 +0000",
+    "description": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "The language of Jesus, on the lips of Syria’s children",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+    "pub_date": "Fri, 25 Dec 2026 09:28:42 +0000",
+    "description": "In Syria&#039;s mountains, Christians and Muslims are striving to keep their shared language alive.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
     "matched_issues": []
   },
   {
@@ -2212,51 +2259,6 @@
     "matched_issues": [
       "Ukraine_War",
       "EU_Russia"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
-    "pub_date": "Fri, 25 Dec 2026 03:45:37 +0000",
-    "description": "At least 115 people have been killed by flash floods in DR Congo’s capital, Kinshasa.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Congo_Minerals"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-    "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-    "pub_date": "Fri, 25 Dec 2026 03:31:33 +0000",
-    "description": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Congo_Minerals"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-    "link": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-    "pub_date": "Fri, 25 Dec 2026 03:07:41 +0000",
-    "description": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump&#039;s 20-point plan for Gaza.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
     ]
   },
   {
