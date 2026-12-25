@@ -317,6 +317,22 @@
       ]
     },
     {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 03:58:01 +0000",
+      "description": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
+        "EU_Russia"
+      ]
+    },
+    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE",
@@ -718,23 +734,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-      "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-      "pub_date": "Thu, 24 Dec 2026 18:01:52 +0000",
-      "description": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "Sudan_Conflict",
-        "Ethiopia_Crisis"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict’s front lines: UK statement at the UN Security Council",
@@ -906,6 +905,22 @@
       "has_media": false,
       "matched_issues": [
         "Ukraine_War"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+      "pub_date": "Fri, 25 Dec 2026 03:58:01 +0000",
+      "description": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
+        "EU_Russia"
       ]
     },
     {
@@ -1294,23 +1309,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-      "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-      "pub_date": "Thu, 24 Dec 2026 18:01:52 +0000",
-      "description": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "Sudan_Conflict",
-        "Ethiopia_Crisis"
-      ]
-    },
-    {
       "source": "APEC (아시아태평양경제협력체)",
       "source_type": "official_statement",
       "title": "Customs and Businesses Join Forces to Tackle Trade Bottlenecks",
@@ -1606,23 +1604,6 @@
       "has_media": false,
       "matched_issues": [
         "US_Mexico_Migration",
-        "Ethiopia_Crisis"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-      "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-      "pub_date": "Thu, 24 Dec 2026 18:01:52 +0000",
-      "description": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "Sudan_Conflict",
         "Ethiopia_Crisis"
       ]
     },
