@@ -3,10 +3,10 @@
   "source_id": "bluesky_public_search",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-26T12:24:28.282027+00:00",
-  "total_unique_posts": 67,
-  "posts_with_images_or_video": 16,
-  "posts_with_external_cards": 44,
+  "observed_at": "2026-12-26T13:28:54.132764+00:00",
+  "total_unique_posts": 65,
+  "posts_with_images_or_video": 17,
+  "posts_with_external_cards": 41,
   "queries_executed": 11,
   "alert_level_set": false,
   "verification_state_set": false,
@@ -16,8 +16,8 @@
       "query": "Strait of Hormuz oil tanker",
       "http_status": 200,
       "parse_status": "SUCCESS",
-      "items_fetched": 8,
-      "media_items_fetched": 7
+      "items_fetched": 7,
+      "media_items_fetched": 6
     },
     {
       "query": "Red Sea Houthi shipping",
@@ -72,8 +72,8 @@
       "query": "Jensen Huang spy espionage",
       "http_status": 200,
       "parse_status": "SUCCESS",
-      "items_fetched": 8,
-      "media_items_fetched": 7
+      "items_fetched": 7,
+      "media_items_fetched": 6
     },
     {
       "query": "US election semiconductor tariff",
