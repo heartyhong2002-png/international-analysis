@@ -1518,6 +1518,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Pezeshkian calls for AI use in agriculture, smarter water management",
+    "link": "https://en.irna.ir/news/86359708/Pezeshkian-calls-for-AI-use-in-agriculture-smarter-water-management",
+    "pub_date": "Sat, 26 Dec 2026 13:50:42 GMT",
+    "description": "Tehran, IRNA – President Masoud Pezeshkian, referring to the sustainable management of the country’s water resources, has stressed the need to use modern technologies, including artificial intelligence, in farm management and cultivation practices. <img src=\"https://img9.irna.ir/d/r2/2026/12/26/4/173325963.jpg\" alt=\"Pezeshkian calls for AI use in agriculture, smarter water management\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/26/4/173325963.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Two more violating oil tankers catch fire in Strait of Hormuz: IRGC Navy",
     "link": "https://en.irna.ir/news/86359588/Two-more-violating-oil-tankers-catch-fire-in-Strait-of-Hormuz",
     "pub_date": "Sat, 26 Dec 2026 11:58:42 GMT",
@@ -1901,16 +1914,32 @@
     ]
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Iran ready to expand security cooperation with SCO: Deputy FM",
-    "link": "https://en.irna.ir/news/86358826/Iran-ready-to-expand-security-cooperation-with-SCO-Deputy-FM",
-    "pub_date": "Fri, 25 Dec 2026 14:08:24 GMT",
-    "description": "Tehran, IRNA — Iran’s Deputy Foreign Minister for International Affairs has called for stronger security and intelligence cooperation among the member states of the Shanghai Cooperation Organization (SCO) and for addressing various dimensions of terrorism and emerging threats. <img src=\"https://img9.irna.ir/d/r2/2026/12/25/4/173323795.jpg\" alt=\"Iran ready to expand security cooperation with SCO: Deputy FM\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/25/4/173323795.jpg",
+    "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+    "pub_date": "Sat, 26 Dec 2026 14:30:37 +0000",
+    "description": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
+    "matched_issues": [
+      "US_Mexico_Migration",
+      "North_Korea_Nuclear"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+    "pub_date": "Sat, 26 Dec 2026 13:42:22 +0000",
+    "description": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
     "matched_issues": []
   },
   {
@@ -1944,10 +1973,10 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+    "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
     "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
     "pub_date": "Sat, 26 Dec 2026 12:38:46 +0000",
-    "description": "Interior minister orders security units to deploy after Iran-backed armed group warns residents to stay away from area.",
+    "description": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2028,7 +2057,7 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+    "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
     "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
     "pub_date": "Sat, 26 Dec 2026 10:25:09 +0000",
     "description": "Police say 15,000 of Hasina&#039;s supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
@@ -2110,15 +2139,16 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+    "title": "Sudan says Ethiopia ‘aggression’ through RSF is a ‘declaration of war’",
     "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
     "pub_date": "Sat, 26 Dec 2026 07:55:15 +0000",
-    "description": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
+    "description": "Ethiopia denies involvement in the war as fighting continues near the Al-Qallabat border crossing in eastern Sudan.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
     "has_media": false,
     "matched_issues": [
+      "US_Mexico_Migration",
       "Sudan_Conflict",
       "Ethiopia_Crisis"
     ]
@@ -2225,32 +2255,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
     "pub_date": "Sat, 26 Dec 2026 06:13:54 +0000",
     "description": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
-    "link": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-    "pub_date": "Sat, 26 Dec 2026 06:09:11 +0000",
-    "description": "The Lebanese political system could once again be in a period of transition, analysts say.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
-    "link": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
-    "pub_date": "Sat, 26 Dec 2026 05:47:52 +0000",
-    "description": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2532,6 +2536,36 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
+    "pub_date": "Sat, 26 Dec 2026 10:25:00 -0300",
+    "description": "Catorze pessoas morreram após incêndio na casa de repouso Lírio do Campo, na noite de sexta (25), em Porto Belo (SC), no litoral norte de Santa Catarina. Outras sete foram conduzidas para hospitais da região. A remoção do último corpo ocorreu por volta das 2h30 da manhã deste sábado (26), com o auxílio do Corpo de Bombeiros e da Polícia Científica. Segundo o comandante do 13º Batalhão de Bombeiros Militar de Santa Catarina, tenente-coronel Silva Martins, em entrevista à imprensa nesta manhã, a m <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713443&o=rss\" alt=\"Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713443&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Justiça manda restabelecer energia a consumidores no Rio",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
+    "pub_date": "Sat, 26 Dec 2026 10:02:00 -0300",
+    "description": "A Defensoria Pública do Rio de Janeiro (DPRJ) obteve, na sexta-feira (25), devido ao calor extremo em nível de calor 5, no município do Rio, liminar que determina à concessionária Light o restabelecimento do fornecimento de energia elétrica em até 24 horas. A decisão é resultado de uma ação civil pública ajuizada pelo Núcleo de Defesa dos Direitos Humanos (Nudedh) da DPRJ, no Plantão Judiciário do Tribunal de Justiça. Notícias relacionadas: Ondas de calor são desastres silenciosos, alerta pesqui <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713442&o=rss\" alt=\"Justiça manda restabelecer energia a consumidores no Rio\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713442&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Capital paulista tem Natal mais quente desde 1943",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943",
     "pub_date": "Sat, 26 Dec 2026 09:24:00 -0300",
@@ -2642,36 +2676,6 @@
     "pub_date": "Fri, 25 Dec 2026 14:25:00 -0300",
     "description": "O Brasil ganhou a primeira Casa da Mulher Brasileira (CMB) de Fronteira do país. Conforme o Ministério das Mulheres (Mmulheres), a unidade, que foi inaugurada em Foz do Iguaçu, no Paraná, vai reunir em um único espaço, “serviços de acolhimento e triagem, atendimento psicossocial, alojamento de passagem e promoção da autonomia econômica. Além disso, terá Delegacia Especializada de Atendimento à Mulher (DEAM), Patrulha Maria da Penha, Núcleo de Violência Doméstica e Familiar do Tribunal de Justiça <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713424&o=rss\" alt=\"Tríplice fronteira recebe unidade da Casa da Mulher Brasileira\">",
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713424&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
-    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
-    "pub_date": "Fri, 25 Dec 2026 12:26:00 -0300",
-    "description": "Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma distribuição de arroz no Natal. O porta-voz da polícia do estado de Cross River, Sunday Akata, disse que os policiais visitaram hospitais para verificar o número de mortos, que incluiu 15 mulheres e quatro homens, sendo um deles menor de idade. Notícias relacionadas: EUA e China este <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713416&o=rss\" alt=\"Nigéria: tumulto mata 19 após boato sobre distribuição de comida\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713416&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
-    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
-    "pub_date": "Fri, 25 Dec 2026 12:18:00 -0300",
-    "description": "Levantamento da Fiocruz, feito com base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmissor da covid-19) já se espalhou para todas as regiões do país. A variante, que chegou ao Brasil no final de agosto, está presente em 17 unidades da federação, incluindo todos os estados das regiões Sul, Sudeste e Centro-Oeste, Distrito Federal, Bahia, Sergipe, Paraíba, Pernambuco, Ceará e Rondônia. Notícias relacionadas: Anvisa manda recolher alveja <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713415&o=rss\" alt=\"Covid-19: nova variante já se espalhou para todas as regiões do Brasil\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713415&o=rss",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,

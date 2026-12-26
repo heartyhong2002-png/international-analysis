@@ -737,15 +737,16 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+      "title": "Sudan says Ethiopia ‘aggression’ through RSF is a ‘declaration of war’",
       "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
       "pub_date": "Sat, 26 Dec 2026 07:55:15 +0000",
-      "description": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
+      "description": "Ethiopia denies involvement in the war as fighting continues near the Al-Qallabat border crossing in eastern Sudan.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
+        "US_Mexico_Migration",
         "Sudan_Conflict",
         "Ethiopia_Crisis"
       ]
@@ -886,6 +887,22 @@
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
+        "North_Korea_Nuclear"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 14:30:37 +0000",
+      "description": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "US_Mexico_Migration",
         "North_Korea_Nuclear"
       ]
     }
@@ -1082,6 +1099,36 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
+      "pub_date": "Sat, 26 Dec 2026 10:25:00 -0300",
+      "description": "Catorze pessoas morreram após incêndio na casa de repouso Lírio do Campo, na noite de sexta (25), em Porto Belo (SC), no litoral norte de Santa Catarina. Outras sete foram conduzidas para hospitais da região. A remoção do último corpo ocorreu por volta das 2h30 da manhã deste sábado (26), com o auxílio do Corpo de Bombeiros e da Polícia Científica. Segundo o comandante do 13º Batalhão de Bombeiros Militar de Santa Catarina, tenente-coronel Silva Martins, em entrevista à imprensa nesta manhã, a m <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713443&o=rss\" alt=\"Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713443&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Justiça manda restabelecer energia a consumidores no Rio",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acao-manda-restabelecer-fornecimento-de-energia-consumidores-no-rio",
+      "pub_date": "Sat, 26 Dec 2026 10:02:00 -0300",
+      "description": "A Defensoria Pública do Rio de Janeiro (DPRJ) obteve, na sexta-feira (25), devido ao calor extremo em nível de calor 5, no município do Rio, liminar que determina à concessionária Light o restabelecimento do fornecimento de energia elétrica em até 24 horas. A decisão é resultado de uma ação civil pública ajuizada pelo Núcleo de Defesa dos Direitos Humanos (Nudedh) da DPRJ, no Plantão Judiciário do Tribunal de Justiça. Notícias relacionadas: Ondas de calor são desastres silenciosos, alerta pesqui <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713442&o=rss\" alt=\"Justiça manda restabelecer energia a consumidores no Rio\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713442&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Capital paulista tem Natal mais quente desde 1943",
       "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943",
       "pub_date": "Sat, 26 Dec 2026 09:24:00 -0300",
@@ -1200,36 +1247,6 @@
       ]
     },
     {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
-      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
-      "pub_date": "Fri, 25 Dec 2026 12:26:00 -0300",
-      "description": "Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma distribuição de arroz no Natal. O porta-voz da polícia do estado de Cross River, Sunday Akata, disse que os policiais visitaram hospitais para verificar o número de mortos, que incluiu 15 mulheres e quatro homens, sendo um deles menor de idade. Notícias relacionadas: EUA e China este <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713416&o=rss\" alt=\"Nigéria: tumulto mata 19 após boato sobre distribuição de comida\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713416&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
-      "pub_date": "Fri, 25 Dec 2026 12:18:00 -0300",
-      "description": "Levantamento da Fiocruz, feito com base em dados da plataforma Gisaid até 20 de dezembro, mostrou que a linhagem PJ.2.1 do vírus Sars-CoV-2 (transmissor da covid-19) já se espalhou para todas as regiões do país. A variante, que chegou ao Brasil no final de agosto, está presente em 17 unidades da federação, incluindo todos os estados das regiões Sul, Sudeste e Centro-Oeste, Distrito Federal, Bahia, Sergipe, Paraíba, Pernambuco, Ceará e Rondônia. Notícias relacionadas: Anvisa manda recolher alveja <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713415&o=rss\" alt=\"Covid-19: nova variante já se espalhou para todas as regiões do Brasil\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713415&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
       "source": "WTO (세계무역기구)",
       "source_type": "official_statement",
       "title": "Panel to review additional duties imposed by the United States on products from Brazil",
@@ -1327,10 +1344,43 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 14:30:37 +0000",
+      "description": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "US_Mexico_Migration",
+        "North_Korea_Nuclear"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "What’s happening along the Sudan-Ethiopia border?",
       "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
       "pub_date": "Sat, 26 Dec 2026 09:48:32 +0000",
       "description": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "US_Mexico_Migration",
+        "Sudan_Conflict",
+        "Ethiopia_Crisis"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Sudan says Ethiopia ‘aggression’ through RSF is a ‘declaration of war’",
+      "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 07:55:15 +0000",
+      "description": "Ethiopia denies involvement in the war as fighting continues near the Al-Qallabat border crossing in eastern Sudan.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1660,15 +1710,16 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+      "title": "Sudan says Ethiopia ‘aggression’ through RSF is a ‘declaration of war’",
       "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
       "pub_date": "Sat, 26 Dec 2026 07:55:15 +0000",
-      "description": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
+      "description": "Ethiopia denies involvement in the war as fighting continues near the Al-Qallabat border crossing in eastern Sudan.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
+        "US_Mexico_Migration",
         "Sudan_Conflict",
         "Ethiopia_Crisis"
       ]
