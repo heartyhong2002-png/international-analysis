@@ -94,6 +94,7 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 
 | Status | Owner | Area | Files | Task | Last Updated |
 | --- | --- | --- | --- | --- | --- |
+| done | ANTIGRAVITY | preprocessing / nlp-libs-and-minhash-lsh | `scripts/automation/preprocess_signals.py`, `data/automation/*` 6종, `AGENT_SYNC.md` | 전처리 규칙 보강(`who` 공식출처 fallback·중화권 바이라인/행위자/타겟·공시/법안/통항급감 액션, Std `who` 미상 40.4%→19.3%, HP `MONITORING` 63.0%→40.2%) + optional NLP 라이브러리 4종(`ftfy`·`rapidfuzz`·`lingua`·`dateparser`) 연동(ISO-8601 파싱 100%) + `datasketch` MinHash LSH·해협 인덱스 연동(Std 비교 연산 97.9%·HP 89.6% 절감). 1,381건 → Std 619(T1 77/T2 78)·HP 95(T1 31/T2 64), `--self-test` 통과 | 2026-12-26 |
 | done | ANTIGRAVITY | automation / always-on-ews-phase1 | `.github/workflows/daily_ews_batch.yml`, `scripts/automation/record_daily_ews_metrics.py`, `docs/handoff/ALWAYS_ON_EWS_AUTOMATION_HANDOFF_20261226.md`, `AGENT_SYNC.md` | 노트북 미가동(Always-On) 1단계 구축: GitHub Actions(07:30 KST) 전처리 브릿지+일별 분모 지표 append-only 기록기(`N=0`=`측정 대기`, 경보 피로도 50% 플래그)+선택 `DISCORD_WEBHOOK_URL` 알림 추가, `py_compile`·`--dry-run` 통과(현 스냅샷 `pending 4/7=57.1%`, `WARNING_HIGH_PENDING_RATIO`). 세션 1/2/2-1/4/5/6/8/10별 인수인계서 작성 완료 (커밋·푸시 승인 대기) | 2026-12-26 |
 | done | Kimi Code (세션 2 수집·파이프라인) | collection / cn-hk-tw-rss-expansion | `scripts/collection/fetch_signal_gap_rss.py`, `config/source_registry/{local_media_feeds,government_sources}.yaml`, `data/signal_gap/*`, `docs/current/DATA_COLLECTION_GUIDE.md` | 중국·홍콩·대만 신규 공개 RSS 18종 등록·선택 수집(54건, 18/18 SUCCESS) 및 기존 70종+신규 18종 통합 재수집(873건, 88/88 SUCCESS) 완료. `--source-id`/`--with-source-id`/`--limit`/`--dry-run` 추가, 신규 소스는 기본 파이프라인 자동 추가 없음 | 2026-12-21 |
 | done | ANTIGRAVITY | db / mysql-to-docker-pg-and-supabase-backup | `scripts/db/backup_postgres_to_supabase.py`, `AGENT_SYNC.md` | MySQL(13,461건)→Docker PostgreSQL 16+`pgvector 0.8.0`(39테이블·15,869건) 이관·신규 8종 적재 완료. Supabase(`hlyfkgfqwnrxzjkcjiyv`, PG 17+`pgvector 0.8.2`) 전용 격리 스키마 `intl_analysis` 구축(권한 회수·RLS·`security_invoker`·`search_path` 고정) 및 전체 39테이블(15,869건, 불일치 0건)·14뷰(14/14 `[OK]`) 백업·검증 완료 | 2026-12-21 |
@@ -185,6 +186,15 @@ Cursor / ANTIGRAVITY / 로컬 터미널이 **같은 폴더**(Desktop Junction �
 | done | ANTIGRAVITY | integration / notion-radar-live | `scripts/notion/push_radar_signal.py`, `.env` | 신규 생성된 실시간 글로벌 이상 징후 레이더 DB 스키마 주입 및 실시간 신호 전송 연동 완료 | 2026-10-29 |
 
 Status 값은 `open`, `in-progress`, `review-needed`, `done`, `blocked` 중 하나를 쓴다.
+
+2026-12-26 [ANTIGRAVITY / preprocessing · 규칙 보강 + optional NLP 라이브러리 + MinHash LSH 연동 Handoff]
+- 한 일:
+  1. 실측 감사 기반 규칙 보강(`OFFICIAL_SOURCE_ACTOR_FALLBACKS`, 중화권 간체/번체 바이라인·행위자·타겟, `iranian`/`القوات المسلحة`/동맹국 행위자, 신규 액션 `CORPORATE_FILING_DISCLOSURE`·`LEGISLATION_OR_BILL_ACTION`·`MARITIME_TRAFFIC_DROP`). 동일 1,385건 기준 Standard `who` 미상률 40.4%→19.3%, High-Purity `MONITORING_OR_GENERAL_EVENT` 63.0%→40.2% 개선.
+  2. `.venv`(Python 3.13)에 `ftfy 6.3.1`, `rapidfuzz 4.0.1`, `lingua-language-detector 2.2.0`, `datasketch 2.1.0`, `dateparser 1.5.1`, `pytest 9.2.0` 설치 후 optional import(미설치 환경 fallback)로 연동. ISO-8601 `when` 파싱률 100%(607/607, 87/87), 라틴 언어 감지 정밀화 확인.
+  3. `datasketch` 기반 `MinHash(num_perm=64)` + `MinHashLSH(threshold=0.15)` 및 해협 인덱스(`cp_index`) 후보 축소 구현. 실측(1,381건): Standard 5,979 / 279,661 쌍(**97.9% 절감**), High-Purity 1,653 / 15,933 쌍(**89.6% 절감**).
+- 바꾼 파일: `scripts/automation/preprocess_signals.py`, `data/automation/canonical_signals_latest.json`, `data/automation/canonical_signals_high_purity_latest.json`, `data/automation/preprocess_rejects_*.json`, `data/automation/preprocess_summary_*.json`, `AGENT_SYNC.md`.
+- 확인한 것: `py_compile`, `--self-test`(4건→3클러스터) 통과. 1,381건 기준 Standard 619(T1 77/T2 78)·High-Purity 95(T1 31/T2 64), 6대 공급망 전원 포착 유지.
+- 참고: 전체 소요 시간(6m40s) 병목은 클러스터링 루프가 아니라 기사별 `lingua`/`dateparser` 호출이므로, 필요 시 캐싱·경량화 가능. 타 세션 파일(`pending_blind_review_stage1.csv`, `공부용/`, `prof_kang_project/reports/`, `조기경보기/`, `준기에게.md`)은 비접촉.
 
 2026-12-21 [Kimi Code / 세션 2 수집·파이프라인 · 중국·홍콩·대만 RSS 18종 확장 Handoff (커밋·push 완료: `176ff72` 소스/기능, `cb4beac` 데이터 갱신)]
 - 한 일: ① 신화사 EN/中 5종 → ② RTHK Greater China + 홍콩 정부 공보 중/EN → ③ HKFP + 端傳媒 → ④ SCMP 중국/홍콩/경제 → ⑤ 자유時報 정치/국제 + ETtoday + 뉴톡 + 공視 순으로 18개 공개 RSS를 registry에 등록하고 개별 드라이런·실수집·영수증 검증. 신화사는 관영 서사, 홍콩 정부 공보는 `official_statement`로 분리. ②~⑤의 언론 11종과 신화사 5종(총 16종)은 `local_media_feeds.yaml`, 공보 2종은 `government_sources.yaml`에 등록.

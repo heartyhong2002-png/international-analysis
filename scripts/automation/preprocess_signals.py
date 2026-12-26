@@ -35,6 +35,44 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set, Tuple
 
+# 선택적 고성능 NLP 라이브러리 (미설치 환경—예: S20 Termux—에서는 기존 내장 로직으로 자동 fallback)
+try:
+    import ftfy as _ftfy  # type: ignore
+except ImportError:
+    _ftfy = None
+
+try:
+    from rapidfuzz import fuzz as _rf_fuzz  # type: ignore
+except ImportError:
+    _rf_fuzz = None
+
+try:
+    import dateparser as _dateparser  # type: ignore
+except ImportError:
+    _dateparser = None
+
+try:
+    from datasketch import MinHash as _MinHash, MinHashLSH as _MinHashLSH  # type: ignore
+except ImportError:
+    _MinHash = None
+    _MinHashLSH = None
+
+_LINGUA_DETECTOR = None
+try:
+    from lingua import Language as _LinguaLang, LanguageDetectorBuilder as _LinguaBuilder  # type: ignore
+
+    _LINGUA_LANG_MAP = {
+        _LinguaLang.ENGLISH: ("en", "English"),
+        _LinguaLang.PORTUGUESE: ("pt", "Portuguese"),
+        _LinguaLang.SPANISH: ("es", "Spanish"),
+        _LinguaLang.FRENCH: ("fr", "French"),
+        _LinguaLang.GERMAN: ("de", "German"),
+    }
+    _LINGUA_DETECTOR = _LinguaBuilder.from_languages(*_LINGUA_LANG_MAP.keys()).build()
+except Exception:
+    _LINGUA_DETECTOR = None
+    _LINGUA_LANG_MAP = {}
+
 if sys.platform == "win32":
     try:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -462,16 +500,19 @@ _PUBLISHER_BYLINE_RE = re.compile(
     r"Wall Street Journal|WSJ|New York Times|NYT|Washington Post|Al Jazeera|"
     r"IRNA|Tehran Times|Middle East Eye|TASS|RIA Novosti|"
     r"연합뉴스|조선일보|중앙일보|동아일보|한겨레|매일경제|한국경제|"
+    r"自由財經|鉅亨網|工商時報|MoneyDJ理財網|CMoney投資網誌|聯合報|联合早报|udn|風傳媒|商傳媒|"
     r"[A-Z][A-Za-z0-9.&'\s]{1,28}"
     r")\s*$"
 )
 
 
 def clean_text_fine(text: str, *, is_title: bool = False) -> str:
-    """HTML 제거, 제어문자/방향마크·URL 잔여물·선행 장식기호·언론사 바이라인까지 세밀하게 정제합니다."""
+    """HTML 제거, 모지바케 복구(ftfy)·제어문자/방향마크·URL 잔여물·선행 장식기호·언론사 바이라인까지 세밀하게 정제합니다."""
     if not text:
         return ""
     cleaned = strip_html_tags(text)
+    if _ftfy is not None:
+        cleaned = _ftfy.fix_text(cleaned)
     cleaned = _INVISIBLE_CONTROL_RE.sub("", cleaned)
     cleaned = _URL_IN_TEXT_RE.sub(" ", cleaned)
     cleaned = re.sub(r"\s+", " ", cleaned).strip()
@@ -1182,7 +1223,20 @@ def detect_language_detailed(text: str) -> Dict[str, Any]:
                 "confidence": max(0.6, confidence),
             }
 
-    # 2. Latin scripts check
+    # 2. Latin scripts check (lingua 우선, 미설치 시 기능어 밀도 fallback)
+    if _LINGUA_DETECTOR is not None and len(t) >= 12:
+        try:
+            detected = _LINGUA_DETECTOR.detect_language_of(t)
+            if detected in _LINGUA_LANG_MAP:
+                l_code, l_name = _LINGUA_LANG_MAP[detected]
+                return {
+                    "language_code": l_code,
+                    "language_name": l_name,
+                    "confidence": 0.90,
+                }
+        except Exception:
+            pass
+
     t_lower = t.lower()
     scores = {}
     for code, (pat, name) in LATIN_STOPWORDS.items():
@@ -1204,20 +1258,27 @@ def detect_language_detailed(text: str) -> Dict[str, Any]:
 
 
 ACTOR_RULES = [
-    (r"\b(irgc|iranian (navy|military|army|forces)|iran|tehran)\b|이란|혁명수비대|طهران|حرس ثوري|سپاه پاسداران|ایران|نیروی دریایی سپاه", "IRAN_MILITARY_OR_GOV", "이란 혁명수비대 / 정부 (IRGC / Iran)"),
-    (r"\b(houthi|ansarallah|yahya saree|yemen armed forces)\b|후티|안사룰라|الحوثي|أنصار الله", "HOUTHI_YEMEN", "예멘 후티 반군 (Houthi / Ansarallah)"),
+    (r"\b(irgc|iranian|iran|tehran)\b|이란|혁명수비대|طهران|حرس ثوري|سپاه پاسداران|ایران|نیروی دریایی سپاه", "IRAN_MILITARY_OR_GOV", "이란 혁명수비대 / 정부 (IRGC / Iran)"),
+    (r"\b(houthi|ansarallah|yahya saree|yemen armed forces)\b|후티|안사룰라|الحوثي|أنصار الله|القوات المسلحة", "HOUTHI_YEMEN", "예멘 후티 반군 (Houthi / Ansarallah)"),
     (r"\b(idf|israeli (military|forces|army|air force)|israel|netanyahu|uae|emirates)\b|이스라엘|네타냐후|إسرائيل|아랍에미리트", "ISRAEL_OR_MIDEAST_GOV", "이스라엘 / 중동 당국 (Israel / Mideast Authority)"),
-    (r"\b(us|u\.s\.|usa|united states|us navy|pentagon|white house|biden|trump|department of commerce|bis|ofac)\b|미국|미군|백악관|미 상무부|재무부|워싱턴|펜타곤|сша|трамп|американ", "US_GOV_OR_MILITARY", "미국 정부 / 군 (US Gov / Military)"),
+    (r"\b(us|u\.s\.|usa|united states|us navy|pentagon|white house|biden|trump|department of commerce|bis|ofac|congress|senate|house of representatives)\b|미국|미군|백악관|미 상무부|재무부|워싱턴|펜타곤|сша|трамп|американ|美參院|美國國會|美国国会|美參議院|美眾院", "US_GOV_OR_MILITARY", "미국 정부 / 군 (US Gov / Military)"),
     (r"\b(russian (military|forces|navy|army)|kremlin|putin|moscow|mod russia|russia|gazprom|rosneft)\b|러시아|크렘린|푸틴|러시아 국방부|минобороны рф|вс рф|росси|путин|кремл", "RUSSIA_MILITARY_OR_GOV", "러시아 정부 / 군 (Russia Gov / Military)"),
     (r"\b(ukrainian (armed forces|military)|zelensky|kyiv|afu|ukraine)\b|우크라이나|젤렌스키|키이우|всу|украин", "UKRAINE_GOV_OR_MILITARY", "우크라이나 정부 / 군 (Ukraine Gov / Military)"),
-    (r"\b(pla|chinese (navy|military)|beijing|china)\b|중국군|해방군|중국 해군|인민해방군|중국|中国|北京", "CHINA_PLA_OR_GOV", "중국 인민해방군 / 정부 (China PLA / Gov)"),
-    (r"\b(taiwan (defense ministry|military|navy)|taipei|taiwan)\b|대만 국방부|대만군|타이베이|대만|台灣|台海", "TAIWAN_AUTHORITY", "대만 국방부 / 당국 (Taiwan Authority)"),
-    (r"\b(tsmc|sk hynix|samsung( electronics)?|asml|nvidia|applied materials|lam research|intel|micron|broadcom|amd|qualcomm)\b|삼성전자|sk하이닉스|엔비디아|台積電", "SEMICONDUCTOR_CHIPMAKER", "글로벌 반도체 기업 (Semiconductor Enterprise)"),
+    (r"\b(pla|chinese (navy|military)|beijing|china)\b|중국군|해방군|중국 해군|인민해방군|중국|中国|北京|解放軍|解放军|中方|中共", "CHINA_PLA_OR_GOV", "중국 인민해방군 / 정부 (China PLA / Gov)"),
+    (r"\b(taiwan (defense ministry|military|navy)|taipei|taiwan)\b|대만 국방부|대만군|타이베이|대만|台灣|臺灣|台海|台積電", "TAIWAN_AUTHORITY", "대만 국방부 / 당국 (Taiwan Authority)"),
+    (r"\b(tsmc|sk hynix|samsung( electronics)?|asml|nvidia|applied materials|lam research|intel|micron|broadcom|amd|qualcomm)\b|삼성전자|sk하이닉스|엔비디아|台積電|博通|萊迪思", "SEMICONDUCTOR_CHIPMAKER", "글로벌 반도체 기업 (Semiconductor Enterprise)"),
     (r"\b(petrobras|lula|brasil|brazil|governo|ministério da fazenda)\b|브라질|룰라|페트로브라스", "BRAZIL_GOV_OR_ENERGY", "브라질 정부 / 에너지 국영기업 (Brazil Gov / Petrobras)"),
-    (r"\b(saudi aramco|aramco|adnoc|qatarenergy|opec|opec\+|iea|panama canal authority|suez canal authority|eu|european union|european commission|imf|wto)\b|유럽연합|석유수출국기구|파나마 운하청|수에즈 운하청", "ENERGY_OR_MULTILATERAL_ORG", "글로벌 에너지·운하청 / 국제기구 (Energy / Multilateral Org)"),
-    (r"\b(csis|rand|brookings|chatham house|iiss|sipri|bruegel|kiep|kiet)\b|싱크탱크|전략국제문제연구소", "THINK_TANK_OR_RESEARCH", "글로벌 싱크탱크 / 연구기관 (Think Tank / Policy Research)"),
-    (r"\b(산업통상자원부|외교부|국방부|기획재정부|한국은행|meti|경산성|경제산업성)\b", "ALLIED_GOV_OR_MINISTRY", "한국·일본 정부 부처 (KR/JP Ministry)"),
+    (r"\b(saudi aramco|aramco|adnoc|qatarenergy|opec|opec\+|iea|panama canal authority|suez canal authority|eu|european union|european commission|imf|wto|united nations)\b|유럽연합|석유수출국기구|파나마 운하청|수에즈 운하청|유엔|세계무역기구", "ENERGY_OR_MULTILATERAL_ORG", "글로벌 에너지·운하청 / 국제기구 (Energy / Multilateral Org)"),
+    (r"\b(csis|rand|brookings|chatham house|iiss|sipri|bruegel|kiep|kiet)\b|싱크탱크|전략국제문제연구소|韓智庫", "THINK_TANK_OR_RESEARCH", "글로벌 싱크탱크 / 연구기관 (Think Tank / Policy Research)"),
+    (r"\b(south korea|komir|norway|united kingdom|uk gov|japan)\b|산업통상자원부|외교부|국방부|기획재정부|한국은행|meti|경산성|경제산업성|한국 정부|노르웨이", "ALLIED_GOV_OR_MINISTRY", "동맹국·주요국 정부 부처 (Allied Gov / Ministry)"),
     (r"\b(maersk|frontline|zim|cosco|hapag-lloyd|msc|cma cgm)\b|머스크|프론트라인", "SHIPPING_CARRIER", "글로벌 해운사 (Shipping Carrier)"),
+]
+
+OFFICIAL_SOURCE_ACTOR_FALLBACKS = [
+    (r"congress\.gov|govinfo\.gov|executive office of the president|white house|federal register", "US_GOV_OR_MILITARY", "미국 정부 / 의회 공식 문서 (US Gov / Congress)"),
+    (r"un news|유엔 공식|wto|세계무역기구", "ENERGY_OR_MULTILATERAL_ORG", "국제기구 공식 발표 (Multilateral Org)"),
+    (r"한국 외교부|영국 fcdo|fcdo|산업통상자원부", "ALLIED_GOV_OR_MINISTRY", "동맹국·주요국 정부 부처 (Allied Gov / Ministry)"),
+    (r"@army21ye", "HOUTHI_YEMEN", "예멘 후티 반군 (Houthi / Ansarallah)"),
 ]
 
 ACTION_RULES = [
@@ -1225,12 +1286,15 @@ ACTION_RULES = [
     (r"\b(reopen|reopens|reopened|cleanup|clean-up|recovered|restored|resumed|repaired)\b|재개장|복구|정화|정상화|통항 재개", "RECOVERY_OR_REOPENING", "사고 수습 / 운영 정상화 (Recovery / Reopening)"),
     (r"\b(struck|strike|strikes|hit|attack|attacked|attacks|bombed|missile strike|drone attack|airstrike|airstrikes|intercepted|intercept)\b|피격|공습|미사일 공격|드론 공격|격추|ضرب|استهداف|هجوم|قصف|удар|атака", "PHYSICAL_STRIKE", "물리적 공격 / 공습 (Physical Strike / Attack)"),
     (r"\b(exploded|explosion|detonated|mine strike|blew up|on fire|catches fire)\b|폭발|기뢰 피격|화재 발생|انفجار|взрыв|пожар", "EXPLOSION_OR_FIRE", "기뢰 폭발 / 선박 화재 (Explosion / Mine Strike)"),
-    (r"\b(seized|seizure|hijacked|boarded|detained|blockade|blockaded|diverted|rerouted|stopped shipping)\b|나포|억류|봉쇄|통항 차단|항로 우회|احتجاز|حصار|задержан|перехват", "SEIZURE_OR_BLOCKADE", "선박 나포 / 통항 봉쇄 (Seizure / Maritime Blockade)"),
+    (r"\b(seized|seizure|hijacked|boarded|detained|blockade|blockaded|diverted|rerouted|stopped shipping)\b|나포|억류|봉쇄|통항 차단|항로 우회|封鎖|封锁|停擺|停摆|احتجاز|حصار|задержан|перехват", "SEIZURE_OR_BLOCKADE", "선박 나포 / 통항 봉쇄 (Seizure / Maritime Blockade)"),
+    (r"\b(down\s+\d+%|below baseline|fell further|ships/day|tanker traffic.*down|transits?.*fell)\b|통항량 급감|운항 감소", "MARITIME_TRAFFIC_DROP", "해운 통항량 급감 감지 (Maritime Traffic Drop)"),
     (r"\b(drought|el niño|el nino|low water|water level|traffic cuts?|canal cuts?|facing further cuts|typhoon|hurricane)\b|가뭄|저수위|통항 감축|운하 제한|태풍", "CLIMATE_OR_DROUGHT_DISRUPTION", "기후·가뭄 물류 차질 (Climate / Drought Disruption)"),
-    (r"\b(export control|export controls|controls|sanction|sanctions|sanctioned|tariff|tariffs|embargo|blacklist|entity list|countervailing|antidumping|curb)\b|수출통제|제재|관세|엠바고|블랙리스트|규제|عقوبات|санкции|пошлины", "REGULATORY_SANCTION", "수출통제 / 무역제재 (Export Control / Sanctions)"),
+    (r"\b(export control|export controls|controls|sanction|sanctions|sanctioned|tariff|tariffs|embargo|blacklist|entity list|countervailing|antidumping|curb)\b|수출통제|제재|관세|엠바고|블랙리스트|규제|出口管制|出口限制|制裁|關稅|关税|عقوبات|санкции|пошлины", "REGULATORY_SANCTION", "수출통제 / 무역제재 (Export Control / Sanctions)"),
+    (r"\b(form\s*(?:10-q|10-k|8-k|6-k|20-f|s-1)|sec filing|quarterly report|annual report)\b", "CORPORATE_FILING_DISCLOSURE", "기업 공식 공시 / 재무보고 (SEC Filing / Disclosure)"),
+    (r"\b(h\.j\.\s*res|s\.j\.\s*res|joint resolution|act of \d{4}|legislation|senate passes|house passes|passed bill|committee)\b|通過新法|通过.*法案|通過.*法案|법안 통과|결의안", "LEGISLATION_OR_BILL_ACTION", "의회 법안 / 결의안 입법 절차 (Legislation / Bill Action)"),
     (r"\b(subsidy|subsidies|subsídio|tax cut|fiscal package|price cap|prorrogar|pacote)\b|보조금|감세|유류세|재정 지원|가격 상한", "FISCAL_OR_SUBSIDY_POLICY", "보조금 / 재정·가격 정책 (Fiscal / Subsidy Policy)"),
     (r"\b(production shutdown|fab halt|shortage|strike halted|disrupted|supply halt|greve)\b|생산 중단|가동 중단|공급 중단|차질|파업|остановка|сбой", "PRODUCTION_DISRUPTION", "생산 중단 / 공급망 차질 (Production Disruption)"),
-    (r"\b(expands? capacity|amplia capacidade|reshoring|investments?|fab construction|new fab)\b|증설|설비 투자|리쇼어링|공장 건설", "CAPACITY_EXPANSION_OR_INVESTMENT", "생산능력 증설 / 투자 (Capacity Expansion / Investment)"),
+    (r"\b(expands? capacity|amplia capacidade|reshoring|investments?|fab construction|new fab|to secure)\b|증설|설비 투자|리쇼어링|공장 건설|확보", "CAPACITY_EXPANSION_OR_INVESTMENT", "생산능력 증설 / 투자 (Capacity Expansion / Investment)"),
     (r"\b(drill|drills|exercise|exercises|maneuver|maneuvers|war game)\b|군사훈련|기동훈련|실사격|تدريبات|учения", "MILITARY_EXERCISE", "군사 훈련 / 무력 시위 (Military Exercise)"),
     (r"\b(scandal|investigation|corruption|probe|lawsuit|antitrust)\b|스캔들|수사|조사|반독점|부패", "LEGAL_OR_COMPLIANCE_PROBE", "규제 조사 / 법적 리스크 (Regulatory / Compliance Probe)"),
     (r"\b(dialogue|negotiation|talks|ceasefire|truce|agreement|diplomatic|сделка)\b|회담|협상|휴전|외교 대화|합의|مفاوضات|هدنة|переговоры", "DIPLOMATIC_NEGOTIATION", "외교 협상 / 합의 (Diplomatic Negotiation / Deal)"),
@@ -1245,7 +1309,7 @@ TARGET_RULES = [
     (r"\b(port|terminal|harbor|dock|refinery|pipeline|beaches)\b|항만|터미널|정유소|파이프라인|부두|ميناء|مرفأ|порт|нпз", "PORT_ENERGY_INFRA", "항만 / 정유 / 연안 인프라 (Port & Coastal Infra)"),
     (r"\b(platforms?|plataforma|offshore rig|oilfield|gas field)\b|시추선|해상 플랫폼|유전|가스전", "OFFSHORE_ENERGY_PLATFORM", "해상 에너지 플랫폼 / 유전 (Offshore Energy Platform)"),
     (r"\b(diesel|gasoline|jet fuel|refined fuel|oil spill|дизельного топлива)\b|디젤|경유|휘발유|항공유|기름 유출", "REFINED_FUEL_AND_DIESEL", "정제유 / 디젤·연료 (Refined Fuel / Diesel)"),
-    (r"\b(semiconductor|semiconductors|chip|chips|hbm|hbm4|fab|wafer|lithography|euv|gpu)\b|반도체|웨이퍼|팹|노광장비|晶片|полупроводник", "SEMICONDUCTOR_SUPPLY_ASSET", "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)"),
+    (r"\b(semiconductor|semiconductors|chip|chips|hbm|hbm4|fab|wafer|lithography|euv|gpu)\b|반도체|웨이퍼|팹|노광장비|晶片|芯片|半導體|半导体|晶圓|晶圆|光刻|封裝|полупроводник", "SEMICONDUCTOR_SUPPLY_ASSET", "반도체 칩 / 웨이퍼 / 제조장비 (Semiconductor Asset)"),
     (r"\b(rare earth|rare earths|critical minerals|lithium|nickel|cobalt)\b|희토류|리튬|핵심광물|редкоземельные", "CRITICAL_MINERAL_ASSET", "희토류 / 핵심 광물 자원 (Critical Mineral Asset)"),
     (r"\b(battery|ev battery|cathode|anode|precursor|lfp|ncm)\b|이차전지|배터리|양극재|음극재|전구체", "BATTERY_MINERAL_AND_EV_CHAIN", "이차전지 / 배터리 소재 밸류체인 (Battery & EV Chain)"),
     (r"\b(grain|wheat|corn|soybean|fertilizer|urea|potash|ammonia|food security)\b|곡물|소맥|밀|옥수수|대두|비료|식량안보|зерно|пшениц", "GRAIN_AND_FERTILIZER_SUPPLY", "곡물 / 비료 / 식량 공급망 (Grain & Fertilizer)"),
@@ -1333,6 +1397,7 @@ def extract_event_tuple(
     summary: str = "",
     entities: Optional[Dict[str, Any]] = None,
     published_at: str = "",
+    sources: Optional[List[str]] = None,
 ) -> Dict[str, Any]:
     """
     [NLP 정보추출(IE) 기반 5W1H 이벤트 튜플 생성]
@@ -1342,7 +1407,7 @@ def extract_event_tuple(
     blob = f"{title} {summary}".strip()
     blob_lower = blob.lower()
 
-    # 1. Who (Actor)
+    # 1. Who (Actor) — 본문 규칙 우선, 미매칭 시 공식 출처명 기반 fallback
     actor_code = "UNKNOWN_OR_UNSPECIFIED"
     actor_label = "미상 / 민간 다국적 출처 (Unspecified / Multiple Sources)"
     for pat, code, label in ACTOR_RULES:
@@ -1350,6 +1415,13 @@ def extract_event_tuple(
             actor_code = code
             actor_label = label
             break
+    if actor_code == "UNKNOWN_OR_UNSPECIFIED" and sources:
+        src_blob = " ".join(str(s) for s in sources).lower()
+        for pat, code, label in OFFICIAL_SOURCE_ACTOR_FALLBACKS:
+            if re.search(pat, src_blob, re.IGNORECASE):
+                actor_code = code
+                actor_label = label
+                break
 
     # 2. Action (Predicate)
     action_code = "MONITORING_OR_GENERAL_EVENT"
@@ -1418,15 +1490,15 @@ def extract_event_tuple(
     ):
         threat_severity = "CRITICAL_DISRUPTION"
         threat_desc = "🚨 치명적 물리 공격 (실제 해운/에너지 인프라 파괴·피격)"
-    elif action_code in ("PHYSICAL_STRIKE", "EXPLOSION_OR_FIRE", "SEIZURE_OR_BLOCKADE"):
+    elif action_code in ("PHYSICAL_STRIKE", "EXPLOSION_OR_FIRE", "SEIZURE_OR_BLOCKADE", "MARITIME_TRAFFIC_DROP"):
         threat_severity = "HIGH_DISRUPTION"
-        threat_desc = "⚠️ 고위험 교전·나포·봉쇄 (해상 통항 및 공급망 심각한 지연)"
+        threat_desc = "⚠️ 고위험 교전·나포·봉쇄·통항 급감 (해상 통항 및 공급망 심각한 지연)"
     elif action_code in ("REGULATORY_SANCTION", "PRODUCTION_DISRUPTION", "CLIMATE_OR_DROUGHT_DISRUPTION"):
         threat_severity = "HIGH_REGULATORY_DISRUPTION"
         threat_desc = "📋 구조적 공급망 타격 (수출통제·생산중단·운하 통항 감축)"
-    elif action_code in ("MILITARY_EXERCISE", "LEGAL_OR_COMPLIANCE_PROBE", "FISCAL_OR_SUBSIDY_POLICY"):
+    elif action_code in ("MILITARY_EXERCISE", "LEGAL_OR_COMPLIANCE_PROBE", "FISCAL_OR_SUBSIDY_POLICY", "LEGISLATION_OR_BILL_ACTION"):
         threat_severity = "ELEVATED_TENSION"
-        threat_desc = "⚡ 긴장 고조 / 정책·규제 변동 (무력시위·보조금·법적리스크)"
+        threat_desc = "⚡ 긴장 고조 / 정책·입법·규제 변동 (무력시위·법안·보조금·법적리스크)"
     elif action_code in ("DIPLOMATIC_NEGOTIATION", "RECOVERY_OR_REOPENING", "CAPACITY_EXPANSION_OR_INVESTMENT"):
         threat_severity = "MONITORING_DEESCALATION"
         threat_desc = "🕊️ 긴장 완화 / 복구·증설 (외교 합의·통항 재개·설비 투자)"
@@ -1542,6 +1614,16 @@ def _parse_timestamp_utc(ts_str: str) -> Optional[datetime]:
             return datetime.strptime(s, fmt).replace(tzinfo=timezone.utc)
         except Exception:
             continue
+    if _dateparser is not None:
+        try:
+            dt = _dateparser.parse(
+                s,
+                settings={"TIMEZONE": "UTC", "RETURN_AS_TIMEZONE_AWARE": True, "PREFER_DATES_FROM": "past"},
+            )
+            if dt is not None:
+                return dt.astimezone(timezone.utc)
+        except Exception:
+            pass
     return None
 
 
@@ -1572,6 +1654,41 @@ def _score_headline_quality(title: str, url: str = "", source: str = "") -> floa
     return score
 
 
+def _build_minhash(tokens: Set[str], num_perm: int = 64) -> Any:
+    """토큰 집합으로 MinHash 서명을 생성합니다 (datasketch 미설치 시 None)."""
+    if _MinHash is None or not tokens:
+        return None
+    mh = _MinHash(num_perm=num_perm)
+    for tok in tokens:
+        mh.update(tok.encode("utf-8", errors="ignore"))
+    return mh
+
+
+def _dedupe_candidate_indices(
+    tokens: Set[str],
+    art_cps: Set[str],
+    lsh_index: Any,
+    cp_index: Dict[str, Set[int]],
+    num_clusters: int,
+    num_perm: int = 64,
+    lsh_min_clusters: int = 40,
+) -> Tuple[List[int], Any]:
+    """LSH 근접 후보 + 동일 해협 인덱스를 결합해 정밀 비교 대상 클러스터 인덱스를 반환합니다."""
+    mh = _build_minhash(tokens, num_perm=num_perm) if lsh_index is not None else None
+    if lsh_index is None or mh is None or num_clusters < lsh_min_clusters:
+        return list(range(num_clusters)), mh
+    cand: Set[int] = set()
+    for key in lsh_index.query(mh):
+        # key format: "c{idx}_r{rev}"
+        try:
+            cand.add(int(key.split("_", 1)[0][1:]))
+        except Exception:
+            continue
+    for cp in art_cps:
+        cand.update(cp_index.get(cp, ()))
+    return sorted(cand), mh
+
+
 def deduplicate_and_cluster(
     articles: List[Dict[str, Any]],
     similarity_threshold: float = 0.25,
@@ -1582,11 +1699,21 @@ def deduplicate_and_cluster(
     """
     동일 사건에 대한 다국어 중복 보도를 대표 사건 1건으로 클러스터링하고
     sources=[...], source_types=[...], observed_lanes=[...], purity_tier를 누적합니다.
+    datasketch 설치 시 MinHash LSH + 해협 인덱스로 대규모 비교 후보를 축소합니다.
     """
     if not articles:
         return []
 
     clusters: List[Dict[str, Any]] = []
+    lsh_num_perm = 64
+    lsh_index = (
+        _MinHashLSH(threshold=0.15, num_perm=lsh_num_perm)
+        if _MinHashLSH is not None and _MinHash is not None
+        else None
+    )
+    cp_index: Dict[str, Set[int]] = {}
+    pairs_checked = 0
+    pairs_full = 0
 
     for art in articles:
         title = (art.get("title") or "").strip()
@@ -1629,14 +1756,31 @@ def deduplicate_and_cluster(
         art_dt = _parse_timestamp_utc(str(pub_raw))
 
         matched_cluster = None
+        matched_idx = -1
         best_sim = 0.0
 
-        for c in clusters:
+        cand_indices, art_mh = _dedupe_candidate_indices(
+            tokens,
+            art_cps,
+            lsh_index,
+            cp_index,
+            len(clusters),
+            num_perm=lsh_num_perm,
+        )
+        pairs_full += len(clusters)
+        pairs_checked += len(cand_indices)
+
+        for c_idx in cand_indices:
+            c = clusters[c_idx]
             # 서로 다른 구체적 해협(예: 호르무즈 vs 홍해)에 대한 단독 사건은 절대 병합하지 않음
             if art_cps and c["chokepoints_set"] and not (art_cps & c["chokepoints_set"]):
                 continue
 
             core_sim = jaccard_similarity(tokens, c["core_token_set"])
+            if _rf_fuzz is not None and core_sim < 0.80:
+                fuzzy_ratio = _rf_fuzz.token_sort_ratio(title.lower(), c["representative_title"].lower()) / 100.0
+                if fuzzy_ratio >= 0.86:
+                    core_sim = max(core_sim, fuzzy_ratio)
             effective_window = max_time_window_hours * 5.0 if core_sim >= 0.80 else max_time_window_hours
             if not _within_time_window(art_dt, c["published_dt"], max_hours=effective_window):
                 continue
@@ -1662,14 +1806,18 @@ def deduplicate_and_cluster(
             if effective_sim >= similarity_threshold and effective_sim > best_sim:
                 best_sim = effective_sim
                 matched_cluster = c
+                matched_idx = c_idx
 
         hq_score = _score_headline_quality(title, url, source_name)
 
-        if matched_cluster:
+        if matched_cluster is not None:
             matched_cluster["articles"].append(art)
             matched_cluster["cluster_size"] += 1
             matched_cluster["token_set"].update(tokens)
+            new_cps = art_cps - matched_cluster["chokepoints_set"]
             matched_cluster["chokepoints_set"].update(art_cps)
+            for cp in new_cps:
+                cp_index.setdefault(cp, set()).add(matched_idx)
             matched_cluster["supply_set"].update(art_supplies)
             matched_cluster["hotspot_set"].update(art_spots)
             matched_cluster["event_set"].update(art_events)
@@ -1684,7 +1832,14 @@ def deduplicate_and_cluster(
                 matched_cluster["representative_title"] = title
                 matched_cluster["core_token_set"] = set(tokens)
                 matched_cluster["url"] = url or matched_cluster["url"]
+                matched_cluster["_lsh_rev"] = matched_cluster.get("_lsh_rev", 0) + 1
+                if lsh_index is not None and art_mh is not None:
+                    try:
+                        lsh_index.insert(f"c{matched_idx}_r{matched_cluster['_lsh_rev']}", art_mh)
+                    except ValueError:
+                        pass
         else:
+            new_idx = len(clusters)
             clusters.append({
                 "representative_title": title,
                 "best_hq_score": hq_score,
@@ -1702,7 +1857,22 @@ def deduplicate_and_cluster(
                 "source_types": [source_type] if source_type else [],
                 "observed_lanes": [lane] if lane else [],
                 "articles": [art],
+                "_lsh_rev": 0,
             })
+            for cp in art_cps:
+                cp_index.setdefault(cp, set()).add(new_idx)
+            if lsh_index is not None and art_mh is not None:
+                try:
+                    lsh_index.insert(f"c{new_idx}_r0", art_mh)
+                except ValueError:
+                    pass
+
+    if lsh_index is not None and pairs_full > 0:
+        saved_pct = (1.0 - (pairs_checked / pairs_full)) * 100.0
+        print(
+            f"  [MinHash LSH] 후보 비교 축소: {pairs_checked:,} / {pairs_full:,} 쌍 "
+            f"({saved_pct:.1f}% 연산 절감)"
+        )
 
     now_iso = datetime.now(timezone.utc).isoformat()
     results: List[Dict[str, Any]] = []
@@ -1774,6 +1944,7 @@ def deduplicate_and_cluster(
             combined_text,
             entities,
             published_at=str(c.get("published_at", "")),
+            sources=c.get("sources"),
         )
 
         results.append({
