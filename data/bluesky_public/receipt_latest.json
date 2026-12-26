@@ -3,10 +3,10 @@
   "source_id": "bluesky_public_search",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-24T05:50:44.862365+00:00",
-  "total_unique_posts": 66,
-  "posts_with_images_or_video": 10,
-  "posts_with_external_cards": 48,
+  "observed_at": "2026-12-26T11:20:06.993208+00:00",
+  "total_unique_posts": 67,
+  "posts_with_images_or_video": 16,
+  "posts_with_external_cards": 44,
   "queries_executed": 11,
   "alert_level_set": false,
   "verification_state_set": false,
@@ -44,8 +44,8 @@
       "query": "Malacca Strait shipping tanker",
       "http_status": 200,
       "parse_status": "SUCCESS",
-      "items_fetched": 4,
-      "media_items_fetched": 4
+      "items_fetched": 5,
+      "media_items_fetched": 5
     },
     {
       "query": "US export control tariff China semiconductor",
@@ -66,14 +66,14 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_fetched": 8,
-      "media_items_fetched": 8
+      "media_items_fetched": 7
     },
     {
       "query": "Jensen Huang spy espionage",
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_fetched": 8,
-      "media_items_fetched": 6
+      "media_items_fetched": 7
     },
     {
       "query": "US election semiconductor tariff",
@@ -87,7 +87,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_fetched": 8,
-      "media_items_fetched": 7
+      "media_items_fetched": 8
     }
   ],
   "license_access_note": "Public Bluesky AT Protocol searchPosts API (no auth required). 0-byte multimodal metadata only. Online information-environment signal only, never ground truth."
