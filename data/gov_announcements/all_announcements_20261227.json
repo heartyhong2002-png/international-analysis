@@ -1914,6 +1914,36 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
+    "title": "Can the US block China’s access to AI chips?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+    "pub_date": "Sat, 26 Dec 2026 19:04:00 +0000",
+    "description": "Trump says he will sign a bill tightening export controls.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+    "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+    "pub_date": "Sat, 26 Dec 2026 18:44:12 +0000",
+    "description": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Ukraine_War",
+      "EU_Russia",
+      "North_Korea_Nuclear"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
     "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
     "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
     "pub_date": "Sat, 26 Dec 2026 17:54:47 +0000",
@@ -2232,36 +2262,6 @@
     "matched_issues": []
   },
   {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "China says US must ‘stop threatening Cuba’",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-    "pub_date": "Sat, 26 Dec 2026 10:24:52 +0000",
-    "description": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "What’s happening along the Sudan-Ethiopia border?",
-    "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-    "pub_date": "Sat, 26 Dec 2026 09:48:32 +0000",
-    "description": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "US_Mexico_Migration",
-      "Sudan_Conflict",
-      "Ethiopia_Crisis"
-    ]
-  },
-  {
     "source": "영국 FCDO (외교·영연방·개발부)",
     "source_type": "official_statement",
     "title": "UK statement in support of Finland",
@@ -2536,6 +2536,21 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+    "pub_date": "Sat, 26 Dec 2026 15:24:00 -0300",
+    "description": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria do caso Master. &gt;&gt;Confira decisão do STF Notícias relacionadas: PGR pede que Fachin reassuma relatoria do caso Master. Mais 57 condenados pelos atos golpistas têm pena reduzida. Na decisã <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713457&o=rss\" alt=\"Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713457&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
     "pub_date": "Sat, 26 Dec 2026 14:51:00 -0300",
@@ -2661,21 +2676,6 @@
     "pub_date": "Sat, 26 Dec 2026 10:02:00 -0300",
     "description": "A Defensoria Pública do Rio de Janeiro (DPRJ) obteve, na sexta-feira (25), devido ao calor extremo em nível de calor 5, no município do Rio, liminar que determina à concessionária Light o restabelecimento do fornecimento de energia elétrica em até 24 horas. A decisão é resultado de uma ação civil pública ajuizada pelo Núcleo de Defesa dos Direitos Humanos (Nudedh) da DPRJ, no Plantão Judiciário do Tribunal de Justiça. Notícias relacionadas: Ondas de calor são desastres silenciosos, alerta pesqui <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713442&o=rss\" alt=\"Justiça manda restabelecer energia a consumidores no Rio\">",
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713442&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Capital paulista tem Natal mais quente desde 1943",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/capital-paulista-registra-natal-mais-quente-desde-1943",
-    "pub_date": "Sat, 26 Dec 2026 09:24:00 -0300",
-    "description": "A capital paulista registrou, nesta sexta-feira (25), a maior temperatura em um dia de Natal desde o início das medições meteorológicas na estação do Mirante de Santana, zona norte da cidade, em 1943. Até às 15h, os termômetros chegaram a 36,6 °C, superando o recorde anterior para a data, de 35,9 °C, registrado na estação em 2025. Os dados são do Centro de Gerenciamento de Emergências (CGE) da Defesa Civil do Estado de São Paulo. Notícias relacionadas: Ondas de calor são desastres silenciosos, a <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713441&o=rss\" alt=\"Capital paulista tem Natal mais quente desde 1943\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713441&o=rss",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,
