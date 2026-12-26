@@ -3,9 +3,9 @@
   "source_id": "us_congress_gov_api",
   "relationship_role": "domestic_us",
   "packet": "A",
-  "observed_at": "2026-12-26T09:13:59.203649+00:00",
-  "total_items_collected": 65,
-  "status": "SUCCESS",
+  "observed_at": "2026-12-26T10:17:47.753551+00:00",
+  "total_items_collected": 30,
+  "status": "PARTIAL",
   "endpoints": [
     {
       "endpoint": "/v3/bill",
@@ -16,10 +16,10 @@
     },
     {
       "endpoint": "/v3/crsreport",
-      "http_status": 200,
-      "status": "SUCCESS",
-      "items": 20,
-      "error": null
+      "http_status": null,
+      "status": "FAILED",
+      "items": 0,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=20)"
     },
     {
       "endpoint": "/v3/hearing",
@@ -30,10 +30,10 @@
     },
     {
       "endpoint": "/v3/committee-report",
-      "http_status": 200,
-      "status": "SUCCESS",
-      "items": 15,
-      "error": null
+      "http_status": null,
+      "status": "FAILED",
+      "items": 0,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='api.congress.gov', port=443): Read timed out. (read timeout=20)"
     }
   ],
   "error": null,
