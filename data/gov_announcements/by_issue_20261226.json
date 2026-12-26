@@ -274,6 +274,21 @@
     {
       "source": "IRNA (이란 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Araghchi hopes ‘common sense will prevail’ in White House",
+      "link": "https://en.irna.ir/news/86359336/Araghchi-hopes-common-sense-will-prevail-in-White-House",
+      "pub_date": "Sat, 26 Dec 2026 09:00:46 GMT",
+      "description": "Tehran, IRNA – Foreign Minister Abbas Araghchi has expressed hope that common sense will eventually prevail in the White House, urging US officials to abandon their policy of economic pressure and sanctions against Iran and adopt a more rational approach. <img src=\"https://img9.irna.ir/d/r2/2026/12/24/4/173322837.jpg\" alt=\"Araghchi hopes ‘common sense will prevail’ in White House\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/24/4/173322837.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Iran Central Bank chief calls for stronger ‘Mir Business Bank’ role in Russia trade",
       "link": "https://en.irna.ir/news/86358777/Iran-Central-Bank-chief-calls-for-stronger-Mir-Business-Bank",
       "pub_date": "Fri, 25 Dec 2026 12:50:18 GMT",
@@ -701,21 +716,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Israeli military officer tells class to shoot four-year-old children",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 01:08:32 +0000",
-      "description": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
@@ -792,6 +792,22 @@
       "matched_issues": [
         "Sudan_Conflict",
         "North_Korea_Nuclear"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+      "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 07:55:15 +0000",
+      "description": "Sudan&#039;s foreign minister calls for immediate international intervention to prevent further escalation.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Sudan_Conflict",
+        "Ethiopia_Crisis"
       ]
     },
     {
@@ -1680,6 +1696,22 @@
       "has_media": false,
       "matched_issues": [
         "US_Mexico_Migration",
+        "Ethiopia_Crisis"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+      "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 07:55:15 +0000",
+      "description": "Sudan&#039;s foreign minister calls for immediate international intervention to prevent further escalation.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Sudan_Conflict",
         "Ethiopia_Crisis"
       ]
     },
