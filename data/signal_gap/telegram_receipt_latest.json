@@ -3,9 +3,9 @@
   "source_id": "telegram_osint_public",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-26T04:55:37.382567+00:00",
+  "observed_at": "2026-12-26T05:59:34.449214+00:00",
   "total_items_collected": 48,
-  "total_media_items_collected": 14,
+  "total_media_items_collected": 15,
   "alert_level_set": false,
   "verification_state_set": false,
   "channels": [
@@ -34,7 +34,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 10,
-      "media_items_collected": 7
+      "media_items_collected": 8
     },
     {
       "region": "Saudi_AlArabiya",

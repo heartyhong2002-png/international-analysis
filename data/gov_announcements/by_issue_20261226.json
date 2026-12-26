@@ -573,21 +573,6 @@
       "matched_issues": [
         "India_Pakistan"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-      "pub_date": "Fri, 25 Dec 2026 19:45:43 +0000",
-      "description": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "India_Pakistan"
-      ]
     }
   ],
   "Israel_Palestine": [
@@ -718,10 +703,10 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Israeli military officer tells class to shoot four-year-old children",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 01:08:32 +0000",
-      "description": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
+      "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 05:01:44 +0000",
+      "description": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -733,10 +718,25 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Israeli strikes leave widespread destruction across Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-      "pub_date": "Fri, 25 Dec 2026 19:15:44 +0000",
-      "description": "Israeli strikes leave widespread destruction across Gaza",
+      "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+      "link": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 04:53:51 +0000",
+      "description": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Israeli military officer tells class to shoot four-year-old children",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 01:08:32 +0000",
+      "description": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -962,6 +962,21 @@
       "matched_issues": [
         "North_Korea_Nuclear"
       ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
+      "link": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 05:32:04 +0000",
+      "description": "Kim Jong Un&#039;s daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "North_Korea_Nuclear"
+      ]
     }
   ],
   "Myanmar_Crisis": [
@@ -1012,21 +1027,6 @@
       "matched_issues": [
         "Ukraine_War",
         "EU_Russia"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "pub_date": "Fri, 25 Dec 2026 20:18:38 +0000",
-      "description": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Ukraine_War"
       ]
     },
     {
@@ -1529,6 +1529,21 @@
       "pub_date": "Wed, 02 Dec 2026 10:43:28 +0000",
       "description": "Marco Rubio, Secretary of State Brussels, Belgium NATO Headquarters Secretary of State Marco Rubio and NATO Secretary General Mark Rutte After Their Meeting Remarks December 2, 2026 SECRETARY GENERAL RUTTE: Well, good morning. I really want to welcome Marco Rubio, Secretary of State, to the NATO building. He’s a great friend of NATO. Let me assure you, Marco, again that the successful summit in The Hague and Ankara when it comes to spending the money in Europe, ramping up defense budgets, rampin <img src=\"https://www.youtube.com/embed/dBe-IWdoMY8?feature=oembed\" alt=\"Secretary of State Marco Rubio and NATO Secretary General Mark Rutte After Their Meeting\">",
       "media_url": "https://www.youtube.com/embed/dBe-IWdoMY8?feature=oembed",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Baltic_Security"
+      ]
+    },
+    {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "In photos: Christmas celebrations in Iran",
+      "link": "https://en.irna.ir/photo/86359112/In-photos-Christmas-celebrations-in-Iran",
+      "pub_date": "Sat, 26 Dec 2026 05:54:27 GMT",
+      "description": "Iran’s Christian community marked the birth of Jesus Christ on Thursday evening, December 24, 2026, with church services and prayers at St. Gregory the Illuminator Armenian Church and the Chaldean Catholic Church of St. Joseph in the capital, Tehran. <img src=\"https://img9.irna.ir/d/r1/2026/12/25/4/173323692.jpg\" alt=\"In photos: Christmas celebrations in Iran\">",
+      "media_url": "https://img9.irna.ir/d/r1/2026/12/25/4/173323692.jpg",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
