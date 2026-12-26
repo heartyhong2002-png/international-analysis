@@ -1,8 +1,11 @@
 ﻿# Agent Sync Board
 
-이 파일은 Codex와 ANTIGRAVITY처럼 여러 AI 도구가 같은 저장소에서 병행 작업할 때 충돌을 줄이기 위한 공유 작업판이다.
+이 파일은 여러 AI 도구가 같은 저장소에서 병행 작업할 때 충돌을 줄이기 위한 **작업 이력 · 핸드오프 원장(append-only) 및 Git 동기화 프로토콜(§A/§B)**이다.
 
-새 AI 세션은 `PROJECT_CONTEXT.md`를 먼저 읽고, 그 다음 이 파일을 읽는다. 긴 개발 이력은 필요할 때만 `project-handoff.md`에서 확인한다.
+> **문서 역할 분리 (2026-12-26~)**:
+> - **`STATUS.md` (저장소 루트)**: 모든 세션이 작업 시작 시 **가장 먼저 읽는 현재 상태 단일 진입점** (세션별 `현재 상태 · 최근 완료 · 다음 할 일` 스냅샷).
+> - **`AGENT_SYNC.md` (이 파일)**: Active Work Board, 상세 핸드오프 로그, `§A`/`§B` 동기화 프로토콜 보관.
+> - 새 AI 세션 진입 순서: `STATUS.md` → `PROJECT_CONTEXT.md` → 필요 시 `AGENT_SYNC.md` (긴 개발 이력은 `project-handoff.md`).
 
 ## Current Project Direction
 
