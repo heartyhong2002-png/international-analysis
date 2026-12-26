@@ -287,21 +287,6 @@
       ]
     },
     {
-      "source": "IRNA (이란 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Iran Central Bank chief calls for stronger ‘Mir Business Bank’ role in Russia trade",
-      "link": "https://en.irna.ir/news/86358777/Iran-Central-Bank-chief-calls-for-stronger-Mir-Business-Bank",
-      "pub_date": "Fri, 25 Dec 2026 12:50:18 GMT",
-      "description": "Moscow, IRNA — The Governor of the Central Bank of Iran (CBI) has visited Mir Business Bank — a Moscow-based subsidiary wholly owned by Bank Melli Iran — calling for an expanded role for the lender in facilitating bilateral trade between Tehran and Moscow. <img src=\"https://img9.irna.ir/d/r2/2026/12/25/4/173323888.jpg\" alt=\"Iran Central Bank chief calls for stronger ‘Mir Business Bank’ role in Russia trade\">",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/25/4/173323888.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "EU_Russia"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE",
@@ -509,6 +494,36 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
+      "matched_issues": [
+        "India_Pakistan"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+      "link": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 11:50:13 +0000",
+      "description": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "India_Pakistan"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "India’s women Gen Z protesters fighting for change",
+      "link": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 11:30:00 +0000",
+      "description": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
       "matched_issues": [
         "India_Pakistan"
       ]
@@ -1588,6 +1603,21 @@
       "matched_issues": [
         "US_Canada_Trade",
         "EU_Russia",
+        "Congo_Minerals"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Ebola death toll surpasses 7,000 in DR Congo",
+      "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 11:35:49 +0000",
+      "description": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
         "Congo_Minerals"
       ]
     },
