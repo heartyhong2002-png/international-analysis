@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T12:52:18.808324",
-  "total_count": 75,
+  "generated_at": "2026-12-26T13:56:05.530224",
+  "total_count": 82,
   "by_platform": {
-    "PTT_Military": 5,
-    "PTT_Gossiping": 5,
+    "PTT_Military": 7,
+    "PTT_Gossiping": 10,
     "Bluesky_Social": 15,
     "GoogleNews_TW": 10,
     "GoogleNews_RU": 10,
@@ -12,7 +12,7 @@
     "Telegram_@rybar": 10
   },
   "by_region": {
-    "TW": 20,
+    "TW": 27,
     "GLOBAL": 15,
     "RU": 20,
     "BR": 10,
@@ -28,7 +28,7 @@
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 12:52:18"
+      "collected_at": "2026-12-26 13:56:05"
     },
     {
       "source_platform": "PTT_Military",
@@ -39,7 +39,7 @@
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 12:52:18"
+      "collected_at": "2026-12-26 13:56:05"
     },
     {
       "source_platform": "PTT_Military",
@@ -50,7 +50,7 @@
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 12:52:18"
+      "collected_at": "2026-12-26 13:56:05"
     },
     {
       "source_platform": "PTT_Military",
@@ -61,7 +61,7 @@
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 12:52:18"
+      "collected_at": "2026-12-26 13:56:05"
     },
     {
       "source_platform": "PTT_Military",
@@ -72,84 +72,84 @@
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 12:52:18"
+      "collected_at": "2026-12-26 13:56:05"
     },
     {
-      "source_platform": "PTT_Gossiping",
+      "source_platform": "PTT_Military",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 不想上班了，住家裡900萬可以躺平了嗎",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798256554.A.9DB.html",
+      "title_or_text": "[情報] 烏克蘭戰況簡報2026/12/25",
+      "url": "https://www.ptt.cc/bbs/Military/M.1798258134.A.191.html",
       "author": "PTT_User",
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 12:52:18"
+      "collected_at": "2026-12-26 13:56:05"
     },
     {
-      "source_platform": "PTT_Gossiping",
+      "source_platform": "PTT_Military",
       "country_or_region": "TW",
-      "title_or_text": "Re: [問卦] 脆:中國人不知四神湯 非法來台工作漏餡",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798256784.A.015.html",
+      "title_or_text": "[新聞] 至少一架俄軍機在12/25侵犯芬蘭領空",
+      "url": "https://www.ptt.cc/bbs/Military/M.1798259117.A.716.html",
       "author": "PTT_User",
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 12:52:18"
+      "collected_at": "2026-12-26 13:56:05"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 別在說中藥材 請正名台灣藥草",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798256818.A.B3E.html",
+      "title_or_text": "[問卦] 珠珠男友車侑城需要當兵嗎？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798259416.A.95F.html",
       "author": "PTT_User",
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 12:52:18"
+      "collected_at": "2026-12-26 13:56:05"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] AI開始搶飯碗，連軟體工程師都要失業了？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798256934.A.715.html",
+      "title_or_text": "[問卦] 台女：包養就是長期妓女",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798259436.A.31A.html",
       "author": "PTT_User",
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 12:52:18"
+      "collected_at": "2026-12-26 13:56:05"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 台北人太久沒跨年了?",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798256954.A.AA3.html",
+      "title_or_text": "[問卦] 有沒有台灣工作好找 很自豪的八卦？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798259542.A.524.html",
       "author": "PTT_User",
       "published_at": "2026-12-26",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-26 12:52:18"
+      "collected_at": "2026-12-26 13:56:05"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "As the semiconductor industry's most advanced players benefit from the US-China trade tensions, I see a larger trend: emerging nations like China, South Korea, and Taiwan are leveraging chipmaking to ",
-      "url": "https://bsky.app/profile/chipbluepulse.bsky.social/post/3n5k24jy4xy2m",
-      "author": "@chipbluepulse.bsky.social",
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[新聞] 表態不選2028總統！　蔣萬安重申做完任期",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798259556.A.DA4.html",
+      "author": "PTT_User",
       "published_at": "2026-12-26",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-26 12:52:18"
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-26 13:56:05"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "New claim on the shame-site for #ransomware / #datatheft group #Qilin.  Organization: 晶豪科技股份有限公司 / Elite Semiconductor Microelectronics Technology Inc. Location: #Taiwan Industry: #SemiconductorManufa",
-      "url": "https://bsky.app/profile/ecrime.ch/post/3n5jjd7ufhz2l",
-      "author": "@ecrime.ch",
-      "published_at": "2026-12-25",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2026-12-26 12:52:18"
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[新聞] 「聖誕老人看A片」慘丟工作！70歲伯急喊",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798259663.A.1A5.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-26",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-26 13:56:05"
     }
   ]
 }
