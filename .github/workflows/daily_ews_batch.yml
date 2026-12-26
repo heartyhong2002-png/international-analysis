@@ -1,0 +1,95 @@
+name: Daily EWS Preprocess & Metrics Batch
+
+# Always-on cloud batch (no laptop / Ollama required).
+# Runs AFTER daily_pipeline.yml (07:00 KST / 22:00 UTC) at 07:30 KST (22:30 UTC).
+# Phase 1: preprocess (standard & high-purity) + append-only denominator log + optional Discord alert.
+# Phase 2 (future): Supabase PG17 ingest via SUPABASE_DB_URL secret (Session 4).
+# Phase 3 (future): GitHub Pages static dashboard publish (Session 5).
+
+on:
+  schedule:
+    # Daily 07:30 KST (UTC 22:30)
+    - cron: '30 22 * * *'
+  workflow_dispatch:
+    inputs:
+      force_log:
+        description: 'Append metrics row even if today (UTC) is already logged'
+        required: false
+        type: boolean
+        default: false
+      send_notify:
+        description: 'Send Discord webhook notification if DISCORD_WEBHOOK_URL secret is configured'
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-ews-batch
+  cancel-in-progress: false
+
+jobs:
+  preprocess-and-metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run preprocessing bridge (standard)
+        run: python scripts/pipeline/bridge_preprocess_lanes.py --purity-mode standard
+
+      - name: Run preprocessing bridge (high-purity)
+        run: python scripts/pipeline/bridge_preprocess_lanes.py --purity-mode high
+
+      - name: Record daily EWS metrics (append-only) & optional Discord alert
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          EXTRA_ARGS=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.force_log }}" = "true" ]; then
+            EXTRA_ARGS="$EXTRA_ARGS --force"
+          fi
+          if [ "${{ github.event_name }}" != "workflow_dispatch" ] || [ "${{ inputs.send_notify }}" = "true" ]; then
+            EXTRA_ARGS="$EXTRA_ARGS --notify"
+          fi
+          python scripts/automation/record_daily_ews_metrics.py $EXTRA_ARGS
+
+      - name: Commit preprocessing & daily metrics artifacts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add \
+            data/automation/canonical_signals_latest.json \
+            data/automation/canonical_signals_high_purity_latest.json \
+            data/automation/preprocess_rejects_latest.json \
+            data/automation/preprocess_rejects_high_purity_latest.json \
+            data/automation/preprocess_summary_latest.json \
+            data/automation/preprocess_summary_high_purity_latest.json \
+            data/validation/daily_ews_metrics_log.csv \
+            || true
+
+          if git diff --staged --quiet; then
+            echo "No new preprocessing or metrics artifacts."
+          else
+            git commit -m "auto: daily EWS preprocess and denominator metrics sync [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi
