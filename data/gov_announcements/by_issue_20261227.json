@@ -302,21 +302,6 @@
       ]
     },
     {
-      "source": "IRNA (이란 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Araghchi hopes ‘common sense will prevail’ in White House",
-      "link": "https://en.irna.ir/news/86359336/Araghchi-hopes-common-sense-will-prevail-in-White-House",
-      "pub_date": "Sat, 26 Dec 2026 09:00:46 GMT",
-      "description": "Tehran, IRNA – Foreign Minister Abbas Araghchi has expressed hope that common sense will eventually prevail in the White House, urging US officials to abandon their policy of economic pressure and sanctions against Iran and adopt a more rational approach. <img src=\"https://img9.irna.ir/d/r2/2026/12/24/4/173322837.jpg\" alt=\"Araghchi hopes ‘common sense will prevail’ in White House\">",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/24/4/173322837.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "EU_Russia"
-      ]
-    },
-    {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
       "title": "Poland and Finland report new Russian military airspace violations",
@@ -529,6 +514,21 @@
         "India_Pakistan",
         "Japan_Korea"
       ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+      "link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+      "pub_date": "Sun, 27 Dec 2026 07:17:03 +0000",
+      "description": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "India_Pakistan"
+      ]
     }
   ],
   "Israel_Palestine": [
@@ -613,6 +613,21 @@
     {
       "source": "IRNA (이란 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "In photos: Iranians hold flag aloft for 300 days and nights",
+      "link": "https://en.irna.ir/photo/86360152/In-photos-Iranians-hold-flag-aloft-for-300-days-and-nights",
+      "pub_date": "Sun, 27 Dec 2026 07:01:41 GMT",
+      "description": "The people have held the Iranian flag high 24/7 for three hundred days without a single interruption. Since the outbreak of the US-Israeli-imposed war on February 28, 2026, the flag of the Islamic Republic of Iran has flown continuously in Valiasr Square in Tehran. <img src=\"https://img9.irna.ir/d/r2/2026/12/27/4/173327067.jpg\" alt=\"In photos: Iranians hold flag aloft for 300 days and nights\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/27/4/173327067.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Hezbollah confirms martyrdom of commander in Israeli strike near Beirut",
       "link": "https://en.irna.ir/news/86360103/Hezbollah-confirms-martyrdom-of-commander-in-Israeli-strike-near",
       "pub_date": "Sun, 27 Dec 2026 05:59:27 GMT",
@@ -636,6 +651,21 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+      "link": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+      "pub_date": "Sun, 27 Dec 2026 06:58:06 +0000",
+      "description": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza&#039;s healthcare.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
       "matched_issues": [
         "Israel_Palestine"
       ]
@@ -842,7 +872,7 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
       "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 02:30:37 +0000",
       "description": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
@@ -1435,7 +1465,7 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
       "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 02:30:37 +0000",
       "description": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
@@ -1447,21 +1477,6 @@
         "US_Mexico_Migration",
         "Sudan_Conflict",
         "Ethiopia_Crisis"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-      "link": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 20:47:28 +0000",
-      "description": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration"
       ]
     },
     {
@@ -1753,7 +1768,7 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
       "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 02:30:37 +0000",
       "description": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
