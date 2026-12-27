@@ -1518,6 +1518,47 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Supporting Iraq’s stability is a foreign policy priority for Iran, says Araghchi",
+    "link": "https://en.irna.ir/news/86360848/Supporting-Iraq-s-stability-is-a-foreign-policy-priority-for",
+    "pub_date": "Sun, 27 Dec 2026 16:51:45 GMT",
+    "description": "Tehran, IRNA – Foreign Minister Abbas Araghchi has reaffirmed Iran's support for a peaceful, secure and stable Iraq, calling the effort to help bring stability to the neighboring Arab country one of Iran’s foreign policy priorities. <img src=\"https://img9.irna.ir/d/r2/2026/12/27/4/173328916.jpg\" alt=\"Supporting Iraq’s stability is a foreign policy priority for Iran, says Araghchi\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/27/4/173328916.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Iran embassy condemns Israeli assassination of Hezbollah commander in Lebanon",
+    "link": "https://en.irna.ir/news/86360785/Iran-embassy-condemns-Israeli-assassination-of-Hezbollah-commander",
+    "pub_date": "Sun, 27 Dec 2026 16:22:39 GMT",
+    "description": "Tehran, IRNA – Iran’s Embassy in Beirut has condemned the assassination of a senior Hezbollah military commander, saying it once again showed that the Israeli regime’s hostile and aggressive approach would remain unchanged regardless of changes in its leadership. <img src=\"https://img9.irna.ir/d/r2/2026/12/27/4/173328877.jpg\" alt=\"Iran embassy condemns Israeli assassination of Hezbollah commander in Lebanon\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/27/4/173328877.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Iran’s top commander says assassinations will not weaken resistance",
+    "link": "https://en.irna.ir/news/86360829/Iran-s-top-commander-says-assassinations-will-not-weaken-resistance",
+    "pub_date": "Sun, 27 Dec 2026 16:20:20 GMT",
+    "description": "Tehran, IRNA – Iran’s Chief of the General Staff of the Armed Forces Major General Ali Abdollahi says the assassination of a senior Hezbollah commander would not weaken the determination of the resistance movement, stressing that developments on the ground demonstrated the resilience of the resistance front. <img src=\"https://img9.irna.ir/d/r2/2026/12/27/4/173328945.jpg\" alt=\"Iran’s top commander says assassinations will not weaken resistance\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/27/4/173328945.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "112 offending vessels damaged east of Strait of Hormuz: Navy commander",
     "link": "https://en.irna.ir/news/86360793/112-offending-vessels-damaged-east-of-Strait-of-Hormuz-Navy",
     "pub_date": "Sun, 27 Dec 2026 15:25:56 GMT",
@@ -1884,45 +1925,81 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Foreign Minister:  Iran’s nuclear policy remains intact",
-    "link": "https://en.irna.ir/news/86359972/Foreign-Minister-Iran-s-nuclear-policy-remains-intact",
-    "pub_date": "Sat, 26 Dec 2026 20:46:26 GMT",
-    "description": "Tehran, IRNA — Iranian Foreign Minister Abbas Araghchi says the country has not changed its nuclear policy and that its ban on the development of nuclear weapons remains unchanged despite the US-Israeli war of aggression. <img src=\"https://img9.irna.ir/d/r2/2026/12/27/4/173326679.jpg\" alt=\"Foreign Minister:  Iran’s nuclear policy remains intact\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/27/4/173326679.jpg",
+    "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+    "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+    "pub_date": "Sun, 27 Dec 2026 17:00:00 +0000",
+    "description": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
+    "matched_issues": [
+      "Ukraine_War",
+      "EU_Russia"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+    "pub_date": "Sun, 27 Dec 2026 16:36:01 +0000",
+    "description": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "EU_Russia"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Gaza’s displaced children share their wishes for 2027",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+    "pub_date": "Sun, 27 Dec 2026 16:31:03 +0000",
+    "description": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
     "matched_issues": [
       "Israel_Palestine"
     ]
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Pezeshkian: Iran-Azerbaijan ties are fraternal and based on long-standing commonalities",
-    "link": "https://en.irna.ir/news/86359907/Pezeshkian-Iran-Azerbaijan-ties-are-fraternal-and-based-on-long-standing",
-    "pub_date": "Sat, 26 Dec 2026 18:03:33 GMT",
-    "description": "Tehran, IRNA — Iranian President Masoud Pezeshkian while emphasizing the deep historical, cultural, linguistic, and kinship ties between Iran and Azerbaijan described the relationship between the two countries as brotherly and rooted in long-standing commonalities. <img src=\"https://img9.irna.ir/d/r2/2026/12/26/4/173326375.jpg\" alt=\"Pezeshkian: Iran-Azerbaijan ties are fraternal and based on long-standing commonalities\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/26/4/173326375.jpg",
+    "title": "Russian attacks kill at least 12 across Ukraine",
+    "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+    "pub_date": "Sun, 27 Dec 2026 16:30:35 +0000",
+    "description": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
-    "matched_issues": []
+    "has_media": false,
+    "matched_issues": [
+      "Ukraine_War",
+      "EU_Russia"
+    ]
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Aref: Enemies humiliated by Iran’s flag at 2028 LA Olympics",
-    "link": "https://en.irna.ir/news/86359863/Aref-Enemies-humiliated-by-Iran-s-flag-at-2028-LA-Olympics",
-    "pub_date": "Sat, 26 Dec 2026 17:33:15 GMT",
-    "description": "Tehran, IRNA –First Vice President Mohammad Reza Aref has said that the sight of Iran’s national flag being raised on US soil during the 2028 Los Angeles Olympics was humiliating for the country’s enemies. <img src=\"https://img9.irna.ir/d/r2/2026/12/26/4/173326301.jpg\" alt=\"Aref: Enemies humiliated by Iran’s flag at 2028 LA Olympics\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/26/4/173326301.jpg",
+    "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+    "pub_date": "Sun, 27 Dec 2026 16:17:30 +0000",
+    "description": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
-    "matched_issues": []
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
   },
   {
     "source": "Al Jazeera",
@@ -2203,79 +2280,6 @@
     "alt_text": "",
     "has_media": false,
     "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-    "link": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
-    "pub_date": "Sun, 27 Dec 2026 11:09:07 +0000",
-    "description": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
-    "pub_date": "Sun, 27 Dec 2026 10:33:45 +0000",
-    "description": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Cuba approves homegrown Alzheimer’s drug",
-    "link": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
-    "pub_date": "Sun, 27 Dec 2026 10:14:17 +0000",
-    "description": "NeuralCIM is approved as health system struggles under US fuel blockade.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-    "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-    "pub_date": "Sun, 27 Dec 2026 09:41:08 +0000",
-    "description": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Middle_East_Energy"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-    "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-    "pub_date": "Sun, 27 Dec 2026 09:15:20 +0000",
-    "description": "The killing of Hajj Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
@@ -3410,6 +3414,19 @@
   {
     "source": "ASEAN (동남아시아국가연합)",
     "source_type": "official_statement",
+    "title": "Lao PDR hosts ASEAN project development training",
+    "link": "https://asean.org/lao-pdr-hosts-asean-project-development-training/",
+    "pub_date": "Fri, 18 Dec 2026 16:45:00 +0000",
+    "description": "VIENTIANE, 18 December 2026 – The ASEAN Department, Ministry of Foreign Affairs of the Lao PDR, in collaboration with the Permanent Mission of the Lao PDR to ASEAN and the ASEAN Secretariat (ASEC), hosted the ASEAN Project Development Training for Lao PDR Government Officials from 16-18 December The post Lao PDR hosts ASEAN project development training appeared first on ASEAN Main Portal . VIENTIANE, 18 December 2026 – The ASEAN Department, Ministry of Foreign Affairs of the Lao PDR, in collabor <img src=\"https://asean.org/wp-content/uploads/2026/12/1.-Opening-Remarks-ASEC-250x250.jpeg\" alt=\"1. Opening Remarks &#8211; ASEC\">",
+    "media_url": "https://asean.org/wp-content/uploads/2026/12/1.-Opening-Remarks-ASEC-250x250.jpeg",
+    "pdf_url": "",
+    "alt_text": "1. Opening Remarks &#8211; ASEC | 2. Opening Remarks &#8211; Mission | 3. Opening Remarks MoFA | 4. Group Photo &#8211; Opening Session | 5. Group Work | 6. Group Work | 7. Draft Proposal Presentation",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "ASEAN (동남아시아국가연합)",
+    "source_type": "official_statement",
     "title": "Secretary-General of ASEAN delivers special remarks at the Grand Opening Ceremony of the ASEAN-Hong Kong Economic and Trade Centre",
     "link": "https://asean.org/secretary-general-of-asean-delivers-special-remarks-at-the-grand-opening-ceremony-of-the-asean-hong-kong-economic-and-trade-centre/",
     "pub_date": "Thu, 17 Dec 2026 10:32:29 +0000",
@@ -3469,19 +3486,6 @@
     "media_url": "https://www.youtube.com/embed/uzku-Ls4J9E",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
-    "matched_issues": []
-  },
-  {
-    "source": "ASEAN (동남아시아국가연합)",
-    "source_type": "official_statement",
-    "title": "Deputy Secretary-General of ASEAN for ASEAN Political-Security Community delivers congratulatory remarks at the Policy Roundtable Discussion on “ASEAN At 60: What Will It Take To Keep ASEAN Central?”",
-    "link": "https://asean.org/deputy-secretary-general-of-asean-for-asean-political-security-community-delivers-congratulatory-remarks-at-the-policy-roundtable-discussion-on-asean-at-60-what-will-it-take-to-keep-asean-ce/",
-    "pub_date": "Thu, 17 Dec 2026 03:30:00 +0000",
-    "description": "Deputy Secretary-General of ASEAN for ASEAN Political-Security Community, H.E. Dato’ Astanah Abdul Aziz, delivered congratulatory remarks at the Policy Roundtable Discussion co-organised by the Mission of the Republic of Korea to ASEAN and the Centre for Strategic and International Studies (CSIS) The post Deputy Secretary-General of ASEAN for ASEAN Political-Security Community delivers congratulatory remarks at the Policy Roundtable Discussion on “ASEAN At 60: What Will It Take To Keep ASEAN Cen <img src=\"https://asean.org/wp-content/uploads/2026/12/CSIS_01-250x250.jpg\" alt=\"CSIS_01\">",
-    "media_url": "https://asean.org/wp-content/uploads/2026/12/CSIS_01-250x250.jpg",
-    "pdf_url": "",
-    "alt_text": "CSIS_01 | CSIS_09 | CSIS_11 | CSIS_15dsr",
     "has_media": true,
     "matched_issues": []
   },
@@ -3616,6 +3620,21 @@
     "alt_text": "",
     "has_media": false,
     "matched_issues": []
+  },
+  {
+    "source": "UN News (유엔 공식 뉴스)",
+    "source_type": "official_statement",
+    "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+    "pub_date": "Sun, 27 Dec 2026 12:00:00 +0000",
+    "description": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/23-12-2026-WFP-South-Sudan-01.jpg/image560x340cropped.jpg\" alt=\"‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan\">",
+    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/23-12-2026-WFP-South-Sudan-01.jpg/image560x340cropped.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Sudan_Conflict"
+    ]
   },
   {
     "source": "UN News (유엔 공식 뉴스)",
@@ -4024,20 +4043,5 @@
     "alt_text": "",
     "has_media": true,
     "matched_issues": []
-  },
-  {
-    "source": "UN News (유엔 공식 뉴스)",
-    "source_type": "official_statement",
-    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-    "pub_date": "Fri, 18 Dec 2026 12:00:00 +0000",
-    "description": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/18-12-2026-UNFPA-Gaza-flood.jpg/image560x340cropped.jpg\" alt=\"Newborn dies from extreme cold as storms batter displacement sites in Gaza\">",
-    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/18-12-2026-UNFPA-Gaza-flood.jpg/image560x340cropped.jpg",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
   }
 ]
