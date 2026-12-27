@@ -561,21 +561,6 @@
       "matched_issues": [
         "India_Pakistan"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 15:13:38 +0000",
-      "description": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "India_Pakistan"
-      ]
     }
   ],
   "Israel_Palestine": [
@@ -675,40 +660,40 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "pub_date": "Sun, 27 Dec 2026 00:00:00 +0000",
+      "description": "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+      "pub_date": "Sat, 26 Dec 2026 23:26:07 +0000",
+      "description": "According to police, five officers hurt and three &#039;rioters&#039; arrested after protesters clashed with security forces.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
       "pub_date": "Sat, 26 Dec 2026 21:37:24 +0000",
       "description": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 15:05:29 +0000",
-      "description": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 13:13:59 +0000",
-      "description": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -794,21 +779,6 @@
       "matched_issues": [
         "Sudan_Conflict",
         "North_Korea_Nuclear"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 15:04:20 +0000",
-      "description": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year&#039;.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Sudan_Conflict"
       ]
     },
     {
@@ -964,22 +934,6 @@
       "matched_issues": [
         "Ukraine_War",
         "EU_Russia",
-        "North_Korea_Nuclear"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 14:30:37 +0000",
-      "description": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
         "North_Korea_Nuclear"
       ]
     }
@@ -1465,22 +1419,6 @@
       "has_media": false,
       "matched_issues": [
         "US_Mexico_Migration"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 14:30:37 +0000",
-      "description": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "North_Korea_Nuclear"
       ]
     },
     {
