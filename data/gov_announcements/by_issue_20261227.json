@@ -372,6 +372,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+      "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+      "pub_date": "Sun, 27 Dec 2026 09:41:08 +0000",
+      "description": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Middle_East_Energy"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
       "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 00:00:00 +0000",
@@ -611,6 +626,22 @@
     {
       "source": "IRNA (이란 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Inspections of bombed nuclear facilities require agreed arrangements: Nuclear chief",
+      "link": "https://en.irna.ir/news/86360558/Inspections-of-bombed-nuclear-facilities-require-agreed-arrangements",
+      "pub_date": "Sun, 27 Dec 2026 10:47:42 GMT",
+      "description": "Tehran, IRNA – Iranian nuclear chief Mohammad Eslami says any inspection of nuclear facilities bombed in US-Israeli military assaults must be conducted under specific, written arrangements agreed upon by both Tehran and the the International Atomic Energy Agency (IAEA). <img src=\"https://img9.irna.ir/d/r2/2026/12/27/4/173327547.jpg\" alt=\"Inspections of bombed nuclear facilities require agreed arrangements: Nuclear chief\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/27/4/173327547.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Iran_Nuclear",
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Yemen condemns arrests of Iraqi resistance figures, warns against internal conflict",
       "link": "https://en.irna.ir/news/86360167/Yemen-condemns-arrests-of-Iraqi-resistance-figures-warns-against",
       "pub_date": "Sun, 27 Dec 2026 07:46:54 GMT",
@@ -674,7 +705,7 @@
       "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
       "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 09:15:20 +0000",
-      "description": "The killing of Bilal Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.",
+      "description": "The killing of Hajj Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -731,10 +762,10 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+      "title": "Israeli strike kills Hezbollah’s chief of staff near Beirut",
       "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 03:11:59 +0000",
-      "description": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israel&#039;s military says.",
+      "description": "Hezbollah says a public funeral would be held in southern Lebanon after Mohammad Ali Sharaf, or Hajj Abu Issa killed.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -765,21 +796,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 00:12:17 +0000",
       "description": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-      "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 23:26:07 +0000",
-      "description": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1862,6 +1878,24 @@
       "has_media": false,
       "matched_issues": [
         "Argentina_Economy"
+      ]
+    }
+  ],
+  "Iran_Nuclear": [
+    {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Inspections of bombed nuclear facilities require agreed arrangements: Nuclear chief",
+      "link": "https://en.irna.ir/news/86360558/Inspections-of-bombed-nuclear-facilities-require-agreed-arrangements",
+      "pub_date": "Sun, 27 Dec 2026 10:47:42 GMT",
+      "description": "Tehran, IRNA – Iranian nuclear chief Mohammad Eslami says any inspection of nuclear facilities bombed in US-Israeli military assaults must be conducted under specific, written arrangements agreed upon by both Tehran and the the International Atomic Energy Agency (IAEA). <img src=\"https://img9.irna.ir/d/r2/2026/12/27/4/173327547.jpg\" alt=\"Inspections of bombed nuclear facilities require agreed arrangements: Nuclear chief\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/27/4/173327547.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Iran_Nuclear",
+        "Israel_Palestine"
       ]
     }
   ]
