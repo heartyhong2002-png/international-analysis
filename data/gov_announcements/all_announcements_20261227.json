@@ -1518,6 +1518,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "IRGC Navy reports explosions aboard two oil tankers near Strait of Hormuz",
+    "link": "https://en.irna.ir/news/86360710/IRGC-Navy-reports-explosions-aboard-two-oil-tankers-near-Strait",
+    "pub_date": "Sun, 27 Dec 2026 13:32:08 GMT",
+    "description": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy says two oil tankers have exploded and caught fire after striking naval mines in waters near the Strait of Hormuz. <img src=\"https://img9.irna.ir/d/r2/2026/12/27/4/173328784.jpg\" alt=\"IRGC Navy reports explosions aboard two oil tankers near Strait of Hormuz\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/27/4/173328784.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Iran strongly condemns Israeli ‘terrorist attack’ in southern Beirut",
     "link": "https://en.irna.ir/news/86360680/Iran-strongly-condemns-Israeli-terrorist-attack-in-southern",
     "pub_date": "Sun, 27 Dec 2026 12:55:00 GMT",
@@ -1912,17 +1925,88 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "14 Iranian prisoners released and returned from Azerbaijan, embassy says",
-    "link": "https://en.irna.ir/news/86359822/14-Iranian-prisoners-released-and-returned-from-Azerbaijan-embassy",
-    "pub_date": "Sat, 26 Dec 2026 16:09:12 GMT",
-    "description": "Tehran, IRNA – Fourteen Iranian nationals imprisoned in Azerbaijan have been released and returned to Iran following diplomatic efforts and coordination between the two countries. <img src=\"https://img9.irna.ir/d/r2/2026/12/26/4/173326304.jpg\" alt=\"14 Iranian prisoners released and returned from Azerbaijan, embassy says\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/26/4/173326304.jpg",
+    "title": "Tracking the US warship spotted off Cuba",
+    "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+    "pub_date": "Sun, 27 Dec 2026 14:02:39 +0000",
+    "description": "On December 24 and 25, Al Jazeera tracked the USS Hershel &#039;Woody&#039; Williams as it approached the Cuban coast.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
     "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Israeli forces bombard several areas of southern Syria",
+    "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+    "pub_date": "Sun, 27 Dec 2026 13:09:16 +0000",
+    "description": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+    "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+    "pub_date": "Sun, 27 Dec 2026 13:07:15 +0000",
+    "description": "Arrests and Kataib Hezbollah threats leave Iraq&#039;s PM walking a tightrope between disarmament and conflict.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+    "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+    "pub_date": "Sun, 27 Dec 2026 13:03:18 +0000",
+    "description": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
+    "link": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
+    "pub_date": "Sun, 27 Dec 2026 13:00:54 +0000",
+    "description": "Follow updates, build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+    "link": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
+    "pub_date": "Sun, 27 Dec 2026 12:35:57 +0000",
+    "description": "Foreign Minister Amir Khan Muttaqi welcomes mediation in Afghanistan-Pakistan conflict, seeks better US ties.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "India_Pakistan"
+    ]
   },
   {
     "source": "Al Jazeera",
@@ -2187,88 +2271,6 @@
     "link": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
     "pub_date": "Sun, 27 Dec 2026 07:04:44 +0000",
     "description": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "One killed as two trains collide in northern Egypt",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
-    "pub_date": "Sun, 27 Dec 2026 06:59:13 +0000",
-    "description": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
-    "link": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
-    "pub_date": "Sun, 27 Dec 2026 06:58:06 +0000",
-    "description": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza&#039;s healthcare.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
-    "pub_date": "Sun, 27 Dec 2026 06:03:04 +0000",
-    "description": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
-    "pub_date": "Sun, 27 Dec 2026 05:06:12 +0000",
-    "description": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Israel releases footage of deadly airstrike in southern Syria",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-    "pub_date": "Sun, 27 Dec 2026 04:11:01 +0000",
-    "description": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-    "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
-    "pub_date": "Sun, 27 Dec 2026 03:55:34 +0000",
-    "description": "Student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2550,6 +2552,36 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "PF prende advogado investigado por incitar atentado contra Lula",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
+    "pub_date": "Sun, 27 Dec 2026 10:17:00 -0300",
+    "description": "A Polícia Federal (PF) prendeu no sábado (26) o advogado Matheus Diniz Sathler Garcia, investigado por incitar um atentado contra o presidente Luiz Inácio Lula da Silva e seus apoiadores durante a cerimônia de posse presidencial, marcada para 5 de janeiro, em Brasília. A prisão foi realizada pela Força Integrada de Combate ao Crime Organizado em Minas Gerais (Ficco/MG), após diligências da PF que permitiram localizar o investigado. Ele foi abordado pela Polícia Rodoviária Federal (PRF) e encamin <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713462&o=rss\" alt=\"PF prende advogado investigado por incitar atentado contra Lula\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713462&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
+    "pub_date": "Sun, 27 Dec 2026 09:49:00 -0300",
+    "description": "Quatro antas serão reintroduzidas na Mata Atlântica de Guapimirim, município da Região Metropolitana do Rio de Janeiro, pelo projeto Refauna, em parceria com a Petrobras. Os mamíferos são da espécie Tapirus terrestris , extinta há mais de 100 anos na região. Os animais saíram do refúgio biológico da Itaipu Binacional, no Paraná, e chegaram ao Parque Estadual dos Três Picos no dia 9 de dezembro. Notícias relacionadas: Extinta na natureza, ararinha-azul nasce no zoológico de São Paulo. Catálogo re <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1712914&o=rss\" alt=\"Reintrodução de antas na Mata Atlântica. Foto: Vitor Marigo/Divulgação\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712914&o=rss",
+    "pdf_url": "",
+    "alt_text": "Reintrodução de antas na Mata Atlântica. Foto: Vitor Marigo/Divulgação",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
     "pub_date": "Sat, 26 Dec 2026 17:08:00 -0300",
@@ -2660,36 +2692,6 @@
     "pub_date": "Sat, 26 Dec 2026 12:38:00 -0300",
     "description": "A mobilidade urbana é questão de desigualdade social. A conclusão é da diretora-executiva do Instituto de Políticas de Transporte e Desenvolvimento (ITDP Brasil), arquiteta Clarisse Cunha Linke. A distribuição de empregos, serviços e infraestrutura de transporte pelo território tem impacto no acesso desigual da população à cidade, com prejuízo principalmente para quem vive nas periferias. São pessoas que enfrentam longos deslocamentos, altos custos pelo preço das tarifas e condições que contribu <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713444&o=rss\" alt=\"Mobilidade urbana é questão de desigualdade social, diz especialista\">",
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713444&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
-    "pub_date": "Sat, 26 Dec 2026 11:55:00 -0300",
-    "description": "Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio). Este patamar se caracteriza por índices extremos de calor acima de 44 graus Celsius (°C) por, pelo menos, duas horas por dia; além de previsão ou registro de mais de dois dias com índice de calor maior que 40°C, por quatro horas por dia. Notícias relacionadas: Rio registra 41°C e aciona nível Calor 5 pela 1ª vez. Justiça manda res <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713447&o=rss\" alt=\"Rio de Janeiro (RJ), 26/12/2026 - Bicicletas com água fazem ação de hidratação em Copacabana. Foto: Luis Alvarenga/Prefeitura do Rio\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713447&o=rss",
-    "pdf_url": "",
-    "alt_text": "Rio de Janeiro (RJ), 26/12/2026 - Bicicletas com água fazem ação de hidratação em Copacabana. Foto: Luis Alvarenga/Prefeitura do Rio",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
-    "pub_date": "Sat, 26 Dec 2026 11:31:00 -0300",
-    "description": "A Prefeitura de Porto Belo (SC) e o Corpo de Bombeiros afirmaram, em coletiva de imprensa neste sábado (26), que a Casa de Repouso Lírio do Campo estava com todos os alvarás regulares. O local funcionava há 13 anos e tinha capacidade autorizada para até 30 pessoas. Catorze idosos morreram no incêndio no local na sexta-feira (25). Notícias relacionadas: Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) . Vizinho de casa de repouso salvou cinco idosos em Porto Belo. Segundo o prefeito d <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713446&o=rss\" alt=\"Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713446&o=rss",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,
