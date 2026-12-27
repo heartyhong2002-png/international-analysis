@@ -383,21 +383,6 @@
       "matched_issues": [
         "Middle_East_Energy"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "pub_date": "Sun, 27 Dec 2026 00:00:00 +0000",
-      "description": "Strikes on commercial shipping continue as Iran says vessels &#039;in prohibited zone&#039; hit naval mines in key waterway.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Middle_East_Energy"
-      ]
     }
   ],
   "India_Pakistan": [
@@ -526,6 +511,21 @@
       "matched_issues": [
         "India_Pakistan",
         "Japan_Korea"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
+      "link": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
+      "pub_date": "Sun, 27 Dec 2026 11:29:28 +0000",
+      "description": "Former India captain says fans stopped his car, banged on the windows and clung to the vehicle as his family sat inside.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "India_Pakistan"
       ]
     },
     {
@@ -702,6 +702,51 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+      "pub_date": "Sun, 27 Dec 2026 11:24:35 +0000",
+      "description": "President Joseph Aoun condemns attacks as a &#039;dangerous escalation and a flagrant violation of Lebanon&#039;s sovereignty&#039;.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+      "pub_date": "Sun, 27 Dec 2026 11:16:44 +0000",
+      "description": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+      "link": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
+      "pub_date": "Sun, 27 Dec 2026 11:09:07 +0000",
+      "description": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
       "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 09:15:20 +0000",
@@ -766,36 +811,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 03:11:59 +0000",
       "description": "Hezbollah says a public funeral would be held in southern Lebanon after Mohammad Ali Sharaf, or Hajj Abu Issa killed.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Clashes erupt at anti-government protests in Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
-      "pub_date": "Sun, 27 Dec 2026 01:37:04 +0000",
-      "description": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Arab bus driver attacked by group of yeshiva Jews",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-      "pub_date": "Sun, 27 Dec 2026 00:12:17 +0000",
-      "description": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -890,23 +905,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 08:23:42 +0000",
       "description": "UN migration agency says 5,000 people flee the town in a single day.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "Sudan_Conflict",
-        "Ethiopia_Crisis"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
-      "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-      "pub_date": "Sun, 27 Dec 2026 02:30:37 +0000",
-      "description": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1232,6 +1230,21 @@
       ]
     },
     {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+      "pub_date": "Sun, 27 Dec 2026 10:33:45 +0000",
+      "description": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
       "title": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
@@ -1468,23 +1481,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 08:23:42 +0000",
       "description": "UN migration agency says 5,000 people flee the town in a single day.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "Sudan_Conflict",
-        "Ethiopia_Crisis"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
-      "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-      "pub_date": "Sun, 27 Dec 2026 02:30:37 +0000",
-      "description": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1771,23 +1767,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 08:23:42 +0000",
       "description": "UN migration agency says 5,000 people flee the town in a single day.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "Sudan_Conflict",
-        "Ethiopia_Crisis"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
-      "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-      "pub_date": "Sun, 27 Dec 2026 02:30:37 +0000",
-      "description": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",

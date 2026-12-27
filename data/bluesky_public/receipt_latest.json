@@ -3,10 +3,10 @@
   "source_id": "bluesky_public_search",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-27T10:56:28.859172+00:00",
+  "observed_at": "2026-12-27T11:59:55.058195+00:00",
   "total_unique_posts": 65,
   "posts_with_images_or_video": 18,
-  "posts_with_external_cards": 39,
+  "posts_with_external_cards": 40,
   "queries_executed": 11,
   "alert_level_set": false,
   "verification_state_set": false,
@@ -17,7 +17,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_fetched": 7,
-      "media_items_fetched": 5
+      "media_items_fetched": 6
     },
     {
       "query": "Red Sea Houthi shipping",
