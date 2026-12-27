@@ -334,23 +334,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 18:44:12 +0000",
-      "description": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Ukraine_War",
-        "EU_Russia",
-        "North_Korea_Nuclear"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE",
@@ -675,10 +658,10 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
       "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
       "pub_date": "Sun, 27 Dec 2026 03:11:59 +0000",
-      "description": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israeli military says.",
+      "description": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israel&#039;s military says.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -996,23 +979,6 @@
       "matched_issues": [
         "North_Korea_Nuclear"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 18:44:12 +0000",
-      "description": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Ukraine_War",
-        "EU_Russia",
-        "North_Korea_Nuclear"
-      ]
     }
   ],
   "Myanmar_Crisis": [
@@ -1064,23 +1030,6 @@
         "Ukraine_War",
         "EU_Russia",
         "Baltic_Security"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "pub_date": "Sat, 26 Dec 2026 18:44:12 +0000",
-      "description": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Ukraine_War",
-        "EU_Russia",
-        "North_Korea_Nuclear"
       ]
     },
     {
@@ -1226,6 +1175,36 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
+      "pub_date": "Sat, 26 Dec 2026 17:08:00 -0300",
+      "description": "Os termômetros na capital São Paulo registraram neste sábado (26) a maior temperatura do ano: 37,2 graus Celsius (°C). O dado é do Instituto Nacional de Meteorologia (Inmet) e a marca foi aferida no bairro de Interlagos, Zona Sul da capital paulista, às 15h. Apesar da temperatura elevada, a máxima histórica ainda são os 37,8°C registrados em 2014. Notícias relacionadas: Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5. A cidade de São Paulo vem quebrando recordes de calor ne <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713461&o=rss\" alt=\"Cidade de São Paulo tem dia mais quente do ano, com 37,2°C\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713461&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Polícia do Rio apura morte de jovem na Cidade de Deus",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
+      "pub_date": "Sat, 26 Dec 2026 17:00:00 -0300",
+      "description": "A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos, Daniel dos Santos, após ser atingido no peito por um disparo na Cidade de Deus, zona sudoeste do Rio. De acordo com a Secretaria de Estado da Polícia Civil (Sepol), as investigações estão sob responsabilidade da Delegacia de Homicídios da Capital (DHC). Segundo o órgão, a denúncia da família de que a bala que feriu o jovem teria saído da arma de um policial militar está sendo investigada. Notícias relacionadas: Incênd <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713460&o=rss\" alt=\"Polícia do Rio apura morte de jovem na Cidade de Deus\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713460&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
       "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
       "pub_date": "Sat, 26 Dec 2026 16:04:00 -0300",
@@ -1336,36 +1315,6 @@
       "pub_date": "Sat, 26 Dec 2026 11:31:00 -0300",
       "description": "A Prefeitura de Porto Belo (SC) e o Corpo de Bombeiros afirmaram, em coletiva de imprensa neste sábado (26), que a Casa de Repouso Lírio do Campo estava com todos os alvarás regulares. O local funcionava há 13 anos e tinha capacidade autorizada para até 30 pessoas. Catorze idosos morreram no incêndio no local na sexta-feira (25). Notícias relacionadas: Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) . Vizinho de casa de repouso salvou cinco idosos em Porto Belo. Segundo o prefeito d <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713446&o=rss\" alt=\"Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713446&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
-      "pub_date": "Sat, 26 Dec 2026 11:24:00 -0300",
-      "description": "Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva de imprensa realizada na manhã deste sábado (26). No local, morreram 14 pessoas por causa do incêndio da última sexta-feira (25). Notícias relacionadas: Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC) . De acordo com a imprensa local, o nome desse vizinho seria Paulo T <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713445&o=rss\" alt=\"Vizinho de casa de repouso salvou cinco idosos em Porto Belo\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713445&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
-      "pub_date": "Sat, 26 Dec 2026 10:25:00 -0300",
-      "description": "Catorze pessoas morreram após incêndio na casa de repouso Lírio do Campo, na noite de sexta (25), em Porto Belo (SC), no litoral norte de Santa Catarina. Outras sete foram conduzidas para hospitais da região. A remoção do último corpo ocorreu por volta das 2h30 da manhã deste sábado (26), com o auxílio do Corpo de Bombeiros e da Polícia Científica. Segundo o comandante do 13º Batalhão de Bombeiros Militar de Santa Catarina, tenente-coronel Silva Martins, em entrevista à imprensa nesta manhã, a m <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713443&o=rss\" alt=\"Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713443&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
