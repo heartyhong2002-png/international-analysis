@@ -11,8 +11,8 @@
 >    - **`AGENT_SYNC.md`**: **Active Work Board · 작업 이력/핸드오프 원장(append-only) · Git 동기화 프로토콜(§A/§B)**
 > 5. **진실의 원천**: 대화 기억이 아니라 **`git tip` (`origin/main`)**과 실제 파일/실측 로그를 기준으로 기록한다. 미완료·분모 0(`N=0`) 항목을 성과처럼 쓰지 않는다.
 
-- **기준일**: `2026-12-26`
-- **기준 브랜치/커밋**: `main` / `bcff296` (`origin/main` 일치)
+- **기준일**: `2026-12-28`
+- **기준 브랜치/커밋**: `main` / `541ee91` (`origin/main` 기준, 로컬은 pull 전)
 
 ---
 
@@ -20,8 +20,8 @@
 
 | # | 세션 | 담당 주체/경로 | 현재 상태 | 마지막 업데이트 |
 | :-: | :--- | :--- | :--- | :-: |
-| 1 | 컨트롤타워 | 조율 · `docs/SESSION_PROMPTS.md` | `활성` | 2026-12-26 |
-| 2 | 데이터 수집 파이프라인 | Kimi Code · `scripts/collection/*`, `config/source_registry/*` | `정상 가동` | 2026-12-26 |
+| 1 | 컨트롤타워 | 조율 · `docs/SESSION_PROMPTS.md` | `활성` | 2026-12-28 |
+| 2 | 데이터 수집 파이프라인 | Kimi Code · `scripts/collection/*`, `config/source_registry/*` | `주의(Actions #105 push 충돌)` | 2026-12-28 |
 | 3 | 데이터 필터링 및 전처리 | Kimi Code · `scripts/automation/preprocess_signals.py`, `data/automation/*` | `완료(정기 배치)` | 2026-12-26 |
 | 4 | 데이터베이스 | Kimi Code · `scripts/db/*`, Docker PG16 / Supabase PG17 | `점검 대기` | 2026-12-21 |
 | 5 | LLM 분석·경보 산식 | `scripts/analysis/*`, `scripts/validation/run_multi_judge_audit.py` | `갱신 완료` | 2026-12-26 |
@@ -35,24 +35,24 @@
 ---
 
 ## 1. 컨트롤타워
-- **현재 상태**: `활성` — 노트북 미가동(Always-On) 1단계 클라우드 배치 가동 준비 완료
+- **현재 상태**: `활성` — 노트북 미가동(Always-On) 클라우드 배치(`daily_ews_batch.yml`) 첫 자동 반영 성공(`4ce5ac5`, `2026-12-28 02:22 UTC`), `daily_pipeline.yml` #105 push 경합 원인 확인 완료
 - **최근 완료**:
   - `AGENTS.md` §4 Antigravity ↔ Kimi Code 병행 연동 규칙 커밋·푸시(`e9f0a38`)
-  - 클라우드 1단계(`.github/workflows/daily_ews_batch.yml`, `scripts/automation/record_daily_ews_metrics.py`) 및 세션별 인수인계서(`docs/handoff/ALWAYS_ON_EWS_AUTOMATION_HANDOFF_20261226.md`) 반영·푸시(`fcab66a`, `999c46f`)
-  - `STATUS.md` 도입 및 `AGENT_SYNC.md` 역할 분리
+  - 클라우드 1단계(`.github/workflows/daily_ews_batch.yml`, `scripts/automation/record_daily_ews_metrics.py`) 및 세션별 인수인계서 반영·푸시(`fcab66a`, `999c46f`)
+  - `Daily Geopolitics Data Collection` #105 (`52206012668`) 실패 원인 확인(S20 Ultra `19d2179`와 non-fast-forward `git push` 충돌) 및 `STATUS.md` 기록(2026-12-28)
 - **다음 할 일**:
-  - GitHub Actions `daily_ews_batch.yml` 첫 실행(내일 07:30 KST 또는 `workflow_dispatch`) 결과 및 `daily_ews_metrics_log.csv` 생성 확인
+  - `.github/workflows/daily_pipeline.yml`에 `git pull --rebase origin main`(또는 재시도 루프) 및 `concurrency` 가드 추가 검토·승인
   - 2단계(Supabase PG17 자동 적재)·3단계(GitHub Pages 배포) 착수 순서 조율
 
 ## 2. 데이터 수집 파이프라인
-- **현재 상태**: `정상 가동` — S20 Ultra 24/7 매시간 푸시 + GitHub Actions `daily_pipeline.yml`(07:00 KST) 가동 중
+- **현재 상태**: `주의 (Actions #105 push 충돌)` — S20 Ultra 24/7 매시간 푸시(`318076a`·`541ee91`)는 정상, 수집 단계 자체는 전 항목 성공
 - **최근 완료**:
   - 중국·홍콩·대만 신규 공개 RSS 18종 등록·검증(총 88/88 SUCCESS, 873건, `dc5eb5f`~`f935554`)
   - GovInfo/EDGAR XBRL/Congress.gov/Bluesky 재수집 및 `--limit`/`--dry-run` 추가(2026-12-17)
-  - 2026-12-22~26 S20 Ultra 엣지 수집 데이터 `origin/main` 연속 반영
+  - 2026-12-28 11:02 KST #105 실패 원인 특정: 수집 4종 모두 성공했으나 `01:59:19 UTC` S20 Ultra 푸시(`19d2179`) 직후 `02:01:42 UTC`에 `git pull --rebase` 없는 `git push`가 `! [rejected] main -> main (fetch first)` (`exit code 1`)로 거절됨(`b249204` 미반영)
 - **다음 할 일**:
-  - `fetch_customs_korea_china.py` 동적 연·월 조회 구간(`build_period_ranges`) 필요 시 `main` 통합 여부 확인
-  - 신규 수집 소스는 기본 파이프라인 무단 추가 금지 원칙 유지
+  - `.github/workflows/daily_pipeline.yml`의 `Commit collected artifacts` 단계에 `git pull --rebase origin main` (+ 충돌/경합 대비 push 재시도) 추가
+  - 수정 후 `workflow_dispatch` 수동 1회 재실행으로 녹색 완료 확인 (Node.js 20 deprecation 경고는 추후 `actions/checkout@v5`·`setup-python@v6` 검토)
 
 ## 3. 데이터 필터링 및 전처리
 - **현재 상태**: `완료(정기 배치)` — MinHash LSH 후보 인덱싱 및 규칙 확장 `main` 반영 완료
