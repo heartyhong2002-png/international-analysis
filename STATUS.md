@@ -21,7 +21,7 @@
 | # | 세션 | 담당 주체/경로 | 현재 상태 | 마지막 업데이트 |
 | :-: | :--- | :--- | :--- | :-: |
 | 1 | 컨트롤타워 | 조율 · `docs/SESSION_PROMPTS.md` | `활성` | 2026-12-28 |
-| 2 | 데이터 수집 파이프라인 | Kimi Code · `scripts/collection/*`, `config/source_registry/*` | `주의(Actions #105 push 충돌)` | 2026-12-28 |
+| 2 | 데이터 수집 파이프라인 | Kimi Code · `scripts/collection/*`, `config/source_registry/*` | `정상 가동` | 2026-12-28 |
 | 3 | 데이터 필터링 및 전처리 | Kimi Code · `scripts/automation/preprocess_signals.py`, `data/automation/*` | `완료(정기 배치)` | 2026-12-26 |
 | 4 | 데이터베이스 | Kimi Code · `scripts/db/*`, Docker PG16 / Supabase PG17 | `점검 대기` | 2026-12-21 |
 | 5 | LLM 분석·경보 산식 | `scripts/analysis/*`, `scripts/validation/run_multi_judge_audit.py` | `갱신 완료` | 2026-12-26 |
@@ -45,14 +45,14 @@
   - 2단계(Supabase PG17 자동 적재)·3단계(GitHub Pages 배포) 착수 순서 조율
 
 ## 2. 데이터 수집 파이프라인
-- **현재 상태**: `주의 (Actions #105 push 충돌)` — S20 Ultra 24/7 매시간 푸시(`318076a`·`541ee91`)는 정상, 수집 단계 자체는 전 항목 성공
+- **현재 상태**: `정상 가동` — S20 Ultra 24/7 매시간 푸시(`318076a`·`541ee91`) 및 `daily_pipeline.yml` 복구 검증 완료
 - **최근 완료**:
   - 중국·홍콩·대만 신규 공개 RSS 18종 등록·검증(총 88/88 SUCCESS, 873건, `dc5eb5f`~`f935554`)
   - GovInfo/EDGAR XBRL/Congress.gov/Bluesky 재수집 및 `--limit`/`--dry-run` 추가(2026-12-17)
-  - 2026-12-28 11:02 KST #105 실패 원인 특정: 수집 4종 모두 성공했으나 `01:59:19 UTC` S20 Ultra 푸시(`19d2179`) 직후 `02:01:42 UTC`에 `git pull --rebase` 없는 `git push`가 `! [rejected] main -> main (fetch first)` (`exit code 1`)로 거절됨(`b249204` 미반영)
+  - 2026-12-28 #105(`52206012668`) push 경합 조치 완료: `daily_pipeline.yml`에 `concurrency` + `git pull --rebase origin main` 3회 재시도 + `actions/checkout@v5`·`setup-python@v6` 반영(`02b6716`→`c51335a`), 수동 재실행(`52230414852`) 3m15s **전 단계 녹색 통과**
 - **다음 할 일**:
-  - `.github/workflows/daily_pipeline.yml`의 `Commit collected artifacts` 단계에 `git pull --rebase origin main` (+ 충돌/경합 대비 push 재시도) 추가
-  - 수정 후 `workflow_dispatch` 수동 1회 재실행으로 녹색 완료 확인 (Node.js 20 deprecation 경고는 추후 `actions/checkout@v5`·`setup-python@v6` 검토)
+  - 내일 07:00 KST 정기 실행 녹색 여부 모니터링
+  - 신규 수집 소스는 기본 파이프라인 무단 추가 금지 원칙 유지
 
 ## 3. 데이터 필터링 및 전처리
 - **현재 상태**: `완료(정기 배치)` — MinHash LSH 후보 인덱싱 및 규칙 확장 `main` 반영 완료
