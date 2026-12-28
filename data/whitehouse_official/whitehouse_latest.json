@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "whitehouse_official",
-  "collected_at": "2026-12-28T15:52:15.759186+00:00",
+  "collected_at": "2026-12-28T16:56:24.739286+00:00",
   "query": {
     "days": 7,
     "limit": 50,
@@ -11,7 +11,7 @@
     "source_id": "whitehouse_official",
     "rss_url": "https://www.whitehouse.gov/releases/feed/",
     "sitemap_url": null,
-    "observed_at": "2026-12-28T15:52:15.759186+00:00",
+    "observed_at": "2026-12-28T16:56:24.739286+00:00",
     "status": "SUCCESS",
     "access_method": "official_rss",
     "errors": [],
@@ -27,7 +27,7 @@
       "country": "US",
       "source_url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
       "published_at": "2026-12-24T17:18:47+00:00",
-      "observed_at": "2026-12-28T15:52:15.759186+00:00",
+      "observed_at": "2026-12-28T16:56:24.739286+00:00",
       "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
       "summary": "<p>President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 — the first comprehensive, five-year Farm Bill since President Trump’s first term. After years of temporary extensions and Biden-era neglect, President Trump has once again delivered real certainty, stability, and relief for the hardworking farmers, ranchers, and rural families [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/\">WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
       "document_type": "Releases",
@@ -43,7 +43,7 @@
       "country": "US",
       "source_url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
       "published_at": "2026-12-23T22:11:25+00:00",
-      "observed_at": "2026-12-28T15:52:15.759186+00:00",
+      "observed_at": "2026-12-28T16:56:24.739286+00:00",
       "title": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture",
       "summary": "<p>In a landmark achievement for American farmers, President Donald J. Trump signed the 2026 Farm Bill into law – the first comprehensive five-year Farm Bill since 2018 – providing long-term certainty for America’s farmers after years of temporary extensions, persistent calls for congressional action, and the Biden Administration’s failure to secure this critical legislation for [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/\">President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
       "document_type": "Releases",
@@ -59,7 +59,7 @@
       "country": "US",
       "source_url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
       "published_at": "2026-12-21T20:30:05+00:00",
-      "observed_at": "2026-12-28T15:52:15.759186+00:00",
+      "observed_at": "2026-12-28T16:56:24.739286+00:00",
       "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children’s Accounts TODAY!",
       "summary": "<p>“Trump Accounts are like a rocket ship – it’s been amazing… we’re encouraging every parent to claim your child’s Trump Account today. Get it fast!” – President Donald J. Trump Today, President Donald J. Trump hosted philanthropic leaders and parents to celebrate the historic growth of Trump Accounts. The Claim Your Account event recognized the generosity of those [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/\">Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children&#8217;s Accounts TODAY!</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
       "document_type": "Releases",
@@ -70,7 +70,7 @@
     }
   ],
   "raw": {
-    "rss_sha256": "5a1bb555f250695879193d73e3da0fd87c838f9bb2b7707fb7659c035453907f",
+    "rss_sha256": "fa5eeb072fb29468669644f07a95733359d9aac4e61f5094a3fa95259aae42bd",
     "raw_ref": "rss_latest.xml"
   }
 }
