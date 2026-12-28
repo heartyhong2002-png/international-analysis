@@ -287,6 +287,21 @@
       ]
     },
     {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Direct talks with US meaningless without addressing sanctions: Iran",
+      "link": "https://en.irna.ir/news/86361337/Direct-talks-with-US-meaningless-without-addressing-sanctions",
+      "pub_date": "Mon, 28 Dec 2026 08:32:11 GMT",
+      "description": "Tehran, IRNA – Iran’s Foreign Ministry spokesperson says direct negotiations with the United States would be meaningless unless the issue of sanctions and the economic blockade is addressed. <img src=\"https://img9.irna.ir/d/r2/2026/12/12/4/173298319.jpg\" alt=\"Direct talks with US meaningless without addressing sanctions: Iran\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/12/4/173298319.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "EU_Russia"
+      ]
+    },
+    {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
       "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
@@ -716,57 +731,12 @@
       ]
     },
     {
-      "source": "IRNA (이란 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Yemen condemns arrests of Iraqi resistance figures, warns against internal conflict",
-      "link": "https://en.irna.ir/news/86360167/Yemen-condemns-arrests-of-Iraqi-resistance-figures-warns-against",
-      "pub_date": "Sun, 27 Dec 2026 07:46:54 GMT",
-      "description": "Tehran, IRNA – Yemen’s Foreign Ministry has condemned the arrest of several Iraqi resistance figures, describing resistance as a legitimate right and a deeply rooted culture and warning that internal conflict would serve the interests of the United States and Israel. <img src=\"https://img9.irna.ir/d/r2/2026/12/15/4/173306244.jpg\" alt=\"Yemen condemns arrests of Iraqi resistance figures, warns against internal conflict\">",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/15/4/173306244.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "IRNA (이란 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "In photos: Iranians hold flag aloft for 300 days and nights",
-      "link": "https://en.irna.ir/photo/86360152/In-photos-Iranians-hold-flag-aloft-for-300-days-and-nights",
-      "pub_date": "Sun, 27 Dec 2026 07:01:41 GMT",
-      "description": "The people have held the Iranian flag high 24/7 for three hundred days without a single interruption. Since the outbreak of the US-Israeli-imposed war on February 28, 2026, the flag of the Islamic Republic of Iran has flown continuously in Valiasr Square in Tehran. <img src=\"https://img9.irna.ir/d/r2/2026/12/27/4/173327067.jpg\" alt=\"In photos: Iranians hold flag aloft for 300 days and nights\">",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/27/4/173327067.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
       "title": "Israeli air strike interrupts live report in eastern Lebanon",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
       "pub_date": "Mon, 28 Dec 2026 07:12:14 +0000",
       "description": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-      "pub_date": "Mon, 28 Dec 2026 00:00:00 +0000",
-      "description": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -853,6 +823,23 @@
       "matched_issues": [
         "Sudan_Conflict",
         "North_Korea_Nuclear"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+      "pub_date": "Mon, 28 Dec 2026 08:55:21 +0000",
+      "description": "Sudan’s foreign minister has announced plans to shut the Gallabat-Metema border crossing over security concerns.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "US_Mexico_Migration",
+        "Sudan_Conflict",
+        "Ethiopia_Crisis"
       ]
     },
     {
@@ -1433,6 +1420,23 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+      "pub_date": "Mon, 28 Dec 2026 08:55:21 +0000",
+      "description": "Sudan’s foreign minister has announced plans to shut the Gallabat-Metema border crossing over security concerns.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "US_Mexico_Migration",
+        "Sudan_Conflict",
+        "Ethiopia_Crisis"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
       "pub_date": "Mon, 28 Dec 2026 07:11:29 +0000",
@@ -1697,6 +1701,23 @@
       "has_media": false,
       "matched_issues": [
         "US_Mexico_Migration",
+        "Ethiopia_Crisis"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+      "pub_date": "Mon, 28 Dec 2026 08:55:21 +0000",
+      "description": "Sudan’s foreign minister has announced plans to shut the Gallabat-Metema border crossing over security concerns.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "US_Mexico_Migration",
+        "Sudan_Conflict",
         "Ethiopia_Crisis"
       ]
     },
