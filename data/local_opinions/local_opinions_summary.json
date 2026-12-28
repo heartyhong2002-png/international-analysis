@@ -1,10 +1,9 @@
 {
-  "generated_at": "2026-12-28T18:30:24.230346",
-  "total_count": 84,
+  "generated_at": "2026-12-28T19:35:59.212745",
+  "total_count": 67,
   "by_platform": {
-    "PTT_Military": 9,
-    "PTT_Gossiping": 10,
-    "Bluesky_Social": 15,
+    "PTT_Gossiping": 3,
+    "Bluesky_Social": 14,
     "GoogleNews_TW": 10,
     "GoogleNews_RU": 10,
     "GoogleNews_BR": 10,
@@ -12,144 +11,144 @@
     "Telegram_@rybar": 10
   },
   "by_region": {
-    "TW": 29,
-    "GLOBAL": 15,
+    "TW": 13,
+    "GLOBAL": 14,
     "RU": 20,
     "BR": 10,
     "ME": 10
   },
   "featured_signals": [
     {
-      "source_platform": "PTT_Military",
+      "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "Re: [新聞] 川普稱嚴格限制晶片出口將導致中國入侵台灣",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798428143.A.0AD.html",
+      "title_or_text": "[新聞] 北市木柵嚴重車禍！14輛汽機車碰撞2人送",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798453834.A.B74.html",
       "author": "PTT_User",
       "published_at": "2026-12-28",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 18:30:24"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "Re: [新聞] 川普稱嚴格限制晶片出口將導致中國入侵台灣",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798438330.A.CBF.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 18:30:24"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[情報] 烏軍官方殲敵統計 (26/12/28)",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798439309.A.53E.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 18:30:24"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[情報] 美軍對古巴發動精準打擊",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798442782.A.E99.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 18:30:24"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[情報] 美國剛剛轟炸了古巴",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798442881.A.8CA.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 18:30:24"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[分享] 川普同時威脅古巴和伊朗",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798443677.A.6C6.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 18:30:24"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[提問] 如何幫美國辯護，與理由他國可否援用？",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798444200.A.2F9.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 18:30:24"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "Re: [情報] 美國剛剛轟炸了古巴",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798444948.A.8F1.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 18:30:24"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "Re: [新聞] 川普稱嚴格限制晶片出口將導致中國入侵台灣",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798446100.A.337.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 18:30:24"
+      "collected_at": "2026-12-28 19:35:59"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "Re: [新聞] 員工遭潑飲料！麥當勞主管「道歉還賠一杯",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798448891.A.ED7.html",
+      "title_or_text": "[問卦] 我:貪汙的說要公開審判 爸:因他愛作秀啊",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798453972.A.56A.html",
       "author": "PTT_User",
       "published_at": "2026-12-28",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 18:30:24"
+      "collected_at": "2026-12-28 19:35:59"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 爸爸對我吃茶泡飯的態度有點不悅怎麼辦",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798448986.A.254.html",
+      "title_or_text": "Re: [新聞]川普稱晶片「中國（台灣）製造」外交部:錯",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798454062.A.B17.html",
       "author": "PTT_User",
       "published_at": "2026-12-28",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 18:30:24"
+      "collected_at": "2026-12-28 19:35:59"
     },
     {
-      "source_platform": "PTT_Gossiping",
-      "country_or_region": "TW",
-      "title_or_text": "[新聞] 英超》曼聯力退諾丁漢森林暫離降級區 拉",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798449020.A.FA5.html",
-      "author": "PTT_User",
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "Meine KI sagt, Bloomberg sagte 2024 ASML hat Möglichkeiten die Maschinen unbenutzbar zu machen und das haben sie auch der niederländischen Regierung Versichert.  Hab den Artikel nicht gelesen, nur die",
+      "url": "https://bsky.app/profile/falk.mu.social/post/3n5pvydimxc2a",
+      "author": "@falk.mu.social",
       "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 18:30:24"
+      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-28 19:35:59"
+    },
+    {
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "... and, of course, this is brewing. www.politico.com/news/2026/12...",
+      "url": "https://bsky.app/profile/pauldeaton-ia.bsky.social/post/3n5ptnvlzf225",
+      "author": "@pauldeaton-ia.bsky.social",
+      "published_at": "2026-12-28",
+      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-28 19:35:59"
+    },
+    {
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "U.S. National Politics Update 2: President Donald Trump warned Republican lawmakers that new legislation restricting semiconductor exports to China could provoke a Chinese attack on Taiwan and escalat",
+      "url": "https://bsky.app/profile/warosintfella.bsky.social/post/3n5pscvzbnq2o",
+      "author": "@warosintfella.bsky.social",
+      "published_at": "2026-12-28",
+      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-28 19:35:59"
+    },
+    {
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "White House Warns Congress on Chip Controls  New executive warnings caution that aggressive semiconductor export restrictions could drastically heighten regional instability and security risks surroun",
+      "url": "https://bsky.app/profile/dailydrift.bsky.social/post/3n5poxmlaoz2v",
+      "author": "@dailydrift.bsky.social",
+      "published_at": "2026-12-28",
+      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-28 19:35:59"
+    },
+    {
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "Houthi strike hits power transformer in Jeddah as Saudi coalition vows firm response  Jeddah, Dec 28 (SocialNews.XYZ) -- Yemen's Houthi movement struck an electrical transformer at a power transmissio",
+      "url": "https://bsky.app/profile/socialnews.xyz/post/3n5pndddv4s2j",
+      "author": "@socialnews.xyz",
+      "published_at": "2026-12-28",
+      "risk_theme": "글로벌 지정학 소셜 담론 (Houthi Red Sea)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-28 19:35:59"
+    },
+    {
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "on.rt.com/dy15",
+      "url": "https://bsky.app/profile/arthurgcarter1.bsky.social/post/3n5ozuvex7k2d",
+      "author": "@arthurgcarter1.bsky.social",
+      "published_at": "2026-12-28",
+      "risk_theme": "글로벌 지정학 소셜 담론 (Houthi Red Sea)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-28 19:35:59"
+    },
+    {
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "GP: Sanctioned Tankers Carry Iranian Gas and Russian Diesel to Houthi Port as Saudi Coalition Acts Against Four Ships #YemenConflict",
+      "url": "https://bsky.app/profile/bsfavourite.bsky.social/post/3n5ozk7hdrv2x",
+      "author": "@bsfavourite.bsky.social",
+      "published_at": "2026-12-28",
+      "risk_theme": "글로벌 지정학 소셜 담론 (Houthi Red Sea)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-28 19:35:59"
+    },
+    {
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "Here’s an example of the Wolf construct’s idiotic rambling & goalpost moving—I assure you, at no point did we have air supremacy in the Gulf & our air defense problems started within hours, way before",
+      "url": "https://bsky.app/profile/jaimi.bsky.social/post/3n5ouwvdxac25",
+      "author": "@jaimi.bsky.social",
+      "published_at": "2026-12-28",
+      "risk_theme": "글로벌 지정학 소셜 담론 (Houthi Red Sea)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-28 19:35:59"
+    },
+    {
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "The Saudi-led coalition said Sunday night its air defences intercepted and destroyed three Houthi drones — two toward western Saudi Arabia and one toward Riyadh — with no targets named. #OilPrices #Go",
+      "url": "https://bsky.app/profile/golddollardaily.bsky.social/post/3n5oqq5e6rc2s",
+      "author": "@golddollardaily.bsky.social",
+      "published_at": "2026-12-27",
+      "risk_theme": "글로벌 지정학 소셜 담론 (Houthi Red Sea)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-28 19:35:59"
     }
   ]
 }
