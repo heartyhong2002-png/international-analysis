@@ -3,9 +3,9 @@
   "source_id": "telegram_osint_public",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-28T13:46:31.883856+00:00",
+  "observed_at": "2026-12-28T14:50:17.800244+00:00",
   "total_items_collected": 50,
-  "total_media_items_collected": 20,
+  "total_media_items_collected": 22,
   "alert_level_set": false,
   "verification_state_set": false,
   "channels": [
@@ -16,7 +16,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 10,
-      "media_items_collected": 6
+      "media_items_collected": 8
     },
     {
       "region": "Ukraine_Live",
