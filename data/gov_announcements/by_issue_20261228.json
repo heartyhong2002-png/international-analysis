@@ -107,21 +107,6 @@
       "matched_issues": [
         "Japan_Korea"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Japan executes two death-row inmates",
-      "link": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
-      "pub_date": "Mon, 28 Dec 2026 03:41:31 +0000",
-      "description": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Japan_Korea"
-      ]
     }
   ],
   "Trump_Economy": [
@@ -297,21 +282,6 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
-      "matched_issues": [
-        "EU_Russia"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-      "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-      "pub_date": "Mon, 28 Dec 2026 03:55:21 +0000",
-      "description": "The US president resumes attacks on the central bank, demanding lower interest rates.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
       "matched_issues": [
         "EU_Russia"
       ]
@@ -765,6 +735,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+      "link": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+      "pub_date": "Mon, 28 Dec 2026 11:53:44 +0000",
+      "description": "Lack of fuel shuts off generators at two of enclave&#039;s main hospitals, putting patients at risk.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Israeli air strike interrupts live report in eastern Lebanon",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
       "pub_date": "Mon, 28 Dec 2026 07:12:14 +0000",
@@ -804,6 +789,23 @@
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Bombeiros morrem durante incêndio em loja de decoração no Rio",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-morrem-durante-incendio-em-loja-de-decoracao-no-rio",
+      "pub_date": "Mon, 28 Dec 2026 08:42:00 -0300",
+      "description": "Dois bombeiros morreram e dois ficaram feridos neste domingo (27) durante um incêndio na loja Casa &amp; Lazer, no Méier, zona norte do Rio. O aspirante a oficial do Corpo de Bombeiros Renato Rodrigues de Carvalho Junior, de 23 anos, e o soldado Guilherme Alexander de Castro Souza, de 25 anos, morreram no combate às chamas. O aspirante Renato foi localizado pelas equipes no subsolo da loja, após horas de buscas. O soldado Guilherme chegou a ser socorrido e levado para o Hospital Municipal Salgad <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713490&o=rss\" alt=\"Bombeiros morrem durante incêndio em loja de decoração no Rio\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713490&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics",
+        "Baltic_Security",
         "Israel_Palestine"
       ]
     },
@@ -1220,6 +1222,38 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Bombeiros morrem durante incêndio em loja de decoração no Rio",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-morrem-durante-incendio-em-loja-de-decoracao-no-rio",
+      "pub_date": "Mon, 28 Dec 2026 08:42:00 -0300",
+      "description": "Dois bombeiros morreram e dois ficaram feridos neste domingo (27) durante um incêndio na loja Casa &amp; Lazer, no Méier, zona norte do Rio. O aspirante a oficial do Corpo de Bombeiros Renato Rodrigues de Carvalho Junior, de 23 anos, e o soldado Guilherme Alexander de Castro Souza, de 25 anos, morreram no combate às chamas. O aspirante Renato foi localizado pelas equipes no subsolo da loja, após horas de buscas. O soldado Guilherme chegou a ser socorrido e levado para o Hospital Municipal Salgad <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713490&o=rss\" alt=\"Bombeiros morrem durante incêndio em loja de decoração no Rio\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713490&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics",
+        "Baltic_Security",
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Rússia e Irã condenam ataques dos Estados Unidos a Cuba",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/russia-e-ira-condenam-ataques-dos-estados-unidos-cuba",
+      "pub_date": "Mon, 28 Dec 2026 08:08:00 -0300",
+      "description": "Rússia e Irã condenaram os ataques dos Estados Unidos a Cuba na madrugada desta segunda-feira (28). De acordo com os países, trata-se de uma ofensiva \"não provocada\", que desrespeita fundamentos do direito internacional. Após confirmar o ataque a uma instalação militar e um estaleiro naval, o presidente norte-americano destacou que, se Cuba reagir, \"um ataque muito mais poderoso e severo será desferido contra ela.\" Rússia Notícias relacionadas: Trump diz que EUA atacaram alvos militares em Cuba. <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713487&o=rss\" alt=\"Rússia e Irã condenam ataques dos Estados Unidos a Cuba\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713487&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Trump diz que EUA atacaram alvos militares em Cuba",
       "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-eua-atacaram-alvos-militares-em-cuba",
       "pub_date": "Mon, 28 Dec 2026 07:36:00 -0300",
@@ -1331,36 +1365,6 @@
       "pub_date": "Sun, 27 Dec 2026 15:56:00 -0300",
       "description": "A atleta Letícia “Lelê” Villar retornou ao Brasil neste domingo (27), após ter sido expulsa com outros cinco brasileiros que estavam detidos na Rússia. Em nota, o governo brasileiro informou que extraditou um russo que cumpria pena no Brasil desde 2023. A nota diz que a decisão de expulsar os brasileiros foi tomada após análise dos casos pelas autoridades russas e tratativas entre as diplomacias dos dois países . Notícias relacionadas: Vanessa Dolce de Faria será secretária-geral do Itamaraty. R <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713477&o=rss\" alt=\"Atleta brasileira retorna ao país após mais de um ano presa na Rússia\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713477&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
-      "pub_date": "Sun, 27 Dec 2026 15:24:00 -0300",
-      "description": "O adiamento em dois meses da Reforma Tributária postergou, para 1º de março de 2027, a obrigatoriedade de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) técnico para pessoas físicas que exercem determinadas atividades econômicas. A medida beneficia principalmente profissionais autônomos de alta renda, que antes precisavam fazer o cadastro até 31 de dezembro . O adiamento foi anunciado na última quarta-feira (23) pelo Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), em razão da p <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713476&o=rss\" alt=\"Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713476&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Economia Circular vai integrar currículos da Educação Profissional",
-      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional",
-      "pub_date": "Sun, 27 Dec 2026 14:57:00 -0300",
-      "description": "A Economia Circular, modelo de produção e consumo que busca manter em circulação materiais e recursos pelo maior tempo possível, vai integrar a base curricular da Rede Federal de Educação Profissional e Tecnológica (EPT) do país. A iniciativa faz parte da segunda fase do programa Profissionais do Futuro , realizado por meio de uma parceria entre a Agência Alemã de Cooperação Internacional (GIZ), o Ministério da Educação e o Instituto Brasileiro de Economia Circular (Ibec). Notícias relacionadas: <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713371&o=rss\" alt=\"Economia Circular vai integrar currículos da Educação Profissional\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713371&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
@@ -1589,6 +1593,21 @@
       ]
     },
     {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Bernie Sanders calls for urgent guardrails on AI",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+      "pub_date": "Mon, 28 Dec 2026 11:24:12 +0000",
+      "description": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Baltic_Security"
+      ]
+    },
+    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "UK-China Cooperation on Intellectual Property",
@@ -1601,6 +1620,23 @@
       "has_media": false,
       "matched_issues": [
         "Baltic_Security"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Bombeiros morrem durante incêndio em loja de decoração no Rio",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bombeiros-morrem-durante-incendio-em-loja-de-decoracao-no-rio",
+      "pub_date": "Mon, 28 Dec 2026 08:42:00 -0300",
+      "description": "Dois bombeiros morreram e dois ficaram feridos neste domingo (27) durante um incêndio na loja Casa &amp; Lazer, no Méier, zona norte do Rio. O aspirante a oficial do Corpo de Bombeiros Renato Rodrigues de Carvalho Junior, de 23 anos, e o soldado Guilherme Alexander de Castro Souza, de 25 anos, morreram no combate às chamas. O aspirante Renato foi localizado pelas equipes no subsolo da loja, após horas de buscas. O soldado Guilherme chegou a ser socorrido e levado para o Hospital Municipal Salgad <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713490&o=rss\" alt=\"Bombeiros morrem durante incêndio em loja de decoração no Rio\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713490&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics",
+        "Baltic_Security",
+        "Israel_Palestine"
       ]
     },
     {
