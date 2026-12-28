@@ -1,22 +1,22 @@
 {
   "schema_version": "preprocess_rejects_v1",
-  "generated_at": "2026-12-27T01:50:51.281833+00:00",
+  "generated_at": "2026-12-28T02:21:07.650587+00:00",
   "purity_mode": "standard",
-  "total_rejected": 391,
+  "total_rejected": 392,
   "reason_breakdown": {
     "visual_meme_or_clickbait_noise": 2,
-    "low_geopolitical_relevance": 353,
-    "entertainment_sports_noise": 17,
+    "diplomatic_protocol_noise": 2,
+    "entertainment_sports_noise": 10,
+    "low_geopolitical_relevance": 361,
     "ad_or_soft_section": 13,
-    "retrospective_or_non_current_noise": 2,
-    "diplomatic_protocol_noise": 1,
+    "retrospective_or_non_current_noise": 1,
     "empty_title": 2,
     "noise_outweighs_geo": 1
   },
   "lane_breakdown": {
-    "FAST": 68,
+    "FAST": 71,
     "CONTEXT": 308,
-    "OPINION": 15
+    "OPINION": 13
   },
   "rejects": [
     {
@@ -28,112 +28,136 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Newcastle vs Man City: Maresca faces Haaland decision as Wissa misses out",
-      "url": "https://en.irna.ir/news/86359730/Newcastle-vs-Man-City-Maresca-faces-Haaland-decision-as-Wissa",
-      "source": "IRNA (이란 국영 통신사)",
+      "title": "외교부, 청년과 지역을 잇는 지방민생외교의 새로운 가능성 모색",
+      "url": "http://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377898",
+      "source": "한국 외교부 보도자료",
       "lane": "FAST",
-      "reject_reason": "low_geopolitical_relevance",
+      "reject_reason": "diplomatic_protocol_noise",
       "relevance_score": 0.2
     },
     {
-      "title": "Iran U-20 football team to travels to Iraq’s Basra for friendly matches",
-      "url": "https://en.irna.ir/news/86359536/Iran-U-20-football-team-to-travels-to-Iraq-s-Basra-for-friendly",
+      "title": "Esteghlal clinch women’s Ice Hockey League title on debut; top players honored",
+      "url": "https://en.irna.ir/news/86360486/Esteghlal-clinch-women-s-Ice-Hockey-League-title-on-debut-top",
       "source": "IRNA (이란 국영 통신사)",
       "lane": "FAST",
       "reject_reason": "entertainment_sports_noise",
-      "relevance_score": 0.8
+      "relevance_score": 0.2
     },
     {
-      "title": "In photos: Miqan Wetland during bird migration",
-      "url": "https://en.irna.ir/photo/86359486/In-photos-Miqan-Wetland-during-bird-migration",
+      "title": "In photos: Iranian cinema honors top figures",
+      "url": "https://en.irna.ir/photo/86360077/In-photos-Iranian-cinema-honors-top-figures",
       "source": "IRNA (이란 국영 통신사)",
       "lane": "FAST",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Arab bus driver attacked by group of yeshiva Jews",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "title": "Third Christmas stampede in Nigeria kills 12",
+      "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
       "source": "Al Jazeera",
       "lane": "FAST",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+      "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "lane": "FAST",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+      "source": "Al Jazeera",
+      "lane": "FAST",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+      "source": "Al Jazeera",
+      "lane": "FAST",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
       "source": "Al Jazeera",
       "lane": "FAST",
       "reject_reason": "ad_or_soft_section",
       "relevance_score": 0.0
     },
     {
-      "title": "Who are Manchester United’s top five January transfer window targets?",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
       "source": "Al Jazeera",
       "lane": "FAST",
       "reject_reason": "ad_or_soft_section",
       "relevance_score": 0.0
     },
     {
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
       "source": "Al Jazeera",
       "lane": "FAST",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Peruvians fight on Christmas Day to settle disputes",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "title": "Helicopter crash in Nepal kills all four on board",
+      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
       "source": "Al Jazeera",
       "lane": "FAST",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
       "source": "Al Jazeera",
       "lane": "FAST",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-      "source": "Al Jazeera",
-      "lane": "FAST",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-      "source": "Al Jazeera",
-      "lane": "FAST",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+      "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
       "source": "Agência Brasil (브라질 국영 통신사)",
       "lane": "FAST",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Programação leva público ao Museu da Imagem e do Som no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
+      "title": "Economia Circular vai integrar currículos da Educação Profissional",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional",
       "source": "Agência Brasil (브라질 국영 통신사)",
       "lane": "FAST",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
+      "title": "Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos",
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "lane": "FAST",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade",
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "lane": "FAST",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
       "source": "Agência Brasil (브라질 국영 통신사)",
       "lane": "FAST",
       "reject_reason": "low_geopolitical_relevance",
@@ -540,6 +564,14 @@
       "relevance_score": 0.2
     },
     {
+      "title": "Lao PDR hosts ASEAN project development training",
+      "url": "https://asean.org/lao-pdr-hosts-asean-project-development-training/",
+      "source": "ASEAN (동남아시아국가연합)",
+      "lane": "FAST",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
       "title": "Secretary-General of ASEAN Delivers Pre-Recorded Remarks at the ASEAN-Norway Regional Workshop on Humanitarian Mine Action",
       "url": "https://asean.org/secretary-general-of-asean-delivers-pre-recorded-remarks-at-the-asean-norway-regional-workshop-on-humanitarian-mine-action/",
       "source": "ASEAN (동남아시아국가연합)",
@@ -556,81 +588,57 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "source": "UN News (유엔 공식 뉴스)",
-      "lane": "FAST",
-      "reject_reason": "retrospective_or_non_current_noise",
-      "relevance_score": 0.5
-    },
-    {
-      "title": "Switzerland confirms preliminary approval of OSCE presidencies by 2030",
-      "url": "https://tass.com/world/2241563",
+      "title": "Russian premier offers condolences to figure skating coach Tarasova’s family",
+      "url": "https://tass.com/society/2241741",
       "source": "ru_tass_en_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Russian Ministry of Emergencies saved and evacuated over 230,000 people in 2026",
-      "url": "https://tass.com/society/2241561",
-      "source": "ru_tass_en_rss",
+      "title": "Россия обменяла бразильскую футболистку, осужденную за наркотики, на разведчика Сергея Черкасова. Его обвиняли в попытке внедриться в Международный уголовный суд",
+      "url": "https://meduza.io/news/2026/12/27/rossiya-obmenyala-brazilskuyu-futbolistku-osuzhdennuyu-za-narkotiki-na-razvedchika-sergeya-cherkasova-ego-obvinyali-v-popytke-vnedritsya-v-mezhdunarodnyy-ugolovnyy-sud",
+      "source": "ru_meduza_rss",
       "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
+      "reject_reason": "entertainment_sports_noise",
       "relevance_score": 0.2
     },
     {
-      "title": "Moscow airports resumed their operations",
-      "url": "https://tass.com/economy/2241555",
-      "source": "ru_tass_en_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "OSCE provisionally approved chairing countries for 2027-2030",
-      "url": "https://tass.com/politics/2241553",
-      "source": "ru_tass_en_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Putin congratulated Ministry of Emergencies staff on Rescuer’s Day",
-      "url": "https://tass.com/politics/2241547",
-      "source": "ru_tass_en_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "В Нигерии за два дня 39 человек погибли в давке из-за рождественской раздачи продуктов",
-      "url": "https://meduza.io/news/2026/12/26/v-nigerii-za-dva-dnya-39-chelovek-pogibli-v-davke-iz-za-rozhdestvenskoy-razdachi-produktov",
+      "title": "Роскомнадзор не нашел нарушений в эпизоде сериала «Сталин», где оправдывалась депортация крымских татар. Жалобы на этот эпизод поддерживал глава Крыма",
+      "url": "https://meduza.io/news/2026/12/27/roskomnadzor-ne-nashel-narusheniy-v-epizode-seriala-stalin-gde-opravdyvalas-deportatsiya-krymskih-tatar-zhaloby-na-etot-epizod-podderzhival-glava-kryma",
       "source": "ru_meduza_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Last Christmas» побила рекорд «Богемской рапсодии». Песня в третий раз возглавила рождественский хит-парад Великобритании (кстати, в год выхода ей это не удалось)",
-      "url": "https://meduza.io/news/2026/12/26/last-christmas-pobila-rekord-bogemskoy-rapsodii-pesnya-v-tretiy-raz-vozglavila-rozhdestvenskiy-hit-parad-velikobritanii-kstati-v-god-vyhoda-ey-eto-ne-udalos",
+      "title": "В Москве приземлился правительственный борт из Словакии. Кто прилетел — пока неясно (но вероятно, это Фицо)",
+      "url": "https://meduza.io/news/2026/12/27/v-moskve-prizemlilsya-pravitelstvennyy-bort-iz-slovakii-kto-priletel-poka-neyasno-no-veroyatno-eto-fitso",
       "source": "ru_meduza_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Похоже, мемом про «Госрасстрел» заинтересовались власти. Сайт, где в шутку записываются на расстрел, могут объявить «экстремистским», утверждает его разработчик",
-      "url": "https://meduza.io/feature/2026/12/26/pohozhe-memom-pro-gosrasstrel-zainteresovalis-vlasti-sayt-gde-v-shutku-zapisyvayutsya-na-rasstrel-mogut-ob-yavit-ekstremistskim-utverzhdaet-ego-razrabotchik",
+      "title": "Умерла Татьяна Тарасова",
+      "url": "https://meduza.io/news/2026/12/27/umerla-tatyana-tarasova",
+      "source": "ru_meduza_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Мем уже пошел намного дальше, чем следовало». Автор шутки про расстрел закрыл свой аккаунт в соцсети икс",
+      "url": "https://meduza.io/news/2026/12/27/mem-uzhe-poshel-namnogo-dalshe-chem-sledovalo-avtor-shutki-pro-rasstrel-zakryl-svoy-akkaunt-v-sotsseti-iks",
       "source": "ru_meduza_rss",
       "lane": "CONTEXT",
       "reject_reason": "visual_meme_or_clickbait_noise",
       "relevance_score": 0.2
     },
     {
-      "title": "В заполярной Дудинке, где пятый день устраняют коммунальную аварию, канализацией затопило центр города и новогоднюю елку. Губернатор предлагал местным жителям самим чинить трубы, но затем одумался",
-      "url": "https://meduza.io/feature/2026/12/26/v-zapolyarnoy-dudinke-gde-pyatyy-den-ustranyayut-kommunalnuyu-avariyu-zatopilo-kanalizatsiey-tsentr-goroda-i-novogodnyuyu-elku",
-      "source": "ru_meduza_rss",
+      "title": "В Дудинке шестой день не могут вернуть тепло в дома",
+      "url": "https://istories.media/news/2026/12/27/v-dudinke-shestoi-den-ne-mogut-vernut-teplo-v-doma/",
+      "source": "ru_istories_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
@@ -668,22 +676,6 @@
       "relevance_score": 0.2
     },
     {
-      "title": "РПЦ причислила Суворова к лику святых",
-      "url": "https://istories.media/news/2026/12/25/rpts-prichislila-suvorova-k-liku-svyatikh/",
-      "source": "ru_istories_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Не имеет никакого значения, кому принадлежат повреждённые трубы»",
-      "url": "https://istories.media/news/2026/12/25/ne-imeet-nikakogo-znacheniya-komu-prinadlezhat-povrezhdyonnie-trubi/",
-      "source": "ru_istories_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
       "title": "Миллиарды в лесу. Как работала коррупционная система при Орбане и что расследуют после его ухода",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5c0VBVnJsTTFLcW96cDFOcVMwdHlpVnM4WlNHU20wQnZYOE9GMG55WENjZ25XYU5NN2pmRVdaMmx0MUItb0pMd01GSQ?oc=5",
       "source": "ru_insider_rss",
@@ -692,8 +684,8 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Сам себе миротворец. Почему победить «Хезболлу» можно только вместе с ливанцами",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ST194ck1HeXJuaVhMNlRla2xxQVB4TUNxRlhsQWd4bS11NE12V0Y3dU9HVzJUbkRiSElHYkppYXJjdVFjbnlHWA?oc=5",
+      "title": "Главные новости, расследования, фактчекинг — The Insider - theins.ru",
+      "url": "https://news.google.com/rss/articles/CBMiNEFVX3lxTE84YVpPY2NwMkduM0ZQclR5OVYyVmtsNXAxd2ZFNk1nN2pUWW1DT3N5Wlp1ZVg?oc=5",
       "source": "ru_insider_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -708,8 +700,8 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Главные новости, расследования, фактчекинг — The Insider - theins.ru",
-      "url": "https://news.google.com/rss/articles/CBMiNEFVX3lxTE84YVpPY2NwMkduM0ZQclR5OVYyVmtsNXAxd2ZFNk1nN2pUWW1DT3N5Wlp1ZVg?oc=5",
+      "title": "Сам себе миротворец. Почему победить «Хезболлу» можно только вместе с ливанцами",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ST194ck1HeXJuaVhMNlRla2xxQVB4TUNxRlhsQWd4bS11NE12V0Y3dU9HVzJUbkRiSElHYkppYXJjdVFjbnlHWA?oc=5",
       "source": "ru_insider_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -764,16 +756,16 @@
       "relevance_score": 0.2
     },
     {
-      "title": "In Continental Asia, The U.S. Needs to Check Strategic Delusions at the Door - Carnegie Endowment for International Peace",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEk4WG5XWGEtamtSVHVIcmN0alF1bWh1Q0RKNW1NR2p1UlBzOUFFOGFlb21rc2ZGZFVsaEt1OGltdlFzaDRvRnM4SVAwZ0VsbVY0bmM3di1pNTJ0c0JSa2kyUDY0WmVqN0RqVVpmdndSYmVORmM3aTJwV1BYd19teTluU3hOZzVvMFAyUGQtQTVpTVRkX1Z1V2NfNEJTYWxNNUdadWNJUFBkT2J0dDJoYmdzLVJuenpUQkhjVw?oc=5",
+      "title": "Türkiye’s Outsized Role in Libya and Implications for U.S. Policy - Carnegie Endowment for International Peace",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmd5N29wQWNWSENUb3dyTkw2YjZpbzNXZ2tSWDEtNVpyMEtLcHdqTWxNX3JPb0syajBYd29fWWptLXY5enpmVm9qSDJNeTB6dk9RNDVKX2JrM3ZWbU50cE9oUmZOczg5dUhLeWhLSnQ0SWZfdS1fNFZ0aFBLdTJ3M1ZUNHd6U0Z4dFRpenVWaHl6Z3VtN0FZTzZVVXpkekxBd3FvXzRMMnlwUjAzV1E?oc=5",
       "source": "carnegie_russia_eurasia",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Türkiye’s Outsized Role in Libya and Implications for U.S. Policy - Carnegie Endowment for International Peace",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmd5N29wQWNWSENUb3dyTkw2YjZpbzNXZ2tSWDEtNVpyMEtLcHdqTWxNX3JPb0syajBYd29fWWptLXY5enpmVm9qSDJNeTB6dk9RNDVKX2JrM3ZWbU50cE9oUmZOczg5dUhLeWhLSnQ0SWZfdS1fNFZ0aFBLdTJ3M1ZUNHd6U0Z4dFRpenVWaHl6Z3VtN0FZTzZVVXpkekxBd3FvXzRMMnlwUjAzV1E?oc=5",
+      "title": "In Continental Asia, The U.S. Needs to Check Strategic Delusions at the Door - Carnegie Endowment for International Peace",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEk4WG5XWGEtamtSVHVIcmN0alF1bWh1Q0RKNW1NR2p1UlBzOUFFOGFlb21rc2ZGZFVsaEt1OGltdlFzaDRvRnM4SVAwZ0VsbVY0bmM3di1pNTJ0c0JSa2kyUDY0WmVqN0RqVVpmdndSYmVORmM3aTJwV1BYd19teTluU3hOZzVvMFAyUGQtQTVpTVRkX1Z1V2NfNEJTYWxNNUdadWNJUFBkT2J0dDJoYmdzLVJuenpUQkhjVw?oc=5",
       "source": "carnegie_russia_eurasia",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -796,6 +788,14 @@
       "relevance_score": 0.2
     },
     {
+      "title": "Russian Offensive Campaign Assessment, December 26, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVBJalFITWc4YzB0WjM5OXNUUGpJVmtiLXhDNlI4ZmhqUks3VTlFOG9ObHE1ZTMxY3VyaDZuUF92dldLbEwzN0p4UlRINUtiRTdNU1JJQXNwNFowcmxqSTlvTUNLcVFGT3ZQbHhPZk1Obkxhd0JrMkVMVDBON3hwYkk3dnRrVml2eC11M2dGeS0wSkdKN2UtLVhyTGJjbHh6YzZFdGFTNVJnS01T?oc=5",
+      "source": "isw_war_studies",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
       "title": "Russian Offensive Campaign Assessment, December 22, 2026 - Institute for the Study of War",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMjZ1UlhxUy1JbUEyM2xOcXhCczZSTUJ4MzFUQWQ4OW1XcktSY2hQY00tam9fVGlEMURTRUYzVjVwV0hBTG5jMG1jSm5wc1hKWHRhZ1F1MlZpOXNqSUVKTGdidngtakd4dG52MzRUeEpOVjF6YklHTWlGbGtOUGppYjdzblpaRlBPRGx4amNrcUVMUExGR1pzaFl3RXh6SHF3enBMSVItNzFNa0Fa?oc=5",
       "source": "isw_war_studies",
@@ -804,16 +804,16 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Operation Vivaldi: The Template for Operational Success in Modern Warfare - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2NRaXVzOXVqYm9CQ3p0Vl9HWE9reTh5dUJVd1ZmRjl2NDNhTV9rS3AzbWttQS1Xc3JFN2VDVHZ5MTF4cFJFQmt1eXJ6b2M3bEhQcUU3TFdTSEVuNHhHWnJUQnJoSWhWSTlEeUpnN2REMWRhSEVFaE5mT0hQb3FzNm1GUEtFYVBKdVlqaVd3a1pFdTd2RkdtQW16eW5YYnZhZERzaE1SVmstU29tWFh1aUl6a29kQUNCaGRpRWdsdi1SY3dp?oc=5",
+      "title": "Home | Institute for the Study of War - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBRX2plQTEzNGhLQVN0dDVYcGFKZTZHbDByUk9DVDVPVUF5MjFoZnQ2ZGdJb3pHdThXWGhDT3NtcjUtSVk?oc=5",
       "source": "isw_war_studies",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Russian Offensive Campaign Assessment, December 21, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdW5GQ0VseGw5cEFIajhJY3ppUTR3QVdHeGlNU3lYYkItd3d0b3FFVzgwc09kMktYcXpBSVFsWWJZbldmdnNTVklTMXVoVFdFQUE2eFJZa08tOUpHT1VpZTB0ODRycUpHRERLMWhqNURheWpSMWt3SVlURk1WcEd6WlVCMlRrZ1lybVVjalJ1TVZRRjhqaGhTckJJNUxydVZpamNGTmctcks5eDNW?oc=5",
+      "title": "Operation Vivaldi: The Template for Operational Success in Modern Warfare - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2NRaXVzOXVqYm9CQ3p0Vl9HWE9reTh5dUJVd1ZmRjl2NDNhTV9rS3AzbWttQS1Xc3JFN2VDVHZ5MTF4cFJFQmt1eXJ6b2M3bEhQcUU3TFdTSEVuNHhHWnJUQnJoSWhWSTlEeUpnN2REMWRhSEVFaE5mT0hQb3FzNm1GUEtFYVBKdVlqaVd3a1pFdTd2RkdtQW16eW5YYnZhZERzaE1SVmstU29tWFh1aUl6a29kQUNCaGRpRWdsdi1SY3dp?oc=5",
       "source": "isw_war_studies",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -900,80 +900,56 @@
       "relevance_score": 0.2
     },
     {
-      "title": "广西桂林会仙板鸭美食圩启幕",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755456.shtml",
+      "title": "提升民生政策精准性有效性",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755766.shtml",
       "source": "cn_chinanews_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "武宜高铁开通一周年 宜昌北站客流超200万",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755455.shtml",
+      "title": "中国冰雪旅游三号线七台河首推仪式举行",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755763.shtml",
       "source": "cn_chinanews_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "特写：潮白河畔的协同新图景",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755454.shtml",
+      "title": "中俄最大界湖兴凯湖开启冬捕作业",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755759.shtml",
       "source": "cn_chinanews_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "国家艺术基金资助项目粤剧《热血》在南宁首演",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755457.shtml",
+      "title": "线上“精装修”，线下“毛坯房”——“幽灵外卖”新变种调查",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-28/10755771.shtml",
       "source": "cn_chinanews_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "广西百色赴广州推介冬游资源 对接湾区市场",
-      "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755453.shtml",
+      "title": "被称为“沉默的肝脏杀手”，这种食物不能这样吃！",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-28/10755758.shtml",
       "source": "cn_chinanews_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "让游客慢下来，乡村活起来：武夷山茶旅融合探新路",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755452.shtml",
+      "title": "这一年，我们看到了“中国人能飞”的许多种可能",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755761.shtml",
       "source": "cn_chinanews_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "暨南大学举办第二届全球变革与中国企业高质量出海论坛",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755451.shtml",
-      "source": "cn_chinanews_zh_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "寻味中华｜技艺）赫哲族鱼皮载史 渔猎新艺传海内外",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755458.shtml",
-      "source": "cn_chinanews_zh_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "南防铁路钦防段增建二线全线开通",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755448.shtml",
-      "source": "cn_chinanews_zh_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
+      "title": "京沪高铁首次开行一站直达列车",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755757.shtml",
       "source": "cn_chinanews_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -996,32 +972,40 @@
       "relevance_score": 0.2
     },
     {
-      "title": "從叫聲獨特的企鵝，到「像泰勒絲」的昆蟲：認識2026年前不為人知的物種",
-      "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
+      "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+      "url": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
       "source": "cn_bbc_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？",
-      "url": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss",
+      "title": "2026中國年終回顧：高層反腐、習特會晤、經濟與就業",
+      "url": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss",
       "source": "cn_bbc_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
-      "url": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss",
+      "title": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
+      "url": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad?at_medium=RSS&at_campaign=rss",
       "source": "cn_bbc_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
-      "url": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
+      "title": "日本溫泉：走進「地獄」，體驗延續數百年的養生傳統",
+      "url": "https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "cn_bbc_zh_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Z世代、AI 與塔羅牌：透過聊天機器人尋求關係連結的年輕人",
+      "url": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad?at_medium=RSS&at_campaign=rss",
       "source": "cn_bbc_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -1036,32 +1020,24 @@
       "relevance_score": 0.2
     },
     {
-      "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
-      "url": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss",
+      "title": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
+      "url": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad?at_medium=RSS&at_campaign=rss",
       "source": "cn_bbc_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
-      "url": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss",
+      "title": "從企鵝到昆蟲：認識2026年前不為人知的物種",
+      "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
       "source": "cn_bbc_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
-      "url": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
-      "source": "cn_bbc_zh_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
-      "url": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS&at_campaign=rss",
+      "title": "哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？",
+      "url": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss",
       "source": "cn_bbc_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -1124,57 +1100,97 @@
       "relevance_score": 0.2
     },
     {
-      "title": "美舰现身古巴近海 古巴小学生练习防空避难",
-      "url": "https://www.dw.com/zh/美舰现身古巴近海-古巴小学生练习防空避难/a-80298354?maca=chi-rss-chi-all-1127-xml-mrss",
+      "title": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
+      "url": "https://www.dw.com/zh/前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
       "source": "cn_dw_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "从削减经费到施压媒体 AfD上台后公民社会如何抵抗？",
-      "url": "https://www.dw.com/zh/从削减经费到施压媒体-afd上台后公民社会如何抵抗？/a-80298303?maca=chi-rss-chi-all-1127-xml-mrss",
+      "title": "中国11月工业利润增速骤降：电子业利润翻倍，汽车业下滑28.5%",
+      "url": "https://www.dw.com/zh/中国11月工业利润增速骤降：电子业利润翻倍，汽车业下滑28-5/a-80300566?maca=chi-rss-chi-all-1127-xml-mrss",
       "source": "cn_dw_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "圣诞两日停火结束，基辅遭导弹袭击致11人受伤",
-      "url": "https://www.dw.com/zh/圣诞两日停火结束，基辅遭导弹袭击致11人受伤/a-80297644?maca=chi-rss-chi-all-1127-xml-mrss",
+      "title": "AI黑客袭击中国逾50家支付机构",
+      "url": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-xml-mrss",
       "source": "cn_dw_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "芬兰击落疑似俄导弹 两天后通报领空再次遭侵",
-      "url": "https://www.dw.com/zh/芬兰击落疑似俄导弹　两天后通报领空再次遭侵/a-80297649?maca=chi-rss-chi-all-1127-xml-mrss",
+      "title": "2027年，美中两国间的竞争能否维持脆弱的稳定平衡？",
+      "url": "https://www.dw.com/zh/2027年，美中两国间的竞争能否维持脆弱的稳定平衡？/a-80295077?maca=chi-rss-chi-all-1127-xml-mrss",
       "source": "cn_dw_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "不知道下班后能否平安回家” 德国铁路员工遇袭事件激增",
-      "url": "https://www.dw.com/zh/不知道下班后能否平安回家-德国铁路员工遇袭事件激增/a-80297624?maca=chi-rss-chi-all-1127-xml-mrss",
+      "title": "德国车企为何花大钱请员工离职？",
+      "url": "https://www.dw.com/zh/德国车企为何花大钱请员工离职？/a-80296142?maca=chi-rss-chi-all-1127-xml-mrss",
       "source": "cn_dw_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "德国一教区取消向选择党州政府送新年祝福活动",
-      "url": "https://www.dw.com/zh/德国一教区取消向选择党州政府送新年祝福活动/a-80295726?maca=chi-rss-chi-all-1127-xml-mrss",
+      "title": "日本新财年预算升至151.7万亿日元 历史上最高",
+      "url": "https://www.dw.com/zh/日本新财年预算升至151-7万亿日元-历史上最高/a-80288163?maca=chi-rss-chi-all-1127-xml-mrss",
       "source": "cn_dw_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "今年德国百强企业营收增长 汽车业拖累整体利润",
-      "url": "https://www.dw.com/zh/今年德国百强企业营收增长-汽车业拖累整体利润/a-80295900?maca=chi-rss-chi-all-1127-xml-mrss",
+      "title": "那时 德意志的土地上还没有德国",
+      "url": "https://www.dw.com/zh/那时-德意志的土地上还没有德国/a-80291893?maca=chi-rss-chi-all-1127-xml-mrss",
       "source": "cn_dw_zh_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "CDT报告汇】郑国恩：以“扶贫”之名的西藏劳动力转移计划涉嫌强迫劳动",
+      "url": "https://chinadigitaltimes.net/chinese/735374.html",
+      "source": "cn_cdt_zh_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "我与远方｜反诈是好事，但“上门看手机”这件事，我确实有点抗拒",
+      "url": "https://chinadigitaltimes.net/chinese/735367.html",
+      "source": "cn_cdt_zh_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "打工纯牛马｜在巴西爬上屋顶讨薪的那3名中国同胞，已经回到了中国",
+      "url": "https://chinadigitaltimes.net/chinese/735365.html",
+      "source": "cn_cdt_zh_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "基本常识项栋梁｜华为正在耗尽公众对它的最后一丝好感",
+      "url": "https://chinadigitaltimes.net/chinese/735360.html",
+      "source": "cn_cdt_zh_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "每日一语 2026.12.26",
+      "url": "https://chinadigitaltimes.net/chinese/735358.html",
+      "source": "cn_cdt_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
@@ -1196,57 +1212,49 @@
       "relevance_score": 0.2
     },
     {
-      "title": "网络民议】“华为我来看你了，他们都说你不喝瑞幸，我偏不信”",
-      "url": "https://chinadigitaltimes.net/chinese/735349.html",
-      "source": "cn_cdt_zh_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "每日一语 2026.12.25",
-      "url": "https://chinadigitaltimes.net/chinese/735345.html",
-      "source": "cn_cdt_zh_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "404文库】香港校招｜今年刚毕业的优秀毕业生从公司24楼宿舍跳下",
-      "url": "https://chinadigitaltimes.net/chinese/735343.html",
-      "source": "cn_cdt_zh_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "404文库】深圳小树｜深圳某名企发生“疑似职场霸凌”致死22岁名校女生事件",
-      "url": "https://chinadigitaltimes.net/chinese/735341.html",
-      "source": "cn_cdt_zh_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "404文库】晖常有道｜从今天早上开始，网友们都在悼念许艺馨",
-      "url": "https://chinadigitaltimes.net/chinese/735339.html",
-      "source": "cn_cdt_zh_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "藍委籲回應人民期待 反廢死應列總統參選人首要政見",
-      "url": "https://www.cna.com.tw/news/aipl/202612260144.aspx",
+      "title": "金門衛生局長僅具中國醫師執照 陸委會：學歷不採認",
+      "url": "https://www.cna.com.tw/news/acn/202612270140.aspx",
       "source": "tw_cna_politics_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "彰化縣議員張雪如跑票 民眾黨中評會決議予以除名",
-      "url": "https://www.cna.com.tw/news/aipl/202612260096.aspx",
+      "title": "黃國昌批國民黨情勒 要求解釋議長選舉為何藍綠合作",
+      "url": "https://www.cna.com.tw/news/aipl/202612270118.aspx",
       "source": "tw_cna_politics_zh_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "談2028提名時程 李四川：國民黨如不團結再早也沒用",
+      "url": "https://www.cna.com.tw/news/aipl/202612270116.aspx",
+      "source": "tw_cna_politics_zh_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "區域立委補選名單浮現 民進黨30日中執會提名",
+      "url": "https://www.cna.com.tw/news/aipl/202612270103.aspx",
+      "source": "tw_cna_politics_zh_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "國軍演訓代號「聯勇」116年走入歷史 測考回歸建制兵力、訓期縮短",
+      "url": "https://www.cna.com.tw/news/aipl/202612270088.aspx",
+      "source": "tw_cna_politics_zh_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "沈柏逸／你必須改變「誰」的生活？第16屆光州雙年展，從革命到復健",
+      "url": "https://www.twreporter.org/a/photo-gwangju-biennale-2026-body-and-care",
+      "source": "tw_reporter_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
@@ -1276,16 +1284,16 @@
       "relevance_score": 0.2
     },
     {
-      "title": "中国半导体行业协会吁反制美国新法案 声明已下架",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83VlVfSU5GWGRldEpVckNxNGFEMlVIdXR3Mjc4aUszcVhwaWktME50eTJWYTlraVhaMDZ0dkJWM2JFV3BieVo5UDVnQmJCVXctVGpBYW0tT21xY2F4eWNXZEZHSTV0Z1hneWE0?oc=5",
+      "title": "半导体材料商启动IPO辅导！英特尔资本连投两轮 - 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BRUhBWUJ0QXp0clRLUVpRaEM2aFBUMzkya254UjE2Qm1jOWpqUkJtOG9peU1NRUxURFZXRjhqVlR0MXowT2VNVkhZV0xjLW9fNDU5WmVsdnRMdUE2Uk5fUExkeGpzQQ?oc=5",
       "source": "cn_gnews_semiconductor_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "隐形冠军”跨界半导体，为芯片“造房子”一年拿下30亿元订单 - 武汉市人民政府",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iSE44QzJtUktQZG9yeWx2R29qS29MczdvRk94LXpJVGdxWkRsMzlPNzNKV2duZFJvLXNFOTNRcDVnOUJaNFZnTlNQd3hNQURDdUtQWVdtV1RhdENScjFxVnEtZHJ0V0tXcU5lLUZNazA?oc=5",
+      "title": "特朗普改口：严重损害美中关系，我不签 - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NVHFvN0t4el8xRWNJTXRPMzQzbWZSMEd3YWRUSFZCZzdtWERVTW0zeWIyWjFMTFhXZ0ZpZWJoQ3lpWWlkbDA5ODkzZy1HSDBFUTFCZ2VuVjl6eTNGTnVWTWxkb2FtZWtBS3N0NG14TkZYdzg?oc=5",
       "source": "cn_gnews_semiconductor_zh_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -1324,12 +1332,20 @@
       "relevance_score": 0.2
     },
     {
-      "title": "15504",
-      "url": "https://www.tehrantimes.com/photo/533514/15504",
+      "title": "15505",
+      "url": "https://www.tehrantimes.com/photo/533554/15505",
       "source": "ir_tehran_times_rss",
       "lane": "CONTEXT",
       "reject_reason": "empty_title",
       "relevance_score": 0.0
+    },
+    {
+      "title": "Yemeni forces overrun Taiz strongholds as Riyadh power plants burn",
+      "url": "https://www.tehrantimes.com/news/533540/Yemeni-forces-overrun-Taiz-strongholds-as-Riyadh-power-plants",
+      "source": "ir_tehran_times_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
     },
     {
       "title": "عكار لا ينقصها الحالمون\"... لماذا يصبح الرحيل عن مناطقنا شرطاً للنجاح؟",
@@ -1356,56 +1372,80 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Los Bengals aplastan a los Colts y mantienen la cima de la división; tienen pie y medio en los Playoffs",
-      "url": "https://www.eluniversal.com.mx/deportes/los-bengals-aplastan-a-los-colts-y-mantienen-la-cima-de-la-division-tienen-pie-y-medio-en-los-playoffs/",
+      "title": "Executions Of Two Iranian Political Prisoners Halted Hours Before Scheduled Date",
+      "url": "https://iranwire.com/en/news/160725-executions-of-two-iranian-political-prisoners-halted-hours-before-scheduled-date/",
+      "source": "me_iranwire_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "CPJ and Getty Images Demand Release of Iranian Photojournalist Majid Saeedi",
+      "url": "https://iranwire.com/en/news/160731-cpj-and-getty-images-demand-release-of-iranian-photojournalist-majid-saeedi/",
+      "source": "me_iranwire_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Iranian Baha'i Photographer Held More Than 10 Months in Mashhad",
+      "url": "https://iranwire.com/en/news/160742-iranian-bahai-photographer-held-more-than-10-months-in-mashhad/",
+      "source": "me_iranwire_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says",
+      "source": "me_middle_east_eye_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "ad_or_soft_section",
+      "relevance_score": 0.0
+    },
+    {
+      "title": "Muere mujer tras caer de un tercer piso en Fórum Buenavista; SSC investiga los hechos",
+      "url": "https://www.eluniversal.com.mx/metropoli/muere-mujer-tras-caer-de-un-tercer-piso-en-forum-buenavista-ssc-investiga-los-hechos/",
       "source": "mx_el_universal_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Carlos Torres Piña se registra como precandidato en Michoacán; encabeza alianza de Morena-PVEM-PT y PRD",
-      "url": "https://www.eluniversal.com.mx/estados/carlos-torres-pina-se-registra-como-precandidato-en-michoacan-encabeza-alianza-de-morena-pvem-pt-y-prd/",
+      "title": "Muere el bajista de Elvis Presley; Norbert Putnam tenía 84 años",
+      "url": "https://www.eluniversal.com.mx/espectaculos/muere-el-bajista-de-elvis-presley-norbert-putnam-tenia-84-anos/",
       "source": "mx_el_universal_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Consulado en San Antonio revisa situación de mexicano detenido por ICE; tiene insuficiencia renal y necesita diálisis: Amnistía",
-      "url": "https://www.eluniversal.com.mx/nacion/consulado-en-san-antonio-revisa-situacion-de-mexicano-detenido-por-ice-tiene-insuficiencia-renal-y-necesita-dialisis-amnistia/",
+      "title": "Canadá insta a una solución diplomática a la situación en Cuba; pide a connacionales consultar recomendaciones",
+      "url": "https://www.eluniversal.com.mx/mundo/canada-insta-a-una-solucion-diplomatica-a-la-situacion-en-cuba-llama-a-respetar-derechos/",
       "source": "mx_el_universal_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Cae en Mérida hombre buscado por violación agravada en San Luis Potosí; contaba con orden de aprehensión",
-      "url": "https://www.eluniversal.com.mx/estados/cae-en-merida-a-hombre-buscado-por-violacion-agravada-en-san-luis-potosi-contaba-con-orden-de-aprehension/",
+      "title": "Sheinbaum comparte fotografía con su nieto durante pausa por las fiestas decembrinas; este lunes retoma las mañaneras",
+      "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-comparte-fotografia-con-su-nieto-durante-pausa-por-las-fiestas-decembrinas-este-lunes-retoma-las-mananeras/",
       "source": "mx_el_universal_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Harry Potter\", Marvel y Stallone; tres maratones para aprovechar las vacaciones navideñas",
-      "url": "https://www.eluniversal.com.mx/espectaculos/harry-potter-marvel-y-stallone-tres-maratones-para-aprovechar-las-vacaciones-navidenas/",
+      "title": "NFL: Los Chiefs mantienen su dominio sobre los 49ers y se acercan a playoffs",
+      "url": "https://www.eluniversal.com.mx/deportes/nfl-los-chiefs-mantienen-su-dominio-sobre-los-49ers-y-se-acercan-a-playoffs/",
       "source": "mx_el_universal_rss",
       "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
+      "reject_reason": "entertainment_sports_noise",
       "relevance_score": 0.2
     },
     {
-      "title": "Christian Nodal se despide de su abuelo; le dedica un mensaje: \"Siempre estarás en mi mente\"",
-      "url": "https://www.eluniversal.com.mx/espectaculos/christian-nodal-se-despide-de-su-abuelo-le-dedica-un-mensaje-siempre-estaras-en-mi-mente/",
-      "source": "mx_el_universal_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Tren Ligero mantiene servicio provisional entre Tasqueña y Las Torres; realizan trabajos de mantenimiento",
-      "url": "https://www.eluniversal.com.mx/metropoli/tren-ligero-mantiene-servicio-provisional-entre-tasquena-y-las-torres-realizan-trabajos-de-mantenimiento/",
+      "title": "PVEM cierra registro sin aspirantes a la gubernatura de San Luis Potosí; órganos nacionales definirán la candidatura",
+      "url": "https://www.eluniversal.com.mx/estados/pvem-cierra-registro-sin-aspirantes-a-la-gubernatura-de-san-luis-potosi-organos-nacionales-definiran-la-candidatura/",
       "source": "mx_el_universal_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -1444,14 +1484,6 @@
       "relevance_score": 0.2
     },
     {
-      "title": "s - Animal Politico - Animal Político MX",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOek1hTTRRRmEtSU1GUmdLUjFIWTItVWdZN09pRURnLTVKeHE0X05TaXJPRjJFdHZuZXhHMS1hZldZLTVKWTdaeTBIQ0E5cGVjUWluMFBfRFlPS2VBOGtTYzEtUkhBTnlFaEJqUkl2NngyYWNtbzZzUTVFSXVTcjNORDFsMXUtZU5tbll1aUROdw?oc=5",
-      "source": "mx_animal_politico_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
       "title": "Grupo Animal",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXBqRHZuWS1qN0FUbGZUZzl1R2xvNkl4NTZibXZuR1YxT0VTeWctMFpFcW4tZG1oMkZPeHpBVDdpNHJIRGtqRmVpSWs3SHlQOUZFSGc3NEoxaFZfdW9odDdQWlNlS19BdWcyYkJVYmFKeHM1UlA1NjAzRGNMZDF1c1JB?oc=5",
       "source": "mx_animal_politico_rss",
@@ -1476,139 +1508,83 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Wilson Center - wilsoncenter.org",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBjS1NSN2EybmEzVzc4dG5KYlJld1Nqa3RkQWU1QVVnUFZ2ZzR6ZDgwLWJxVFVQZE5vOWt5aHBFcUJOMGM?oc=5",
-      "source": "wilson_center_mexico",
+      "title": "Grupo Animal",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PcVYyRllXQlBLTnRMaWVUb2pNeGVEblVZNEtKQzJtNGltSWZ6NWM3S3NocWlpTnRDYTJKaWo3aWY5X21SNzYxUHpsZVlLZUJlTjRXTGVDMEotMExPQjhxWnJGTDRoZW9pS1NVSHJxZXN3OUhiVHF4aUtaR1pJWnM?oc=5",
+      "source": "mx_animal_politico_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "ISIS Offensive Exploits Pandemic - www.wilsoncenter.org",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjVGZFM2Y4MjVtU1ZrcDN4ZnFWZVBVNUJfYmZNZC1VR25KTjdxWjFtV2o4QnlUeG5YZ1ZOZ1FqUTB2N3lYMWloMzduNlU4bDlDdVlCZHBJa01uczlfRnlpQktkUk9RUnA1cGtOM1plamp4cTVOaWdzaQ?oc=5",
-      "source": "wilson_center_mexico",
+      "title": "A los 81 años murió el economista y dirigente peronista Miguel Saiegh",
+      "url": "https://www.clarin.com/economia/81-anos-murio-economista-dirigente-peronista-miguel-saiegh_0_Z1jJQNzyIb.html",
+      "source": "ar_clarin_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "The Efficacy and Ethics of U.S. Counterterrorism Strategy - www.wilsoncenter.org",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR25DR2ZGMDBFaHBCajcyZ1BYZnM2NjZ1ZV8yenFFekpVUXJpaFNWc2pOS04tOEVoaG5PWXE4a0V6VTc4MHh5ZzczbDRPUEFvLXltelltSXRqT2NYa1FCWDM0d2FHZkp6d24xZ2syQWZ4Q3lEcTFQcUZza01DZWFBMU94UUJ2dk03M3NvY0hyaW4?oc=5",
-      "source": "wilson_center_mexico",
+      "title": "Qué alimentos no puedes llevar en la maleta al viajar a Estados Unidos? Las restricciones de CBP y las multas de hasta 10.000 dólares",
+      "url": "https://www.clarin.com/estados-unidos/alimentos-puedes-llevar-maleta-viajar-estados-unidos-restricciones-cbp-multas-10000-dolares_0_awlK24zkRS.html",
+      "source": "ar_clarin_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "CWIHP Working Paper Series - wilsoncenter.org",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FVVFtNWxBVENJM0VNdW8tOU5DQ0ZEZE5GdGdyOWxPZk5HMWVDZDJzNnlLeU5uWGViTDIwR3FlOE1iVHF4RVNrYWQ3UFk3QWh1UUVoSDlxdjBOaEp3eV83dWNQaTE5U0IxaVJSbXBuOXktNzliSkxwdGRaRE11R28?oc=5",
-      "source": "wilson_center_mexico",
+      "title": "Qué piden los argentinos para 2027",
+      "url": "https://www.clarin.com/opinion/piden-argentinos-2027_0_iNvuxnsf4q.html",
+      "source": "ar_clarin_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Donate to the Wilson Center - engage.wilsoncenter.org",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vR2NFLWR0MHkxcVBicTNfbUlKZUNuSGFyZ3VGQnJ2bHRSWllGU2hCS3lyRkNTX1J6X1pRLWQ1VlJaWF9YQ0VJRkVMSE42YXl6bmlQMzFUS096TjJtUlJ2S1Z0Zy1IUQ?oc=5",
-      "source": "wilson_center_mexico",
+      "title": "No le pidió una camiseta, sino ayuda para su pueblo inundado: Lionel Messi respondió a la conmovedora carta de una nena de Corrientes",
+      "url": "https://www.clarin.com/deportes/pidio-camiseta-ayuda-pueblo-inundado-lionel-messi-respondio-conmovedora-carta-nena-corrientes_0_qdaDUNGSg5.html",
+      "source": "ar_clarin_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Chapter 3: Trade Agreements and Economic Theory - wilsoncenter.org",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUTVLcXl5QzlwcXY3VTBQNEV2ZkpsdDhOMFFNbENNREVWUXBjR28wa0JBeG8yRDJBa0hyY3k2MzFtMnJ1eWtlV0pqT1lqWGRqakQ0UHUzWjhLSG9VNnJOcE5UNXVzd21wU3ZJdlhYNC1zQ3lHdWNTTk9RbUltRUc5NA?oc=5",
-      "source": "wilson_center_mexico",
+      "title": "La conmovedora revelación del Chapa Retegui: del oro olímpico a la carrera más importante de su vida",
+      "url": "https://www.clarin.com/deportes/conmovedora-revelacion-chapa-retegui-oro-olimpico-carrera-importante-vida_0_CKV6iH1cGL.html",
+      "source": "ar_clarin_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "The Abraham Accords: A Three-Year Success Now at a Crossroads - www.wilsoncenter.org",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaG1rRDlZVm9tbnRuMkZmTHotRlRpMFhHYVJsUjhqb1gzNnI0cG5VSHlmclJMbExBalBUSmpESnB6a3VKZmhQcUF1alYzcGhrbXRFTkJPMUtYMmd5WC1FTHlYNUhUUUo3NDJGR1U5dWZheGJENlJwTC1wbEZtQ25Ra2hkZHMzcUJCV2hTTjlrRQ?oc=5",
-      "source": "wilson_center_mexico",
+      "title": "La debacle sindical y el trienio económico de Milei que culmina con un interrogante",
+      "url": "https://www.clarin.com/opinion/debacle-sindical-trienio-economico-milei-culmina-interrogante_0_4dxMgk0Jww.html",
+      "source": "ar_clarin_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Horóscopo Acuario de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "url": "https://www.clarin.com/astrologia/horoscopo-acuario-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_X0oY6fAu5L.html",
+      "title": "Corrupción en la AFA: apuntan contra un juez que usó pruebas falsas para favorecer a Pablo Toviggino",
+      "url": "https://www.clarin.com/politica/corrupcion-afa-apuntan-juez-uso-pruebas-falsas-favorecer-pablo-toviggino_0_joGLqUjZwI.html",
       "source": "ar_clarin_rss",
       "lane": "CONTEXT",
       "reject_reason": "entertainment_sports_noise",
       "relevance_score": 0.2
     },
     {
-      "title": "Horóscopo Piscis de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "url": "https://www.clarin.com/astrologia/horoscopo-piscis-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_K7gmS9MVR1.html",
+      "title": "Los precios de los alimentos se aceleraron pero la inflación cerraría diciembre debajo del 2%",
+      "url": "https://www.clarin.com/economia/precios-alimentos-aceleraron-inflacion-cerraria-diciembre-debajo-2_0_iXlm5REANz.html",
       "source": "ar_clarin_rss",
       "lane": "CONTEXT",
-      "reject_reason": "entertainment_sports_noise",
+      "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Horóscopo Capricornio de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "url": "https://www.clarin.com/astrologia/horoscopo-capricornio-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_DqQzrUC4NE.html",
+      "title": "La ilusión del 31",
+      "url": "https://www.clarin.com/opinion/ilusion-31_0_WJFmBnbO2X.html",
       "source": "ar_clarin_rss",
       "lane": "CONTEXT",
-      "reject_reason": "entertainment_sports_noise",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Horóscopo Sagitario de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "url": "https://www.clarin.com/astrologia/horoscopo-sagitario-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_VMAO5PRYUS.html",
-      "source": "ar_clarin_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "entertainment_sports_noise",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Horóscopo Libra de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "url": "https://www.clarin.com/astrologia/horoscopo-libra-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_CLDORTynYJ.html",
-      "source": "ar_clarin_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "entertainment_sports_noise",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Horóscopo Escorpio de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "url": "https://www.clarin.com/astrologia/horoscopo-escorpio-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_39yXkTiwOJ.html",
-      "source": "ar_clarin_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "entertainment_sports_noise",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Horóscopo Virgo de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "url": "https://www.clarin.com/astrologia/horoscopo-virgo-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_len6FsscEZ.html",
-      "source": "ar_clarin_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "entertainment_sports_noise",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Horóscopo Cáncer de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "url": "https://www.clarin.com/astrologia/horoscopo-cancer-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_oGeqLpSYkd.html",
-      "source": "ar_clarin_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "entertainment_sports_noise",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Horóscopo Leo de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "url": "https://www.clarin.com/astrologia/horoscopo-leo-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_POQ4Ke2dkv.html",
-      "source": "ar_clarin_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "entertainment_sports_noise",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Horóscopo Géminis de hoy, 27 de diciembre de 2026: las predicciones para la salud, el amor y el dinero",
-      "url": "https://www.clarin.com/astrologia/horoscopo-geminis-hoy-27-diciembre-2026-predicciones-salud-amor-dinero_0_sdsq9jWYHD.html",
-      "source": "ar_clarin_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "entertainment_sports_noise",
+      "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
@@ -1620,64 +1596,56 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Mentiras, verdades, contradicciones y todo lo que Milei dejó sin responder en la entrevista con Rosemblat - Página|12",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQajkwNllGdUFFX19QVFUwOVR2RDM0Y01SdXVOVnZJUnIzaE9fWVlIVzVxWjhiZXdGdE40Rk1IbDNqUVkzQWc4NmhDM0xPN1VOYjhJWjFWcGRvN0dFeG9pRHBqSU5USjItMmJQVkRfR1RqcnRiWVhKZUhhT2NfbjVuS2U3T3ZhNDNQdnhuSVFwNGZub2RGQmxEYTBTTlNsZWJXUENfelZ3UXBhR01Ra3hKOFVRamgtMmNfU1VxQkEyOW9hVUxqZXp1NTktcC1kSHRWYnNMWXVFWnFqQUE?oc=5",
+      "title": "Efemérides de hoy: qué pasó un 27 de diciembre - Página|12",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPblJIaUNWbjNGbVMxRDVkYk9KRjNrdTJrLTZwT3N2b3p3VFlFNmdNQ2p5eXNSRkFfendURm1WVndSMlFfM2tDNEFoaXFJNDJGa3BVb0RfTmN3M0VlV2lCVERJcEVRTDBpUzR5M2tXRl9XTFc2TUZWM2V5YWNVM3NfWXotQmlkMm1RcHRwQjZR?oc=5",
       "source": "ar_pagina12_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Más mentiroso no se puede - Página|12",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oM29jeGYta3d1Y0hXUnZuanpzb3RXWFZHVDVzYWUwSG5UNDFQLUw1WkFRN2d6V0NwZk5veWl6a0NJOXJmYnlCZ3VFV1ljdkNKMmF2TjNVN2xkaFZVa3M1X3Q3R01faExpNnc0UWxCbkx5MUU?oc=5",
+      "title": "La carrera para el 2027: paridad, economía y el 30% clave - Página|12",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ1BvU1RuRlFTOERKZk11UVVlN2oyb3dXRFBlOGQ1Y3dxdnRtUFhHanplQ3gzOHVZUEpKUWtnMEZ6YVNiSkt5VkpQOWVGcmpuaFNiTlkyblJMZ3FCUWxoYTBMOFc0aS11RlZUNnVZdTEtNHk1NS1aNHZNN0JSWDNQR2djX0c5UmxwWW5iamszano1akhhSmhHNWJB?oc=5",
       "source": "ar_pagina12_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "La náusea de la entrega - Página|12",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52RWRzdFNKU1cxSF9fbHI1VFF4T2ZJQ2Y2Y1lOMVpGVEpVSHdNWUZybGNpUTF0b1pDcmxVV3Q3MTh3dDNZVkRfeEpkLThrUEhOVHNNWTF3a3paZzlrLUR4S3JUNWVjWjZKR204Y25HcDA?oc=5",
+      "title": "Acuerdo Macri-FMI, la trampa infernal sigue vigente - Página|12",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSlRZdXF4VEdoeXloV1huenNIYkZfMEVwekZmcmtwZmdxMFhnWkUxVGd1RmZOdkcyUVFGNE03d1JRZmticjVRQl9acDR5MmRiRkdCMmZuN1A2VzQwa3pJbmF5MVpDcDJwS3hNRWp1ZzVyT1AyT1dmb3ZYSndxNVdFRlV0MTcxbzh0akpQa2xYSjBVckY2?oc=5",
       "source": "ar_pagina12_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Indagarán a trece represores por los niños cautivos en los campos de concentración - Página|12",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDl0VjV4TGFuREx3Q193SlFTYWd0aVBoZzRfYm5jTllsNFRPbE1RN212OURobUhhd0k1ZjROR3pveGhpd1BScEdGUm1XbTdmUGRHZnNZN0g1bWpVaUdJQndTeHhOM1BBOW5aeDl2eEdUMEhncWJGX0JPLVJiVGI2bUtqY3ZoaHZ2SWhiN1hLd1ByUkVMT3ZIYXNMeW52aEM4akJMTnZEeVI3dFpFMlJQLXVHbThHekhGaVRtamVCaw?oc=5",
+      "title": "Nadie quiere pagar los costos de la ruptura - Página|12",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQllGR0s1SWNwZFBCVWVDX2xYOFlNdDVham5JUTVUbXlCSlpFb0RYRjVSUl9UOVJEaE9nanRfek9tNTMxR3MtWDZCMGY3SFctOHZ4NlVFNWVjcUFwZllOM0tiamFxMElqangyUHZqdlNtTEM4MGJVNnFjNFJXdGZpd1M0aVN3MkZkQW1z?oc=5",
       "source": "ar_pagina12_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Conmoción en el atletismo: murió a los 28 años el velocista Clarence Munyai - Página|12",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUUZJU1pMQmYwaU1CMlhfUTdSV3AwZENTN0tKZ2hteXpZanpRQmdoZjVGd2ROU3dfaTg4amdQSklGb2dLQ2V0akVMeEZxSW9sMFR3SlQ4UFNLWUhwWDFNWXlzUVdJTHdPNkphRHhyT0sxLTZxT0doSXdsYXJjMzNXVW9lajU4Y2owYy02QVQ2Zi1jcHh1TVo1S1p5enVEX1hSczdUREJMVVA5MGhwaTQyVkJWNXE?oc=5",
+      "title": "El “cuento chino” del ministro de Economía - Página|12",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMnNub1pOU1ZFUnFOTGdBUDBJV1FmOERzUFA0b0RGUmdhZmprQk8ydnh2UXFremtpVjE3cXNfcjFtWlpuSGtzLTFSN0lycmFrVFZyUE1MU0tBeFp3VU1rWE1zRkJlVC12M21jRENZYXhJNy1oV2d4RDVRU1BQWFN4Z3lTZWtDWk0?oc=5",
       "source": "ar_pagina12_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Villarruel, al fleje contra la Rosada: “Son momentos de incertidumbre” - Página|12",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3pmVXRMdTYtenVSN1lvcm1ZWjQ2SFdFT1JKZHpwLWNoVkFBZGtNRkpuaG5MUmZURG9pM1ZDR19oY3BCTWkxZUk0WEhhNGNOUEpaRC1iZG9BOWdDVFRkT0tyUUhFbG1YWngtTVNHbXFGd3U3OWNSdWczR0tISnBuVTdBbk0tUUVhdHI0OUg3ZFRBU3R4dHpEZ2FCaE5yazUwTWRBcGdrZS1SQQ?oc=5",
+      "title": "La seguridad informática del Estado, amputada por la motosierra - Página|12",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFNna2xhMURFU0FUanpMckhBZGVzLWItMzNTcW9UcXNIeDVjU3pYWDZZdXdzRmtMUFBwbUhVdXBjWkFRZ29yZXlpcEloQ3BSQ2hTQWRVZkh0djlBWkN4RFFlVkg4aW9rTmVFOHN1Q3hfazdXZlFGeFJ3UWpuQnlBVDNvMldacW1ueFRVZUpzUjZOUnpNSUZxVWZybWYxSy1HTGM2ZQ?oc=5",
       "source": "ar_pagina12_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Así es “Harry Potter y la piedra filosofal” por dentro - Página|12",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU0FXRkxBSVhuU2ZYckhmbmhjdk0ybFlNcEk3ZWRuaU05NkQ4RFktWmZCVXpSd2FlQVdURUJzWVc3SXoxazFyY0l1cVdvX29wamlzcFN5TnRjcEUxN0FKZW5ZSDBWSmtzNWtvSVhmRWpCMnpBMTZHTDJGZHczQWgwZVNLWmJ2eDYyajY1bUVBRkhoSVFUMURN?oc=5",
-      "source": "ar_pagina12_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Los espectaculares shows de drones con los que Hong Kong y Dubai deslumbraron al mundo esta Navidad 2026 - Página|12",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUldPQnl0U0s5QTBVNndjcEJKd21KUTRuZ0pxZWk3MzM3WkdLVkVkalBEemlNMS0zS0JHSGdFazItZ09vMnNIaDFqNUlEOVhsNVhTR05BM0F1NkZOWTN4MHhCYzQyZEJhNDJFZHlWbms1MUtiNkdpV1FYeVczVzB3VWZrTmNwZVdxNHhvZnBiSXo1aXpQZXFuV2tRRVdfRG00MlIteEFFc3FwNUJGZnA0OGdKOFBzQVgxNTMzZ003eWdxME5HSXhYSDIzTk1LVmsxazdyalNrTEZfejdl?oc=5",
+      "title": "Es la política - Página|12",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XTzRNVVQ3MG1ETlhlbFI2RkpHd2J4TUZNd1ptTDVKRWw2UGhEYU5Hem9hbEdYakFsZlNxcXJOYXVYdERTWHVCVEhhOEtwNWlZRmhoc2NCZXpRTXFuTzZmYWw4a0Y?oc=5",
       "source": "ar_pagina12_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -1796,8 +1764,72 @@
       "relevance_score": 0.0
     },
     {
+      "title": "Remittance Volumes to Guatemala in 2026 and 2027",
+      "url": "https://thedialogue.org/blogs/2026/12/remittance-volumes-to-guatemala-in-2026-and-2027",
+      "source": "inter_american_dialogue",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Remittances and El Salvador’s Economic Growth in 2027",
+      "url": "https://thedialogue.org/blogs/2026/11/remittances-and-el-salvadors-economic-growth-in-2027",
+      "source": "inter_american_dialogue",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "側溝で発見、搬送の3歳男児死亡 雪遊びに新潟・湯沢訪れ - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6QUdWQl96NDc3c0NZZFVWaGtvZWJYTWhrek1sRzRDWUNka2FHQjlDeWZjMFJGNE1LYmYyWG44ZjlPOEdieVlEYmhwR0g5QWNBcmk0V0lITTBpQTJuSzZhYXdNZXFWa25f?oc=5",
+      "source": "jp_mainichi_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
       "title": "トナカイかと思った」 聖夜のコーヒー店に「珍客」シカが侵入 - 毎日新聞",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByei1XOGRzMnVCeWVSU0FndlVLS05BaWxrTEdJX3JuODM3cnhMbTlaTXEyQVZRWThvNU0taXowbGprV2tBa2dDNjdiRHIwSEFET1ZxbzRJX1lXSXpnem1aNDdJNE5oR2NX?oc=5",
+      "source": "jp_mainichi_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "リンクサイド：初Vの三浦佳生「僕ばかり持ち上げられてるけど…」 全日本男子 - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zY3pzajFfV3hORy1TWVhHYlBqUU1IZjQwdFFkSTlYNXhZeHNfdVBubHdpQUd4TWhkZ3lfU0cyQzBzMFZxNE8yUUlLZG9BRHpCMVJualc1TklSUENsX19CeFN2Yk5zZGhw?oc=5",
+      "source": "jp_mainichi_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "16年ぶり返り咲きの東国原氏 悩む有権者「期待と不安」 - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51M1hBR2JBektXY3IyOXhMTEVfVWZnRWZJdWNCVEFXRk4yQWNHZ1BnSjZ6eDFMeTUxR1pET20tNS10a2NYQzNJSjgwRm5IaG9FaVlUc25BdUtxR3QzcTRPMGpZYWdMWG5l?oc=5",
+      "source": "jp_mainichi_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "リンクサイド：いくこう3位「育良ちゃんが一番輝いている」 全日本フィギュア - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MQTdIUTBON0xhVkIzSUFUNllwVFNFSVhUN0FDRmh3RWVtY1ZEZkNnN2NFM0lyZUEzbEh1S1ktclp5X2RTMjYzTUxveUU3UVVhUTRKYjlfT0dCZUpSRk9ncW5XYTRsUGgz?oc=5",
+      "source": "jp_mainichi_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "リンクサイド：りかしん紀平、初V「私はこの人生が大好き」 全日本フィギュア - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xYU9fSmJXWVI5aEhURWtPa1IyVmNaYk5BQ2ZuenJjRk1aTEhabEk2clNUWDlQOVZobm9Kc1VhSEZDUGlsbjV2NS1YcWpWUnlXazM3Y1UwVzJrRHdDblZHeDdkMUt5OWg3?oc=5",
+      "source": "jp_mainichi_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "リンクサイド：しょまりん「世界で通用するダンサーになる」 全日本フィギュア - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3UmpWZDRSSXo4TTYxM0YzZW9CVl96V19WaGtmdjRhTFNaMmxuT3BzalBCLVNhUXI3NUs2UzByUDFEckFEY3Uxd2RnTWtwZ1ZmNC1MNmJKY0lXdDMxNDBuYXd3cUNDeGlB?oc=5",
       "source": "jp_mainichi_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -1812,192 +1844,216 @@
       "relevance_score": 0.2
     },
     {
-      "title": "神奈川県警、約1年で3度目の本部長謝罪 「ほぼ全署」で処分へ - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkOWRBcmo4dzV1Q29fb25Rd3gzSlUxRU96QXJxNkJRb3RteElZU2lGbkVvMDlxQklnZklqU0pyOUtFU0ItNjRFVTlVRVFERV9ZYnZvNFl6QkdPUjBsVTZaNTExYUE3ZnJW?oc=5",
+      "title": "駅伝365：箱根駅伝選外の早大・佐々木哲「何に向かっていくか考えた時…」 - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CaUlvQ2sweV9sM3F0MTZpY3EyTG1IRV96QXpvVXB3TDBNUFdpbkxBWEl2VmR2WE9raC10RHZ5LTVRMlkzME83dDQtWi1aMTl6VjRleUJncmNZMWF4WTVaMENKdGhZTTlu?oc=5",
       "source": "jp_mainichi_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "社説：高市政権の151兆円予算 未来への責任欠く急膨張 - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lNG1kNUZXOF9IaW02TXVhS0NHbWo4dnJCSmpnRGtWUHF1VWNtd181V3RGcmVzU0ZlSnhsaXlBbUxvNTloemgwbUdBSnFncHZaRDdRZUNidk93aTl1VVNscXRieTB5OElP?oc=5",
+      "title": "関文科相が高市首相に辞表提出 不祥事で閣僚交代、現政権2人目 - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WeGV0ZklPak44N2FOM0QwSXp2ZnhyelhPbkpvS0lSTlhNZkNxbFdNUDllN3hkZ0EwV3YtT1BINmlOX21jWS1vUFVzZEhxaFVuSEhyRXo4T1lFV3lyR1YySFJfWG55VDRW?oc=5",
       "source": "jp_mainichi_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "リンクサイド：4位の千葉百音、今年の漢字は「耐」 全日本フィギュア女子 - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XNk1oYnJMZGtmcGJfdWNTZ1hTM2JZa2xYalYwbHRTelNIUk9jUzdUUUFLeHljc09pd0Vid1JYRk81UDE0SFdPUWlQMU4ydHlVRm01eV9ieDZSNU83Y3lVOVFjQjBWR0I3?oc=5",
-      "source": "jp_mainichi_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "島田麻央は強くなる 「後悔はない」 全日本フィギュア女子 - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1S0N6aDREclR1WW1KMmEwTzAtOFdGUFdpV0hfY3NQX1JPVGJwYWZ4Tkt4eWNNTnp2Mm9PbXQ4TTRzcFl1TERXWXFFVEt3TkJBSDVpeVhJT1YteXNHUVJHRUhQa0pPWlpH?oc=5",
-      "source": "jp_mainichi_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "リンクサイド：島田麻央「今までの中で一番悔しいかな」 全日本フィギュア - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nODJrQ2k2S3Z1eEJLbFhYQ0QwR2RkdW8xeTR1SElwdEhwMGhEMjl5NU5icjcyMHBJLU01YnczZ0o4Q1pMeGJxUDBlZGgwUTAtTEdYUTNFcjVWVjR6cUhyTEdHbkxQZzJN?oc=5",
-      "source": "jp_mainichi_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "側溝で発見、搬送の3歳男児死亡 雪遊びに新潟・湯沢訪れ - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6QUdWQl96NDc3c0NZZFVWaGtvZWJYTWhrek1sRzRDWUNka2FHQjlDeWZjMFJGNE1LYmYyWG44ZjlPOEdieVlEYmhwR0g5QWNBcmk0V0lITTBpQTJuSzZhYXdNZXFWa25f?oc=5",
-      "source": "jp_mainichi_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "リンクサイド：うたまさ「すごく追い上げてきて…」 全日本選手権アイスダンス - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCc3liekJrV00zUEZJbFJtSlpSLTZNSndFSTVVUC1EbTRWVGVmT1RreUk1NnRCeE5BbnlLTC1LOG1sc2pCZzhScXczZjRud2ltQ3h3YjZIQVg1TFVwbWRBU1ZLZmdnOXFP?oc=5",
-      "source": "jp_mainichi_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "リンクサイド：ゆなすみペアを導いた「りくりゅう」の言葉 全日本フィギュア - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwLXAzMV9MaTlqV2RtMDQwSURRSEFUeGF1TDJCOFJWa2tnUGNxVkplSUhjM21kTGpING91VzIyemdOTW43QjM1dUF3anMza1loZW8yblpaRzIzanhNQWVzOWpFd1paRFQt?oc=5",
-      "source": "jp_mainichi_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "SOSに応えたい」年末年始も動く子ども食堂、のしかかる食材費",
-      "url": "http://www.asahi.com/articles/ASVDL31XXVDLUTFL01TM.html?ref=rss",
+      "title": "死刑執行の西山省三死刑囚とは 仮出所中に2度目の強盗殺人事件",
+      "url": "http://www.asahi.com/articles/ASVDX0BYYVDXUTIL00HM.html?ref=rss",
       "source": "jp_asahi_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "ふたのある側溝で発見の3歳児が死亡 新潟で雪遊び中に行方不明",
-      "url": "http://www.asahi.com/articles/ASVDV3GTCVDVUTIL00LM.html?ref=rss",
+      "title": "死刑が執行される「刑場」はどんな所 三つのボタン、立ち会う人は",
+      "url": "http://www.asahi.com/articles/ASVDX035JVDXUTIL03BM.html?ref=rss",
       "source": "jp_asahi_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "帰省ラッシュに影響も 空の欠航相次ぐ 北日本から西日本で大雪予報",
-      "url": "http://www.asahi.com/articles/ASVDV1HWDVDVPTIL006M.html?ref=rss",
+      "title": "相模原殺傷事件とは 重度障害者19人殺害 確定判決などからたどる",
+      "url": "http://www.asahi.com/articles/ASVDW4JJ6VDWULFA01JM.html?ref=rss",
       "source": "jp_asahi_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "蔵からダイナマイト？機動隊が調査、周囲の住民ら避難 山形・米沢市",
-      "url": "http://www.asahi.com/articles/ASVDV3629VDVUGTB006M.html?ref=rss",
+      "title": "相模原殺傷事件の植松聖死刑囚ら2人の死刑を執行 法務省",
+      "url": "http://www.asahi.com/articles/ASVDW3TFKVDWUTIL00CM.html?ref=rss",
       "source": "jp_asahi_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "世界最大級の「ねぼとけさん」、1年の汚れすっきり 福岡で御身拭い",
-      "url": "http://www.asahi.com/articles/ASVDV2S22VDVTIPE001M.html?ref=rss",
+      "title": "進むか空き家の利活用 160超の自治体が「管理活用支援法人」指定",
+      "url": "http://www.asahi.com/articles/ASVDV3VKWVDVOIPE01HM.html?ref=rss",
       "source": "jp_asahi_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "ドンキでポイント買い、会員ランクが気になった 被害を止めた違和感",
-      "url": "http://www.asahi.com/articles/ASVDV0F84VDVUTIL018M.html?ref=rss",
+      "title": "地震から3カ月余り、妻は突然逝った 命の危機が長引いた能登で何が",
+      "url": "http://www.asahi.com/articles/ASVDT2V8HVDTOXIE043M.html?ref=rss",
       "source": "jp_asahi_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "ドンキのポイント不正入手→酒など買ったか 「買い子」複数人を逮捕",
-      "url": "http://www.asahi.com/articles/ASVDV0CNFVDVUTIL00SM.html?ref=rss",
+      "title": "避難所の外」なぜ関連死が 能登にやって来た職員が気づいた違和感",
+      "url": "http://www.asahi.com/articles/ASVDV0DTKVDVPTIL007M.html?ref=rss",
       "source": "jp_asahi_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "能登半島地震の広域避難者の会が初発足 「ちょっこし、来てみんけ」",
-      "url": "http://www.asahi.com/articles/ASVDV2JSZVDVPTIL008M.html?ref=rss",
+      "title": "北上する「日本最南端」のスキー場 暖冬の影響で遅れてオープン",
+      "url": "http://www.asahi.com/articles/ASVDV2SDLVDVPQIP001M.html?ref=rss",
       "source": "jp_asahi_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "世田谷一家殺害事件から26年 「諦めない」解決願う、現場隣で集会",
-      "url": "http://www.asahi.com/articles/ASVDV22RKVDVUTIL003M.html?ref=rss",
+      "title": "大掃除なのに止まった焼却炉 12万人のごみ「私たちが考えないと」",
+      "url": "http://www.asahi.com/articles/ASVDV4DWPVDVUTIL03JM.html?ref=rss",
       "source": "jp_asahi_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "高市首相への疑心も 地元自民が候補擁立また先送り 奈良県知事選",
-      "url": "http://www.asahi.com/articles/ASVDT0V0XVDTOXIE02GM.html?ref=rss",
-      "source": "jp_asahi_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "This Shiba inu is playful and affectionate, and a bit unusual",
-      "url": "https://www.japantimes.co.jp/community/2026/12/27/zakuro-shiba-inu-adoption/",
-      "source": "jp_japan_times_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Manchester City overcomes another error by Gianluigi Donnarumma to beat Newcastle",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/27/soccer/manchester-city-newcastle-win/",
+      "title": "Chiefs shut down 49ers to move closer to clinching playoff berth",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/chiefs-defense-shut-down-49ers/",
       "source": "jp_japan_times_rss",
       "lane": "CONTEXT",
       "reject_reason": "ad_or_soft_section",
       "relevance_score": 0.0
     },
     {
-      "title": "Brighton routs struggling Fulham to move into second place in Premier League",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/27/soccer/brighton-premier-league-second/",
-      "source": "jp_japan_times_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "ad_or_soft_section",
-      "relevance_score": 0.0
-    },
-    {
-      "title": "Average winter bonus at major Japanese firms hits record ¥1.04 million",
-      "url": "https://www.japantimes.co.jp/business/2026/12/26/companies/winter-bonus-major-japanese-firms-record/",
+      "title": "Death row inmate executed over 2016 Sagamihara care center mass stabbing",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/sagamihara-execution-mass-murder/",
       "source": "jp_japan_times_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "71歳で他界した太田裕美へ…「特別な愛があったんだ」松本隆が明かす、“赤いスポーツカーに乗った若き日の写真”と松田聖子へ繋がる4年間の実験 - 文春オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxUFZEckQ5X0hkbUxJQldhdTFfZXRNc3RDUkRHSGJaUjFwLXc3aGNKTzZVb1NqMnF2NGNDa3F0ZFdrYTJTRnR6MXdrbw?oc=5",
+      "title": "Tiger Woods makes shaky return for Jupiter Links Golf Club in TGL season opener",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/tiger-woods-tgl-return/",
+      "source": "jp_japan_times_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "ad_or_soft_section",
+      "relevance_score": 0.0
+    },
+    {
+      "title": "Embattled education minister Yoshihiro Seki submits resignation",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/education-minister-seki-resigns/",
+      "source": "jp_japan_times_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Will AI vindicate Karl Marx?",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/28/world/ai-karl-marx/",
+      "source": "jp_japan_times_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Mauricio Pochettino thinks Marcus Rashford can help Manchester United avoid relegation",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/28/soccer/manchester-united-marcus-rashford-win/",
+      "source": "jp_japan_times_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "ad_or_soft_section",
+      "relevance_score": 0.0
+    },
+    {
+      "title": "Extraordinary Attorney Minami’ is a remake done right",
+      "url": "https://www.japantimes.co.jp/culture/2026/12/28/tv-streaming/extraordinary-attorney-minami/",
+      "source": "jp_japan_times_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "1杯399円「コンビニで朝ラー」の衝撃…ローソン、セブンが“打倒・外食チェーン”の取り組みを始めた、納得のワケ - 文春オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzMUJ1blVET3dxdTNYS1BCcEFDRk9JTExFS29YNTIwTlo4LVZQOFk2aGVjTG5tdjVSektDZmEzRFllelh3YnV3QllBdw?oc=5",
       "source": "jp_bunshun_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "メンダコブームの元祖》「99％の魚が死ぬ」捕獲も飼育も一苦労…日本で唯一「深海生物」専門の水族館が明かす、“珍生物”飼育の裏側 - 文春オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHWmhHMDF4T2RrUEJWR3VKcXV2dTExd2tzVVJCUzJtNlZ0blNZdGM1dmxnd0JHU1pqTHFlN3F0MG1BYy1icm4zeGYxQQ?oc=5",
+      "title": "お嬢様学校からアングラ演劇へ→21歳で初ヌード→52歳で結婚すると“夜の声”で苦情も…“アングラ出身”高橋ひとみ（65）の女傑な人生 - 文春オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2aFVJc1pzaDBSM2FkM3QtM0R6MlJpWHUteW1KdVY5dDBxRmdEWU53R01QS0JpQXZoUWRaaWl5OC1DRVJRM3RmbTNvUQ?oc=5",
+      "source": "jp_bunshun_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "遺体は真っ黒」「原型を留めていない」工事現場に捨てられたドラム缶から“行方不明の女子高生”…《日本最悪の少年犯罪》はなぜ起きた？（平成元年の事件） - 文春オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10YnZOdENaRndEaFllQko5Q3FCZzVnM0tZU1VHV2syYjNhc2R0bTlOWkI1WjJGWEQ2X3VLdGRSWENOdENYblpnS3gtUQ?oc=5",
+      "source": "jp_bunshun_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "彼女に恨みを持つ人間」が明らかに…《美人ホステス殺害事件》誰も予想できない「後味の悪い結末」（平成17年・海外の事件） - 文春オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JUXVOQmJReDA1Z2g1NHFNVHJKa0ttT0JKQjk2Wk5TSWNkMnhCeHhtaVpaTEZpZTdXeUh2dWdaekQ5V1M3bHBoUml3SQ?oc=5",
+      "source": "jp_bunshun_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "手術前のほうが楽しかった」男の子→女の子になれば幸せと思ったのに…19歳で「性転換手術」を受けたニューハーフ芸人（27）が直面した【残酷な現実】 - 文春オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SYW1NMHlCMDFmUzdZb281WnQweF9uYnhBWkwzUlI1NlF6OGdlMmpRNXpGNENna0VPbGtWcElfYXN3NVBQRllZeHZfYw?oc=5",
+      "source": "jp_bunshun_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "女優を）やめたいと思っていた」17歳で東京から“脱走”、19歳で不倫役、結婚・出産後に7年間の“お休み期間”も…瀬戸朝香（50）が語る、転機と現在地 - 文春オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1saXhXVUFPMEk5WFk3LXgzeGZxOVVlSXVFN0IxRms0MENleUtSQllDS191aFIzejFuczI0MEhiSldhTTA4U1NleXFPQQ?oc=5",
+      "source": "jp_bunshun_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "運賃160円→3500円で“強気すぎる値上げ”と物議…「大井川鐵道・井川線」はローカル線のモデルケースになるか - 文春オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42N3JNM1ZyREZycm5DNXl4NlIyWF9JWFlWbWdLcWNhUFJxSElQTmhUUnlWeGg0R1ZiRWpPR2pqUjVOSmJndmZINHpIVQ?oc=5",
+      "source": "jp_bunshun_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "予選会11位であと一歩の届かなかった本選出場…母校・国士舘大学へ何かを持ち帰るためにも - 文春オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ORVBsVkxuN2tmTGFWMDRkY2dLUzJ6WTlpUEFOSTFRbFVSdW9XZVdHTHNlajRhMVdaOUhCeVVudWQ5WkpJcWhVczJKOA?oc=5",
+      "source": "jp_bunshun_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "写真多数》あばら骨がクッキリ浮き出た日本兵、米兵に白旗を掲げるやせ細った少女…カラー化した写真で振り返る“戦時下日本人のリアル” - 文春オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YYnhsNmVMU0NUcTdoc2Q3NnBWV0FudmdUN3ZXLWRvZE1JWHJxM2Y3Um90M284TWhUVzFLXzZ2ZmVrbDVQcDRIOVdMRQ?oc=5",
       "source": "jp_bunshun_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -2006,62 +2062,6 @@
     {
       "title": "タモリが「あれを超える出来事はない」と断言…『Mステ』伝説回「t.A.T.u.」ドタキャン騒動と“その後” - 文春オンライン",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwZGJmNFozbmxDOEhrSEtZcUtXSEtUOEVQZEVTLW44X05BVHRuWmIxN2FqU1VHVlBjVmc1UzlSRUMyY0J5eFAtUXE3Zw?oc=5",
-      "source": "jp_bunshun_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "9歳でレイプ被害、若くして妊娠しただけじゃない…《懲役は…》性犯罪者を射殺した【悲劇の母親のその後】（海外・昭和56年） - 文春オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZSzIwS19PZEZ1VlNOS3BYWVhNQXB3eUNiWUJxZ0MtSXBRLVNwSE9tSHBDQVR4cVhTM0dBRzNyR0ROaWlGSlo4d0pfMA?oc=5",
-      "source": "jp_bunshun_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "話なんて面白くなくていい。だけど…」人気放送作家が明かす、面白いトークのために「やってはいけないこと」とは？ - 文春オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tR0RvRDN3VTI1bWZ1OU85ZnlmcHp1SGJ1MUpFZE0yeGhvdjBjRlJlTmdVTGw1SDFTcGo0aVIxNWE4Ni01U0NLeG9uWQ?oc=5",
-      "source": "jp_bunshun_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "絶海の孤島”に32人の男と1人の日本人女性が取り残され…「彼女のはちきれそうな肢体が想像された」“孤島の女王”に向けられた男たちの生々しい視線（アナタハン島事件） - 文春オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ucE95aGJVVm5wa09DV2FkSFFZaG1xTjhEbGd1U2dCZUFNQnpZVXVpVUh3VFN0YTdheVA2bHdBdlVVUTdDcmpoZnRYZw?oc=5",
-      "source": "jp_bunshun_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "普通に終盤勝負をしていては勝てない」最強のタイトル保持者・渡辺明に“弱者の戦い”を選ばせた、藤井聡太の恐るべき終盤力 - 文春オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xMHk1d3ZxbmVYSXVqWmR2WHF2b0RtWDFvOFFoMWl2aHNydlhCd254UTltbEE5azZNdHhJNHczM0hrdGtIV1ZyMEpnSQ?oc=5",
-      "source": "jp_bunshun_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "事務所クビ》河合郁人“ラブホ合コン”招待された人物が明かした衝撃の実態「王様ゲームで男女を別室に誘導」 - 文春オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82ajRZQjdzVnd6SDBGTDhTVDdnZmlndDgxNTBHSVRpZjRDaTM1WHpObXp2Qzd2bk9meU94Q2VxYmpRYWhIN0xRNjlUcEhVV3VEazRzU1J5MA?oc=5",
-      "source": "jp_bunshun_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "水を飲むことすら怖かった」過食と拒食を繰り返し、体重は50キロ→100キロに…“ぽっちゃり界の佐々木希”（35）が明かす、地獄のような学生時代 - 文春オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zbTNmX0pRVl9Xblc3MWQ1bUdsZ3hob0lYWG0xVUlOVjdVWDEzS2wyZU93NFdMYm42MVJZNlBSc19KMVM2THpRZFY4VQ?oc=5",
-      "source": "jp_bunshun_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "ふすまが細く開いて、軽機関銃の銃身が…」渡辺和子さんが目撃した二・二六事件と“父親の最期”〈『置かれた場所で咲きなさい』著者〉 - 文春オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BR2hGdGx0RzBsbkFtYkNyelpOREFSdEdhNjVvUGpUY2V2TnVEM0FtYTlpXzMyUzZDdXlUaDg2MWRJRWg0UkRjOWk3OA?oc=5",
       "source": "jp_bunshun_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -2236,6 +2236,14 @@
       "relevance_score": 0.2
     },
     {
+      "title": "Peterson Institute for International Economics - Peterson Institute for International Economics",
+      "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE41dkxSS3Bfb1dHUllMQmt4TDV6SmVpcWMtRjBZTGVFXzFEUnhrY1VEVlFTcmtHUUpp?oc=5",
+      "source": "piie_trade_policy",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
       "title": "What Is Globalization? - Peterson Institute for International Economics",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hWFBqeEtpYkZHYkxGQ0NrblNiaGdWQVB2U0x6WjJQcFZsWmhpc0VrbFkyc3pGMTRCLVM3MjRYTlJNLUhJOVhPeWEyazZQVjZTWncxeTFKRl9xTWY0dWM1dmJoTnBhSVZmSjVKRnVJLWxCaVNocXc?oc=5",
       "source": "piie_trade_policy",
@@ -2260,16 +2268,16 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Tianlei Huang - Peterson Institute for International Economics",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85cUdOSU1yWE1URl9XZmgzMXpERVczWDhFQk5PVjNaYnBaeU1JalJNVG14TFZ2NEw1cnNkMDJpNFVSSlFteXVsaWNCNldWZTdabDJOQVZwQ29xd2RCcUxRM0tpbS1ZRE4zOTlrbjdmcWVMUQ?oc=5",
+      "title": "Chrystia Freeland on power, politics, and the future of democracy - Peterson Institute for International Economics",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ3hERlRkcVpxaHI0NFhhUFAwYldUT0xIT2VjMHA2cU5fVHgxQnZsWGc5aWVzaEg2aW4xZmVPSE5QMzI4MDlIVzBIa0hBYlJKZG5oeE1QSk9YVnRkZHRGdmJNbWhZZXc4ZmR1S3dMZ2JrMjR4eWNXYVlvRGRsbThFUkV0b1UyMTF2cGkyWEhOVQ?oc=5",
       "source": "piie_trade_policy",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "A Path Forward for NAFTA - Peterson Institute for International Economics",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnN280TlUxSmxKSW9JR1UydnBBalJMeUpadFFMVExEbWg0cnpabDZKajhiS1Rod0NOb09JR3FPVVQxdTVWX2lkUE93OEs0Q0dLaExCdDFOOXNmOV9mRG9BZjVFajM4aGdsdzlmQ2diM2VNVkI2dkplSldRanA?oc=5",
+      "title": "Tianlei Huang - Peterson Institute for International Economics",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85cUdOSU1yWE1URl9XZmgzMXpERVczWDhFQk5PVjNaYnBaeU1JalJNVG14TFZ2NEw1cnNkMDJpNFVSSlFteXVsaWNCNldWZTdabDJOQVZwQ29xd2RCcUxRM0tpbS1ZRE4zOTlrbjdmcWVMUQ?oc=5",
       "source": "piie_trade_policy",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -2316,24 +2324,40 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Arab bus driver attacked by group of yeshiva Jews",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "title": "Third Christmas stampede in Nigeria kills 12",
+      "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
       "source": "al_jazeera_all",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+      "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
       "source": "al_jazeera_all",
       "lane": "CONTEXT",
-      "reject_reason": "ad_or_soft_section",
-      "relevance_score": 0.0
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
     },
     {
-      "title": "Who are Manchester United’s top five January transfer window targets?",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+      "source": "al_jazeera_all",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+      "source": "al_jazeera_all",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
       "source": "al_jazeera_all",
       "lane": "CONTEXT",
       "reject_reason": "ad_or_soft_section",
@@ -2348,24 +2372,8 @@
       "relevance_score": 0.2
     },
     {
-      "title": "On the Death of Mahmood Habibi - U.S. Department of State (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWNZaVRwaUp4TGlTMG56YWRON292RkwzUWh4UGlEZmRiZEYzX3EyeDBickV5VFpjc3VfNTgyVmRELXF2aWNia2xzeU05QzQxTGdSLWJxRnFZZDdjbmhWRWFVTjlIcGplSUZLYW51a0NTU2JuNlUyaGRRNHdhdmFpaVdvd2wtRVNCOWNFeTVGYlZUOXBPNFN6Tg?oc=5",
-      "source": "us_state_dept_press",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
       "title": "Passport Forms - U.S. Department of State (.gov)",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91azg3RnE2OXFzandFalhOQU9uanUxUnA3MFRGb0FmVkpNNXg1QkNHWldKRnJDeHlLMTJleUNfcTZYTnFHelREWEZscElTU0FXbmdTcGM5TEhvWnZRZVFXQ0p0RkhtXzQ4UlJr?oc=5",
-      "source": "us_state_dept_press",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Section 508 Accessibility Statement - U.S. Department of State (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WVzlGWFlxWnJBeFd2eDNOVkh1Zks3QlRZbVFOWGFBUzlUTmtkYUxPb3F5d3B4TmFraGhyUEdHdzVFOUxzRHM0eDhCektzd2FxdUVDejZqOTZHR2UtaG5sc3Jzc29ZeUlC?oc=5",
       "source": "us_state_dept_press",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -2396,9 +2404,25 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Additional Visa Restrictions to Protect U.S. Interests from CCP Coercion and Corruption in Our Hemisphere - U.S. Department of State (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSnRmUzVkN1p4SUo1MkIyd05Yby1MakdfNmEzNWJVSmNQZ3otbXlaeGRqb3ZYSGxkZE9Wa0VlaS1kY2w3TnM0QzMwelJSWkFRR1hEcFRvTDJqNkJlM1hKdWNiQllaWVlrNnF1dGE1RUFvTWNjRmtSYl9rSkRFQ2lBOGd0c1d2cDFiVEd5b3VyZEsyMnZlN21mclFCTFRxQkVyblF0eElDdm5YblYzSFpxOWdFRmVPZ3VBT2pOaWNjN0hmZGd4LUQ1UTFRM0gzMlFMb1FVSTM5WWt4Qzg5cWZMdk9HSklKb1JFM210bldCXzZVamRqYldGYTF2VQ?oc=5",
+      "title": "On the Death of Mahmood Habibi - U.S. Department of State (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWNZaVRwaUp4TGlTMG56YWRON292RkwzUWh4UGlEZmRiZEYzX3EyeDBickV5VFpjc3VfNTgyVmRELXF2aWNia2xzeU05QzQxTGdSLWJxRnFZZDdjbmhWRWFVTjlIcGplSUZLYW51a0NTU2JuNlUyaGRRNHdhdmFpaVdvd2wtRVNCOWNFeTVGYlZUOXBPNFN6Tg?oc=5",
       "source": "us_state_dept_press",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "United Kingdom Travel Advisory | Travel.State.gov - U.S. Department of State (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVnZBZzJNU0t2VHVzbm1rN3lIQkkwXzNWVHhNTVNtc2MwX1RSTUtWME1HOXlsR1Z3QWdwZWlhVWFFRy02N1YzV05wRkZXbllmRGZscm81NThRc3I2ZzM0MEM2NVVHT1FrRlp0X0dvVmhnVmdmYkFYY3IybXZUbkVHRFBpWnJmWlF1Q0VFdjlBUQ?oc=5",
+      "source": "us_state_dept_press",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Reversing Medicaid cuts will be first order of business for Democrats, says Jeffries",
+      "url": "https://www.politico.com/news/2026/12/27/medicaid-cuts-democrats-plan-jeffries-01228187",
+      "source": "us_politico_congress",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
@@ -2420,7 +2444,15 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Texas secures $75 million settlement from Roblox in child safety lawsuit",
+      "title": "Godfather of AI’ warns AI has little incentive to ‘keep us around’",
+      "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/",
+      "source": "us_thehill_tech",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Texas secures $75M settlement from Roblox in child safety lawsuit",
       "url": "https://thehill.com/policy/technology/6302717-texas-secures-75-million-settlement-from-roblox-in-child-safety-lawsuit/",
       "source": "us_thehill_tech",
       "lane": "CONTEXT",
@@ -2452,80 +2484,56 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
-      "url": "https://thehill.com/policy/technology/6300354-tesla-autopilot-wrongful-death-suit/",
-      "source": "us_thehill_tech",
-      "lane": "CONTEXT",
-      "reject_reason": "entertainment_sports_noise",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
       "source": "uk_bbc_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
       "source": "uk_bbc_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Global real house prices suffer longest losing streak since 2008",
-      "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+      "title": "HSBC cracks down on property loans in Hong Kong",
+      "url": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
       "source": "uk_ft_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "The evolution of music mogul Lyor Cohen",
-      "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1",
+      "title": "How many manifesto pledges has Labour met?",
+      "url": "https://www.ft.com/content/7de0540f-86bc-4c0f-adbe-8d46a61273ab?syn-25a6b1a6=1",
       "source": "uk_ft_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Exclusive: The secret lives of MI6’s top female spies",
-      "url": "https://www.ft.com/content/741772c0-ee76-4d3d-bfcd-4fabc1fb405d?syn-25a6b1a6=1",
+      "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+      "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
       "source": "uk_ft_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "The Iranian women defying singing ban",
-      "url": "https://www.ft.com/content/f2ab7116-36d9-4e14-b683-532a79d6292c",
-      "source": "uk_ft_world_rss",
+      "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+      "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+      "source": "fr_france24_en_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Anti-fox hunting MP attacked by fox",
-      "url": "https://www.ft.com/content/415345c1-1b64-4086-8c7e-31fe4fdd7f81?syn-25a6b1a6=1",
-      "source": "uk_ft_world_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "German winemakers go teetotal as drinkers shy away from alcohol",
-      "url": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
-      "source": "uk_ft_world_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "South America is grappling with El Niño weather phenomenon",
-      "url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+      "title": "Cameroon: At least 21 killed in stadium crush before French rapper's concert",
+      "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
       "source": "fr_france24_en_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -2540,97 +2548,49 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Judoka Dayyan Boulemtafes and his brother save two skiers in Alps avalanche",
-      "url": "https://www.euronews.com/2026/12/26/judoka-dayyan-boulemtafes-and-his-brother-save-two-skiers-in-alps-avalanche",
+      "title": "Latest news bulletin | December 27th, 2026",
+      "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-evening",
       "source": "eu_euronews_en_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Latest news bulletin | December 26th, 2026",
-      "url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-evening",
+      "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+      "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
       "source": "eu_euronews_en_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "At Turin's Molinette hospital a custom titanium jaw lets 18-year-old open his mouth",
-      "url": "https://www.euronews.com/2026/12/26/at-turins-molinette-hospital-a-custom-titanium-jaw-lets-18-year-old-open-his-mouth",
+      "title": "Two astronauts carry out second spacewalk to repair ISS cooling system",
+      "url": "https://www.euronews.com/2026/12/27/two-astronauts-carry-out-second-spacewalk-to-repair-iss-cooling-system",
       "source": "eu_euronews_en_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Estonian fashion designer collaborates with painter to make Venice Biennale collection",
-      "url": "https://www.euronews.com/2026/12/26/estonian-fashion-designer-collaborates-with-painter-to-make-venice-biennale-collection",
-      "source": "eu_euronews_en_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Italian tourists injured after ice breaks on frozen Lake St Moritz",
-      "url": "https://www.euronews.com/2026/12/26/italian-tourists-injured-after-ice-breaks-on-frozen-lake-st-moritz",
-      "source": "eu_euronews_en_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Elections 2027: votes in over 40 countries to reshape international politics",
-      "url": "https://www.euronews.com/2026/12/26/elections-2027-votes-in-over-40-countries-to-reshape-international-politics",
-      "source": "eu_euronews_en_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "From 'six seven' to 'aura farming': the youth slang defining 2026",
-      "url": "https://www.euronews.com/2026/12/26/from-six-seven-to-aura-farming-the-youth-slang-defining-2026",
-      "source": "eu_euronews_en_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+      "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+      "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
       "source": "us_nyt_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "King Charles warns technology must not overtake ‘light of humanity within us’",
-      "url": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/",
-      "source": "us_wapo_world_rss",
+      "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+      "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+      "source": "us_nyt_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Pope Leo shares plea to remember suffering children in Christmas speech",
-      "url": "https://www.washingtonpost.com/world/2026/12/25/pope-leo-xiv-asks-believers-remember-children-suffering-wars/",
-      "source": "us_wapo_world_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "The Christmas truce: When the Western Front broke out in soccer",
-      "url": "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/",
-      "source": "us_wapo_world_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "entertainment_sports_noise",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Celebrating Christmas in the Holy Land, in a church scarred by arson",
-      "url": "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/",
-      "source": "us_wapo_world_rss",
+      "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
+      "source": "us_nyt_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
@@ -2641,6 +2601,22 @@
       "source": "us_wsj_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "noise_outweighs_geo",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Indian nun who accused a bishop of rape launches a clothing brand",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
+      "source": "us_npr_world_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+      "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+      "source": "us_npr_world_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
@@ -2660,43 +2636,11 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
-      "source": "us_npr_world_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-      "source": "us_npr_world_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Buffett's children remain in control at Berkshire... for now",
-      "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+      "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
       "source": "us_cnbc_world_rss",
       "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "source": "us_cnbc_world_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "source": "us_cnbc_world_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
+      "reject_reason": "entertainment_sports_noise",
       "relevance_score": 0.2
     },
     {
@@ -2708,68 +2652,108 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Man kills 4, including 3 children, in Florida stabbing",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing",
+      "title": "Hong Kong offices with certified digital connectivity command 4.9% rental premium: Colliers",
+      "url": "https://www.scmp.com/business/article/3379455/hong-kong-offices-certified-digital-connectivity-command-49-rental-premium-colliers",
       "source": "hk_scmp_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
-      "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+      "title": "US family killed in crash driving son home from jail after rape charges dropped",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379475/us-family-killed-crash-driving-son-home-jail-after-rape-charges-dropped",
       "source": "hk_scmp_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Footloose in north Bali: Taking the less-traveled path",
-      "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path",
+      "title": "ISS astronauts partially repair cooling system during second spacewalk",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379473/iss-astronauts-partially-repair-cooling-system-during-second-spacewalk",
+      "source": "hk_scmp_world_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
+      "url": "https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027",
       "source": "jp_nikkei_asia_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Myanmar property boom at crossroads as construction delays sap confidence",
-      "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence",
+      "title": "A year since truce, Thai cluster bombs still threaten Cambodia",
+      "url": "https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia",
       "source": "jp_nikkei_asia_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Stronger cryptography is key to building US alliances in Asia and beyond",
-      "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond",
+      "title": "Young Chinese turn back to handwritten notebooks in age of AI",
+      "url": "https://asia.nikkei.com/business/consumer/young-chinese-turn-back-to-handwritten-notebooks-in-age-of-ai",
       "source": "jp_nikkei_asia_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
-      "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers",
+      "title": "Turkey's K-pop-style sensation Manifest faces government crackdown",
+      "url": "https://asia.nikkei.com/business/media-entertainment/turkey-s-k-pop-style-sensation-manifest-faces-government-crackdown",
       "source": "jp_nikkei_asia_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "entertainment_sports_noise",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "High rewards, shifting tactics: Malaysia battles increasingly brazen cable thieves",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-cable-theft-copper-prices-penalties-enforcement-traceability-6736021",
+      "source": "sg_cna_asia_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
-      "url": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat",
-      "source": "jp_nikkei_asia_rss",
+      "title": "Singaporean woman among two motorcyclists killed in accident along expressway in Johor",
+      "url": "https://www.channelnewsasia.com/singapore/motorcycle-accident-singaporean-woman-senai-desaru-6738381",
+      "source": "sg_cna_asia_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym",
-      "url": "https://asia.nikkei.com/spotlight/sports/ex-middleweight-champ-ryota-murata-to-lead-japan-s-storied-teiken-boxing-gym",
-      "source": "jp_nikkei_asia_rss",
+      "title": "Bangladesh cop killed as Hasina faces arrest on return",
+      "url": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-arrest-cop-killed-6738281",
+      "source": "sg_cna_asia_rss",
       "lane": "CONTEXT",
-      "reject_reason": "ad_or_soft_section",
-      "relevance_score": 0.0
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Helicopter crash kills four in Nepal: Police",
+      "url": "https://www.channelnewsasia.com/asia/nepal-helicopter-crash-kills-four-6738201",
+      "source": "sg_cna_asia_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "BN to remain in Anwar’s unity government, says Zahid after meeting with Malaysian king",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-umno-ahmad-zahid-hamidi-sultan-ibrahim-6738121",
+      "source": "sg_cna_asia_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Indian border traders fear disruption from ousted Bangladesh PM Hasina’s promised return",
+      "url": "https://www.channelnewsasia.com/asia/bangladesh-india-exile-return-sheikh-hasina-6738011",
+      "source": "sg_cna_asia_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
     },
     {
       "title": "Heavy snowfall, avalanche kill seven in Indian Kashmir",
@@ -2780,121 +2764,121 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Indonesia denies planning to buy S-400 air defence from Türkiye",
-      "url": "https://www.channelnewsasia.com/asia/indonesia-denies-buying-s400-turkiye-6737431",
-      "source": "sg_cna_asia_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim",
-      "url": "https://www.channelnewsasia.com/asia/malaysia-sabah-security-philippines-territorial-claim-6737421",
-      "source": "sg_cna_asia_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Ancient giants, new ambitions: Inside Thailand’s dinosaur kingdom",
-      "url": "https://www.channelnewsasia.com/asia/dinosaurs-thailand-fossil-tourism-discovery-6717166",
-      "source": "sg_cna_asia_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
-      "url": "https://www.channelnewsasia.com/asia/ousted-pm-sheikh-hasina-bangladesh-return-6737071",
-      "source": "sg_cna_asia_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Four killed, including three children, in stabbing in Florida apartment",
-      "url": "https://www.thehindu.com/news/international/florida-apartment-stabbing-many-killed/article71860228.ece",
+      "title": "Midnight crackdown in Jashore as Hasina pushes ahead with homecoming plan",
+      "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
       "source": "in_the_hindu_intl_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina",
-      "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
+      "title": "Bangladesh on edge amid unrest ahead of Hasina’s planned return",
+      "url": "https://www.thehindu.com/news/international/bangladesh-on-edge-amid-unrest-ahead-of-hasinas-planned-return/article71863151.ece",
       "source": "in_the_hindu_intl_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "My heart sank': Family loses $7k in Booking.com scam",
-      "url": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556",
+      "title": "This is not me': The deepfake at the centre of a demerit points racket",
+      "url": "https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856",
       "source": "au_abc_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Tribeca Loyal leads Sydney Hobart, two retirements on race's second day",
-      "url": "https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624",
+      "title": "Live: Murphy strikes as Black Caps battle for fluency on day three",
+      "url": "https://www.abc.net.au/news/2026-12-28/australia-vs-new-zealand-boxing-day-test-live-updates-day-three/107534726",
       "source": "au_abc_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "I listened to 500 albums this year. I've enjoyed them all except one",
-      "url": "https://www.abc.net.au/news/2026-12-27/albums-2026-music-listen-500-playlist-song-band/107510424",
+      "title": "Tactical battle ahead as leading Sydney Hobart yachts approach finish",
+      "url": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
       "source": "au_abc_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Sports power couple Mary Fowler and Nathan Cleary announce engagement",
-      "url": "https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716",
+      "title": "The island that is 'the nearest thing to utopia' is at a turning point",
+      "url": "https://www.abc.net.au/news/2026-12-28/tourism-palm-island-walking-tracks-divisive/107382984",
       "source": "au_abc_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Windsors weather a wild year of scandal, return and recovery",
-      "url": "https://www.abc.net.au/news/2026-12-27/royal-2026-prince-harry-andrew-king-charles/107533776",
+      "title": "Landlord shocked to learn of difficult process to evict extra tenants after arrest",
+      "url": "https://www.abc.net.au/news/2026-12-28/qld-landlord-learns-difficulty-of-evicting-unapproved-tenants/107471744",
       "source": "au_abc_world_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Blatant erasure of Palestinian history': The battle playing out on Hebrew Wikipedia",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/blatant-erasure-of-palestinian-history-the-battle-waged-on-hebrew-wikipedia/000001a2-8370-d571-a7ff-eb7c8a800000",
+      "title": "Hotels advised to pay double compensation for unilateral cancellations",
+      "url": "https://en.yna.co.kr/view/AEN20261228002000320",
+      "source": "kr_yonhap_en_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Daily Cartoon, December 28, 2026",
+      "url": "https://www.haaretz.com/opinion/daily-cartoon/2026-12-28/ty-article-opinion/daily-cartoon-december-28-2026/000001a2-b9e6-dcd0-adbf-bdf77d780000",
       "source": "il_haaretz_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Chief rabbi of Western Wall pepper-sprayed by Haredi extremists in Jerusalem",
-      "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-26/ty-article/.premium/chief-rabbi-of-western-wall-pepper-sprayed-by-haredi-extremists-in-jerusalem/000001a2-b3bd-d93f-a5ee-f7ffc0a40000",
+      "title": "Prosecutors to weigh bribery, fraud charges against former Netanyahu minister May Golan",
+      "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-28/ty-article/.premium/prosecutors-to-weigh-bribery-fraud-charges-against-former-netanyahu-minister/000001a2-b7fc-dd7b-a3aa-b7ff81af0000",
       "source": "il_haaretz_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Four arrested in separate incidents targeting Eisenkot coalition MK and minister",
-      "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-26/ty-article/.premium/three-arrested-after-threatening-assaulting-eisenkot-coalition-lawmaker/000001a2-b333-de81-a5e2-b33b70050000",
+      "title": "Police seek to keep in custody just 12 of 74 arrested at anti-government protests",
+      "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-28/ty-article/.premium/police-seek-to-keep-in-custody-just-12-of-74-arrested-at-anti-government-riots/000001a2-b93d-df37-aff6-bbbf7d390000",
       "source": "il_haaretz_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Thousands of pro-Netanyahu rioters block Tel Aviv highway, chant 'Death to Arabs'",
-      "url": "https://www.haaretz.com/israel-news/2026-12-26/ty-article-live/.premium/pro-netanyahu-rallies-police-double-forces-as-tel-aviv-braces-for-unrest/000001a2-b327-da8c-a9e3-fbff38f60000",
-      "source": "il_haaretz_rss",
+      "title": "At least 21 killed in stampede before French rapper Tiakola's Cameroon show",
+      "url": "http://www.africanews.com/2026/12/27/at-least-21-killed-in-stampede-before-french-rapper-tiakolas-cameroon-show/",
+      "source": "af_africanews_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "New York City Mayor Zohran Mamdani attends pan-African Kwanzaa celebration",
+      "url": "http://www.africanews.com/2026/12/27/new-york-city-mayor-zohran-mamdani-attends-pan-african-kwanzaa-celebration/",
+      "source": "af_africanews_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Goma diocese hosts Christmas meal for those most vulnerable to eastern DRC war",
+      "url": "http://www.africanews.com/2026/12/27/goma-diocese-hosts-christmas-meal-for-those-most-vulnerable-to-eastern-drc-war/",
+      "source": "af_africanews_rss",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "At least 20 women killed in second Nigeria holiday stampede",
+      "url": "http://www.africanews.com/2026/12/27/at-least-20-women-killed-in-second-nigeria-holiday-stampede/",
+      "source": "af_africanews_rss",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
@@ -2908,120 +2892,160 @@
       "relevance_score": 0.2
     },
     {
-      "title": "Ivory Coast opposition party temporarily suspended over leadership row, media reports",
-      "url": "http://www.africanews.com/2026/12/25/ivory-coast-opposition-party-temporarily-suspended-over-leadership-row-media-reports/",
-      "source": "af_africanews_rss",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Комикс от Рыбаря №94: Язык поступков Как одна судьба меняет множество других Одно неверно понятое слово может стоить человеческой жизни. Именно поэтому будущ...",
-      "url": "https://t.me/rybar/85631",
-      "source": "Telegram_@rybar",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "У Дніпрі блекаут: зупинили весь електротранспорт та метро через знеструмлення, — місцеві ЗМІ Не працюють усі трамвайні та тролейбусні маршрути. Також призупи...",
-      "url": "https://t.me/UaOnlii/138765",
+      "title": "Контррозвідка СБУ зірвала понад 400 ворожих операцій і викрила сотні агентів: військові та громадські діячі привітали підрозділ із днем створення Дякуємо за роб...",
+      "url": "https://t.me/UaOnlii/138798",
       "source": "Telegram_@UaOnlii",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Для дітей пиво не таке страшне, як смартфон: треба заборонити усі гаджети в школах та дитсадках, — нардеп Микита Потураєв Як вам така думка? 🤔 Україна Online | ...",
-      "url": "https://t.me/UaOnlii/138766",
+      "title": "Кияни, бережіть техніку: у столиці фіксують стрибки напруги. Краще витягнути чутливі прилади з розеток — можливі також екстрені відключення світла, — місцеві...",
+      "url": "https://t.me/UaOnlii/138799",
       "source": "Telegram_@UaOnlii",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "У Запоріжжі посилюють роботу ППО: Міністр оборони Євгеній Хмара разом із Прем'єр-міністром Сергієм Корецьким відвідав командний пункт тактичної групи протиповіт...",
-      "url": "https://t.me/UaOnlii/138769",
+      "title": "Шалена ДТП у Києві: автівка на швидкості влетіла в поворот і перекинулася Поворот не туди 👀 Україна Online | Підписатись",
+      "url": "https://t.me/UaOnlii/138801",
       "source": "Telegram_@UaOnlii",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Кияни на Лівому березі через відсутність води вимушені набирати її прямо з річки, — місцеві канали Україна Online | Підписатись",
-      "url": "https://t.me/UaOnlii/138773",
+      "title": "Ракетная опасность в Московской области. Всем срочно в укрытия!\", — росмонітори Українська балістика вже летить із новорічними подаруночками 🔥 Україна Online |...",
+      "url": "https://t.me/UaOnlii/138804",
       "source": "Telegram_@UaOnlii",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "خبرگزاری سباء: جنگندههای سعودی، صنعاء پایتخت یمن را هدف حملات هوایی قرار دادند ✅ @sepah_pasdaran",
-      "url": "https://t.me/sepah_pasdaran/219344",
+      "title": "Найгучніші викриття та затримання цього тижня: 📍 Підозру отримали нардеп Дмитро Ісаєнко та столична забудовниця Влада Молчанова , які дали хабар у розмірі 83...",
+      "url": "https://t.me/UaOnlii/138805",
+      "source": "Telegram_@UaOnlii",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "У Сербії обрали нового президента: Радомир Саїчич набрав 83,7% голосів у першому турі — він підтримує територіальну цілісність України, але виступає проти санкц...",
+      "url": "https://t.me/UaOnlii/138807",
+      "source": "Telegram_@UaOnlii",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "Ракетная опасность в Московской области. Всем срочно в укрытия!\", — росмонітори Українська балістика вже летить із новорічними подаруночками 🔥 Україна Online...",
+      "url": "https://t.me/UaOnlii/138808",
+      "source": "Telegram_@UaOnlii",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "لغو مرخصیها و فعالیت شبانهروزی دو پایگاه هوایی ارتش آمریکا بر اساس هشدارهای هوانوردی (NOTAM) صادرشده، پایگاههای هوایی ارتش آمریکا در جنوب جورجیا و کارولین...",
+      "url": "https://t.me/sepah_pasdaran/219434",
       "source": "Telegram_@sepah_pasdaran",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "تصاویر جدیدی از محل اصابت موشکهای رژیم صهیونیستی به ساختمان مسکونی در دوحهالحص جنوب بیروت ✅ @sepah_pasdaran",
-      "url": "https://t.me/sepah_pasdaran/219346",
+      "title": "رئیسجمهور کوبا خطاب به ترامپ: از جنگ هراسی نداریم 🔹 «میگل دیاز کانل» رئیسجمهور کوبا، در واکنش به برخی تحرکات آمریکا علیه هاوانا اعلام کرد که کوبا خواهان ...",
+      "url": "https://t.me/sepah_pasdaran/219435",
       "source": "Telegram_@sepah_pasdaran",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "گزارشهایی از گشت زنی پهپادها و جنگندههای ناشناس در نزدیکی مرز ایران و عراق ✅ @sepah_pasdaran",
-      "url": "https://t.me/sepah_pasdaran/219350",
+      "title": "الجزیره: وساطت مرجعیت نجف برای کاهش تنش میان بغداد و کتائب حزبالله 🔹 یک مقام ارشد عراقی به شبکۀ الجزیره گفت: مرجعیت دینی شیعیان در نجف برای کاهش تنشها می...",
+      "url": "https://t.me/sepah_pasdaran/219436",
       "source": "Telegram_@sepah_pasdaran",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "مجروح شدن ۶۷ صهیونیست در اعتراضات ضد دولتی در تلآویو 🔹 رسانههای رژیم صهیونیستی از زخمی شدن ۶۷ صهیونیست از جمله ۱۶ پلیس، در اعتراضات و آشوبهای ضد دولتی د...",
-      "url": "https://t.me/sepah_pasdaran/219351",
+      "title": "وقوع چندین انفجار مهیب در ریاض ✅ @sepah_pasdaran",
+      "url": "https://t.me/sepah_pasdaran/219437",
       "source": "Telegram_@sepah_pasdaran",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "كلايتون يلوّح بتدخل الحكومة الفيدرالية لمكافحة الجريمة في نيويورك",
-      "url": "https://t.me/Alarabiya/172975",
+      "title": "حادثه امنیتی در گلاسکو اسکاتلند 🔹 پلیس اسکاتلند از وقوع یک حادثه امنیتی در خیابان واتسون شهر گلاسکو و حضور گسترده نیروهای مسلح در محل خبر داد. ✅ @sepah_p...",
+      "url": "https://t.me/sepah_pasdaran/219438",
+      "source": "Telegram_@sepah_pasdaran",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "صدای دو انفجار جدید در ریاض. ✅ @sepah_pasdaran",
+      "url": "https://t.me/sepah_pasdaran/219439",
+      "source": "Telegram_@sepah_pasdaran",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "فوری | انفجار در ضاحیه جنوبی بیروت ✅ @sepah_pasdaran",
+      "url": "https://t.me/sepah_pasdaran/219440",
+      "source": "Telegram_@sepah_pasdaran",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "تصاویری از حمله رژیم صهیونیستی به ضاحیه جنوبی بیروت ✅ @sepah_pasdaran",
+      "url": "https://t.me/sepah_pasdaran/219441",
+      "source": "Telegram_@sepah_pasdaran",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "سه حمله هوایی ضاحیه جنوبی بیروت را هدف قرار داد ✅ @sepah_pasdaran",
+      "url": "https://t.me/sepah_pasdaran/219442",
+      "source": "Telegram_@sepah_pasdaran",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "تصاویر دیگری از جنوب بیروت پس از حمله رژیم صهیونسیتی ✅ @sepah_pasdaran",
+      "url": "https://t.me/sepah_pasdaran/219443",
+      "source": "Telegram_@sepah_pasdaran",
+      "lane": "CONTEXT",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "كلب يهدد أشهر قط في بريطانيا.. ومخاوف من نهاية حزينة",
+      "url": "https://t.me/Alarabiya/173051",
       "source": "Telegram_@AlArabiya",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "آخر زيارة لمنزل الكينغ.. فتحي منيب يستعيد لحظاته مع منير",
-      "url": "https://t.me/Alarabiya/172978",
+      "title": "السودان يتهم الطيران الإثيوبي بمهاجمة أراضيه ويستدعي سفيره",
+      "url": "https://t.me/Alarabiya/173052",
       "source": "Telegram_@AlArabiya",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "مطار بيروت يعلق الرحلات صباح الأحد بسبب قطع الطرق",
-      "url": "https://t.me/Alarabiya/172980",
-      "source": "Telegram_@AlArabiya",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "تصادم قطارين في مصر.. وفاة شخص وإصابة آخر والسلطات تستنفر",
-      "url": "https://t.me/Alarabiya/172981",
-      "source": "Telegram_@AlArabiya",
-      "lane": "CONTEXT",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "تل أبيب تشتعل.. إصابة 13 شرطياً في مواجهات مع أنصار نتنياهو",
-      "url": "https://t.me/Alarabiya/172982",
+      "title": "ترامب: هناك فرصة لتحرير كوبا ولست سعيداً بتسلحها",
+      "url": "https://t.me/Alarabiya/173055",
       "source": "Telegram_@AlArabiya",
       "lane": "CONTEXT",
       "reject_reason": "low_geopolitical_relevance",
@@ -3060,89 +3084,73 @@
       "relevance_score": 0.2
     },
     {
-      "title": "問卦] 在銀行上班是領賣麵粉的錢擔賣白粉風險？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798332839.A.958.html",
+      "title": "Re: [問卦] 250塊味道不錯vs100塊普普 牛肉麵 怎選?",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798422157.A.9AF.html",
       "source": "PTT_Gossiping",
       "lane": "OPINION",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "問卦] 怎麼一堆戀愛粉崩潰，戀愛粉是什麼？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798333087.A.EE7.html",
+      "title": "問卦] 有錢人家訓 不準騎機車？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798422170.A.729.html",
       "source": "PTT_Gossiping",
       "lane": "OPINION",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Re: [問卦] 為什麼法律人那麼討厭包青天？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798333141.A.641.html",
+      "title": "問卦] 為什麼Protoss翻作神族？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798422208.A.271.html",
       "source": "PTT_Gossiping",
       "lane": "OPINION",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "問卦] 有人起床就想做奶油泡芙+1？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798333340.A.AE6.html",
+      "title": "Re: [問卦] 冬天下雨還是下雪, 哪個好?",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798422260.A.1C5.html",
       "source": "PTT_Gossiping",
       "lane": "OPINION",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "問卦] 燒仙草冷掉後，真的會變成仙草凍嗎？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798333476.A.D1A.html",
+      "title": "Re: [問卦] 少子化vs89小孩滿街跑，都幾？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798422272.A.0BF.html",
       "source": "PTT_Gossiping",
       "lane": "OPINION",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "Re: [問卦] 慟！民調僅7%役男願意保家衛國、戰死沙場",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798333527.A.9E8.html",
+      "title": "新聞] 日本今處決2死刑犯！身障機構19死慘案兇",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798422347.A.A2B.html",
       "source": "PTT_Gossiping",
       "lane": "OPINION",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2
     },
     {
-      "title": "What an beautiful encounter with one of the Cuban Doctor's they are an inspiration around the world The US government are terrorists that rely on death and destruction to prop up their economy and to",
-      "url": "https://bsky.app/profile/viktx.bsky.social/post/3n5mfasqhx22h",
+      "title": "Re: [問卦] 中年失業每天打lol,人生廢掉了怎麼",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798422375.A.349.html",
+      "source": "PTT_Gossiping",
+      "lane": "OPINION",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "問卦] 館長賣豬肉酥為何被查？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798422427.A.4F1.html",
+      "source": "PTT_Gossiping",
+      "lane": "OPINION",
+      "reject_reason": "low_geopolitical_relevance",
+      "relevance_score": 0.2
+    },
+    {
+      "title": "on.rt.com/dy15",
+      "url": "https://bsky.app/profile/arthurgcarter1.bsky.social/post/3n5ozuvex7k2d",
       "source": "Bluesky_Social",
-      "lane": "OPINION",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "القوات المسلحة تؤمّن جبل العروس الاستراتيجي ومنطقة وتير والقرى المجاورة له بجبل صبر مروراً بالمعقاب وعميقة ومخزف ووصولا إلى جبل محروم وشبكة كالتكس المطلة على المدينة وذلك بإسناد أبناء تعز الأحرار، الذين نقدم لهم كل الشكر على إسنادهم للقوات المسل",
-      "url": "https://t.me/army21ye",
-      "source": "Telegram_@army21ye",
-      "lane": "OPINION",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Комикс от Рыбаря №94: Язык поступков Как одна судьба меняет множество других Одно неверно понятое слово может стоить человеческой жизни. Именно поэтому будущих военных переводчиков учат не просто владеть иностранным языком, а понимать, что с",
-      "url": "https://t.me/rybar",
-      "source": "Telegram_@rybar",
-      "lane": "OPINION",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "В Ираке начинается буря 📝 Похоже близятся столкновения в Багдаде. Угрозы шиитского движения не прошли бесследно. После заявления Абу Муджахида аль-Ассафа в небе заметили авиацию, а силовики развернуты в разных районах столицы. Офис главнокомандующе",
-      "url": "https://t.me/rybar",
-      "source": "Telegram_@rybar",
-      "lane": "OPINION",
-      "reject_reason": "low_geopolitical_relevance",
-      "relevance_score": 0.2
-    },
-    {
-      "title": "Пора на новую войну 📝 подготовка к эскалации полным ходом Ситуация вокруг Кубы развивается стремительно. За неполные сутки на авиабазы во Флориде осуществили перелет не менее 14 стратегических заправщиков КС-135 и КС-46, а также четыре тяжелых тран",
-      "url": "https://t.me/rybar",
-      "source": "Telegram_@rybar",
       "lane": "OPINION",
       "reject_reason": "low_geopolitical_relevance",
       "relevance_score": 0.2

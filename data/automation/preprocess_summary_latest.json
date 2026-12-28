@@ -1,118 +1,117 @@
 {
   "schema_version": "preprocess_summary_v1.2_nlp_structured",
-  "generated_at": "2026-12-27T01:50:51.281833+00:00",
+  "generated_at": "2026-12-28T02:21:07.650587+00:00",
   "purity_mode": "standard",
   "alert_level_set": false,
   "verification_state_default": "UNVERIFIED",
   "input_counts": {
-    "total_raw": 1272,
-    "FAST": 414,
-    "CONTEXT": 712,
-    "OPINION": 146,
+    "total_raw": 1394,
+    "FAST": 522,
+    "CONTEXT": 722,
+    "OPINION": 150,
     "BASELINE_SENSORS": 18
   },
   "output_counts": {
-    "canonical_clusters": 535,
-    "rejected_noise": 391,
-    "tier_1_corroborated": 72,
-    "tier_2_verified_entity": 69,
-    "multi_source_clusters": 59,
-    "cross_lingual_clusters": 21,
-    "clusters_with_visual_media": 274,
-    "total_media_attachments": 368
+    "canonical_clusters": 631,
+    "rejected_noise": 392,
+    "tier_1_corroborated": 86,
+    "tier_2_verified_entity": 72,
+    "multi_source_clusters": 65,
+    "cross_lingual_clusters": 17,
+    "clusters_with_visual_media": 268,
+    "total_media_attachments": 354
   },
   "tier_distribution": {
-    "TIER_1_CORROBORATED": 72,
-    "TIER_2_VERIFIED_ENTITY": 69,
-    "TIER_3_SINGLE_SOURCE": 394
+    "TIER_1_CORROBORATED": 86,
+    "TIER_2_VERIFIED_ENTITY": 72,
+    "TIER_3_SINGLE_SOURCE": 473
   },
   "reject_reason_breakdown": {
     "visual_meme_or_clickbait_noise": 2,
-    "low_geopolitical_relevance": 353,
-    "entertainment_sports_noise": 17,
+    "diplomatic_protocol_noise": 2,
+    "entertainment_sports_noise": 10,
+    "low_geopolitical_relevance": 361,
     "ad_or_soft_section": 13,
-    "retrospective_or_non_current_noise": 2,
-    "diplomatic_protocol_noise": 1,
+    "retrospective_or_non_current_noise": 1,
     "empty_title": 2,
     "noise_outweighs_geo": 1
   },
   "chokepoint_distribution": {
-    "CHOKEPOINT_HORMUZ": 7,
-    "CHOKEPOINT_BAB_EL_MANDEB": 8,
+    "CHOKEPOINT_HORMUZ": 9,
+    "CHOKEPOINT_BAB_EL_MANDEB": 7,
     "CHOKEPOINT_MALACCA": 4,
     "CHOKEPOINT_BOSPHORUS": 5,
     "CHOKEPOINT_PANAMA": 7,
-    "CHOKEPOINT_TAIWAN_STRAIT": 4
+    "CHOKEPOINT_TAIWAN_STRAIT": 6
   },
   "supply_chain_distribution": {
-    "CRUDE_OIL": 20,
-    "NATURAL_GAS_LNG": 4,
-    "SEMICONDUCTOR": 58,
-    "RARE_EARTHS": 7,
-    "BATTERY_MINERALS": 3,
-    "GRAIN_FOOD": 2
+    "CRUDE_OIL": 28,
+    "NATURAL_GAS_LNG": 3,
+    "SEMICONDUCTOR": 60,
+    "RARE_EARTHS": 6,
+    "BATTERY_MINERALS": 5,
+    "GRAIN_FOOD": 3
   },
   "event_type_distribution": {
-    "SANCTIONS_EXPORT_CONTROL": 49,
-    "PROTEST_STRIKE": 22,
-    "ELECTION_GOVERNMENT": 82,
-    "MILITARY_CONFLICT": 38,
-    "INFRA_LOGISTICS_DISRUPTION": 13
+    "SANCTIONS_EXPORT_CONTROL": 54,
+    "ELECTION_GOVERNMENT": 101,
+    "MILITARY_CONFLICT": 47,
+    "PROTEST_STRIKE": 24,
+    "INFRA_LOGISTICS_DISRUPTION": 14
   },
   "hotspot_distribution": {
-    "MIDDLE_EAST": 87,
-    "LATIN_AMERICA": 29,
-    "NORTH_AMERICA": 132,
-    "CENTRAL_AFRICA": 13,
-    "EAST_ASIA": 91,
-    "EASTERN_EUROPE": 58,
-    "WESTERN_EUROPE": 30
+    "EAST_ASIA": 108,
+    "NORTH_AMERICA": 184,
+    "CENTRAL_AFRICA": 17,
+    "EASTERN_EUROPE": 67,
+    "WESTERN_EUROPE": 37,
+    "MIDDLE_EAST": 97,
+    "LATIN_AMERICA": 32
   },
   "language_distribution": {
-    "en": 375,
+    "en": 438,
     "pt": 24,
-    "ko": 41,
-    "ru": 30,
-    "zh": 42,
-    "ja": 2,
-    "ar": 11,
-    "fa": 3,
-    "es": 7
+    "zh": 40,
+    "ko": 67,
+    "es": 12,
+    "ru": 31,
+    "ja": 3,
+    "ar": 16
   },
-  "cross_lingual_cluster_count": 21,
+  "cross_lingual_cluster_count": 17,
   "threat_severity_distribution": {
-    "CRITICAL_DISRUPTION": 5,
-    "HIGH_DISRUPTION": 50,
-    "MONITORING": 369,
-    "MONITORING_DEESCALATION": 22,
-    "HIGH_REGULATORY_DISRUPTION": 50,
-    "ELEVATED_TENSION": 39
+    "HIGH_REGULATORY_DISRUPTION": 58,
+    "HIGH_DISRUPTION": 57,
+    "MONITORING": 424,
+    "CRITICAL_DISRUPTION": 8,
+    "ELEVATED_TENSION": 47,
+    "MONITORING_DEESCALATION": 37
   },
   "actor_distribution": {
-    "IRAN_MILITARY_OR_GOV": 46,
-    "ISRAEL_OR_MIDEAST_GOV": 15,
-    "RUSSIA_MILITARY_OR_GOV": 31,
-    "US_GOV_OR_MILITARY": 180,
-    "SEMICONDUCTOR_CHIPMAKER": 26,
-    "UNKNOWN_OR_UNSPECIFIED": 108,
-    "UKRAINE_GOV_OR_MILITARY": 6,
-    "CHINA_PLA_OR_GOV": 33,
-    "ENERGY_OR_MULTILATERAL_ORG": 28,
+    "US_GOV_OR_MILITARY": 223,
+    "UNKNOWN_OR_UNSPECIFIED": 116,
+    "IRAN_MILITARY_OR_GOV": 54,
+    "ISRAEL_OR_MIDEAST_GOV": 11,
+    "SEMICONDUCTOR_CHIPMAKER": 25,
+    "ENERGY_OR_MULTILATERAL_ORG": 33,
+    "RUSSIA_MILITARY_OR_GOV": 34,
+    "HOUTHI_YEMEN": 14,
+    "CHINA_PLA_OR_GOV": 38,
+    "ALLIED_GOV_OR_MINISTRY": 38,
     "BRAZIL_GOV_OR_ENERGY": 9,
-    "ALLIED_GOV_OR_MINISTRY": 19,
-    "TAIWAN_AUTHORITY": 18,
-    "HOUTHI_YEMEN": 7,
-    "THINK_TANK_OR_RESEARCH": 9
+    "TAIWAN_AUTHORITY": 16,
+    "THINK_TANK_OR_RESEARCH": 9,
+    "UKRAINE_GOV_OR_MILITARY": 11
   },
   "visual_modality_distribution": {
-    "FIELD_PHOTO_VIDEO": 12,
-    "OFFICIAL_DOCUMENT_PDF": 92,
+    "FIELD_PHOTO_VIDEO": 7,
+    "OFFICIAL_DOCUMENT_PDF": 94,
     "SATELLITE_IMAGERY": 3
   },
   "media_attachment_type_distribution": {
-    "image": 201,
-    "video": 14,
-    "external_card": 35,
-    "document_pdf": 118
+    "image": 192,
+    "external_card": 33,
+    "video": 9,
+    "document_pdf": 120
   }
 }

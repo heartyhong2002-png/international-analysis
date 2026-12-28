@@ -1,154 +1,153 @@
 {
-  "generated_at": "2026-12-28T01:20:12.384777",
-  "total_count": 73,
+  "generated_at": "2026-12-28T14:11:04.589744",
+  "total_count": 65,
   "by_platform": {
-    "PTT_Military": 10,
+    "PTT_Military": 1,
     "PTT_Gossiping": 10,
-    "Bluesky_Social": 13,
+    "Bluesky_Social": 15,
     "GoogleNews_TW": 10,
-    "GoogleNews_BR": 10,
+    "GoogleNews_RU": 10,
     "Telegram_@army21ye": 10,
-    "Telegram_@rybar": 10
+    "Telegram_@rybar": 9
   },
   "by_region": {
-    "TW": 30,
-    "GLOBAL": 13,
-    "BR": 10,
-    "ME": 10,
-    "RU": 10
+    "TW": 21,
+    "GLOBAL": 15,
+    "RU": 19,
+    "ME": 10
   },
   "featured_signals": [
     {
       "source_platform": "PTT_Military",
       "country_or_region": "TW",
-      "title_or_text": "[情報] 芬蘭總統：攔截的是俄巡弋飛彈，應非蓄意",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798201498.A.1D4.html",
+      "title_or_text": "Re: [新聞] 川普稱嚴格限制晶片出口將導致中國入侵台灣",
+      "url": "https://www.ptt.cc/bbs/Military/M.1798428143.A.0AD.html",
       "author": "PTT_User",
       "published_at": "2026-12-28",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 01:20:12"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[情報] 烏軍官方殲敵統計 (26/12/25)",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798213362.A.594.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 01:20:12"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "Re: [新聞] 現役5艘濟陽級明年開始汰除",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798222328.A.5CB.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 01:20:12"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[新聞] SpaceX締造歷史！首度完整回收火箭 馬斯",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798255298.A.09B.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 01:20:12"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[討論] [討論] 關於中國對於台海戰爭進行的網路",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798256816.A.917.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 01:20:12"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[情報] 烏克蘭戰況簡報2026/12/25",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798258134.A.191.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 01:20:12"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[新聞] 至少一架俄軍機在12/25侵犯芬蘭領空",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798259117.A.716.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 01:20:12"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "Re: [情報] 芬蘭總統：攔截的是俄巡弋飛彈，應非蓄意",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798263738.A.C8A.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 01:20:12"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "Re: [討論] [討論] 關於中國對於台海戰爭進行的網路",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798270593.A.D66.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 01:20:12"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[情報] 烏軍官方殲敵統計 (26/12/26)",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798292476.A.81A.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-28",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 01:20:12"
+      "collected_at": "2026-12-28 14:11:04"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 現在還有人熬夜打LOL嗎?",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798386621.A.952.html",
+      "title_or_text": "[問卦] 現今台男娶日女還值得驕傲嗎？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798433756.A.C82.html",
       "author": "PTT_User",
       "published_at": "2026-12-28",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 01:20:12"
+      "collected_at": "2026-12-28 14:11:04"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[新聞] 北市行人優先區鋪紅地磚挨批「替共軍指路",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798386639.A.47F.html",
+      "title_or_text": "[問卦] 大家都今天出來練車？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798433836.A.13D.html",
       "author": "PTT_User",
       "published_at": "2026-12-28",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-28 01:20:12"
+      "collected_at": "2026-12-28 14:11:04"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 楓之谷租輪殺人事件中的贏家是誰？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798433847.A.454.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-28",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-28 14:11:04"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 沒人發現潑飲料事件  主管才是最大問題？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798433858.A.A1E.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-28",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-28 14:11:04"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "Re: [問卦] 89是不是不恐嚇人就不叫89？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798433870.A.944.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-28",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-28 14:11:04"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 臺灣的遊戲產業發展有什麼長進嗎？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798434020.A.FBF.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-28",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-28 14:11:04"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 沒人發現潑飲料事件 台麥才是最大問題？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798434111.A.266.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-28",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-28 14:11:04"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 對付奧客為何不用永久不能消費",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798434191.A.48F.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-28",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-28 14:11:04"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "Re: [問卦] 慟!現在PTT 消息沒有脆來的快..",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798434248.A.35E.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-28",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-28 14:11:04"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "Re: [新聞] 要提告了！麥當勞員工「遭白衣男咆哮潑飲",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798434310.A.B8F.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-28",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-28 14:11:04"
+    },
+    {
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "Trump melts down after Republicans corner him on China",
+      "url": "https://bsky.app/profile/fightingliberal.bsky.social/post/3n5peihrr7625",
+      "author": "@fightingliberal.bsky.social",
+      "published_at": "2026-12-28",
+      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-28 14:11:04"
     }
   ]
 }
