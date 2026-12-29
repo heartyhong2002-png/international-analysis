@@ -126,6 +126,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+      "pub_date": "Tue, 29 Dec 2026 16:39:01 +0000",
+      "description": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Gaza photographer: Wedding photos become reminders of life cut short",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
       "pub_date": "Tue, 29 Dec 2026 15:50:54 +0000",
@@ -145,21 +160,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
       "pub_date": "Tue, 29 Dec 2026 13:03:00 +0000",
       "description": "Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
-      "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
-      "pub_date": "Tue, 29 Dec 2026 10:59:24 +0000",
-      "description": "Gaza&#039;s Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -535,6 +535,22 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Russian attack on Ukraine kills three people",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+      "pub_date": "Tue, 29 Dec 2026 16:44:59 +0000",
+      "description": "At least three people were killed and four injured in Russian attacks on Ukraine&#039;s Zaporizhzhia Tuesday morning.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Finland boosts air defences after shooting down Russian missile",
       "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
       "pub_date": "Tue, 29 Dec 2026 15:53:32 +0000",
@@ -876,6 +892,21 @@
     {
       "source": "UN News (유엔 공식 뉴스)",
       "source_type": "official_statement",
+      "title": "Sudan: WFP reaches fewer people as funding falls short",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+      "pub_date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "description": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.&nbsp; <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/30-09-2026-IOM-Sudan-05.jpg/image560x340cropped.jpg\" alt=\"Sudan: WFP reaches fewer people as funding falls short\">",
+      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/09/30-09-2026-IOM-Sudan-05.jpg/image560x340cropped.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Sudan_Conflict"
+      ]
+    },
+    {
+      "source": "UN News (유엔 공식 뉴스)",
+      "source_type": "official_statement",
       "title": "Escalating violence forces thousands to flee in Sudan",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169076",
       "pub_date": "Sun, 27 Dec 2026 12:00:00 +0000",
@@ -1034,6 +1065,22 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Russian attack on Ukraine kills three people",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+      "pub_date": "Tue, 29 Dec 2026 16:44:59 +0000",
+      "description": "At least three people were killed and four injured in Russian attacks on Ukraine&#039;s Zaporizhzhia Tuesday morning.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
       "link": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
       "pub_date": "Tue, 29 Dec 2026 13:11:16 +0000",
@@ -1138,21 +1185,6 @@
       "matched_issues": [
         "Ukraine_War"
       ]
-    },
-    {
-      "source": "UN News (유엔 공식 뉴스)",
-      "source_type": "official_statement",
-      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-      "pub_date": "Mon, 21 Dec 2026 12:00:00 +0000",
-      "description": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-11-2022_OCHA_Ukraine.jpg/image560x340cropped.jpg\" alt=\"World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deat\">",
-      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/25-11-2022_OCHA_Ukraine.jpg/image560x340cropped.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Ukraine_War"
-      ]
     }
   ],
   "Brazil_Politics": [
@@ -1182,6 +1214,21 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": false,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
+      "pub_date": "Tue, 29 Dec 2026 13:25:00 -0300",
+      "description": "A inflação medida pelo Índice Geral de Preços - Mercado (IGP-M) teve alta de 0,43% em dezembro, com acumulado de 6,73% nos últimos 12 meses. Em relação ao índice de 1,24% apurado em novembro, houve desaceleração no mês. Em 2025, o IGP-M teve deflação de 1,05%. O indicador é usado para reajustar contratos de aluguel. “A desaceleração do IGP-M em dezembro refletiu principalmente a queda nos preços das matérias-primas brutas, com destaque para suínos, leite in natura e laranja. O alívio ao produtor <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713662&o=rss\" alt=\"IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73%\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713662&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
       "matched_issues": [
         "Brazil_Politics"
       ]
@@ -1314,21 +1361,6 @@
       "pub_date": "Tue, 29 Dec 2026 09:51:00 -0300",
       "description": "A Assembleia Internacional dos Povos (AIP) condenou “veementemente” os ataques dos Estados Unidos contra instalações militares e um estaleiro naval localizados na capital cubana, na madrugada da última segunda-feira (28) . Em nota, a entidade avaliou que Cuba “não ameaça ninguém” e que os Estados Unidos “têm sitiado a ilha, patrocinado sabotagens contra ela e anunciado abertamente sua intenção de derrubar seu governo”. Notícias relacionadas: Em carta conjunta, Brasil, Canadá e México defendem so <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713649&o=rss\" alt=\"Ataque a Cuba ameaça todos, diz Assembleia Internacional dos Povos\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713649&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
-      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
-      "pub_date": "Tue, 29 Dec 2026 09:19:00 -0300",
-      "description": "Em declaração conjunta, os governos do Brasil, do Canadá e do México expressaram “profunda preocupação” com a situação em Cuba após ataques dos Estados Unidos a instalações militares e a um estaleiro naval em Havana na madrugada dessa segunda-feira (28). No comunicado, os ministérios das Relações Exteriores dos três países reafirmaram a importância de que todos os Estados cumpram as obrigações previstas na Carta das Nações Unidas, inclusive a de se absterem da ameaça ou do uso da força contra a  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713646&o=rss\" alt=\"Em carta conjunta, Brasil, Canadá e México defendem soberania cubana\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713646&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
@@ -1815,6 +1847,23 @@
       "has_media": false,
       "matched_issues": [
         "Argentina_Economy"
+      ]
+    }
+  ],
+  "Iran_Nuclear": [
+    {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Aref: US attack on Cuba lays bare flawed pretext for aggression against Iran",
+      "link": "https://en.irna.ir/news/86362976/Aref-US-attack-on-Cuba-lays-bare-flawed-pretext-for-aggression",
+      "pub_date": "Tue, 29 Dec 2026 16:55:38 GMT",
+      "description": "Tehran, IRNA – First Vice President Mohammad-Reza Aref has questioned those who blamed Iran for the US bombing of Tehran over its uranium enrichment program, asking whether Cuba also enriched uranium or supported the Resistance Front. <img src=\"https://img9.irna.ir/d/r2/2026/12/29/4/173333556.jpg\" alt=\"Aref: US attack on Cuba lays bare flawed pretext for aggression against Iran\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/29/4/173333556.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Iran_Nuclear"
       ]
     }
   ],
