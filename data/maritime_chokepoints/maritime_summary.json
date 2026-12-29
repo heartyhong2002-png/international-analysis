@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "yfinance_maritime_proxies_and_chokepoint_models",
-  "collected_at": "2026-12-29T12:09:51.806952+00:00",
+  "collected_at": "2026-12-29T13:14:16.983773+00:00",
   "total_market_proxies": 7,
   "total_chokepoints": 5,
   "data_contract_notice": "AIS 선박 척수 및 시장 지표는 화물 톤수를 단독 증명하지 못하므로 복수 신호 교차 검증 전용으로 사용함",
@@ -16,7 +16,7 @@
       "monthly_change_pct": 10.76,
       "risk_signal": "ELEVATED",
       "uncertainty_note": "금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음",
-      "observed_at": "2026-12-29T12:09:48.443112+00:00"
+      "observed_at": "2026-12-29T13:14:13.222418+00:00"
     },
     {
       "ticker": "ZIM",
@@ -28,7 +28,7 @@
       "monthly_change_pct": 13.78,
       "risk_signal": "ELEVATED",
       "uncertainty_note": "금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음",
-      "observed_at": "2026-12-29T12:09:48.443112+00:00"
+      "observed_at": "2026-12-29T13:14:13.222418+00:00"
     },
     {
       "ticker": "AMKBY",
@@ -40,7 +40,7 @@
       "monthly_change_pct": 7.88,
       "risk_signal": "NORMAL",
       "uncertainty_note": "금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음",
-      "observed_at": "2026-12-29T12:09:48.443112+00:00"
+      "observed_at": "2026-12-29T13:14:13.222418+00:00"
     },
     {
       "ticker": "FRO",
@@ -52,43 +52,43 @@
       "monthly_change_pct": 7.6,
       "risk_signal": "NORMAL",
       "uncertainty_note": "금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음",
-      "observed_at": "2026-12-29T12:09:48.443112+00:00"
+      "observed_at": "2026-12-29T13:14:13.222418+00:00"
     },
     {
       "ticker": "BZ=F",
       "asset_name": "브렌트유 선물 (Brent Crude)",
       "category": "Energy_Crude",
       "unit": "USD/bbl",
-      "latest_price": 88.39,
-      "daily_change_pct": -1.95,
-      "monthly_change_pct": -7.6,
+      "latest_price": 87.92,
+      "daily_change_pct": -2.47,
+      "monthly_change_pct": -8.09,
       "risk_signal": "NORMAL",
       "uncertainty_note": "금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음",
-      "observed_at": "2026-12-29T12:09:48.443112+00:00"
+      "observed_at": "2026-12-29T13:14:13.222418+00:00"
     },
     {
       "ticker": "CL=F",
       "asset_name": "WTI 원유 선물",
       "category": "Energy_Crude",
       "unit": "USD/bbl",
-      "latest_price": 80.28,
-      "daily_change_pct": 0.49,
-      "monthly_change_pct": -2.57,
+      "latest_price": 79.88,
+      "daily_change_pct": -0.01,
+      "monthly_change_pct": -3.06,
       "risk_signal": "NORMAL",
       "uncertainty_note": "금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음",
-      "observed_at": "2026-12-29T12:09:48.443112+00:00"
+      "observed_at": "2026-12-29T13:14:13.222418+00:00"
     },
     {
       "ticker": "NG=F",
       "asset_name": "천연가스 선물 (Henry Hub LNG)",
       "category": "Energy_Gas",
       "unit": "USD/MMBtu",
-      "latest_price": 2.77,
-      "daily_change_pct": -7.23,
-      "monthly_change_pct": -18.09,
+      "latest_price": 2.76,
+      "daily_change_pct": -7.73,
+      "monthly_change_pct": -18.53,
       "risk_signal": "SHARP_DROP",
       "uncertainty_note": "금융 프록시 지표는 시장 심리와 위험 프리미엄을 반영하며 단독으로 실물 톤수를 의미하지 않음",
-      "observed_at": "2026-12-29T12:09:48.443112+00:00"
+      "observed_at": "2026-12-29T13:14:13.222418+00:00"
     }
   ],
   "chokepoints_status": [
@@ -105,7 +105,7 @@
       "market_proxy_signal": "컨테이너 선사 주가 변동률 0.81% (홍해 희망봉 우회 영향)",
       "preliminary_chokepoint_alert": "WARNING",
       "uncertainty_note": "실제 선박 AIS 결측 및 GPS 재밍 구간 존재하므로 무장단체 성명/공식 보도와 교차확인 필요",
-      "observed_at": "2026-12-29T12:09:51.802718+00:00"
+      "observed_at": "2026-12-29T13:14:16.979406+00:00"
     },
     {
       "chokepoint_code": "HORMUZ",
@@ -117,10 +117,10 @@
       "detour_delay": "우회 불가 (폐쇄 시 내륙 파이프라인 극히 제한적)",
       "insurance_war_risk": "Critical (긴장 고조 시 선박 억류 리스크)",
       "ais_observability": "Medium (나포 및 전파 방해 징후 추적)",
-      "market_proxy_signal": "브렌트유 일간 -1.95%, 원유 탱커선사 일간 1.5%",
+      "market_proxy_signal": "브렌트유 일간 -2.47%, 원유 탱커선사 일간 1.5%",
       "preliminary_chokepoint_alert": "WATCH",
       "uncertainty_note": "실제 선박 AIS 결측 및 GPS 재밍 구간 존재하므로 무장단체 성명/공식 보도와 교차확인 필요",
-      "observed_at": "2026-12-29T12:09:51.802718+00:00"
+      "observed_at": "2026-12-29T13:14:16.979406+00:00"
     },
     {
       "chokepoint_code": "TAIWAN_STRAIT",
@@ -135,7 +135,7 @@
       "market_proxy_signal": "벌크선 운임 ETF 일간 -3.03% (대만해협 통항 밀집)",
       "preliminary_chokepoint_alert": "WATCH",
       "uncertainty_note": "실제 선박 AIS 결측 및 GPS 재밍 구간 존재하므로 무장단체 성명/공식 보도와 교차확인 필요",
-      "observed_at": "2026-12-29T12:09:51.802718+00:00"
+      "observed_at": "2026-12-29T13:14:16.979406+00:00"
     },
     {
       "chokepoint_code": "MALACCA",
@@ -150,7 +150,7 @@
       "market_proxy_signal": "동남아 항만 정상 통항 흐름",
       "preliminary_chokepoint_alert": "NORMAL",
       "uncertainty_note": "실제 선박 AIS 결측 및 GPS 재밍 구간 존재하므로 무장단체 성명/공식 보도와 교차확인 필요",
-      "observed_at": "2026-12-29T12:09:51.802718+00:00"
+      "observed_at": "2026-12-29T13:14:16.979406+00:00"
     },
     {
       "chokepoint_code": "PANAMA_CANAL",
@@ -165,7 +165,7 @@
       "market_proxy_signal": "동남아 항만 정상 통항 흐름",
       "preliminary_chokepoint_alert": "NORMAL",
       "uncertainty_note": "실제 선박 AIS 결측 및 GPS 재밍 구간 존재하므로 무장단체 성명/공식 보도와 교차확인 필요",
-      "observed_at": "2026-12-29T12:09:51.802718+00:00"
+      "observed_at": "2026-12-29T13:14:16.979406+00:00"
     }
   ]
 }

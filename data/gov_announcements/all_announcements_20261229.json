@@ -1518,6 +1518,34 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Pezeshkian calls for global peace, justice in 2027",
+    "link": "https://en.irna.ir/news/86362719/Pezeshkian-calls-for-global-peace-justice-in-2027",
+    "pub_date": "Tue, 29 Dec 2026 12:47:12 GMT",
+    "description": "Tehran, IRNA — President Masoud Pezeshkian has expressed hope that the New Year 2027 will bring joint efforts to confront challenges and injustices, end oppression, particularly against the people of Gaza and Palestine, and promote global peace, justice, and solidarity. <img src=\"https://img9.irna.ir/d/r2/2026/12/29/4/173333047.jpg\" alt=\"Pezeshkian calls for global peace, justice in 2027\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/29/4/173333047.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Iranian Armed Forces fully prepared to counter any hostile action: Commander",
+    "link": "https://en.irna.ir/news/86362701/Iranian-Armed-Forces-fully-prepared-to-counter-any-hostile-action",
+    "pub_date": "Tue, 29 Dec 2026 12:39:56 GMT",
+    "description": "Tehran, IRNA — The Commander of the Iranian Army’s Ground Forces has warned that any hostile action against Iran would be met with a decisive response, stressing the Armed Forces’ unity and full readiness. <img src=\"https://img9.irna.ir/d/r2/2026/12/29/4/173333021.jpg\" alt=\"Iranian Armed Forces fully prepared to counter any hostile action: Commander\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/29/4/173333021.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Ghalibaf: US aggression against Cuba shows disregard for international law",
     "link": "https://en.irna.ir/news/86362672/Ghalibaf-US-aggression-against-Cuba-shows-disregard-for-international",
     "pub_date": "Tue, 29 Dec 2026 11:41:21 GMT",
@@ -1596,10 +1624,10 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
-    "title": "Three oil tankers explode west of Strait of Hormuz, North of Khasab",
+    "title": "Three oil tankers explode west of Strait of Hormuz, north of Khasab",
     "link": "https://en.irna.ir/news/86362238/Three-oil-tankers-explode-west-of-Strait-of-Hormuz-North-of",
     "pub_date": "Tue, 29 Dec 2026 07:29:48 GMT",
-    "description": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy announced that three oil tankers attempting to transit unauthorized routes in the Strait of Hormuz at the same time suffered very severe fires. <img src=\"https://img9.irna.ir/d/r2/2026/12/29/4/173331689.jpg\" alt=\"Three oil tankers explode west of Strait of Hormuz, North of Khasab\">",
+    "description": "Tehran, IRNA – The Islamic Revolution Guards Corps (IRGC) Navy announced that three oil tankers attempting to transit unauthorized routes in the Strait of Hormuz at the same time suffered very severe fires. <img src=\"https://img9.irna.ir/d/r2/2026/12/29/4/173331689.jpg\" alt=\"Three oil tankers explode west of Strait of Hormuz, north of Khasab\">",
     "media_url": "https://img9.irna.ir/d/r2/2026/12/29/4/173331689.jpg",
     "pdf_url": "",
     "alt_text": "",
@@ -1890,30 +1918,49 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Foreign adversaries will fail to achieve their goals: Judiciary chief",
-    "link": "https://en.irna.ir/news/86361295/Foreign-adversaries-will-fail-to-achieve-their-goals-Judiciary",
-    "pub_date": "Mon, 28 Dec 2026 08:11:17 GMT",
-    "description": "Tehran, IRNA – Iran’s Judiciary Chief Gholamhossein Mohseni-Eje’i says that foreign adversaries continued pursuing their objectives against the country but would fail to achieve them, citing public support as the main pillar of Iran’s national strength. <img src=\"https://img9.irna.ir/d/r2/2026/12/06/4/173288551.jpg\" alt=\"Foreign adversaries will fail to achieve their goals: Judiciary chief\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/06/4/173288551.jpg",
+    "title": "What ties does Cuba have to Russia and China, and could they act?",
+    "link": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+    "pub_date": "Tue, 29 Dec 2026 12:46:45 +0000",
+    "description": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
+    "matched_issues": [
+      "EU_Russia"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+    "link": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+    "pub_date": "Tue, 29 Dec 2026 12:07:57 +0000",
+    "description": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "No external power can sever Iran-Iraq bonds: Leader’s adviser",
-    "link": "https://en.irna.ir/news/86361269/No-external-power-can-sever-Iran-Iraq-bonds-Leader-s-adviser",
-    "pub_date": "Mon, 28 Dec 2026 07:42:09 GMT",
-    "description": "Tehran, IRNA – Ali Akbar Velayati, an international affairs adviser to the Leader of the Islamic Revolution, says no extra-regional power can undermine the longstanding bonds of friendship between Iran and Iraq. <img src=\"https://img9.irna.ir/d/r2/2026/12/28/4/173329371.jpg\" alt=\"No external power can sever Iran-Iraq bonds: Leader’s adviser\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/28/4/173329371.jpg",
+    "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+    "link": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+    "pub_date": "Tue, 29 Dec 2026 11:55:12 +0000",
+    "description": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
-    "matched_issues": []
+    "has_media": false,
+    "matched_issues": [
+      "US_Mexico_Migration",
+      "Sudan_Conflict",
+      "Ethiopia_Crisis"
+    ]
   },
   {
     "source": "Al Jazeera",
@@ -1957,7 +2004,7 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+    "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
     "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
     "pub_date": "Tue, 29 Dec 2026 10:59:24 +0000",
     "description": "Gaza&#039;s Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
@@ -2205,45 +2252,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
     "pub_date": "Tue, 29 Dec 2026 05:22:18 +0000",
     "description": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-    "link": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-    "pub_date": "Tue, 29 Dec 2026 04:38:17 +0000",
-    "description": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-    "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-    "pub_date": "Tue, 29 Dec 2026 03:57:13 +0000",
-    "description": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "At least two dead, several missing in western Germany building collapse",
-    "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-    "pub_date": "Tue, 29 Dec 2026 03:20:50 +0000",
-    "description": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2662,6 +2670,36 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
+    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
+    "pub_date": "Tue, 29 Dec 2026 09:19:00 -0300",
+    "description": "Em declaração conjunta, os governos do Brasil, do Canadá e do México expressaram “profunda preocupação” com a situação em Cuba após ataques dos Estados Unidos a instalações militares e a um estaleiro naval em Havana na madrugada dessa segunda-feira (28). No comunicado, os ministérios das Relações Exteriores dos três países reafirmaram a importância de que todos os Estados cumpram as obrigações previstas na Carta das Nações Unidas, inclusive a de se absterem da ameaça ou do uso da força contra a  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713646&o=rss\" alt=\"Em carta conjunta, Brasil, Canadá e México defendem soberania cubana\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713646&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Militante do MST conta como está Havana após ataque dos EUA",
+    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
+    "pub_date": "Tue, 29 Dec 2026 08:49:00 -0300",
+    "description": "Militante do Movimento dos Trabalhadores Rurais Sem Terra (MST) , a brasileira Eró Silva vive em Havana há seis meses, onde atua politicamente em um grupo de colaboração e solidariedade do movimento social brasileiro com Cuba . Ela conversou com a Agência Brasil menos de 24 horas depois do ataque dos Estados Unidos ao país caribenho . No momento do ataque, na madrugada dessa segunda-feira (28), Eró estava em casa, no bairro de Vedado, em Havana, e conta ter ouvido uma explosão de forma distante. <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713645&o=rss\" alt=\"29/12/2026 - São Paulo – Militante do Movimento dos Trabalhadores Rurais Sem Terra (MST), a brasileira Eró Silva vive em Havana há seis meses, onde atua politicamente em um grupo de colaboração e soli\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713645&o=rss",
+    "pdf_url": "",
+    "alt_text": "29/12/2026 - São Paulo – Militante do Movimento dos Trabalhadores Rurais Sem Terra (MST), a brasileira Eró Silva vive em Havana há seis meses, onde atua politicamente em um grupo de colaboração e soli",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Retrospectiva: 2026, o ano dourado do Brasil na Olimpíada de Inverno",
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/retrospectiva-2026-o-ano-dourado-do-brasil-na-olimpiada-de-inverno",
     "pub_date": "Tue, 29 Dec 2026 07:31:00 -0300",
@@ -2772,36 +2810,6 @@
     "pub_date": "Mon, 28 Dec 2026 20:15:00 -0300",
     "description": "O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, apelou, nesta segunda-feira (28), para que a Organização das Nações Unidas (ONU) e os países mais influentes do mundo atuem para deter a guerra do presidente dos Estados Unidos (EUA), Donald Trump, contra Cuba. “A comunidade internacional tem o dever de pôr fim a esse crime contra Cuba”, disse o diplomata, destacando a importância do Brics e do Conselho de Segurança da ONU para barrar uma guerra no Caribe. Notícias relacionadas: Cubanos <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713634&o=rss\" alt=\"Embaixador apela para países deterem guerra de Trump contra Cuba\">",
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713634&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
-    "pub_date": "Mon, 28 Dec 2026 19:58:00 -0300",
-    "description": "O governo federal pretende submeter os benefícios tributários a um sistema de monitoramento e avaliação periódica de resultados. A proposta consta de relatório divulgado nesta segunda-feira (28) por um grupo de trabalho dos ministérios da Fazenda e do Planejamento e Orçamento. Em 2024, esses benefícios representaram R$ 547 bilhões em renúncias fiscais, segundo a Receita Federal. Notícias relacionadas: Banco Central amplia proteção ao consumidor em empréstimos pelo Pix. Mercado eleva previsão de  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713632&o=rss\" alt=\"Governo propõe avaliação de R$ 547 bilhões em benefícios tributários\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713632&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Cubanos fazem ato em Havana contra ataques dos Estados Unidos",
-    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos",
-    "pub_date": "Mon, 28 Dec 2026 19:50:00 -0300",
-    "description": "Milhares de cubanos se reuniram na noite desta segunda-feira (28) na praça da Dignidade, em Havana, em protesto contra os ataques dos Estados Unidos à ilha. Durante o ato, grupos de trabalhadores, estudantes e aposentados levantaram a bandeira do país e cartazes com frases como “Aqui ninguém se rende”. E caminharam em direção à embaixada dos Estados Unidos na capital cubana. Segundo o Canal Latino-americano e Caribenho (Telesur), também houve manifestações em cidades do interior do país. Notícia <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713631&o=rss\" alt=\"Cubanos fazem ato em Havana contra ataques dos Estados Unidos\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713631&o=rss",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,
