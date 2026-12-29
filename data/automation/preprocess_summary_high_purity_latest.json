@@ -1,113 +1,111 @@
 {
   "schema_version": "preprocess_summary_v1.2_nlp_structured",
-  "generated_at": "2026-12-28T02:22:34.236589+00:00",
+  "generated_at": "2026-12-29T04:25:55.208990+00:00",
   "purity_mode": "high",
   "alert_level_set": false,
   "verification_state_default": "UNVERIFIED",
   "input_counts": {
-    "total_raw": 1394,
-    "FAST": 522,
-    "CONTEXT": 722,
-    "OPINION": 150,
+    "total_raw": 1302,
+    "FAST": 439,
+    "CONTEXT": 712,
+    "OPINION": 151,
     "BASELINE_SENSORS": 18
   },
   "output_counts": {
-    "canonical_clusters": 90,
-    "rejected_noise": 1126,
-    "tier_1_corroborated": 34,
-    "tier_2_verified_entity": 56,
-    "multi_source_clusters": 18,
-    "cross_lingual_clusters": 2,
-    "clusters_with_visual_media": 37,
-    "total_media_attachments": 65
+    "canonical_clusters": 98,
+    "rejected_noise": 1025,
+    "tier_1_corroborated": 36,
+    "tier_2_verified_entity": 62,
+    "multi_source_clusters": 22,
+    "cross_lingual_clusters": 4,
+    "clusters_with_visual_media": 43,
+    "total_media_attachments": 78
   },
   "tier_distribution": {
-    "TIER_1_CORROBORATED": 34,
-    "TIER_2_VERIFIED_ENTITY": 56
+    "TIER_1_CORROBORATED": 36,
+    "TIER_2_VERIFIED_ENTITY": 62
   },
   "reject_reason_breakdown": {
-    "high_purity_missing_hard_entity": 1071,
+    "high_purity_missing_hard_entity": 981,
     "visual_meme_or_clickbait_noise": 2,
     "diplomatic_protocol_noise": 2,
-    "entertainment_sports_noise": 10,
-    "ad_or_soft_section": 13,
-    "retrospective_or_non_current_noise": 1,
+    "ad_or_soft_section": 8,
+    "noise_outweighs_geo": 2,
+    "entertainment_sports_noise": 4,
     "empty_title": 2,
-    "noise_outweighs_geo": 1,
     "high_purity_social_threshold_unmet": 24
   },
   "chokepoint_distribution": {
-    "CHOKEPOINT_HORMUZ": 8,
-    "CHOKEPOINT_BAB_EL_MANDEB": 7,
+    "CHOKEPOINT_HORMUZ": 10,
+    "CHOKEPOINT_BAB_EL_MANDEB": 6,
     "CHOKEPOINT_MALACCA": 4,
-    "CHOKEPOINT_BOSPHORUS": 5,
+    "CHOKEPOINT_BOSPHORUS": 4,
     "CHOKEPOINT_PANAMA": 7,
-    "CHOKEPOINT_TAIWAN_STRAIT": 5
+    "CHOKEPOINT_TAIWAN_STRAIT": 8
   },
   "supply_chain_distribution": {
     "CRUDE_OIL": 19,
     "NATURAL_GAS_LNG": 3,
     "SEMICONDUCTOR": 52,
-    "RARE_EARTHS": 5,
+    "RARE_EARTHS": 6,
     "BATTERY_MINERALS": 4,
-    "GRAIN_FOOD": 2
+    "GRAIN_FOOD": 1
   },
   "event_type_distribution": {
-    "SANCTIONS_EXPORT_CONTROL": 22,
+    "MILITARY_CONFLICT": 11,
+    "SANCTIONS_EXPORT_CONTROL": 20,
+    "PROTEST_STRIKE": 6,
     "ELECTION_GOVERNMENT": 12,
-    "MILITARY_CONFLICT": 8,
-    "PROTEST_STRIKE": 2,
     "INFRA_LOGISTICS_DISRUPTION": 3
   },
   "hotspot_distribution": {
-    "EAST_ASIA": 26,
-    "NORTH_AMERICA": 24,
+    "EAST_ASIA": 31,
+    "NORTH_AMERICA": 23,
     "MIDDLE_EAST": 17,
-    "LATIN_AMERICA": 7,
-    "EASTERN_EUROPE": 7,
-    "WESTERN_EUROPE": 5,
+    "EASTERN_EUROPE": 8,
+    "WESTERN_EUROPE": 7,
+    "LATIN_AMERICA": 9,
     "CENTRAL_AFRICA": 1
   },
   "language_distribution": {
-    "en": 66,
-    "pt": 2,
+    "en": 67,
+    "pt": 3,
+    "ru": 2,
     "es": 2,
     "ko": 1,
-    "ru": 1,
-    "zh": 15,
-    "ja": 2,
-    "ar": 1
+    "zh": 20,
+    "ja": 1,
+    "fa": 2
   },
-  "cross_lingual_cluster_count": 2,
+  "cross_lingual_cluster_count": 4,
   "threat_severity_distribution": {
-    "HIGH_REGULATORY_DISRUPTION": 20,
-    "HIGH_DISRUPTION": 10,
-    "CRITICAL_DISRUPTION": 3,
+    "HIGH_DISRUPTION": 12,
+    "CRITICAL_DISRUPTION": 5,
     "ELEVATED_TENSION": 3,
-    "MONITORING": 50,
-    "MONITORING_DEESCALATION": 4
+    "HIGH_REGULATORY_DISRUPTION": 20,
+    "MONITORING": 57,
+    "MONITORING_DEESCALATION": 1
   },
   "actor_distribution": {
-    "US_GOV_OR_MILITARY": 22,
+    "US_GOV_OR_MILITARY": 17,
     "IRAN_MILITARY_OR_GOV": 14,
     "SEMICONDUCTOR_CHIPMAKER": 11,
-    "UNKNOWN_OR_UNSPECIFIED": 18,
+    "BRAZIL_GOV_OR_ENERGY": 2,
+    "UNKNOWN_OR_UNSPECIFIED": 23,
+    "CHINA_PLA_OR_GOV": 11,
+    "RUSSIA_MILITARY_OR_GOV": 2,
     "ENERGY_OR_MULTILATERAL_ORG": 1,
     "ALLIED_GOV_OR_MINISTRY": 1,
-    "CHINA_PLA_OR_GOV": 8,
-    "TAIWAN_AUTHORITY": 7,
+    "TAIWAN_AUTHORITY": 9,
     "HOUTHI_YEMEN": 1,
-    "BRAZIL_GOV_OR_ENERGY": 1,
     "THINK_TANK_OR_RESEARCH": 6
   },
   "visual_modality_distribution": {
-    "FIELD_PHOTO_VIDEO": 1,
-    "OFFICIAL_DOCUMENT_PDF": 3
+    "OFFICIAL_DOCUMENT_PDF": 2
   },
   "media_attachment_type_distribution": {
-    "image": 30,
-    "external_card": 30,
-    "video": 2,
-    "document_pdf": 3
+    "image": 40,
+    "external_card": 36,
+    "document_pdf": 2
   }
 }
