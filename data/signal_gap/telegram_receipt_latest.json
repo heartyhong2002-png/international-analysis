@@ -3,9 +3,9 @@
   "source_id": "telegram_osint_public",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-29T14:21:45.545521+00:00",
-  "total_items_collected": 50,
-  "total_media_items_collected": 25,
+  "observed_at": "2026-12-29T15:25:47.226041+00:00",
+  "total_items_collected": 10,
+  "total_media_items_collected": 4,
   "alert_level_set": false,
   "verification_state_set": false,
   "channels": [
@@ -13,10 +13,11 @@
       "region": "Russia_Rybar",
       "channel_id": "rybar",
       "source_url": "https://t.me/s/rybar",
-      "http_status": 200,
-      "parse_status": "SUCCESS",
-      "items_collected": 10,
-      "media_items_collected": 9
+      "http_status": null,
+      "parse_status": "ERROR",
+      "items_collected": 0,
+      "media_items_collected": 0,
+      "error": "HTTPSConnectionPool(host='t.me', port=443): Read timed out. (read timeout=12)"
     },
     {
       "region": "Ukraine_Live",
@@ -25,34 +26,34 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_collected": 10,
-      "media_items_collected": 5
+      "media_items_collected": 4
     },
     {
       "region": "Iran_IRGC_Proxy",
       "channel_id": "sepah_pasdaran",
       "source_url": "https://t.me/s/sepah_pasdaran",
-      "http_status": 200,
-      "parse_status": "SUCCESS",
-      "items_collected": 10,
-      "media_items_collected": 8
+      "http_status": 502,
+      "parse_status": "HTTP_ERROR",
+      "items_collected": 0,
+      "media_items_collected": 0
     },
     {
       "region": "Saudi_AlArabiya",
       "channel_id": "AlArabiya",
       "source_url": "https://t.me/s/AlArabiya",
-      "http_status": 200,
-      "parse_status": "SUCCESS",
-      "items_collected": 10,
+      "http_status": 502,
+      "parse_status": "HTTP_ERROR",
+      "items_collected": 0,
       "media_items_collected": 0
     },
     {
       "region": "Yemen_Houthi",
       "channel_id": "army21ye",
       "source_url": "https://t.me/s/army21ye",
-      "http_status": 200,
-      "parse_status": "SUCCESS",
-      "items_collected": 10,
-      "media_items_collected": 3
+      "http_status": 502,
+      "parse_status": "HTTP_ERROR",
+      "items_collected": 0,
+      "media_items_collected": 0
     }
   ],
   "license_access_note": "Public Telegram web preview (t.me/s/) only; 0-byte metadata extraction (Photo_URL/Video_URL without binary download)."
