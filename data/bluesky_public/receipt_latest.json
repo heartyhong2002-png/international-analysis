@@ -3,9 +3,9 @@
   "source_id": "bluesky_public_search",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-29T06:50:06.719187+00:00",
+  "observed_at": "2026-12-29T07:53:46.015962+00:00",
   "total_unique_posts": 66,
-  "posts_with_images_or_video": 12,
+  "posts_with_images_or_video": 13,
   "posts_with_external_cards": 49,
   "queries_executed": 11,
   "alert_level_set": false,
@@ -73,7 +73,7 @@
       "http_status": 200,
       "parse_status": "SUCCESS",
       "items_fetched": 7,
-      "media_items_fetched": 6
+      "media_items_fetched": 7
     },
     {
       "query": "US election semiconductor tariff",
