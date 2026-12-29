@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "source": "whitehouse_official",
+  "collected_at": "2026-12-29T14:19:51.763978+00:00",
+  "query": {
+    "days": 7,
+    "limit": 50,
+    "include_sitemap": false
+  },
+  "receipt": {
+    "source_id": "whitehouse_official",
+    "rss_url": "https://www.whitehouse.gov/releases/feed/",
+    "sitemap_url": null,
+    "observed_at": "2026-12-29T14:19:51.763978+00:00",
+    "status": "SUCCESS",
+    "access_method": "official_rss",
+    "errors": [],
+    "rss_row_count": 3,
+    "sitemap_discovery_count": 0,
+    "content_downloaded": false
+  },
+  "records": [
+    {
+      "source_id": "whitehouse_releases_rss",
+      "source_type": "official_statement",
+      "publisher": "The White House",
+      "country": "US",
+      "source_url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
+      "published_at": "2026-12-28T17:19:17+00:00",
+      "observed_at": "2026-12-29T14:19:51.763978+00:00",
+      "title": "President Trump Delivers for Our Nation’s Heroes By Signing The Historic Take Care of America’s Veteran’s Act",
+      "summary": "<p>Today, President Donald J. Trump signed the Major Richard Star Take Care of America’s Veterans Act, delivering the most significant expansion of veterans’ health care since President Trump’s first term when he signed the VA MISSION Act. This landmark legislation advances President Trump’s historic transformation of veterans’ services, building on the progress of his first term and reaffirming [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/\">President Trump Delivers for Our Nation’s Heroes By Signing The Historic Take Care of America’s Veteran’s Act</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
+      "document_type": "Releases",
+      "guid": "https://www.whitehouse.gov/?p=59371",
+      "raw_ref": "rss_latest.xml",
+      "parse_status": "SUCCESS",
+      "license_access_note": "Official public White House RSS; retain source URL and respect robots.txt."
+    },
+    {
+      "source_id": "whitehouse_releases_rss",
+      "source_type": "official_statement",
+      "publisher": "The White House",
+      "country": "US",
+      "source_url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
+      "published_at": "2026-12-24T17:18:47+00:00",
+      "observed_at": "2026-12-29T14:19:51.763978+00:00",
+      "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
+      "summary": "<p>President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 — the first comprehensive, five-year Farm Bill since President Trump’s first term. After years of temporary extensions and Biden-era neglect, President Trump has once again delivered real certainty, stability, and relief for the hardworking farmers, ranchers, and rural families [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/\">WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
+      "document_type": "Releases",
+      "guid": "https://www.whitehouse.gov/?p=59339",
+      "raw_ref": "rss_latest.xml",
+      "parse_status": "SUCCESS",
+      "license_access_note": "Official public White House RSS; retain source URL and respect robots.txt."
+    },
+    {
+      "source_id": "whitehouse_releases_rss",
+      "source_type": "official_statement",
+      "publisher": "The White House",
+      "country": "US",
+      "source_url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/",
+      "published_at": "2026-12-23T22:11:25+00:00",
+      "observed_at": "2026-12-29T14:19:51.763978+00:00",
+      "title": "President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture",
+      "summary": "<p>In a landmark achievement for American farmers, President Donald J. Trump signed the 2026 Farm Bill into law – the first comprehensive five-year Farm Bill since 2018 – providing long-term certainty for America’s farmers after years of temporary extensions, persistent calls for congressional action, and the Biden Administration’s failure to secure this critical legislation for [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/president-trump-signs-farm-bill-into-law-delivering-historic-victory-for-american-farmers-ranchers-and-agriculture/\">President Trump Signs Farm Bill Into Law, Delivering Historic Victory for American Farmers, Ranchers, and Agriculture</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
+      "document_type": "Releases",
+      "guid": "https://www.whitehouse.gov/?p=59306",
+      "raw_ref": "rss_latest.xml",
+      "parse_status": "SUCCESS",
+      "license_access_note": "Official public White House RSS; retain source URL and respect robots.txt."
+    }
+  ],
+  "raw": {
+    "rss_sha256": "9bac5892570be02b30ffbfb0eab1627394bc8cb268b8fc5ee54593f9a115a050",
+    "raw_ref": "rss_latest.xml"
+  }
+}
