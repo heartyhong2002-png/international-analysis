@@ -124,21 +124,6 @@
       ]
     },
     {
-      "source": "IRNA (이란 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Lebanon death toll from Israeli aggression since March reaches 4,397",
-      "link": "https://en.irna.ir/news/86361083/Lebanon-death-toll-from-Israeli-aggression-since-March-reaches",
-      "pub_date": "Mon, 28 Dec 2026 05:53:19 GMT",
-      "description": "Tehran, IRNA — The death toll from the Israeli war of aggression on Lebanon since March has risen to 4,397, with 12,450 people wounded in the same period, the Lebanese Health Ministry announced on Sunday. <img src=\"https://img9.irna.ir/d/r2/2026/12/27/4/173328729.jpg\" alt=\"Lebanon death toll from Israeli aggression since March reaches 4,397\">",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/27/4/173328729.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
       "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -160,21 +145,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
       "pub_date": "Tue, 29 Dec 2026 00:11:14 +0000",
       "description": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-      "pub_date": "Mon, 28 Dec 2026 21:59:32 +0000",
-      "description": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -794,6 +764,21 @@
       ]
     },
     {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Seven killed as ethnic violence flares in India’s Manipur",
+      "link": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+      "pub_date": "Tue, 29 Dec 2026 09:17:09 +0000",
+      "description": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "India_Pakistan"
+      ]
+    },
+    {
       "source": "독일 외교부 (Auswärtiges Amt)",
       "source_type": "official_statement",
       "title": "Gemeinsame Erklärung Deutschlands, Frankreichs, Italiens und des Vereinigten Königreichs sowie Ägyptens, Pakistans, Saudi-Arabiens und der Türkei über das Treffen der Außenminister in Berlin am 18. Dezember 2026",
@@ -840,6 +825,21 @@
       "matched_issues": [
         "Sudan_Conflict",
         "North_Korea_Nuclear"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+      "pub_date": "Tue, 29 Dec 2026 09:05:38 +0000",
+      "description": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Sudan_Conflict"
       ]
     },
     {
@@ -1449,6 +1449,21 @@
         "US_Mexico_Migration",
         "Brazil_Politics",
         "EU_Russia"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Black Sun, Crusader cross: How far-right symbols spread across borders",
+      "link": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
+      "pub_date": "Tue, 29 Dec 2026 09:38:12 +0000",
+      "description": "The far right has a shared set of symbols, drawn from Italian fascist slogans, Nazi imagery and Norse mythology.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "US_Mexico_Migration"
       ]
     },
     {
