@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T12:39:03.541174",
-  "total_count": 85,
+  "generated_at": "2026-12-29T13:43:02.295267",
+  "total_count": 74,
   "by_platform": {
-    "PTT_Military": 10,
-    "PTT_Gossiping": 10,
+    "PTT_Military": 3,
+    "PTT_Gossiping": 6,
     "Bluesky_Social": 15,
     "GoogleNews_TW": 10,
     "GoogleNews_RU": 10,
@@ -12,7 +12,7 @@
     "Telegram_@rybar": 10
   },
   "by_region": {
-    "TW": 30,
+    "TW": 19,
     "GLOBAL": 15,
     "RU": 20,
     "BR": 10,
@@ -22,134 +22,134 @@
     {
       "source_platform": "PTT_Military",
       "country_or_region": "TW",
-      "title_or_text": "Re: [新聞] 川普稱嚴格限制晶片出口將導致中國入侵台灣",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798428143.A.0AD.html",
+      "title_or_text": "[新聞] 女軍官墜樓黑幕／手機2音檔全是學長咆哮",
+      "url": "https://www.ptt.cc/bbs/Military/M.1798516021.A.913.html",
       "author": "PTT_User",
       "published_at": "2026-12-29",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-29 12:39:03"
+      "collected_at": "2026-12-29 13:43:02"
     },
     {
       "source_platform": "PTT_Military",
       "country_or_region": "TW",
-      "title_or_text": "Re: [新聞] 川普稱嚴格限制晶片出口將導致中國入侵台灣",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798438330.A.CBF.html",
+      "title_or_text": "[新聞] 盧比歐：打擊古巴是必要的 因對美國造成生存威脅",
+      "url": "https://www.ptt.cc/bbs/Military/M.1798517292.A.7DB.html",
       "author": "PTT_User",
       "published_at": "2026-12-29",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-29 12:39:03"
+      "collected_at": "2026-12-29 13:43:02"
     },
     {
       "source_platform": "PTT_Military",
       "country_or_region": "TW",
-      "title_or_text": "[情報] 烏軍官方殲敵統計 (26/12/28)",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798439309.A.53E.html",
+      "title_or_text": "Re: [提問] 如何幫美國辯護，與理由他國可否援用？",
+      "url": "https://www.ptt.cc/bbs/Military/M.1798519092.A.E90.html",
       "author": "PTT_User",
       "published_at": "2026-12-29",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-29 12:39:03"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[情報] 美軍對古巴發動精準打擊",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798442782.A.E99.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-29",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-29 12:39:03"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[情報] 美國剛剛轟炸了古巴",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798442881.A.8CA.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-29",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-29 12:39:03"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[分享] 川普同時威脅古巴和伊朗",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798443677.A.6C6.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-29",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-29 12:39:03"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[提問] 如何幫美國辯護，與理由他國可否援用？",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798444200.A.2F9.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-29",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-29 12:39:03"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "Re: [情報] 美國剛剛轟炸了古巴",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798444948.A.8F1.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-29",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-29 12:39:03"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "Re: [新聞] 川普稱嚴格限制晶片出口將導致中國入侵台灣",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798446100.A.337.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-29",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-29 12:39:03"
-    },
-    {
-      "source_platform": "PTT_Military",
-      "country_or_region": "TW",
-      "title_or_text": "[新聞] 蘭德報告:美空軍根本沒準備好打伊朗",
-      "url": "https://www.ptt.cc/bbs/Military/M.1798452142.A.955.html",
-      "author": "PTT_User",
-      "published_at": "2026-12-29",
-      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
-      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-29 12:39:03"
+      "collected_at": "2026-12-29 13:43:02"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[新聞] 轟國民黨只顧利益！黃國昌鬆口2028目標",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798514697.A.B9B.html",
+      "title_or_text": "Re: [問卦] 美國感覺一直暗示中國什麼??",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798519055.A.BCC.html",
       "author": "PTT_User",
       "published_at": "2026-12-29",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-29 12:39:03"
+      "collected_at": "2026-12-29 13:43:02"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 川普在聖誕節說台灣是中國的？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798515031.A.689.html",
+      "title_or_text": "Re: [問卦] 中國人過的不好為何不找元兇？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798519056.A.491.html",
       "author": "PTT_User",
       "published_at": "2026-12-29",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-29 12:39:03"
+      "collected_at": "2026-12-29 13:43:02"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "Re: [問卦] 高雄市養工處公然說謊？？？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798519149.A.629.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-29",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-29 13:43:02"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 真的開戰的話 主因是誰造成的",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798519164.A.D14.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-29",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-29 13:43:02"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 成長津貼就還沒過 到底是在洗山小？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798519213.A.3C1.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-29",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-29 13:43:02"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[新聞] 高雄宮廟遶境爆衝突 神轎碰撞引混戰多人",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798519289.A.E5E.html",
+      "author": "PTT_User",
+      "published_at": "2026-12-29",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2026-12-29 13:43:02"
+    },
+    {
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "As AI chip demand drives up, larger wafer sizes become a critical factor. Taiwan Semiconductor and Samsung's transition from round wafers to square panels will give them a manufacturing cost advantage",
+      "url": "https://bsky.app/profile/chipbluepulse.bsky.social/post/3n5rs7xmc532z",
+      "author": "@chipbluepulse.bsky.social",
+      "published_at": "2026-12-29",
+      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-29 13:43:02"
+    },
+    {
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "The bizarre contortions on Taiwan and semiconductor export controls demonstrate how Trump is now desperate to appease China to avoid a recession, a threat mostly of his own making due to the White Hou",
+      "url": "https://bsky.app/profile/greysmithereens.bsky.social/post/3n5rp5x6myc24",
+      "author": "@greysmithereens.bsky.social",
+      "published_at": "2026-12-29",
+      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-29 13:43:02"
+    },
+    {
+      "source_platform": "Bluesky_Social",
+      "country_or_region": "GLOBAL",
+      "title_or_text": "The Taiwan Semiconductor Manufacturing Company makes 85% of the Chips sold by Nvidia.Nvidia designs the chips and TSMC manufactures them. Trump would be giving up the AI race if China successfully inv",
+      "url": "https://bsky.app/profile/bumphrey.bsky.social/post/3n5rmymtvs22d",
+      "author": "@bumphrey.bsky.social",
+      "published_at": "2026-12-29",
+      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
+      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
+      "collected_at": "2026-12-29 13:43:02"
     }
   ]
 }
