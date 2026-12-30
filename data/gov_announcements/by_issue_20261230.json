@@ -126,6 +126,36 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+      "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+      "pub_date": "Wed, 30 Dec 2026 09:16:55 +0000",
+      "description": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+      "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+      "pub_date": "Wed, 30 Dec 2026 08:56:02 +0000",
+      "description": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Israel considers 427 new settlement homes in occupied West Bank",
       "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
       "pub_date": "Wed, 30 Dec 2026 07:59:31 +0000",
@@ -490,6 +520,23 @@
     {
       "source": "IRNA (이란 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Ghalibaf urges world parliaments to condemn US aggression against Cuba",
+      "link": "https://en.irna.ir/news/86363468/Ghalibaf-urges-world-parliaments-to-condemn-US-aggression-against",
+      "pub_date": "Wed, 30 Dec 2026 09:11:10 GMT",
+      "description": "Tehran, IRNA — Parliament Speaker Mohammad Bagher Ghalibaf has called on his counterparts in China, Russia, Turkiye, Belarus, Algeria, Bolivia, Uruguay, Mexico, Venezuela, Tunisia, and Nicaragua to condemn the United States’ act of aggression against Cuba. <img src=\"https://img9.irna.ir/d/r2/2026/12/30/4/173334349.jpg\" alt=\"Ghalibaf urges world parliaments to condemn US aggression against Cuba\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/30/4/173334349.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "US_Mexico_Migration",
+        "Venezuela_Crisis",
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Iran, Russia expanded bilateral ties, regional and int’l cooperation in 2026: Envoy",
       "link": "https://en.irna.ir/news/86362798/Iran-Russia-expanded-bilateral-ties-regional-and-int-l-cooperation",
       "pub_date": "Tue, 29 Dec 2026 14:25:13 GMT",
@@ -505,31 +552,31 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Turkiye says Russian-made S-400 missile systems leave the country",
-      "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-      "pub_date": "Wed, 30 Dec 2026 08:06:36 +0000",
-      "description": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to purchase F-35 fighter jets from the US.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "EU_Russia"
-      ]
-    },
-    {
-      "source": "영국 FCDO (외교·영연방·개발부)",
-      "source_type": "official_statement",
-      "title": "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE",
-      "link": "https://www.gov.uk/government/speeches/russia-continues-to-kill-ukrainian-civilians-and-distort-the-reality-of-its-aggression-uk-statement-to-the-osce",
-      "pub_date": "2026-12-17T10:05:26+00:00",
-      "description": "In his final statement on Russia&#39;s war against Ukraine, Ambassador Neil Holland reflects on the parallels since his first meeting in May 2023, including the UK&#39;s unwavering support for Ukraine.",
+      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+      "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+      "pub_date": "Wed, 30 Dec 2026 09:10:03 +0000",
+      "description": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
         "Ukraine_War",
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+      "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+      "pub_date": "Wed, 30 Dec 2026 08:06:36 +0000",
+      "description": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to buy F-35 fighter jets from the US.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
         "EU_Russia"
       ]
     }
@@ -567,21 +614,6 @@
       "matched_issues": [
         "Middle_East_Energy",
         "South_China_Sea"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-      "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-      "pub_date": "Wed, 30 Dec 2026 02:30:36 +0000",
-      "description": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Middle_East_Energy"
       ]
     },
     {
@@ -796,6 +828,22 @@
     {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
+      "title": "Foreign Secretary statement on the Rapid Support Forces offensive into Sudan from Ethiopian territory",
+      "link": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
+      "pub_date": "2026-12-30T09:35:43+00:00",
+      "description": "Foreign Secretary Ed Miliband has expressed his concern at the ongoing offensive by the Rapid Support Forces into Sudan’s Gedaref State from Ethiopian territory.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Sudan_Conflict",
+        "Ethiopia_Crisis"
+      ]
+    },
+    {
+      "source": "영국 FCDO (외교·영연방·개발부)",
+      "source_type": "official_statement",
       "title": "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict’s front lines: UK statement at the UN Security Council",
       "link": "https://www.gov.uk/government/speeches/drones-have-transformed-the-war-in-sudan-bringing-death-and-destruction-to-civilians-far-beyond-the-conflicts-front-lines-uk-statement-at-the-un-secur",
       "pub_date": "2026-12-21T17:05:00+00:00",
@@ -997,12 +1045,12 @@
       ]
     },
     {
-      "source": "영국 FCDO (외교·영연방·개발부)",
-      "source_type": "official_statement",
-      "title": "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE",
-      "link": "https://www.gov.uk/government/speeches/russia-continues-to-kill-ukrainian-civilians-and-distort-the-reality-of-its-aggression-uk-statement-to-the-osce",
-      "pub_date": "2026-12-17T10:05:26+00:00",
-      "description": "In his final statement on Russia&#39;s war against Ukraine, Ambassador Neil Holland reflects on the parallels since his first meeting in May 2023, including the UK&#39;s unwavering support for Ukraine.",
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+      "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+      "pub_date": "Wed, 30 Dec 2026 09:10:03 +0000",
+      "description": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1355,6 +1403,23 @@
     {
       "source": "IRNA (이란 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Ghalibaf urges world parliaments to condemn US aggression against Cuba",
+      "link": "https://en.irna.ir/news/86363468/Ghalibaf-urges-world-parliaments-to-condemn-US-aggression-against",
+      "pub_date": "Wed, 30 Dec 2026 09:11:10 GMT",
+      "description": "Tehran, IRNA — Parliament Speaker Mohammad Bagher Ghalibaf has called on his counterparts in China, Russia, Turkiye, Belarus, Algeria, Bolivia, Uruguay, Mexico, Venezuela, Tunisia, and Nicaragua to condemn the United States’ act of aggression against Cuba. <img src=\"https://img9.irna.ir/d/r2/2026/12/30/4/173334349.jpg\" alt=\"Ghalibaf urges world parliaments to condemn US aggression against Cuba\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/30/4/173334349.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "US_Mexico_Migration",
+        "Venezuela_Crisis",
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "All border crossings with Iran open, operational: Iraqi official",
       "link": "https://en.irna.ir/news/86362838/All-border-crossings-with-Iran-open-operational-Iraqi-official",
       "pub_date": "Tue, 29 Dec 2026 13:44:29 GMT",
@@ -1636,6 +1701,22 @@
         "US_Mexico_Migration",
         "Ethiopia_Crisis"
       ]
+    },
+    {
+      "source": "영국 FCDO (외교·영연방·개발부)",
+      "source_type": "official_statement",
+      "title": "Foreign Secretary statement on the Rapid Support Forces offensive into Sudan from Ethiopian territory",
+      "link": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
+      "pub_date": "2026-12-30T09:35:43+00:00",
+      "description": "Foreign Secretary Ed Miliband has expressed his concern at the ongoing offensive by the Rapid Support Forces into Sudan’s Gedaref State from Ethiopian territory.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Sudan_Conflict",
+        "Ethiopia_Crisis"
+      ]
     }
   ],
   "US_Canada_Trade": [
@@ -1720,6 +1801,25 @@
       ]
     }
   ],
+  "Venezuela_Crisis": [
+    {
+      "source": "IRNA (이란 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Ghalibaf urges world parliaments to condemn US aggression against Cuba",
+      "link": "https://en.irna.ir/news/86363468/Ghalibaf-urges-world-parliaments-to-condemn-US-aggression-against",
+      "pub_date": "Wed, 30 Dec 2026 09:11:10 GMT",
+      "description": "Tehran, IRNA — Parliament Speaker Mohammad Bagher Ghalibaf has called on his counterparts in China, Russia, Turkiye, Belarus, Algeria, Bolivia, Uruguay, Mexico, Venezuela, Tunisia, and Nicaragua to condemn the United States’ act of aggression against Cuba. <img src=\"https://img9.irna.ir/d/r2/2026/12/30/4/173334349.jpg\" alt=\"Ghalibaf urges world parliaments to condemn US aggression against Cuba\">",
+      "media_url": "https://img9.irna.ir/d/r2/2026/12/30/4/173334349.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "US_Mexico_Migration",
+        "Venezuela_Crisis",
+        "EU_Russia"
+      ]
+    }
+  ],
   "Iran_Nuclear": [
     {
       "source": "IRNA (이란 국영 통신사)",
@@ -1734,23 +1834,6 @@
       "has_media": true,
       "matched_issues": [
         "Iran_Nuclear"
-      ]
-    }
-  ],
-  "Venezuela_Crisis": [
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-      "link": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-      "pub_date": "Wed, 30 Dec 2026 01:13:25 +0000",
-      "description": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro&#039;s tenure.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Venezuela_Crisis"
       ]
     }
   ]
