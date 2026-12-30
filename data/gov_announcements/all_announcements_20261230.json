@@ -1520,6 +1520,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Aston Villa vs Liverpool: Predicted lineups, team news, and key stats",
+    "link": "https://en.irna.ir/news/86363874/Aston-Villa-vs-Liverpool-Predicted-lineups-team-news-and-key",
+    "pub_date": "Wed, 30 Dec 2026 13:53:38 GMT",
+    "description": "Aston Villa vs Liverpool predicted lineups, injury updates, kick-off time, Premier League statistics, recent form, and head-to-head record. <img src=\"https://img9.irna.ir/d/r2/2026/12/30/4/173335367.jpg\" alt=\"Aston Villa vs Liverpool: Predicted lineups, team news, and key stats\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/30/4/173335367.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Iranian nation has changed the global balance of power: Senior MP",
     "link": "https://en.irna.ir/news/86363848/Iranian-nation-has-changed-the-global-balance-of-power-Senior",
     "pub_date": "Wed, 30 Dec 2026 12:52:29 GMT",
@@ -1912,19 +1925,86 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Iran, Russia expanded bilateral ties, regional and int’l cooperation in 2026: Envoy",
-    "link": "https://en.irna.ir/news/86362798/Iran-Russia-expanded-bilateral-ties-regional-and-int-l-cooperation",
-    "pub_date": "Tue, 29 Dec 2026 14:25:13 GMT",
-    "description": "Moscow, IRNA – Iran’s Ambassador to Russia, Kazem Jalali, says Tehran and Moscow significantly expanded their bilateral ties and regional and international cooperation in 2026. <img src=\"https://img9.irna.ir/d/r2/2026/12/29/4/173333153.jpg\" alt=\"Iran, Russia expanded bilateral ties, regional and int’l cooperation in 2026: Envoy\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/29/4/173333153.jpg",
+    "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+    "link": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+    "pub_date": "Wed, 30 Dec 2026 14:26:40 +0000",
+    "description": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
     "matched_issues": [
-      "EU_Russia"
+      "Trump_Economy"
     ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Tourist bypasses security and parachutes from Tower of Pisa",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
+    "pub_date": "Wed, 30 Dec 2026 14:05:55 +0000",
+    "description": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Which countries support US aggression towards Cuba, and why?",
+    "link": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
+    "pub_date": "Wed, 30 Dec 2026 14:02:56 +0000",
+    "description": "Latin American support for Trump&#039;s strike on Cuba is down to transactional interests, observers say.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
+    "link": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
+    "pub_date": "Wed, 30 Dec 2026 13:59:10 +0000",
+    "description": "Yair Fink, a Democrats party lawmaker, says appointment of &#039;convicted terrorist&#039; as head of committee &#039;makes no sense&#039;.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Israel joining UNICEF board despite killing more than 20,000 children",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
+    "pub_date": "Wed, 30 Dec 2026 13:56:46 +0000",
+    "description": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+    "link": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
+    "pub_date": "Wed, 30 Dec 2026 13:51:50 +0000",
+    "description": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
   },
   {
     "source": "Al Jazeera",
@@ -2187,88 +2267,6 @@
     "matched_issues": [
       "Taiwan_Strait"
     ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
-    "link": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
-    "pub_date": "Wed, 30 Dec 2026 08:23:15 +0000",
-    "description": "Top women&#039;s players talk to Al Jazeera about the pressures and rivalries that will shape the 2027 season",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "In 2026, everyone could block and no one could build",
-    "link": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
-    "pub_date": "Wed, 30 Dec 2026 08:09:45 +0000",
-    "description": "The year’s wars and vetoes did not produce a multipolar order. They produced paralysis and stagnation.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
-    "link": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
-    "pub_date": "Wed, 30 Dec 2026 08:07:37 +0000",
-    "description": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-    "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-    "pub_date": "Wed, 30 Dec 2026 08:06:36 +0000",
-    "description": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to buy F-35 fighter jets from the US.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "EU_Russia"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Israel considers 427 new settlement homes in occupied West Bank",
-    "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-    "pub_date": "Wed, 30 Dec 2026 07:59:31 +0000",
-    "description": "Peace Now says plans would legalise an outpost near Beit Sahour and add nearly 400 homes in Bruchin settlement.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "US mother arrested for leaving baby alone in car while shopping",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
-    "pub_date": "Wed, 30 Dec 2026 07:40:23 +0000",
-    "description": "A mother was arrested in Florida after a passer-by alerted authorities to an infant left alone in a locked car.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
@@ -2679,6 +2677,21 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio",
+    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio",
+    "pub_date": "Wed, 30 Dec 2026 10:48:00 -0300",
+    "description": "O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As equipes vão reforçar a capacidade de resposta da rede assistencial na capital e na região metropolitana, onde as altas temperaturas vêm impactando, sobretudo, idosos e a população em situação de maior vulnerabilidade. Em nota, a pasta informou que vai enviar insumos, incluindo kits de hidratação, e que as demandas por causas associadas ao cal <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713799&o=rss\" alt=\"Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713799&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Corpo de goleiro do Santos é encontrado após acidente em Búzios",
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios",
     "pub_date": "Wed, 30 Dec 2026 09:47:00 -0300",
@@ -2804,21 +2817,6 @@
     "pub_date": "Wed, 30 Dec 2026 07:27:00 -0300",
     "description": "Os trabalhadores com direito ao abono salarial 2026, referente ao ano-base 2024, têm até esta quarta-feira (30) para sacar o benefício. Segundo a Caixa Econômica Federal , ainda existem aproximadamente R$ 63 milhões disponíveis, distribuídos em cerca de 66 mil parcelas que não foram retiradas por 64 mil beneficiários. Após o encerramento do prazo, os valores não sacados serão devolvidos ao Fundo de Amparo ao Trabalhador (FAT) . Por isso, quem ainda não recebeu o dinheiro deve consultar a disponi <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713771&o=rss\" alt=\"Abono salarial: prazo para saque termina nesta quarta-feira\">",
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713771&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
-    "pub_date": "Wed, 30 Dec 2026 07:14:00 -0300",
-    "description": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta quarta-feira (30) o lote da malha fina de dezembro. O lote também contempla restituições residuais de anos anteriores. O pagamento será feito ao longo do dia. Ao todo, 141.594 contribuintes recebem R$ 498,5 milhões. Desse total, R$ 332,27 milhões vão para contribuintes com prioridade legal no reembolso. As restituições estão distribuídas d <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713193&o=rss\" alt=\"Receita paga lote da malha fina do Imposto de Renda nesta quarta\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713193&o=rss",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,
@@ -3752,7 +3750,7 @@
     "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1169089",
     "pub_date": "Wed, 30 Dec 2026 12:00:00 +0000",
-    "description": "Teams from two UN agencies are assisting 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/05-10-2020-Bangkok-city.jpg/image560x340cropped.jpg\" alt=\"UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns\">",
+    "description": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/05-10-2020-Bangkok-city.jpg/image560x340cropped.jpg\" alt=\"UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns\">",
     "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/05-10-2020-Bangkok-city.jpg/image560x340cropped.jpg",
     "pdf_url": "",
     "alt_text": "",
