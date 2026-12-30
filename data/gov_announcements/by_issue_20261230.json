@@ -154,21 +154,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-      "pub_date": "Tue, 29 Dec 2026 16:39:01 +0000",
-      "description": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
@@ -577,53 +562,6 @@
       "has_media": false,
       "matched_issues": [
         "EU_Russia"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-      "pub_date": "Tue, 29 Dec 2026 17:43:02 +0000",
-      "description": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "EU_Russia"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Russian attack on Ukraine kills three people",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-      "pub_date": "Tue, 29 Dec 2026 16:44:59 +0000",
-      "description": "At least three people were killed and four injured in Russian attacks on Ukraine&#039;s Zaporizhzhia Tuesday morning.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Ukraine_War",
-        "EU_Russia"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Finland boosts air defences after shooting down Russian missile",
-      "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-      "pub_date": "Tue, 29 Dec 2026 15:53:32 +0000",
-      "description": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "EU_Russia",
-        "Baltic_Security"
       ]
     },
     {
@@ -1122,22 +1060,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Russian attack on Ukraine kills three people",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-      "pub_date": "Tue, 29 Dec 2026 16:44:59 +0000",
-      "description": "At least three people were killed and four injured in Russian attacks on Ukraine&#039;s Zaporizhzhia Tuesday morning.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Ukraine_War",
-        "EU_Russia"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE",
@@ -1527,6 +1449,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+      "pub_date": "Wed, 30 Dec 2026 00:01:08 +0000",
+      "description": "Border residents weigh security concerns against family ties and livelihoods.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "US_Mexico_Migration"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
       "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
       "pub_date": "Tue, 29 Dec 2026 21:06:31 +0000",
@@ -1675,22 +1612,6 @@
       "alt_text": "",
       "has_media": true,
       "matched_issues": [
-        "Baltic_Security"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Finland boosts air defences after shooting down Russian missile",
-      "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-      "pub_date": "Tue, 29 Dec 2026 15:53:32 +0000",
-      "description": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "EU_Russia",
         "Baltic_Security"
       ]
     },
