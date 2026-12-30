@@ -1,19 +1,21 @@
 {
-  "generated_at": "2026-12-30T20:46:21.043074",
-  "total_count": 67,
+  "generated_at": "2026-12-30T21:50:21.193569",
+  "total_count": 78,
   "by_platform": {
-    "PTT_Military": 2,
+    "PTT_Military": 3,
     "PTT_Gossiping": 10,
     "Bluesky_Social": 15,
     "GoogleNews_TW": 10,
     "GoogleNews_RU": 10,
+    "GoogleNews_BR": 10,
     "Telegram_@army21ye": 10,
     "Telegram_@rybar": 10
   },
   "by_region": {
-    "TW": 22,
+    "TW": 23,
     "GLOBAL": 15,
     "RU": 20,
+    "BR": 10,
     "ME": 10
   },
   "featured_signals": [
@@ -26,7 +28,7 @@
       "published_at": "2026-12-30",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-30 20:46:21"
+      "collected_at": "2026-12-30 21:50:21"
     },
     {
       "source_platform": "PTT_Military",
@@ -37,117 +39,117 @@
       "published_at": "2026-12-30",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-30 20:46:21"
+      "collected_at": "2026-12-30 21:50:21"
     },
     {
-      "source_platform": "PTT_Gossiping",
+      "source_platform": "PTT_Military",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 大陸父親帶未成年兒子到酒店摸奶",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798630175.A.9D3.html",
+      "title_or_text": "Re: [提問] 如何幫美國辯護，與理由他國可否援用？",
+      "url": "https://www.ptt.cc/bbs/Military/M.1798631445.A.D63.html",
       "author": "PTT_User",
       "published_at": "2026-12-30",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-30 20:46:21"
+      "collected_at": "2026-12-30 21:50:21"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[新聞] 移工收容異議成搖錢樹！法官嗅出AI味告發",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798630190.A.92A.html",
+      "title_or_text": "Re: [問卦]脆悲觀:若真被中國併,寧願和平統一別打仗",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798633539.A.C54.html",
       "author": "PTT_User",
       "published_at": "2026-12-30",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-30 20:46:21"
+      "collected_at": "2026-12-30 21:50:21"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 現在AI是不是逼你強制訂閱",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798630202.A.948.html",
+      "title_or_text": "[問卦] 個資被外洩依法最多賠兩萬？這麼便宜？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798633617.A.E9A.html",
       "author": "PTT_User",
       "published_at": "2026-12-30",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-30 20:46:21"
+      "collected_at": "2026-12-30 21:50:21"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 俄國打烏克蘭 應該是俄國的錯對吧",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798630271.A.A9A.html",
+      "title_or_text": "Re: [問卦] 日男在歌舞伎町揮舞三刀流 不慎自插身亡",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798633801.A.ED2.html",
       "author": "PTT_User",
       "published_at": "2026-12-30",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-30 20:46:21"
+      "collected_at": "2026-12-30 21:50:21"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 蘆洲買麻糬？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798630289.A.41A.html",
+      "title_or_text": "[問卦] 為什麼翠上一堆非軍人覺得戰時能上場一拚",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798633863.A.6CA.html",
       "author": "PTT_User",
       "published_at": "2026-12-30",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-30 20:46:21"
+      "collected_at": "2026-12-30 21:50:21"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[新聞] 半年沒性接觸仍染M痘！男生殖器冒紅疹確",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798630326.A.F9E.html",
+      "title_or_text": "[問卦] 要怎麼學日文（認真回答不要鬧）",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798633962.A.B84.html",
       "author": "PTT_User",
       "published_at": "2026-12-30",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-30 20:46:21"
+      "collected_at": "2026-12-30 21:50:21"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[新聞] 「拿公帑替自己人安排出路」她轟蔣萬安酬",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798630336.A.D5A.html",
+      "title_or_text": "Re: [問卦]脆悲觀:若真被中國併,寧願和平統一別打仗",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798633981.A.40B.html",
       "author": "PTT_User",
       "published_at": "2026-12-30",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-30 20:46:21"
+      "collected_at": "2026-12-30 21:50:21"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 原來真的那麼多人討厭AI動漫喔？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798630430.A.BEC.html",
+      "title_or_text": "Re: [問卦] 台派：與其開戰 還不如和平統一",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798634004.A.53C.html",
       "author": "PTT_User",
       "published_at": "2026-12-30",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-30 20:46:21"
+      "collected_at": "2026-12-30 21:50:21"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[新聞] 台南機場航廈擬擴至4倍大！所在南區預售",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798630437.A.7B6.html",
+      "title_or_text": "[問卦] 有沒有我剛登入PTT 版面整個變了啊？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798634049.A.63E.html",
       "author": "PTT_User",
       "published_at": "2026-12-30",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-30 20:46:21"
+      "collected_at": "2026-12-30 21:50:21"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[新聞] 吳音寧向行政院提出請辭　全心投入彰化立",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798630555.A.1B4.html",
+      "title_or_text": "Re: [問卦] 台派：與其開戰 還不如和平統一",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798634129.A.27D.html",
       "author": "PTT_User",
       "published_at": "2026-12-30",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2026-12-30 20:46:21"
+      "collected_at": "2026-12-30 21:50:21"
     }
   ]
 }
