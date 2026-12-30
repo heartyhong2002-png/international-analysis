@@ -1,8 +1,8 @@
 {
   "node_type": "Galaxy S20 Ultra (Termux Edge Collector)",
-  "round": 191,
-  "started_at": "2026-12-30T01:02:15.018788+00:00",
-  "finished_at": "2026-12-30T01:05:55.811261+00:00",
+  "round": 192,
+  "started_at": "2026-12-30T02:06:01.892011+00:00",
+  "finished_at": "2026-12-30T02:10:00.055134+00:00",
   "total_collectors": 10,
   "success_count": 10,
   "failed_count": 0,
@@ -18,63 +18,63 @@
       "id": "whitehouse_official",
       "name": "백악관 공식 성명 및 브리핑 RSS",
       "status": "SUCCESS",
-      "duration_sec": 0.95,
+      "duration_sec": 0.75,
       "error": null
     },
     {
       "id": "federal_register",
       "name": "연방관보(Federal Register) 정책·통상·수출통제 고시",
       "status": "SUCCESS",
-      "duration_sec": 2.36,
+      "duration_sec": 2.2,
       "error": null
     },
     {
       "id": "gov_announcements",
       "name": "주요국 공식 정부 발표문 (MOFA/State/FCDO 등)",
       "status": "SUCCESS",
-      "duration_sec": 31.9,
+      "duration_sec": 33.38,
       "error": null
     },
     {
       "id": "signal_gap_rss",
       "name": "4대 권역 신호 괴리 RSS (공식 vs 독립 언론)",
       "status": "SUCCESS",
-      "duration_sec": 63.36,
+      "duration_sec": 64.21,
       "error": null
     },
     {
       "id": "bluesky_public",
       "name": "블루스카이(Bluesky AT Protocol) 8대 지정학·공급망 신호",
       "status": "SUCCESS",
-      "duration_sec": 15.33,
+      "duration_sec": 16.17,
       "error": null
     },
     {
       "id": "telegram_osint",
       "name": "텔레그램 공개 채널 5대 군사·분쟁 OSINT",
       "status": "SUCCESS",
-      "duration_sec": 6.31,
+      "duration_sec": 7.4,
       "error": null
     },
     {
       "id": "local_opinions",
       "name": "로컬 포럼 및 대안 여론 센서 (PTT/핀충/로컬뉴스)",
       "status": "SUCCESS",
-      "duration_sec": 20.64,
+      "duration_sec": 21.92,
       "error": null
     },
     {
       "id": "congress_gov",
       "name": "미국 의회(Congress.gov) 입법·법안·CRS 보고서",
       "status": "SUCCESS",
-      "duration_sec": 58.87,
+      "duration_sec": 71.67,
       "error": null
     },
     {
       "id": "govinfo",
       "name": "미국 정부 간행물(GovInfo) GAO·청문회·공법",
       "status": "SUCCESS",
-      "duration_sec": 6.18,
+      "duration_sec": 5.55,
       "error": null
     }
   ],

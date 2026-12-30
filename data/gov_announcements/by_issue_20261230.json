@@ -841,21 +841,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
-      "link": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
-      "pub_date": "Tue, 29 Dec 2026 18:43:30 +0000",
-      "description": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Sudan_Conflict"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict’s front lines: UK statement at the UN Security Council",
@@ -1184,23 +1169,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-      "pub_date": "Tue, 29 Dec 2026 18:01:22 +0000",
-      "description": "The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Canada_Trade",
-        "US_Mexico_Migration",
-        "Brazil_Politics"
-      ]
-    },
-    {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
       "title": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP",
@@ -1474,23 +1442,6 @@
       "has_media": false,
       "matched_issues": [
         "US_Mexico_Migration"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-      "pub_date": "Tue, 29 Dec 2026 18:01:22 +0000",
-      "description": "The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Canada_Trade",
-        "US_Mexico_Migration",
-        "Brazil_Politics"
       ]
     },
     {
@@ -1798,23 +1749,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-      "pub_date": "Tue, 29 Dec 2026 18:01:22 +0000",
-      "description": "The statement, signed by each country&#039;s top diplomat, signals deepening ties amid growing global uncertainty.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Canada_Trade",
-        "US_Mexico_Migration",
-        "Brazil_Politics"
-      ]
-    },
-    {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
       "title": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté",
@@ -1892,6 +1826,23 @@
       "has_media": true,
       "matched_issues": [
         "Iran_Nuclear"
+      ]
+    }
+  ],
+  "Venezuela_Crisis": [
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "link": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+      "pub_date": "Wed, 30 Dec 2026 01:13:25 +0000",
+      "description": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro&#039;s tenure.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Venezuela_Crisis"
       ]
     }
   ]
