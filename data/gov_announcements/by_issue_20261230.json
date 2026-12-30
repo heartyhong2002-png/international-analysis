@@ -214,21 +214,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-      "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-      "pub_date": "Wed, 30 Dec 2026 07:24:08 +0000",
-      "description": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
@@ -261,6 +246,22 @@
     {
       "source": "UN News (유엔 공식 뉴스)",
       "source_type": "official_statement",
+      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+      "pub_date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "description": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).&nbsp; <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg\" alt=\"World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports\">",
+      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "US_Mexico_Migration",
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "UN News (유엔 공식 뉴스)",
+      "source_type": "official_statement",
       "title": "Christmas in Gaza: Wishes of peace and justice for all",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169074",
       "pub_date": "Fri, 25 Dec 2026 12:00:00 +0000",
@@ -270,22 +271,6 @@
       "alt_text": "",
       "has_media": true,
       "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "UN News (유엔 공식 뉴스)",
-      "source_type": "official_statement",
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-      "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
-      "description": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg\" alt=\"Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN\">",
-      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Baltic_Security",
         "Israel_Palestine"
       ]
     }
@@ -1151,21 +1136,6 @@
         "Ukraine_War",
         "Congo_Minerals"
       ]
-    },
-    {
-      "source": "UN News (유엔 공식 뉴스)",
-      "source_type": "official_statement",
-      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-      "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
-      "description": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF)&nbsp;warned on Tuesday. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg\" alt=\"Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears\">",
-      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Ukraine_War"
-      ]
     }
   ],
   "Brazil_Politics": [
@@ -1195,6 +1165,51 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": false,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
+      "link": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
+      "pub_date": "Wed, 30 Dec 2026 13:10:22 +0000",
+      "description": "Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Corpo de goleiro do Santos é encontrado após acidente em Búzios",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios",
+      "pub_date": "Wed, 30 Dec 2026 09:47:00 -0300",
+      "description": "O corpo do goleiro Diógenes Vinicius da Silva, do Santos, foi encontrado na manhã desta quarta-feira (30), após buscas realizadas pelo Corpo de Bombeiros no mar de Búzios, onde ocorreu um acidente envolvendo duas lanchas na terça-feira (29). O Corpo de Bombeiros Militar do Estado do Rio de Janeiro (CBMERJ) realizava buscas pelo goleiro do Santos desde o acidente, ocorrido na região da Praia dos Ossos, em Armação dos Búzios, na Região dos Lagos. Notícias relacionadas: Futebol feminino: 2026 foi d <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713796&o=rss\" alt=\"Diógenes, ao centro com colete, publicou foto em lancha horas antes de acidente, em Búzios. Foto: Diógenes Vinicius/ Instagram\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713796&o=rss",
+      "pdf_url": "",
+      "alt_text": "Diógenes, ao centro com colete, publicou foto em lancha horas antes de acidente, em Búzios. Foto: Diógenes Vinicius/ Instagram | Bombeiros trabalham nas buscas do goleiro Diógenes, do Santos Foto: Div",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba",
+      "pub_date": "Wed, 30 Dec 2026 09:28:00 -0300",
+      "description": "O papa Leão XIV fez um apelo para que Estados Unidos e Cuba iniciem um diálogo urgente após os ataques militares do governo de Donald Trump ao país caribenho na última segunda-feira (28). A declaração do pontífice ocorreu ao final da audiência geral desta quarta-feira (30), no Vaticano. “Acompanho com profunda preocupação as notícias que chegam de Cuba. É mais urgente do que nunca que autoridades dos Estados Unidos e de Cuba iniciem um diálogo sincero e construtivo para evitar uma iniciativa que <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713795&o=rss\" alt=\"Papa Leão XIV pede diálogo urgente entre EUA e Cuba\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713795&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
       "matched_issues": [
         "Brazil_Politics"
       ]
@@ -1317,37 +1332,6 @@
       "has_media": true,
       "matched_issues": [
         "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Lula telefona para presidente de Cuba e presta solidariedade",
-      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
-      "pub_date": "Tue, 29 Dec 2026 21:17:00 -0300",
-      "description": "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana. De acordo com o Palácio do Planalto, Lula criticou a omissão do Conselho de Segurança da Organização das Nações Unidas (ONU) e condenou o uso do poder econômico e bélico contra a soberania da ilha caribenha. Notícias relacionadas: Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU. ONU: Cuba d <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713770&o=rss\" alt=\"Lula telefona para presidente de Cuba e presta solidariedade\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713770&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj",
-      "pub_date": "Tue, 29 Dec 2026 21:07:00 -0300",
-      "description": "Duas lanchas naufragaram nesta terça-feira (29) na Praia dos Ossos, em Armação dos Búzios, na Região dos Lagos, no estado do Rio de Janeiro. Segundo o Corpo de Bombeiros, pelo menos duas pessoas morreram e uma está desaparecida. Em nota oficial nas redes sociais, o Santos Futebol Clube disse que o desaparecido é o goleiro Diógenes Vinicius, de 25 anos, que assumiu a vaga de titular na equipe no final do Campeonato Brasileiro deste ano. O clube disse estar acompanhando o caso e aguardar informaçõ <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713769&o=rss\" alt=\"Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713769&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics",
-        "Baltic_Security"
       ]
     },
     {
@@ -1511,6 +1495,22 @@
     {
       "source": "UN News (유엔 공식 뉴스)",
       "source_type": "official_statement",
+      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+      "pub_date": "Tue, 29 Dec 2026 12:00:00 +0000",
+      "description": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).&nbsp; <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg\" alt=\"World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports\">",
+      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "US_Mexico_Migration",
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "UN News (유엔 공식 뉴스)",
+      "source_type": "official_statement",
       "title": "UN urges ratification of cybercrime treaty as threat grows",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169069",
       "pub_date": "Thu, 24 Dec 2026 12:00:00 +0000",
@@ -1598,38 +1598,6 @@
       "has_media": false,
       "matched_issues": [
         "Baltic_Security"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj",
-      "pub_date": "Tue, 29 Dec 2026 21:07:00 -0300",
-      "description": "Duas lanchas naufragaram nesta terça-feira (29) na Praia dos Ossos, em Armação dos Búzios, na Região dos Lagos, no estado do Rio de Janeiro. Segundo o Corpo de Bombeiros, pelo menos duas pessoas morreram e uma está desaparecida. Em nota oficial nas redes sociais, o Santos Futebol Clube disse que o desaparecido é o goleiro Diógenes Vinicius, de 25 anos, que assumiu a vaga de titular na equipe no final do Campeonato Brasileiro deste ano. O clube disse estar acompanhando o caso e aguardar informaçõ <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713769&o=rss\" alt=\"Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713769&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics",
-        "Baltic_Security"
-      ]
-    },
-    {
-      "source": "UN News (유엔 공식 뉴스)",
-      "source_type": "official_statement",
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-      "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
-      "description": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg\" alt=\"Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN\">",
-      "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Baltic_Security",
-        "Israel_Palestine"
       ]
     }
   ],
@@ -1864,6 +1832,23 @@
       "has_media": true,
       "matched_issues": [
         "Iran_Nuclear"
+      ]
+    }
+  ],
+  "Taiwan_Strait": [
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Fire breaks out as fighter jets collide on US airport runway",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
+      "pub_date": "Wed, 30 Dec 2026 08:43:10 +0000",
+      "description": "Two F-16 fighter jets belonging to Taiwan’s air force caught fire after colliding at Tucson Airport in Arizona.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Taiwan_Strait"
       ]
     }
   ]

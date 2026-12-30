@@ -1520,6 +1520,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Iranian nation has changed the global balance of power: Senior MP",
+    "link": "https://en.irna.ir/news/86363848/Iranian-nation-has-changed-the-global-balance-of-power-Senior",
+    "pub_date": "Wed, 30 Dec 2026 12:52:29 GMT",
+    "description": "Bushehr, IRNA – Ebrahim Azizi, chairman of the National Security and Foreign Policy Committee of the Iranian Parliament, has praised the nation’s resistance to hostile actions and plots against the country, saying its resilience has shifted the global balance of power. <img src=\"https://img9.irna.ir/d/r2/2026/12/30/4/173334576.jpg\" alt=\"Iranian nation has changed the global balance of power: Senior MP\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/30/4/173334576.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Iranian movie wins best film award at India’s BRICS Focus Festival 2026",
     "link": "https://en.irna.ir/news/86363725/Iranian-movie-wins-best-film-award-at-India-s-BRICS-Focus-Festival",
     "pub_date": "Wed, 30 Dec 2026 12:41:37 GMT",
@@ -1914,16 +1927,57 @@
     ]
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Iran to accelerate production of drones and missiles: Defense minister",
-    "link": "https://en.irna.ir/news/86362822/Iran-to-accelerate-production-of-drones-and-missiles-Defense",
-    "pub_date": "Tue, 29 Dec 2026 14:20:48 GMT",
-    "description": "Tehran, IRNA – Minister of Defense and Armed Forces Logistics, Mehrdad Akhlaghi, has announced an acceleration in drone and missile production through advances in defense technologies. <img src=\"https://img9.irna.ir/d/r2/2026/12/29/4/173333200.jpg\" alt=\"Iran to accelerate production of drones and missiles: Defense minister\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/29/4/173333200.jpg",
+    "title": "Train crashes into SUV stuck on railway tracks in New York",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
+    "pub_date": "Wed, 30 Dec 2026 13:13:07 +0000",
+    "description": "Footage captures the moment a train slams into an SUV stuck on a railway track in New York.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
+    "link": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
+    "pub_date": "Wed, 30 Dec 2026 13:10:22 +0000",
+    "description": "Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
+    "link": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
+    "pub_date": "Wed, 30 Dec 2026 12:53:38 +0000",
+    "description": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
+    "link": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
+    "pub_date": "Wed, 30 Dec 2026 12:49:36 +0000",
+    "description": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
     "matched_issues": []
   },
   {
@@ -2122,15 +2176,17 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Two US fighter jets collide on airport runway",
+    "title": "Fire breaks out as fighter jets collide on US airport runway",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
     "pub_date": "Wed, 30 Dec 2026 08:43:10 +0000",
-    "description": "Two F-16 fighter jets collided while taxiing at Tucson International Airport in Arizona.",
+    "description": "Two F-16 fighter jets belonging to Taiwan’s air force caught fire after colliding at Tucson Airport in Arizona.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
     "has_media": false,
-    "matched_issues": []
+    "matched_issues": [
+      "Taiwan_Strait"
+    ]
   },
   {
     "source": "Al Jazeera",
@@ -2208,60 +2264,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
     "pub_date": "Wed, 30 Dec 2026 07:40:23 +0000",
     "description": "A mother was arrested in Florida after a passer-by alerted authorities to an infant left alone in a locked car.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "As a crypto millionaire eyes its coast, Nevis debates its future",
-    "link": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
-    "pub_date": "Wed, 30 Dec 2026 07:29:05 +0000",
-    "description": "Plans for a tax-free luxury enclave with its own civil code have prompted fierce opposition from some islanders.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-    "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-    "pub_date": "Wed, 30 Dec 2026 07:24:08 +0000",
-    "description": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Peru deploys helicopters to rescue people amid record El Nino rains",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
-    "pub_date": "Wed, 30 Dec 2026 07:20:31 +0000",
-    "description": "Peru has deployed helicopters to rescue people stranded by weeks of heavy rain and flooding linked to El Nino.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Vikings lead traditional torchlight procession in Scotland",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
-    "pub_date": "Wed, 30 Dec 2026 07:19:56 +0000",
-    "description": "Thousands gathered in Edinburgh to watch some 15,000 torchbearers march through the city’s streets.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2677,6 +2679,36 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Corpo de goleiro do Santos é encontrado após acidente em Búzios",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios",
+    "pub_date": "Wed, 30 Dec 2026 09:47:00 -0300",
+    "description": "O corpo do goleiro Diógenes Vinicius da Silva, do Santos, foi encontrado na manhã desta quarta-feira (30), após buscas realizadas pelo Corpo de Bombeiros no mar de Búzios, onde ocorreu um acidente envolvendo duas lanchas na terça-feira (29). O Corpo de Bombeiros Militar do Estado do Rio de Janeiro (CBMERJ) realizava buscas pelo goleiro do Santos desde o acidente, ocorrido na região da Praia dos Ossos, em Armação dos Búzios, na Região dos Lagos. Notícias relacionadas: Futebol feminino: 2026 foi d <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713796&o=rss\" alt=\"Diógenes, ao centro com colete, publicou foto em lancha horas antes de acidente, em Búzios. Foto: Diógenes Vinicius/ Instagram\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713796&o=rss",
+    "pdf_url": "",
+    "alt_text": "Diógenes, ao centro com colete, publicou foto em lancha horas antes de acidente, em Búzios. Foto: Diógenes Vinicius/ Instagram | Bombeiros trabalham nas buscas do goleiro Diógenes, do Santos Foto: Div",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
+    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba",
+    "pub_date": "Wed, 30 Dec 2026 09:28:00 -0300",
+    "description": "O papa Leão XIV fez um apelo para que Estados Unidos e Cuba iniciem um diálogo urgente após os ataques militares do governo de Donald Trump ao país caribenho na última segunda-feira (28). A declaração do pontífice ocorreu ao final da audiência geral desta quarta-feira (30), no Vaticano. “Acompanho com profunda preocupação as notícias que chegam de Cuba. É mais urgente do que nunca que autoridades dos Estados Unidos e de Cuba iniciem um diálogo sincero e construtivo para evitar uma iniciativa que <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713795&o=rss\" alt=\"Papa Leão XIV pede diálogo urgente entre EUA e Cuba\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713795&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
     "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba",
     "pub_date": "Wed, 30 Dec 2026 09:00:00 -0300",
@@ -2792,37 +2824,6 @@
     "has_media": true,
     "matched_issues": [
       "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Lula telefona para presidente de Cuba e presta solidariedade",
-    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
-    "pub_date": "Tue, 29 Dec 2026 21:17:00 -0300",
-    "description": "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana. De acordo com o Palácio do Planalto, Lula criticou a omissão do Conselho de Segurança da Organização das Nações Unidas (ONU) e condenou o uso do poder econômico e bélico contra a soberania da ilha caribenha. Notícias relacionadas: Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU. ONU: Cuba d <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713770&o=rss\" alt=\"Lula telefona para presidente de Cuba e presta solidariedade\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713770&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/acidente-com-lanchas-deixa-pelo-menos-dois-mortos-em-buzios-rj",
-    "pub_date": "Tue, 29 Dec 2026 21:07:00 -0300",
-    "description": "Duas lanchas naufragaram nesta terça-feira (29) na Praia dos Ossos, em Armação dos Búzios, na Região dos Lagos, no estado do Rio de Janeiro. Segundo o Corpo de Bombeiros, pelo menos duas pessoas morreram e uma está desaparecida. Em nota oficial nas redes sociais, o Santos Futebol Clube disse que o desaparecido é o goleiro Diógenes Vinicius, de 25 anos, que assumiu a vaga de titular na equipe no final do Campeonato Brasileiro deste ano. O clube disse estar acompanhando o caso e aguardar informaçõ <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713769&o=rss\" alt=\"Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ)\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713769&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics",
-      "Baltic_Security"
     ]
   },
   {
@@ -3748,6 +3749,48 @@
   {
     "source": "UN News (유엔 공식 뉴스)",
     "source_type": "official_statement",
+    "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169089",
+    "pub_date": "Wed, 30 Dec 2026 12:00:00 +0000",
+    "description": "Teams from two UN agencies are assisting 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/05-10-2020-Bangkok-city.jpg/image560x340cropped.jpg\" alt=\"UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns\">",
+    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production+Library/05-10-2020-Bangkok-city.jpg/image560x340cropped.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "UN News (유엔 공식 뉴스)",
+    "source_type": "official_statement",
+    "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+    "pub_date": "Wed, 30 Dec 2026 12:00:00 +0000",
+    "description": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.&nbsp; <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/06-01-2026-UNIFIL-Lebanon-03.jpg/image560x340cropped.jpg\" alt=\"UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw\">",
+    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/06-01-2026-UNIFIL-Lebanon-03.jpg/image560x340cropped.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "UN News (유엔 공식 뉴스)",
+    "source_type": "official_statement",
+    "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+    "pub_date": "Tue, 29 Dec 2026 12:00:00 +0000",
+    "description": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).&nbsp; <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg\" alt=\"World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports\">",
+    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/11/30-11-2026-WFP-Yemen.jpg/image560x340cropped.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "US_Mexico_Migration",
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "UN News (유엔 공식 뉴스)",
+    "source_type": "official_statement",
     "title": "Sudan: WFP reaches fewer people as funding falls short",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1169086",
     "pub_date": "Tue, 29 Dec 2026 12:00:00 +0000",
@@ -4117,50 +4160,6 @@
     "matched_issues": [
       "Ukraine_War",
       "Congo_Minerals"
-    ]
-  },
-  {
-    "source": "UN News (유엔 공식 뉴스)",
-    "source_type": "official_statement",
-    "title": "Catherine Pollard: A career behind the scenes at the United Nations",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169057",
-    "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
-    "description": "Catherine Pollard, a veteran official with nearly four decades of experience inside the United Nations, has made history by becoming the first woman to lead the Organization. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard.jpg/image560x340cropped.jpg\" alt=\"Catherine Pollard: A career behind the scenes at the United Nations\">",
-    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard.jpg/image560x340cropped.jpg",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": []
-  },
-  {
-    "source": "UN News (유엔 공식 뉴스)",
-    "source_type": "official_statement",
-    "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-    "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
-    "description": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF)&nbsp;warned on Tuesday. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg\" alt=\"Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears\">",
-    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Ukraine_War"
-    ]
-  },
-  {
-    "source": "UN News (유엔 공식 뉴스)",
-    "source_type": "official_statement",
-    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-    "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
-    "description": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg\" alt=\"Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN\">",
-    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Baltic_Security",
-      "Israel_Palestine"
     ]
   }
 ]
