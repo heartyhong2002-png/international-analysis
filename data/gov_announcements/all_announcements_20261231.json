@@ -1918,6 +1918,90 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
+    "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+    "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 13:55:28 +0000",
+    "description": "Revelations include that Epstein exploited sex offender registry loopholes.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 13:48:53 +0000",
+    "description": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Sudan_Conflict"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+    "link": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 13:42:20 +0000",
+    "description": "Trump, Rubio and Hegseth have all defended Monday&#039;s attack, but the vice president has stayed out of public view.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Dozens killed after avalanche buries village in Kashmir",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 13:28:38 +0000",
+    "description": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "India_Pakistan"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Protests rock Indian city over ‘AI-generated exam paper’",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 13:28:29 +0000",
+    "description": "Hundreds of aspiring teachers are protesting in India&#039;s Prayagraj over allegations of AI-generated question papers.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "India_Pakistan"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 13:19:06 +0000",
+    "description": "Residents in Havana&#039;s Casablanca neighbourhood say they were terrified by Monday&#039;s US bombing campaign at a nearby site.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
     "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
     "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
     "pub_date": "Thu, 31 Dec 2026 12:59:41 +0000",
@@ -2125,7 +2209,7 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "LIVE: At least 65 people dead as avalanche hits India-administered Kashmir",
+    "title": "Updates: Avalanche in Indian-administered Kashmir kills at least 65 people",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
     "pub_date": "Thu, 31 Dec 2026 09:03:59 +0000",
     "description": "At least 65 people killed after avalanche buries Gund Gul Sheikh village in Gurez area of the disputed Himalayan region.",
@@ -2177,90 +2261,6 @@
     "alt_text": "",
     "has_media": false,
     "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 08:06:57 +0000",
-    "description": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Sudan_Conflict"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-    "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 07:55:36 +0000",
-    "description": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "At least 65 dead as avalanche hits village in India-administered Kashmir",
-    "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 07:46:48 +0000",
-    "description": "The heaviest snowfall in decades has hit the region, with extreme weather impeding rescue efforts in a remote village.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "India_Pakistan"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Who can hold the US accountable for the Havana strike?",
-    "link": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 07:24:23 +0000",
-    "description": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-    "link": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 07:17:31 +0000",
-    "description": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
-    "link": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 07:14:10 +0000",
-    "description": "Sudanese families want to return home, reopen businesses and get their children back to school.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Sudan_Conflict"
-    ]
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
@@ -2671,10 +2671,41 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
-    "title": "Mega da Virada recebe apostas até às 22h de hoje; prêmio é R$ 1 bilhão",
+    "title": "Quilombolas compartilham saberes sobre dinheiro e defesa de direitos",
+    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/quilombolas-compartilham-saberes-sobre-dinheiro-defesa-de-direitos",
+    "pub_date": "Thu, 31 Dec 2026 10:30:00 -0300",
+    "description": "É como uma contagem regressiva. Plantar em outubro, adubar, tratar a terra e depois colher em junho. Do fruto da cabaça, as peças de artesanato são vendidas na porta de casa de Denezita Leite, de 69 anos, e Lourenço Sodré, de 75, no Povoado do Moinho, território quilombola em Alto Paraíso de Goiás (GO). Nesse lugar, os planos para 2027 do casal, unido desde 1973, incluem sonhos simples: cuidar da roça e de si mesmos, visitar oito filhos, seis netos e sete bisnetos e guardar algum dinheiro para s <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713850&o=rss\" alt=\"30/12/2026 - Comunidades quilombolas em GO - Líder comunitário Lucas Marinho ouve necessidades dos idosos. Foto: Lucas Marinho/ Arquivo Pessoal\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713850&o=rss",
+    "pdf_url": "",
+    "alt_text": "30/12/2026 - Comunidades quilombolas em GO - Líder comunitário Lucas Marinho ouve necessidades dos idosos. Foto: Lucas Marinho/ Arquivo Pessoal | 30/12/2026 - Comunidades quilombolas em GO - Rafael Co",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics",
+      "Baltic_Security"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "“Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/foi-minha-melhor-sao-silvestre-diz-brasileira-nubia-de-oliveira",
+    "pub_date": "Thu, 31 Dec 2026 10:01:00 -0300",
+    "description": "A corredora brasileira Núbia de Oliveira Silva, terceira colocada na 101ª edição da Corrida Internacional de São Silvestre , celebrou muito o seu feito. Essa foi a terceira vez, nos últimos três anos, que ela conquistou a terceira posição na prova. “Gostei muito da minha prova. Foi a minha melhor São Silvestre até agora”, disse a atleta, em entrevista coletiva, após a competição, em São Paulo. Notícias relacionadas: Queniano Samwel Nyamai Mailu vence a São Silvestre. São Silvestre: Núbia de Oliv <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713941&o=rss\" alt=\"“Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713941&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Mega da Virada recebe apostas até as 22h de hoje; prêmio é R$ 1 bilhão",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-da-virada-recebe-apostas-ate-22h-de-hoje-premio-e-r-1-bilhao",
     "pub_date": "Thu, 31 Dec 2026 09:17:00 -0300",
-    "description": "As apostas na Mega-Sena da Virada (concurso 3.100) podem ser feitas até às 22h desta quinta-feira (31), horário de Brasília, nas casas lotéricas credenciadas em todo o país, nos canais digitais oficiais da Caixa e pelo Internet Banking , exclusivo para clientes do banco público. Haverá ainda um período extra para aquisição exclusiva de cotas de bolões pelos canais digitais oficiais (Portal Loterias Caixa, aplicativo Loterias Caixa e Internet Banking Caixa). As vendas inéditas estarão disponíveis <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713875&o=rss\" alt=\"Mega da Virada recebe apostas até às 22h de hoje; prêmio é R$ 1 bilhão\">",
+    "description": "As apostas na Mega-Sena da Virada (concurso 3.100) podem ser feitas até as 22h desta quinta-feira (31), horário de Brasília, nas casas lotéricas credenciadas em todo o país, nos canais digitais oficiais da Caixa e pelo Internet Banking , exclusivo para clientes do banco público. Haverá ainda um período extra para aquisição exclusiva de cotas de bolões pelos canais digitais oficiais (Portal Loterias Caixa, aplicativo Loterias Caixa e Internet Banking Caixa). As vendas inéditas estarão disponíveis <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713875&o=rss\" alt=\"Mega da Virada recebe apostas até as 22h de hoje; prêmio é R$ 1 bilhão\">",
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713875&o=rss",
     "pdf_url": "",
     "alt_text": "",
@@ -2782,36 +2813,6 @@
     "pub_date": "Wed, 30 Dec 2026 21:22:00 -0300",
     "description": "O governo brasileiro enviou manifestação oficial ao Escritório do Representante Comercial dos Estados Unidos (USTR, na sigla em inglês) alertando que a tarifa proposta de 10% sobre aeronaves prontas do Brasil prejudica os Estados Unidos, refutando os argumentos do governo de Donald Trump para adoção de novas taxas. “Os custos das tarifas propostas recairiam principalmente sobre as companhias aéreas, refinarias, fabricantes e consumidores dos EUA. Os jatos regionais em questão não competem com ne <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713893&o=rss\" alt=\"Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA\">",
     "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713893&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
-    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios",
-    "pub_date": "Wed, 30 Dec 2026 20:49:00 -0300",
-    "description": "A Polícia Civil e o Ministério Público do Estado do Rio de Janeiro (MPRJ) informaram nesta quarta-feira (30) a abertura de investigações sobre o naufrágio de uma lancha em Armação dos Búzios, na Região dos Lagos, que deixou quatro mortos. Serão apuradas as causas do acidente e possíveis responsabilidades criminais. Entre as vítimas estão o goleiro do Santos Futebol Clube Diógenes Vinicius da Silva; o filho dele, Miguel Vinícius da Silva Coutinho, de 11 meses; a mãe do goleiro, Vilma Maria da Sil <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713889&o=rss\" alt=\"Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713889&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "PF prepara esquema de segurança para posse de Lula",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prepara-esquema-de-seguranca-para-posse-de-lula",
-    "pub_date": "Wed, 30 Dec 2026 20:44:00 -0300",
-    "description": "A Polícia Federal (PF) prepara um esquema especial de segurança para a posse do presidente Luiz Inácio Lula da Silva no seu quarto mandato, que será realizada na próxima terça-feira, dia 5 de janeiro, em Brasília. De acordo com a corporação, agentes federais participarão das ações para garantir a segurança das autoridades nacionais e internacionais que confirmaram presença na cerimônia. O efetivo empregado não foi divulgado. Notícias relacionadas: EBC terá programação especial para cobertura da  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713886&o=rss\" alt=\"PF prepara esquema de segurança para posse de Lula\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713886&o=rss",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,
