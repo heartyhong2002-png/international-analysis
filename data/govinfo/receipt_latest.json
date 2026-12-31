@@ -3,11 +3,11 @@
   "source_id": "us_govinfo_api",
   "relationship_role": "domestic_us",
   "packet": "A",
-  "observed_at": "2026-12-31T07:59:01.121476+00:00",
-  "total_items_collected": 74,
-  "status": "SUCCESS",
+  "observed_at": "2026-12-31T09:04:31.209734+00:00",
+  "total_items_collected": 0,
+  "status": "PARTIAL",
   "min_publication_date": "2024-01-01",
-  "skipped_pre_min_date_total": 4,
+  "skipped_pre_min_date_total": 1,
   "collections": [
     {
       "collection": "GAOREPORTS",
@@ -19,51 +19,45 @@
     },
     {
       "collection": "CHRG",
-      "http_status": 200,
-      "status": "SUCCESS",
-      "items": 12,
-      "skipped_pre_2024": 4,
-      "error": null
+      "http_status": 500,
+      "status": "FAILED",
+      "items": 0,
+      "error": "HTTP 500: {\"message\":\"Error encountered while processing this request .\"}"
     },
     {
       "collection": "CRPT",
-      "http_status": 200,
-      "status": "SUCCESS",
-      "items": 15,
-      "skipped_pre_2024": 4,
-      "error": null
+      "http_status": 500,
+      "status": "FAILED",
+      "items": 0,
+      "error": "HTTP 500: {\"message\":\"Error encountered while processing this request .\"}"
     },
     {
       "collection": "CREC",
-      "http_status": 200,
-      "status": "SUCCESS",
-      "items": 7,
-      "skipped_pre_2024": 4,
-      "error": null
+      "http_status": 500,
+      "status": "FAILED",
+      "items": 0,
+      "error": "HTTP 500: {\"message\":\"Error encountered while processing this request .\"}"
     },
     {
       "collection": "PLAW",
-      "http_status": 200,
-      "status": "SUCCESS",
-      "items": 15,
-      "skipped_pre_2024": 4,
-      "error": null
+      "http_status": 500,
+      "status": "FAILED",
+      "items": 0,
+      "error": "HTTP 500: {\"message\":\"Error encountered while processing this request .\"}"
     },
     {
       "collection": "CPD",
-      "http_status": 200,
-      "status": "SUCCESS",
-      "items": 10,
-      "skipped_pre_2024": 4,
-      "error": null
+      "http_status": 500,
+      "status": "FAILED",
+      "items": 0,
+      "error": "HTTP 500: {\"message\":\"Error encountered while processing this request .\"}"
     },
     {
       "collection": "SEARCH_NVIDIA_SEMICONDUCTOR",
-      "http_status": 200,
-      "status": "SUCCESS",
-      "items": 15,
-      "skipped_pre_2024": 0,
-      "error": null
+      "http_status": 500,
+      "status": "FAILED",
+      "items": 0,
+      "error": "{\"message\":\"Oops, Something went wrong, Please contact govinfo team for further assistance\"}"
     }
   ],
   "error": null,

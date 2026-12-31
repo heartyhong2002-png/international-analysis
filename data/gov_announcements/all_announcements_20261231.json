@@ -1513,6 +1513,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Iranian Na: Seven tankers catch fire after striking mines east of Strait of Hormuz",
+    "link": "https://en.irna.ir/news/86364386/Iranian-Na-Seven-tankers-catch-fire-after-striking-mines-east",
+    "pub_date": "Thu, 31 Dec 2026 07:58:24 GMT",
+    "description": "Tehran, IRNA – Seven tankers caught fire after striking naval mines in a restricted area east of the Strait of Hormuz between late Tuesday night and early Wednesday, bringing the total number of tankers affected by similar incidents over the past two days to 13, Iran’s Navy says. <img src=\"https://img9.irna.ir/d/r2/2026/12/31/4/173336359.jpg\" alt=\"Iranian Na: Seven tankers catch fire after striking mines east of Strait of Hormuz\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/31/4/173336359.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Iranian ambassador says Trump shifted from claiming victory to admitting failure in one day",
     "link": "https://en.irna.ir/news/86364342/Iranian-ambassador-says-Trump-shifted-from-claiming-victory-to",
     "pub_date": "Thu, 31 Dec 2026 07:52:00 GMT",
@@ -1901,16 +1914,72 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Army vows immediate, decisive response to any threat against Iran",
-    "link": "https://en.irna.ir/news/86363396/Army-vows-immediate-decisive-response-to-any-threat-against",
-    "pub_date": "Wed, 30 Dec 2026 07:48:07 GMT",
-    "description": "Tehran, IRNA – The Islamic Republic of Iran’s Army has pledged to respond immediately and decisively to any threat or aggression against the country, stressing that its forces will not hesitate to defend Iran’s independence, security and territorial integrity. <img src=\"https://img9.irna.ir/d/r2/2026/12/30/4/173333969.jpg\" alt=\"Army vows immediate, decisive response to any threat against Iran\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/30/4/173333969.jpg",
+    "title": "Dozens killed after tour bus plunges down slope in Turkiye",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 08:30:17 +0000",
+    "description": "23 people were killed and 25 more injured after a tour bus veered off an icy mountain road and plunged down a slope.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 08:06:57 +0000",
+    "description": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Sudan_Conflict"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+    "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 07:55:36 +0000",
+    "description": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+    "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 07:46:48 +0000",
+    "description": "At ⁠least 60 ​people are buried under ‌avalanche, Omar Abdullah says as heaviest snowfall in decades hits the region.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "India_Pakistan"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Who can hold the US accountable for the Havana strike?",
+    "link": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 07:24:23 +0000",
+    "description": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
     "matched_issues": []
   },
   {
@@ -1932,7 +2001,7 @@
     "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
     "link": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
     "pub_date": "Thu, 31 Dec 2026 07:14:10 +0000",
-    "description": "Sudanese families want to return home, reopen businesses, and get their children back to school.",
+    "description": "Sudanese families want to return home, reopen businesses and get their children back to school.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2186,80 +2255,6 @@
     "alt_text": "",
     "has_media": false,
     "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-    "link": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 02:27:02 +0000",
-    "description": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
-    "link": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 02:26:07 +0000",
-    "description": "The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "US_Mexico_Migration"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 02:25:41 +0000",
-    "description": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Ukraine_War",
-      "EU_Russia"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-    "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 01:25:51 +0000",
-    "description": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 00:45:45 +0000",
-    "description": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
