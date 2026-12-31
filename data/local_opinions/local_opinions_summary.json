@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T01:32:35.273505",
-  "total_count": 77,
+  "generated_at": "2027-01-01T02:36:06.110767",
+  "total_count": 78,
   "by_platform": {
-    "PTT_Military": 2,
+    "PTT_Military": 3,
     "PTT_Gossiping": 10,
     "Bluesky_Social": 15,
     "GoogleNews_TW": 10,
@@ -12,7 +12,7 @@
     "Telegram_@rybar": 10
   },
   "by_region": {
-    "TW": 22,
+    "TW": 23,
     "GLOBAL": 15,
     "RU": 20,
     "BR": 10,
@@ -28,7 +28,7 @@
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 01:32:35"
+      "collected_at": "2027-01-01 02:36:06"
     },
     {
       "source_platform": "PTT_Military",
@@ -39,117 +39,117 @@
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 01:32:35"
+      "collected_at": "2027-01-01 02:36:06"
     },
     {
-      "source_platform": "PTT_Gossiping",
+      "source_platform": "PTT_Military",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 看完101煙火後一秒鑽入被窩有多爽",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798733610.A.85E.html",
+      "title_or_text": "Re: [提問] 如何幫美國辯護，與理由他國可否援用？",
+      "url": "https://www.ptt.cc/bbs/Military/M.1798737391.A.1C2.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 01:32:35"
+      "collected_at": "2027-01-01 02:36:06"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 八卦真的沒人了吧",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798733614.A.3CD.html",
+      "title_or_text": "[問卦] 盧廣仲是不是強的太誇張",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798735438.A.A35.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 01:32:35"
+      "collected_at": "2027-01-01 02:36:06"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 一年過了？？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798733651.A.2D8.html",
+      "title_or_text": "[問卦] 韓國也就韓藥 為啥中藥改台藥不行？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798735608.A.B61.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 01:32:35"
+      "collected_at": "2027-01-01 02:36:06"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 2027新年快樂",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798733764.A.103.html",
+      "title_or_text": "[問卦] 當年葉冠亨葉少爺現在出來了嗎?",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798735632.A.5EE.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 01:32:35"
+      "collected_at": "2027-01-01 02:36:06"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 2026是不是最慘的一年",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798733844.A.556.html",
+      "title_or_text": "[新聞] 經部新增無人機零組件專屬貨號　提升進出口管理精準度",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798735774.A.6F5.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 01:32:35"
+      "collected_at": "2027-01-01 02:36:06"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "Re: [問卦] 還有人在乎101煙火嗎？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798733861.A.8A9.html",
+      "title_or_text": "[新聞] 朝陽科大校內車禍 女大生走斑馬線遭開吉",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798735916.A.056.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 01:32:35"
+      "collected_at": "2027-01-01 02:36:06"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 37歲了 突然發現沒有去跨年很舒服",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798733949.A.CF6.html",
+      "title_or_text": "[問卦] 預測2027的年度代表字",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798736272.A.665.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 01:32:35"
+      "collected_at": "2027-01-01 02:36:06"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 新年的新希望是？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798733976.A.E6F.html",
+      "title_or_text": "Re: [問卦] 盧廣仲是不是強的太誇張",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798736404.A.C92.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 01:32:35"
+      "collected_at": "2027-01-01 02:36:06"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 全聯官網把吳郭魚寫成鯛魚在賣",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798734237.A.C2E.html",
+      "title_or_text": "[問卦] 今年讀幾本書了",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798736428.A.878.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 01:32:35"
+      "collected_at": "2027-01-01 02:36:06"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 5566的王少偉去哪裡了",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798734298.A.A5B.html",
+      "title_or_text": "[問卦] 台灣跨年咖位越來越拉",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798736463.A.6EE.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 01:32:35"
+      "collected_at": "2027-01-01 02:36:06"
     }
   ]
 }
