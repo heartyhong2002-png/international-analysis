@@ -1918,6 +1918,19 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
+    "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+    "link": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 04:28:35 +0000",
+    "description": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen&#039;s escalating conflict.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
     "title": "Israeli president condemns racist attacks against Arab minority",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
     "pub_date": "Thu, 31 Dec 2026 03:05:58 +0000",
@@ -2033,7 +2046,7 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+    "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
     "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
     "pub_date": "Thu, 31 Dec 2026 00:40:46 +0000",
     "description": "Al Jazeera&#039;s Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.",
@@ -2257,19 +2270,6 @@
     "matched_issues": [
       "Ukraine_War"
     ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "In Lebanon’s capital, one crisis bleeds into the next",
-    "link": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
-    "pub_date": "Wed, 30 Dec 2026 19:59:29 +0000",
-    "description": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
@@ -2680,6 +2680,36 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Lula diz que buscará posto para Marina Silva a nível internacional",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+    "pub_date": "Wed, 30 Dec 2026 21:45:00 -0300",
+    "description": "O presidente Luiz Inácio Lula da Silva disse nesta quarta-feira (30) que irá buscar um posto para que a ex-ministra do Meio Ambiente Marina Silva represente o Brasil a nível internacional. “Acho que a Marina é uma das pessoas mais respeitadas no mundo na questão ambiental”, disse Lula durante live semanal ao lado do deputado André Janones (Rede-MG). Notícias relacionadas: Lula anuncia mais 21 nomes para compor ministério; veja lista completa. “Quero escarafunchar uma coisa importante em nível in <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713894&o=rss\" alt=\"Lula diz que buscará posto para Marina Silva a nível internacional\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713894&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
+    "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+    "pub_date": "Wed, 30 Dec 2026 21:22:00 -0300",
+    "description": "O governo brasileiro enviou manifestação oficial ao Escritório do Representante Comercial dos Estados Unidos (USTR, na sigla em inglês) alertando que a tarifa proposta de 10% sobre aeronaves prontas do Brasil prejudica os Estados Unidos, refutando os argumentos do governo de Donald Trump para adoção de novas taxas. “Os custos das tarifas propostas recairiam principalmente sobre as companhias aéreas, refinarias, fabricantes e consumidores dos EUA. Os jatos regionais em questão não competem com ne <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713893&o=rss\" alt=\"Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713893&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios",
     "pub_date": "Wed, 30 Dec 2026 20:49:00 -0300",
@@ -2795,36 +2825,6 @@
     "has_media": true,
     "matched_issues": [
       "Venezuela_Crisis",
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "PRF inicia Operação Réveillon 2026/2027 nesta quinta-feira",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-inicia-operacao-reveillon-20262027-nesta-quinta-feira",
-    "pub_date": "Wed, 30 Dec 2026 18:20:00 -0300",
-    "description": "A Polícia Rodoviária Federal (PRF) começa às 0h desta quinta-feira (31) a Operação Ano Novo 2026 nas rodovias federais. A fiscalização irá até as 23h59 do próximo domingo (3) para garantir a mobilidade e segurança viária neste fim e início de ano. O período é marcado por confraternizações, consumo de bebidas alcoólicas e aumento da circulação de veículos nas rodovias brasileiras, uma vez que mais motoristas se deslocam para celebrar com familiares e amigos. Notícias relacionadas: Corpo de goleir <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713872&o=rss\" alt=\"PRF inicia Operação Réveillon 2026/2027 nesta quinta-feira\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713872&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/protesto-em-santarem-cobra-medidas-urgentes-contra-queimadas-e-fumaca",
-    "pub_date": "Wed, 30 Dec 2026 17:48:00 -0300",
-    "description": "Uma manifestação em frente à Prefeitura de Santarém, no oeste do Pará, cobra medidas urgentes das autoridades para combater queimadas e fumaça que há meses intoxicam a população local. O ato reúne representantes dos povos indígenas, de comunidades tradicionais, movimentos populares e organizações sociais desde o início da manhã desta quarta-feira (30) e se estende durante a tarde. Um dos manifestantes chegou a ser preso pela Polícia Militar, mas pagou fiança e foi liberado. Notícias relacionadas <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713871&o=rss\" alt=\"30/12/2026 - Santarém - Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça. Poluição do ar chega a níveis extremos e sobrecarrega serviços de saúde. Foto: Terra de Direitos/ Divulga\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713871&o=rss",
-    "pdf_url": "",
-    "alt_text": "30/12/2026 - Santarém - Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça. Poluição do ar chega a níveis extremos e sobrecarrega serviços de saúde. Foto: Terra de Direitos/ Divulga",
-    "has_media": true,
-    "matched_issues": [
       "Brazil_Politics"
     ]
   },
@@ -3751,6 +3751,19 @@
   {
     "source": "UN News (유엔 공식 뉴스)",
     "source_type": "official_statement",
+    "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169091",
+    "pub_date": "Wed, 30 Dec 2026 12:00:00 +0000",
+    "description": "The outgoing UN Secretary-General has paid tribute to United Nations personnel who lost their lives in the line of duty and said goodbye to staff, as he prepared to end a decade at the helm of the Organization. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/30-12-2026_UN-Photo_Guterres.jpg/image560x340cropped.jpg\" alt=\"UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his\">",
+    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/30-12-2026_UN-Photo_Guterres.jpg/image560x340cropped.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "UN News (유엔 공식 뉴스)",
+    "source_type": "official_statement",
     "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1169090",
     "pub_date": "Wed, 30 Dec 2026 12:00:00 +0000",
@@ -4145,19 +4158,6 @@
     "pub_date": "Wed, 23 Dec 2026 12:00:00 +0000",
     "description": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg\" alt=\"WHO congratulates Kenya on ending Ebola, but upholds need for vigilance\">",
     "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/06-10-2026-WHO-Kenya-Bundibugyo-05.jpg/image560x340cropped.jpg",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": []
-  },
-  {
-    "source": "UN News (유엔 공식 뉴스)",
-    "source_type": "official_statement",
-    "title": "UN80: What’s changed, what’s next and why UN reform matters",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169052",
-    "pub_date": "Tue, 22 Dec 2026 12:00:00 +0000",
-    "description": "As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more efficient, improve cooperation across the system and lay the groundwork for future reform. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/17-06-2026-UN-News-Guy-Ryder-02.jpg/image560x340cropped.jpg\" alt=\"UN80: What’s changed, what’s next and why UN reform matters\">",
-    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/06/17-06-2026-UN-News-Guy-Ryder-02.jpg/image560x340cropped.jpg",
     "pdf_url": "",
     "alt_text": "",
     "has_media": true,
