@@ -1513,6 +1513,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Iran continues legal action over Minab victims in international forums, Araghchi says",
+    "link": "https://en.irna.ir/news/86364483/Iran-continues-legal-action-over-Minab-victims-in-international",
+    "pub_date": "Thu, 31 Dec 2026 09:25:28 GMT",
+    "description": "Tehran, IRNA — Foreign Minister Abbas Araghchi says Iran will continue pursuing legal action in international forums over the deaths of victims of an attack on an elementary school in the southern city of Minab. <img src=\"https://img9.irna.ir/d/r2/2026/12/31/4/173336509.jpg\" alt=\"Iran continues legal action over Minab victims in international forums, Araghchi says\">",
+    "media_url": "https://img9.irna.ir/d/r2/2026/12/31/4/173336509.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Iranian Na: Seven tankers catch fire after striking mines east of Strait of Hormuz",
     "link": "https://en.irna.ir/news/86364386/Iranian-Na-Seven-tankers-catch-fire-after-striking-mines-east",
     "pub_date": "Thu, 31 Dec 2026 07:58:24 GMT",
@@ -1901,16 +1914,87 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Attack on Cuba proves US aggression has no bounds: Deputy speaker",
-    "link": "https://en.irna.ir/news/86363502/Attack-on-Cuba-proves-US-aggression-has-no-bounds-Deputy-speaker",
-    "pub_date": "Wed, 30 Dec 2026 08:03:35 GMT",
-    "description": "Tehran, IRNA — Deputy Parliament Speaker Ali Nikzad has condemned the US attack on Cuba as an act of aggression in violation of international law, saying Washington has demonstrated that it recognizes no limits when it comes to violating the sovereignty of independent countries. <img src=\"https://img9.irna.ir/d/r2/2026/12/30/4/173333987.jpg\" alt=\"Attack on Cuba proves US aggression has no bounds: Deputy speaker\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/30/4/173333987.jpg",
+    "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 09:51:41 +0000",
+    "description": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+    "link": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 09:50:37 +0000",
+    "description": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Guatemala receives final US deportees as 73,000 return in 2026",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 09:14:17 +0000",
+    "description": "Guatemala receives final US deportees as 73,000 return in 2026",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 09:03:59 +0000",
+    "description": "Around 60 people are feared killed as avalanche hits GG Sheikh village in Gurez area of the disputed Himalayan region.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "India_Pakistan"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+    "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 08:39:21 +0000",
+    "description": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Middle_East_Energy"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+    "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 08:36:54 +0000",
+    "description": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
     "matched_issues": []
   },
   {
@@ -2175,86 +2259,6 @@
     "matched_issues": [
       "Brazil_Politics"
     ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Inside the US exit from UNESCO and the $757m left unpaid",
-    "link": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 05:07:34 +0000",
-    "description": "Washington&#039;s departure comes just three years after rejoining the UN agency in part to counter China&#039;s influence.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Antonio Guterres bids farewell as the UN Secretary-General",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 04:54:22 +0000",
-    "description": "Antonio Guterres bids farewell as the UN Secretary-General",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
-    "link": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 04:28:35 +0000",
-    "description": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen&#039;s escalating conflict.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Israeli president condemns racist attacks against Arab minority",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 03:05:58 +0000",
-    "description": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-    "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 03:03:33 +0000",
-    "description": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-    "link": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 02:33:12 +0000",
-    "description": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",

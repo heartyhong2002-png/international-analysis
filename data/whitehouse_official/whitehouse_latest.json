@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "whitehouse_official",
-  "collected_at": "2026-12-31T08:59:13.225187+00:00",
+  "collected_at": "2026-12-31T10:04:43.483809+00:00",
   "query": {
     "days": 7,
     "limit": 50,
@@ -11,7 +11,7 @@
     "source_id": "whitehouse_official",
     "rss_url": "https://www.whitehouse.gov/releases/feed/",
     "sitemap_url": null,
-    "observed_at": "2026-12-31T08:59:13.225187+00:00",
+    "observed_at": "2026-12-31T10:04:43.483809+00:00",
     "status": "SUCCESS",
     "access_method": "official_rss",
     "errors": [],
@@ -27,7 +27,7 @@
       "country": "US",
       "source_url": "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/",
       "published_at": "2026-12-30T04:30:00+00:00",
-      "observed_at": "2026-12-31T08:59:13.225187+00:00",
+      "observed_at": "2026-12-31T10:04:43.483809+00:00",
       "title": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
       "summary": "<p>Tonight, President Donald J. Trump convened the leaders of the Shield of the Americas, where partners across the hemisphere voiced strong support for his decisive precision strikes that destroyed the Communist Cuban regime’s offensive drone and missile program just 90 miles from American shores. Leaders condemned the murderous dictatorship, demanded a free Cuba, and applauded [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/\">Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
       "document_type": "Releases",
@@ -43,7 +43,7 @@
       "country": "US",
       "source_url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/",
       "published_at": "2026-12-29T16:33:44+00:00",
-      "observed_at": "2026-12-31T08:59:13.225187+00:00",
+      "observed_at": "2026-12-31T10:04:43.483809+00:00",
       "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland",
       "summary": "<p>On December 28, at President Donald J. Trump’s direction, the U.S. military and U.S. Southern Command carried out precision strikes that destroyed the communist Cuban regime’s offensive drone and missile program — a direct threat just 90 miles from America’s shores. President Trump declared the strikes a complete success, putting the regime on notice that [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/\">What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
       "document_type": "Releases",
@@ -59,7 +59,7 @@
       "country": "US",
       "source_url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
       "published_at": "2026-12-28T17:19:17+00:00",
-      "observed_at": "2026-12-31T08:59:13.225187+00:00",
+      "observed_at": "2026-12-31T10:04:43.483809+00:00",
       "title": "President Trump Delivers for Our Nation’s Heroes By Signing The Historic Take Care of America’s Veteran’s Act",
       "summary": "<p>Today, President Donald J. Trump signed the Major Richard Star Take Care of America’s Veterans Act, delivering the most significant expansion of veterans’ health care since President Trump’s first term when he signed the VA MISSION Act. This landmark legislation advances President Trump’s historic transformation of veterans’ services, building on the progress of his first term and reaffirming [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/\">President Trump Delivers for Our Nation’s Heroes By Signing The Historic Take Care of America’s Veteran’s Act</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
       "document_type": "Releases",
@@ -75,7 +75,7 @@
       "country": "US",
       "source_url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
       "published_at": "2026-12-24T17:18:47+00:00",
-      "observed_at": "2026-12-31T08:59:13.225187+00:00",
+      "observed_at": "2026-12-31T10:04:43.483809+00:00",
       "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
       "summary": "<p>President Donald J. Trump signed into law the Farm, Food, and National Security Act of 2026 — the first comprehensive, five-year Farm Bill since President Trump’s first term. After years of temporary extensions and Biden-era neglect, President Trump has once again delivered real certainty, stability, and relief for the hardworking farmers, ranchers, and rural families [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/\">WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
       "document_type": "Releases",
@@ -86,7 +86,7 @@
     }
   ],
   "raw": {
-    "rss_sha256": "e85885db9a1f0d977ca34d086c2a10e1951e13ef8b5b1fd51751f8b55836432f",
+    "rss_sha256": "c3249546a6997bcb90d38aa0fa2eb8bf218dd41a3847abb105df80fb7d054b75",
     "raw_ref": "rss_latest.xml"
   }
 }

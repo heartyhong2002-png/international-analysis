@@ -141,6 +141,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+      "pub_date": "Thu, 31 Dec 2026 09:51:41 +0000",
+      "description": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
       "link": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
       "pub_date": "Thu, 31 Dec 2026 06:48:30 +0000",
@@ -160,21 +175,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
       "pub_date": "Thu, 31 Dec 2026 06:44:51 +0000",
       "description": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Israeli president condemns racist attacks against Arab minority",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 03:05:58 +0000",
-      "description": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -605,6 +605,21 @@
       ]
     },
     {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+      "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+      "pub_date": "Thu, 31 Dec 2026 08:39:21 +0000",
+      "description": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Middle_East_Energy"
+      ]
+    },
+    {
       "source": "독일 외교부 (Auswärtiges Amt)",
       "source_type": "official_statement",
       "title": "Gemeinsame Erklärung Deutschlands, Frankreichs, Italiens und des Vereinigten Königreichs sowie Ägyptens, Pakistans, Saudi-Arabiens und der Türkei über das Treffen der Außenminister in Berlin am 18. Dezember 2026",
@@ -729,6 +744,21 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
+      "matched_issues": [
+        "India_Pakistan"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+      "pub_date": "Thu, 31 Dec 2026 09:03:59 +0000",
+      "description": "Around 60 people are feared killed as avalanche hits GG Sheikh village in Gurez area of the disputed Himalayan region.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
       "matched_issues": [
         "India_Pakistan"
       ]
