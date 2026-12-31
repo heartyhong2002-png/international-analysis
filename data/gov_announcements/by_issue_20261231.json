@@ -140,6 +140,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+      "pub_date": "Wed, 30 Dec 2026 23:29:19 +0000",
+      "description": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
       "link": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
       "pub_date": "Wed, 30 Dec 2026 21:02:50 +0000",
@@ -578,21 +593,6 @@
         "Venezuela_Crisis",
         "EU_Russia"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-      "pub_date": "Wed, 30 Dec 2026 15:31:35 +0000",
-      "description": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "EU_Russia"
-      ]
     }
   ],
   "Middle_East_Energy": [
@@ -827,6 +827,22 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Why does Gadarif matter in Sudan’s war?",
+      "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "pub_date": "Thu, 31 Dec 2026 00:06:23 +0000",
+      "description": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "US_Mexico_Migration",
+        "Sudan_Conflict"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
       "pub_date": "Wed, 30 Dec 2026 21:48:32 +0000",
@@ -836,23 +852,6 @@
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
-        "Sudan_Conflict",
-        "Ethiopia_Crisis"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-      "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-      "pub_date": "Wed, 30 Dec 2026 15:25:56 +0000",
-      "description": "Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
         "Sudan_Conflict",
         "Ethiopia_Crisis"
       ]
@@ -1079,6 +1078,81 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios",
+      "pub_date": "Wed, 30 Dec 2026 20:49:00 -0300",
+      "description": "A Polícia Civil e o Ministério Público do Estado do Rio de Janeiro (MPRJ) informaram nesta quarta-feira (30) a abertura de investigações sobre o naufrágio de uma lancha em Armação dos Búzios, na Região dos Lagos, que deixou quatro mortos. Serão apuradas as causas do acidente e possíveis responsabilidades criminais. Entre as vítimas estão o goleiro do Santos Futebol Clube Diógenes Vinicius da Silva; o filho dele, Miguel Vinícius da Silva Coutinho, de 11 meses; a mãe do goleiro, Vilma Maria da Sil <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713889&o=rss\" alt=\"Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713889&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "PF prepara esquema de segurança para posse de Lula",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prepara-esquema-de-seguranca-para-posse-de-lula",
+      "pub_date": "Wed, 30 Dec 2026 20:44:00 -0300",
+      "description": "A Polícia Federal (PF) prepara um esquema especial de segurança para a posse do presidente Luiz Inácio Lula da Silva no seu quarto mandato, que será realizada na próxima terça-feira, dia 5 de janeiro, em Brasília. De acordo com a corporação, agentes federais participarão das ações para garantir a segurança das autoridades nacionais e internacionais que confirmaram presença na cerimônia. O efetivo empregado não foi divulgado. Notícias relacionadas: EBC terá programação especial para cobertura da  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713886&o=rss\" alt=\"PF prepara esquema de segurança para posse de Lula\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713886&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Sancionada lei que cria cota nacional nos streamings",
+      "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sancionada-lei-que-cria-cota-nacional-nos-streamings",
+      "pub_date": "Wed, 30 Dec 2026 20:19:00 -0300",
+      "description": "O presidente Luiz Inácio Lula da Silva sancionou nesta terça-feira (29) a lei que regulamenta a oferta de serviços de vídeo sob demanda (streaming) no mercado brasileiro. De acordo com a nova legislação, aprovada neste mês pelo Senado , as plataformas terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras. Além disso, deverão pagar uma contribuição anual de até 3% sobre o faturamento no país, por meio da Contribuição para o Desenvolvimento da Indústria Cinemat <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713884&o=rss\" alt=\"Sancionada lei que cria cota nacional nos streamings\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713884&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
+      "pub_date": "Wed, 30 Dec 2026 19:51:00 -0300",
+      "description": "A Advocacia-Geral da União (AGU) e a Caixa esclareceram nesta quarta-feira (30) que a Medida Provisória (MP) 1.407 de 2026 não vai impactar no valor do prêmio da Mega da Virada, estimado em R$ 1 bilhão. Segundo a AGU, o prêmio será calculado conforme as regras vigentes em 3 de novembro de 2026, quando o concurso bilionário foi lançado. A edição da MP ocorreu no dia 10 de dezembro de 2026. Notícias relacionadas: Caixa passa a pagar prêmios de loterias via Pix em apostas digitais. Conforme as nova <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713880&o=rss\" alt=\"Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713880&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
+      "pub_date": "Wed, 30 Dec 2026 19:51:00 -0300",
+      "description": "O presidente Luiz Inácio Lula da Silva anunciou nesta quarta-feira (30) mais 21 nomes para o gabinete ministerial de seu quarto mandato, que tem início no próximo dia 5 de janeiro. Com o anúncio, ficam confirmados 41 ministérios. Entre os anunciados estão o advogado Marco Aurélio de Carvalho para a pasta da Justiça e o governador reeleito do Piauí, o petista Rafael Fonteles, como ministro da Educação. Notícias relacionadas: Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres. L <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713881&o=rss\" alt=\"Lula anuncia mais 21 nomes para compor ministério; veja lista completa\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713881&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais",
       "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ministerio-da-cultura-destina-r-9-mi-16-organizacoes-sociais",
       "pub_date": "Wed, 30 Dec 2026 19:25:00 -0300",
@@ -1147,81 +1221,6 @@
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713871&o=rss",
       "pdf_url": "",
       "alt_text": "30/12/2026 - Santarém - Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça. Poluição do ar chega a níveis extremos e sobrecarrega serviços de saúde. Foto: Terra de Direitos/ Divulga",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Moraes reduz pena de oficiais da PMDF condenados pelo 8 de janeiro",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-oficiais-da-pmdf-condenados-pelo-8-de-janeiro",
-      "pub_date": "Wed, 30 Dec 2026 17:31:00 -0300",
-      "description": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) reduzir em dois anos as penas de cinco ex-integrantes da cúpula da Polícia Militar do Distrito Federal (PMDF) condenados no processo da trama golpista. Moraes aceitou pedido protocolado pelas defesas e reduziu o tempo de condenação de 16 para 14 anos de prisão em regime fechado. Notícias relacionadas: Moraes mantém penas de aliados de Bolsonaro por trama golpista. Moraes nega aplicação da Lei da Do <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713870&o=rss\" alt=\"Moraes reduz pena de oficiais da PMDF condenados pelo 8 de janeiro\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713870&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
-      "pub_date": "Wed, 30 Dec 2026 17:25:00 -0300",
-      "description": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês). A legislação exige dos exportadores a comprovação de que os produtos não tenham origem em áreas florestais desmatadas a partir de 1º de janeiro de 2021, independentemente se o desmatamento foi legal ou ilegal no país de origem. Notícias relacionadas: Brasil aciona Lei da Reciprocidade contra União Europeia. A lei abarca sete produtos: Carne bovina, Soja, Café, Cacau, Óleo de  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713869&o=rss\" alt=\"Official Gazette PDF\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713869&o=rss",
-      "pdf_url": "",
-      "alt_text": "Official Gazette PDF",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Moraes mantém penas de aliados de Bolsonaro por trama golpista",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista",
-      "pub_date": "Wed, 30 Dec 2026 16:52:00 -0300",
-      "description": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) manter a condenação de aliados do ex-presidente Jair Bolsonaro que foram condenados no processo da trama golpista. Assim como ocorreu no caso do ex-presidente , Moraes negou a aplicação da Lei da Dosimetria aos condenados que pertenciam ao núcleo crucial da organização criminosa que tentou dar um golpe de Estado durante os atos de 8 de janeiro de 2023. Notícias relacionadas: Moraes nega aplicação d <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713861&o=rss\" alt=\"Moraes mantém penas de aliados de Bolsonaro por trama golpista\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713861&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-sobre-182-em-novembro-e-vai-r-967-tri",
-      "pub_date": "Wed, 30 Dec 2026 16:51:00 -0300",
-      "description": "Novas emissões de títulos públicos e a incorporação de juros ao valor principal elevaram a dívida pública federal (DPF) em 1,82% em novembro, para R$ 9,67 trilhões, mostra o Relatório Mensal da Dívida , divulgado pelo Tesouro Nacional nesta quarta-feira (30). O valor representa um acréscimo de R$ 173,20 bilhões em relação aos R$ 9,5 trilhões registrados em outubro . Desde o início do ano, a alta é de 12,03%, o equivalente a R$ 1,04 trilhão em 11 meses. Notícias relacionadas: LCI e LCA passam a p <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713859&o=rss\" alt=\"Dívida pública federal sobre 1,82% em novembro e vai a R$ 9,67 tri\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713859&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
-      "pub_date": "Wed, 30 Dec 2026 15:48:00 -0300",
-      "description": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) negar a redução da condenação do ex-presidente Jair Bolsonaro no processo da trama golpista. Na decisão, o ministro rejeitou pedido dos advogados do ex-presidente para reduzir a condenação de 27 anos e três meses de prisão com base na Lei da Dosimetria. Notícias relacionadas: Governo cassa aposentadoria de Silvinei Vasques, condenado pelo STF. Justiça decreta prisão de homem suspeito de atear fogo  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713857&o=rss\" alt=\"Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713857&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
       "has_media": true,
       "matched_issues": [
         "Brazil_Politics"
@@ -1327,18 +1326,17 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-      "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-      "pub_date": "Wed, 30 Dec 2026 15:25:56 +0000",
-      "description": "Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.",
+      "title": "Why does Gadarif matter in Sudan’s war?",
+      "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "pub_date": "Thu, 31 Dec 2026 00:06:23 +0000",
+      "description": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
         "US_Mexico_Migration",
-        "Sudan_Conflict",
-        "Ethiopia_Crisis"
+        "Sudan_Conflict"
       ]
     },
     {
@@ -1622,23 +1620,6 @@
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
-        "Sudan_Conflict",
-        "Ethiopia_Crisis"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-      "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-      "pub_date": "Wed, 30 Dec 2026 15:25:56 +0000",
-      "description": "Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
         "Sudan_Conflict",
         "Ethiopia_Crisis"
       ]

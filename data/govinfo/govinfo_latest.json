@@ -19,7 +19,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "f74513923287b1db",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -42,7 +42,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "7a574793bb0fef6a",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -65,7 +65,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "895e537a28957ecc",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -88,7 +88,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "d74ff3d817c5f594",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -111,7 +111,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "b844712bc111e7e9",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -134,7 +134,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "087e863fbb3308ae",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -157,7 +157,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Sanctions_OFAC",
     "content_hash": "809b03a9517143ba",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -180,7 +180,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "47e5f60c265413df",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -203,7 +203,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "429767ec86bd838f",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -226,7 +226,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "c6b21b48dc497094",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -249,7 +249,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "9c52e2a22ee2edf9",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -272,53 +272,352 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "68cb29c4cd8d19db",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
     "source_id": "us_govinfo_api",
     "relationship_role": "domestic_us",
     "packet": "A",
-    "package_id": "CRPT-119srpt183",
+    "package_id": "CRPT-118hrpt962",
     "collection_code": "CRPT",
     "doc_type": "committee_report",
-    "doc_class": "SRPT",
-    "congress": "119",
-    "title": "ENSURING VETERANS' FINAL RESTING PLACE ACT OF 2025",
-    "publication_date": "2026-12-16",
-    "last_modified": "2026-12-30T15:32:33Z",
-    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2026-12-16 | Package: CRPT-119srpt183",
-    "source_url": "https://www.govinfo.gov/app/details/CRPT-119srpt183",
-    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-119srpt183",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt183/pdf/CRPT-119srpt183.pdf",
-    "api_url": "https://api.govinfo.gov/packages/CRPT-119srpt183/summary",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "ACTIVITIES and SUMMARY REPORT of the COMMITTEE ON THE BUDGET HOUSE OF REPRESENTATIVES One Hundred Eighteenth Congress (Pursuant to House Rule XI, Cl. 1(d))",
+    "publication_date": "2024-12-31",
+    "last_modified": "2026-12-31T00:17:46Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-31 | Package: CRPT-118hrpt962",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt962",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt962",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt962/pdf/CRPT-118hrpt962.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt962/summary",
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
-    "content_hash": "c6eef5c74b265133",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "content_hash": "8a8e43da8f45d2b2",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
     "source_id": "us_govinfo_api",
     "relationship_role": "domestic_us",
     "packet": "A",
-    "package_id": "CRPT-119srpt182",
+    "package_id": "CRPT-118hrpt968",
     "collection_code": "CRPT",
     "doc_type": "committee_report",
-    "doc_class": "SRPT",
-    "congress": "119",
-    "title": "RESPECT ACT OF 2025",
-    "publication_date": "2026-12-15",
-    "last_modified": "2026-12-30T15:32:32Z",
-    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2026-12-15 | Package: CRPT-119srpt182",
-    "source_url": "https://www.govinfo.gov/app/details/CRPT-119srpt182",
-    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-119srpt182",
-    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt182/pdf/CRPT-119srpt182.pdf",
-    "api_url": "https://api.govinfo.gov/packages/CRPT-119srpt182/summary",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "LEGISLATIVE REVIEW AND OVERSIGHT ACTIVITIES of the COMMITTEE ON FOREIGN AFFAIRS",
+    "publication_date": "2025-01-02",
+    "last_modified": "2026-12-30T23:55:09Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2025-01-02 | Package: CRPT-118hrpt968",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt968",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt968",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt968/pdf/CRPT-118hrpt968.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt968/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Defense_Security",
+    "content_hash": "304e7677720407f8",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt894",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "UNIVERSITY ACCOUNTABILITY ACT",
+    "publication_date": "2024-12-17",
+    "last_modified": "2026-12-30T23:51:23Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-17 | Package: CRPT-118hrpt894",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt894",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt894",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt894/pdf/CRPT-118hrpt894.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt894/summary",
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
-    "content_hash": "1114e6d23e6a1261",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "content_hash": "a1300ca4284f9564",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt885",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "REDUCING REGULATORY BURDENS ACT OF 2023",
+    "publication_date": "2024-12-16",
+    "last_modified": "2026-12-30T23:51:23Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-16 | Package: CRPT-118hrpt885",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt885",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt885",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt885/pdf/CRPT-118hrpt885.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt885/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Gov_Document",
+    "content_hash": "6f189e9c0e5dc470",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt881",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "UNRECOGNIZED SOUTHEAST ALASKA NATIVE COMMUNITIES RECOGNITION AND COMPENSATION ACT",
+    "publication_date": "2024-12-16",
+    "last_modified": "2026-12-30T23:51:23Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-16 | Package: CRPT-118hrpt881",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt881",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt881",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt881/pdf/CRPT-118hrpt881.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt881/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Gov_Document",
+    "content_hash": "9007138e48b84c84",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt879",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "ESA AMENDMENTS ACT OF 2024",
+    "publication_date": "2024-12-16",
+    "last_modified": "2026-12-30T23:51:23Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-16 | Package: CRPT-118hrpt879",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt879",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt879",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt879/pdf/CRPT-118hrpt879.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt879/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Gov_Document",
+    "content_hash": "7908b1991e99d62a",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt878",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE DEPARTMENT OF LABOR RELATING TO \"RETIREMENT SECURITY RULE: DEFINITION OF AN INVESTMENT ADVICE FIDUCIARY\"",
+    "publication_date": "2024-12-16",
+    "last_modified": "2026-12-30T23:51:23Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-16 | Package: CRPT-118hrpt878",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt878",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt878",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt878/pdf/CRPT-118hrpt878.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt878/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Gov_Document",
+    "content_hash": "cae4624a5092518d",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt873",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "FINAL REPORT OF FINDINGS AND RECOMMENDATIONS OF THE TASK FORCE ON THE ATTEMPTED ASSASSINATION OF DONALD J. TRUMP",
+    "publication_date": "2024-12-12",
+    "last_modified": "2026-12-30T23:51:23Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-12 | Package: CRPT-118hrpt873",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt873",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt873",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt873/pdf/CRPT-118hrpt873.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt873/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Gov_Document",
+    "content_hash": "7a95e81aa26a3845",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt893",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "NANCY GARDNER SEWELL MEDICARE MULTI-CANCER EARLY DETECTION SCREENING COVERAGE ACT",
+    "publication_date": "2024-12-17",
+    "last_modified": "2026-12-30T23:51:22Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-17 | Package: CRPT-118hrpt893",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt893",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt893",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt893/pdf/CRPT-118hrpt893.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt893/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Gov_Document",
+    "content_hash": "c3b926e3320ea8f1",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt892",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "END ZUCKERBUCKS ACT",
+    "publication_date": "2024-12-17",
+    "last_modified": "2026-12-30T23:51:22Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-17 | Package: CRPT-118hrpt892",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt892",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt892",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt892/pdf/CRPT-118hrpt892.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt892/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Gov_Document",
+    "content_hash": "ba9670e5f0ba4e2e",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt891",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "PRESERVING TELEHEALTH, HOSPITAL, AND AMBULANCE ACCESS ACT",
+    "publication_date": "2024-12-17",
+    "last_modified": "2026-12-30T23:51:22Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-17 | Package: CRPT-118hrpt891",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt891",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt891",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt891/pdf/CRPT-118hrpt891.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt891/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Gov_Document",
+    "content_hash": "bc9e5d49005b16fb",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt889",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "STOP EXECUTIVE OVERREACH ON TRADE AGREEMENTS ACT",
+    "publication_date": "2024-12-17",
+    "last_modified": "2026-12-30T23:51:22Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-17 | Package: CRPT-118hrpt889",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt889",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt889",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt889/pdf/CRPT-118hrpt889.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt889/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Trade_Tariff",
+    "content_hash": "e31e3ac97a57fac5",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt884",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "PROMOTING INNOVATION IN PIPELINE EFFICIENCY AND SAFETY ACT OF 2023",
+    "publication_date": "2024-12-16",
+    "last_modified": "2026-12-30T23:51:22Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-16 | Package: CRPT-118hrpt884",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt884",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt884",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt884/pdf/CRPT-118hrpt884.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt884/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Gov_Document",
+    "content_hash": "8f7b15cf3b3ef3b0",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt941",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "HOUSE COMMITTEE ON VETERANS' AFFAIRS ACTIVITIES REPORT Submitted in accordance with House Rule XI(D)(1)",
+    "publication_date": "2024-12-20",
+    "last_modified": "2026-12-30T23:50:43Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2024-12-20 | Package: CRPT-118hrpt941",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt941",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt941",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt941/pdf/CRPT-118hrpt941.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt941/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Gov_Document",
+    "content_hash": "af116e54a69d7bb8",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
+    "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
+  },
+  {
+    "source_id": "us_govinfo_api",
+    "relationship_role": "domestic_us",
+    "packet": "A",
+    "package_id": "CRPT-118hrpt964",
+    "collection_code": "CRPT",
+    "doc_type": "committee_report",
+    "doc_class": "HRPT",
+    "congress": "118",
+    "title": "THE REPORT ON THE ACTIVITY OF THE COMMITTEE ON HOUSE ADMINISTRATION DURING THE 118TH CONGRESS together with minority views",
+    "publication_date": "2025-01-01",
+    "last_modified": "2026-12-30T23:50:42Z",
+    "summary": "[CRPT | 미국 의회 위원회 보고서] Issued: 2025-01-01 | Package: CRPT-118hrpt964",
+    "source_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt964",
+    "canonical_url": "https://www.govinfo.gov/app/details/CRPT-118hrpt964",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt964/pdf/CRPT-118hrpt964.pdf",
+    "api_url": "https://api.govinfo.gov/packages/CRPT-118hrpt964/summary",
+    "raw_ref": "data/govinfo/govinfo_latest.json",
+    "issue_tags": "US_Gov_Document",
+    "content_hash": "f0337062ddce6756",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -341,7 +640,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "eb364cb085044469",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -364,7 +663,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "f4bc6de88cbc1ba1",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -387,7 +686,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "107b40f3397a350b",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -410,7 +709,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "5f28df5e16146570",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -433,7 +732,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "df4817b1c0a0b28d",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -456,7 +755,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "62635fb035037ce1",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -479,7 +778,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "79924ce5dc64e3bc",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -502,7 +801,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "2539a8f02dd3391b",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -525,7 +824,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "af0eb6e010776620",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -548,7 +847,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "0ed6762e9580cfa8",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -571,7 +870,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "f64f251747176de2",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -594,7 +893,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "7482ed5c33e45e7a",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -617,7 +916,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "1fda888ff7445e84",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -640,7 +939,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "eaec7148e8fbbd08",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -663,7 +962,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "5872b155d51c0a78",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -686,7 +985,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "4190eca0df079a11",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -709,7 +1008,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "38db226a35a2b354",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -732,7 +1031,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "a8c0780243122bba",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -755,7 +1054,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "ca70671e6baa628e",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -778,7 +1077,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "cc8c21f2ec9629d7",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -801,7 +1100,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "4c9fd1ae7db6b34e",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -824,7 +1123,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Gov_Document",
     "content_hash": "74bfd4deaf0e269e",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -847,7 +1146,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "722e7040084c19e4",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -870,7 +1169,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "f623df38fcf4814d",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -893,7 +1192,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "2e47f3f8a60e710f",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -916,7 +1215,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "3c5271a40962e3e0",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -939,7 +1238,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "fb3eec0d9f252d72",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -962,7 +1261,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "92d1074492281555",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -985,7 +1284,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "e7326138f18a4854",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1008,7 +1307,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "1197b9571f586b38",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1031,7 +1330,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "a768248d0f1bd64e",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1054,7 +1353,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Presidential_Action",
     "content_hash": "2dabe8638350aada",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1077,7 +1376,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "429bdff94788e6ef",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1100,7 +1399,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "683890ed615393aa",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1123,7 +1422,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "300be0a72e6946dd",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1146,7 +1445,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "dc29dcc8c7257b9a",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1169,7 +1468,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "9a1ac71ddcaaeeb7",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1192,7 +1491,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "b4637a0e638f3e3e",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1215,7 +1514,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "0dab3151c95de154",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1238,7 +1537,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "c16f4da005758874",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1261,7 +1560,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "2fccd644d3e16922",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1284,7 +1583,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Trade_Tariff;US_Export_Control",
     "content_hash": "aac76ece013f1840",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1307,7 +1606,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "d28debbea773274f",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1330,7 +1629,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "39137882b636605f",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1353,7 +1652,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "583a565cdd1e9e53",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1376,7 +1675,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control",
     "content_hash": "83a1f18c5f4eb15b",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   },
   {
@@ -1399,7 +1698,7 @@
     "raw_ref": "data/govinfo/govinfo_latest.json",
     "issue_tags": "US_Export_Control;US_Defense_Security",
     "content_hash": "4b6ba43a3a943c66",
-    "observed_at": "2026-12-30T23:27:53.968844+00:00",
+    "observed_at": "2026-12-31T00:31:10.786023+00:00",
     "license_access_note": "GovInfo API (U.S. GPO); API key required via GOVINFO_API_KEY. US government work; retain source URL + packageId."
   }
 ]
