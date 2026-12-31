@@ -3,10 +3,10 @@
   "source_id": "bluesky_public_search",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2026-12-31T11:11:15.695500+00:00",
-  "total_unique_posts": 65,
+  "observed_at": "2026-12-31T12:16:08.353562+00:00",
+  "total_unique_posts": 66,
   "posts_with_images_or_video": 12,
-  "posts_with_external_cards": 46,
+  "posts_with_external_cards": 47,
   "queries_executed": 11,
   "alert_level_set": false,
   "verification_state_set": false,
@@ -16,8 +16,8 @@
       "query": "Strait of Hormuz oil tanker",
       "http_status": 200,
       "parse_status": "SUCCESS",
-      "items_fetched": 7,
-      "media_items_fetched": 6
+      "items_fetched": 8,
+      "media_items_fetched": 7
     },
     {
       "query": "Red Sea Houthi shipping",
