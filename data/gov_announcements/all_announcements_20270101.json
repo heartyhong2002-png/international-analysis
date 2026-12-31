@@ -1912,6 +1912,80 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
+    "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 21:17:56 +0000",
+    "description": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Sudan_Conflict"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Lula excludes former environment minister from new cabinet",
+    "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 20:56:00 +0000",
+    "description": "The Brazilian president said environmentalist Marina Silva was &#039;tired&#039;, an assessment she disputes.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+    "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 20:46:16 +0000",
+    "description": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "US_Mexico_Migration",
+      "India_Pakistan"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+    "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 20:34:16 +0000",
+    "description": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Gurez avalanche in Kashmir region reported days after it struck",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 20:28:53 +0000",
+    "description": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "India_Pakistan"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
     "title": "Cities across the world are welcoming 2027",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
     "pub_date": "Thu, 31 Dec 2026 20:14:31 +0000",
@@ -2199,75 +2273,6 @@
     "has_media": false,
     "matched_issues": [
       "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "US unemployment claims rise slightly as states recover from system breaches",
-    "link": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 15:36:57 +0000",
-    "description": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-    "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 13:55:28 +0000",
-    "description": "Revelations include that Epstein exploited sex offender registry loopholes.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 13:48:53 +0000",
-    "description": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Sudan_Conflict"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-    "link": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 13:42:20 +0000",
-    "description": "Trump, Rubio and Hegseth have all defended Monday&#039;s attack, but the vice president has stayed out of public view.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Dozens killed after avalanche buries village in Kashmir",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 13:28:38 +0000",
-    "description": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "India_Pakistan"
     ]
   },
   {
@@ -3749,6 +3754,21 @@
   {
     "source": "UN News (유엔 공식 뉴스)",
     "source_type": "official_statement",
+    "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+    "link": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+    "pub_date": "Thu, 31 Dec 2026 12:00:00 +0000",
+    "description": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/24-03-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg\" alt=\"World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique\">",
+    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/24-03-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Sudan_Conflict"
+    ]
+  },
+  {
+    "source": "UN News (유엔 공식 뉴스)",
+    "source_type": "official_statement",
     "title": "Gaza and West Bank: Palestinians still facing death and violence",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1169096",
     "pub_date": "Thu, 31 Dec 2026 12:00:00 +0000",
@@ -4149,18 +4169,5 @@
     "matched_issues": [
       "Ukraine_War"
     ]
-  },
-  {
-    "source": "UN News (유엔 공식 뉴스)",
-    "source_type": "official_statement",
-    "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169065",
-    "pub_date": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "description": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/23-12-2026-UN-GA-SG-appointment-01.jpg/image560x340cropped.jpg\" alt=\"UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General\">",
-    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/23-12-2026-UN-GA-SG-appointment-01.jpg/image560x340cropped.jpg",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": []
   }
 ]
