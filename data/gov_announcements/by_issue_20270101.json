@@ -186,21 +186,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-      "link": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 15:49:08 +0000",
-      "description": "Isabelle Defourny says the appointment contradicts the UN&#039;s mission, as Israel prepares to begin yearlong term.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
@@ -1677,6 +1662,21 @@
       "matched_issues": [
         "US_Canada_Trade",
         "EU_Russia",
+        "Congo_Minerals"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+      "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+      "pub_date": "Thu, 31 Dec 2026 23:45:46 +0000",
+      "description": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
         "Congo_Minerals"
       ]
     },
