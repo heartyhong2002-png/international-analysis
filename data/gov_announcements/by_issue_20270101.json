@@ -126,6 +126,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+      "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+      "pub_date": "Fri, 01 Jan 2027 07:10:41 +0000",
+      "description": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Gaza families live in dire conditions as world ushers in New Year",
       "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
       "pub_date": "Fri, 01 Jan 2027 02:45:44 +0000",
@@ -244,21 +259,6 @@
       "has_media": false,
       "matched_issues": [
         "Israel_Palestine",
-        "Taiwan_Strait"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-      "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 23:47:25 +0000",
-      "description": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
         "Taiwan_Strait"
       ]
     }
@@ -764,22 +764,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-      "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 20:46:16 +0000",
-      "description": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "India_Pakistan"
-      ]
-    },
-    {
       "source": "독일 외교부 (Auswärtiges Amt)",
       "source_type": "official_statement",
       "title": "Gemeinsame Erklärung Deutschlands, Frankreichs, Italiens und des Vereinigten Königreichs sowie Ägyptens, Pakistans, Saudi-Arabiens und der Türkei über das Treffen der Außenminister in Berlin am 18. Dezember 2026",
@@ -831,16 +815,18 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 21:17:56 +0000",
-      "description": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "pub_date": "Fri, 01 Jan 2027 07:10:27 +0000",
+      "description": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
-        "Sudan_Conflict"
+        "US_Mexico_Migration",
+        "Sudan_Conflict",
+        "Ethiopia_Crisis"
       ]
     },
     {
@@ -1092,21 +1078,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-      "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 23:45:46 +0000",
-      "description": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Congo_Minerals"
-      ]
-    },
-    {
       "source": "UN News (유엔 공식 뉴스)",
       "source_type": "official_statement",
       "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
@@ -1145,21 +1116,6 @@
       "link": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2/",
       "pub_date": "Tue, 22 Dec 2026 22:54:40 +0000",
       "description": "Office of the Spokesman Secretary Rubio’s Call with Brazilian Foreign Minister Vieira Readout December 22, 2026 Today, Secretary of State Marco Rubio and Brazilian Foreign Minister Mauro Vieira spoke. They agreed that Brazil will grant agrément and issue a visa for the U.S. ambassador-designate, and that the United States will restore the visa of Brazil’s ambassador to Washington. They also agreed to work to build deeper commercial ties, cooperate against transnational criminals, and address oth",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Lula excludes former environment minister from new cabinet",
-      "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 20:56:00 +0000",
-      "description": "The Brazilian president said environmentalist Marina Silva was &#039;tired&#039;, an assessment she disputes.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1385,17 +1341,18 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-      "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 20:46:16 +0000",
-      "description": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "pub_date": "Fri, 01 Jan 2027 07:10:27 +0000",
+      "description": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
         "US_Mexico_Migration",
-        "India_Pakistan"
+        "Sudan_Conflict",
+        "Ethiopia_Crisis"
       ]
     },
     {
@@ -1599,6 +1556,23 @@
       "has_media": false,
       "matched_issues": [
         "US_Mexico_Migration",
+        "Ethiopia_Crisis"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "pub_date": "Fri, 01 Jan 2027 07:10:27 +0000",
+      "description": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "US_Mexico_Migration",
+        "Sudan_Conflict",
         "Ethiopia_Crisis"
       ]
     },
