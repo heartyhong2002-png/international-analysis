@@ -1912,6 +1912,89 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
+    "title": "Kenya aid cuts deepen refugee hunger",
+    "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+    "pub_date": "Fri, 01 Jan 2027 00:32:37 +0000",
+    "description": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+    "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+    "pub_date": "Fri, 01 Jan 2027 00:17:15 +0000",
+    "description": "Trump says Canada has been &#039;ripping us off for years&#039; as he escalates tensions with the US&#039;s neighbour.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "US_Canada_Trade",
+      "Trump_Economy"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+    "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+    "pub_date": "Fri, 01 Jan 2027 00:16:17 +0000",
+    "description": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Danes brave icy North Sea for New Year’s Eve swim",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+    "pub_date": "Fri, 01 Jan 2027 00:06:57 +0000",
+    "description": "Thousands gathered in Sondervig on Denmark&#039;s west coast for an annual New Year&#039;s Eve swim in the icy North Sea.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+    "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+    "pub_date": "Fri, 01 Jan 2027 00:00:00 +0000",
+    "description": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+    "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+    "pub_date": "Thu, 31 Dec 2026 23:47:25 +0000",
+    "description": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Taiwan_Strait"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
     "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
     "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
     "pub_date": "Thu, 31 Dec 2026 23:45:46 +0000",
@@ -2181,96 +2264,6 @@
       "Venezuela_Crisis",
       "Ukraine_War",
       "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "What’s next for the global economy in 2027?",
-    "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 17:00:00 +0000",
-    "description": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-    "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 16:58:52 +0000",
-    "description": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Brazil_Politics"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-    "link": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 16:33:09 +0000",
-    "description": "Experts say critics of Nicaragua&#039;s repressive government have come under attack while seeking safety abroad.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "US_Mexico_Migration"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 16:12:15 +0000",
-    "description": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Sudan_Conflict"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-    "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 16:05:31 +0000",
-    "description": "Ukraine&#039;s military says three people killed while Russia reports a reduction in fighting along the front line.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Ukraine_War",
-      "EU_Russia"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-    "pub_date": "Thu, 31 Dec 2026 16:03:24 +0000",
-    "description": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Ukraine_War",
-      "EU_Russia"
     ]
   },
   {
