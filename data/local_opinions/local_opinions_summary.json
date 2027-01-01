@@ -1,19 +1,21 @@
 {
-  "generated_at": "2027-01-01T10:01:04.926584",
-  "total_count": 65,
+  "generated_at": "2027-01-01T11:05:54.784996",
+  "total_count": 76,
   "by_platform": {
-    "PTT_Military": 5,
+    "PTT_Military": 6,
     "PTT_Gossiping": 10,
     "Bluesky_Social": 14,
     "GoogleNews_TW": 10,
     "GoogleNews_RU": 10,
+    "GoogleNews_BR": 10,
     "Telegram_@army21ye": 10,
     "Telegram_@rybar": 6
   },
   "by_region": {
-    "TW": 25,
+    "TW": 26,
     "GLOBAL": 14,
     "RU": 16,
+    "BR": 10,
     "ME": 10
   },
   "featured_signals": [
@@ -26,7 +28,7 @@
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 10:01:04"
+      "collected_at": "2027-01-01 11:05:54"
     },
     {
       "source_platform": "PTT_Military",
@@ -37,7 +39,7 @@
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 10:01:04"
+      "collected_at": "2027-01-01 11:05:54"
     },
     {
       "source_platform": "PTT_Military",
@@ -48,7 +50,7 @@
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 10:01:04"
+      "collected_at": "2027-01-01 11:05:54"
     },
     {
       "source_platform": "PTT_Military",
@@ -59,7 +61,7 @@
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 10:01:04"
+      "collected_at": "2027-01-01 11:05:54"
     },
     {
       "source_platform": "PTT_Military",
@@ -70,84 +72,84 @@
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 10:01:04"
+      "collected_at": "2027-01-01 11:05:54"
     },
     {
-      "source_platform": "PTT_Gossiping",
+      "source_platform": "PTT_Military",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 做工的人到底是有什麼毛病？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798762061.A.6DD.html",
+      "title_or_text": "[新聞] 台美德合作攔截型無人機元旦曝光",
+      "url": "https://www.ptt.cc/bbs/Military/M.1798768550.A.C31.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 10:01:04"
+      "collected_at": "2027-01-01 11:05:54"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "Re: [問卦] AI是不是有點屌虐醫師了",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798762450.A.518.html",
+      "title_or_text": "Re: [新聞] 檢察官徐名駒兼差撈851萬！爽用賭場免費辦公室 北檢報請",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798767756.A.95F.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 10:01:04"
+      "collected_at": "2027-01-01 11:05:54"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "Re: [問卦] AI是不是有點屌虐醫師了",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798762618.A.971.html",
+      "title_or_text": "[問卦] 衛城是今年最賺錢的出版社嗎?",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798767848.A.56F.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 10:01:04"
+      "collected_at": "2027-01-01 11:05:54"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "Re: [新聞] 快訊／拍片獲補助7千萬惹議　姚文智告國",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798762724.A.A26.html",
+      "title_or_text": "[問卦] 中國習近平不動武 就是怕美國幫忙台灣？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798768096.A.771.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 10:01:04"
+      "collected_at": "2027-01-01 11:05:54"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 長榮兄弟這齣戲到底還要演多久？",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798763322.A.E97.html",
+      "title_or_text": "[問卦] 齋藤飛鳥宣布結婚！對方為「圈外一般人」",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798768280.A.48F.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 10:01:04"
+      "collected_at": "2027-01-01 11:05:54"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 慟！公務員個資遭外洩還要被檢討！",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798763586.A.6D0.html",
+      "title_or_text": "[問卦] 慟！補充兵跑去嗆館長舔共仔！",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798768324.A.BFA.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 10:01:04"
+      "collected_at": "2027-01-01 11:05:54"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 參加升旗的人越來越多",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798763656.A.28F.html",
+      "title_or_text": "[問卦] 亞馬遜女戰士是全女的部族嗎？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798768364.A.E68.html",
       "author": "PTT_User",
       "published_at": "2027-01-01",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-01 10:01:04"
+      "collected_at": "2027-01-01 11:05:54"
     }
   ]
 }
