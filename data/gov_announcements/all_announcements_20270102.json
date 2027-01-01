@@ -1908,6 +1908,19 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
+    "title": "Did Iran supply Cuba with drones? What we know about US claims",
+    "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+    "pub_date": "Fri, 01 Jan 2027 22:32:50 +0000",
+    "description": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
     "title": "Several injured after truck explodes in New York",
     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
     "pub_date": "Fri, 01 Jan 2027 21:49:52 +0000",
@@ -2240,19 +2253,6 @@
       "US_Mexico_Migration",
       "Israel_Palestine"
     ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-    "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
-    "pub_date": "Fri, 01 Jan 2027 14:47:35 +0000",
-    "description": "Lebanese army says two people were arrested in connection with Thursday&#039;s Hezbollah protests in Beirut.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
@@ -3733,6 +3733,19 @@
   {
     "source": "UN News (유엔 공식 뉴스)",
     "source_type": "official_statement",
+    "title": "The tour guides who open the UN’s doors to the world",
+    "link": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+    "pub_date": "Fri, 01 Jan 2027 12:00:00 +0000",
+    "description": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all over the world.” <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/04-11-2022-UN-Tour%20Guides%20UN7941199.jpg/image560x340cropped.jpg\" alt=\"The tour guides who open the UN’s doors to the world\">",
+    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/04-11-2022-UN-Tour%20Guides%20UN7941199.jpg/image560x340cropped.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "UN News (유엔 공식 뉴스)",
+    "source_type": "official_statement",
     "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
     "link": "https://news.un.org/feed/view/en/story/2026/12/1169098",
     "pub_date": "Thu, 31 Dec 2026 12:00:00 +0000",
@@ -4132,21 +4145,6 @@
     "has_media": true,
     "matched_issues": [
       "US_Mexico_Migration"
-    ]
-  },
-  {
-    "source": "UN News (유엔 공식 뉴스)",
-    "source_type": "official_statement",
-    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-    "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-    "pub_date": "Wed, 23 Dec 2026 12:00:00 +0000",
-    "description": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday. <img src=\"https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-05.jpg/image560x340cropped.jpg\" alt=\"World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti app\">",
-    "media_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/19-10-2026-UNOCHA-Ukraine-05.jpg/image560x340cropped.jpg",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Ukraine_War"
     ]
   }
 ]
