@@ -1517,6 +1517,19 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Tehran to host ministerial meeting of six regional states: FM spokesperson",
+    "link": "https://en.irna.ir/news/86365059/Tehran-to-host-ministerial-meeting-of-six-regional-states-FM",
+    "pub_date": "Fri, 01 Jan 2027 07:47:26 GMT",
+    "description": "Tehran, IRNA – Foreign Ministry spokesperson Esmaeil Baqaei says Tehran will host a meeting of foreign ministers from six regional countries to build trust and cooperation among regional countries. <img src=\"https://img9.irna.ir/d/r2/2027/01/01/4/173337638.jpg\" alt=\"Tehran to host ministerial meeting of six regional states: FM spokesperson\">",
+    "media_url": "https://img9.irna.ir/d/r2/2027/01/01/4/173337638.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": []
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Envoy to Vatican urges religious leaders to unite to end wars, achieve lasting peace",
     "link": "https://en.irna.ir/news/86364985/Envoy-to-Vatican-urges-religious-leaders-to-unite-to-end-wars",
     "pub_date": "Fri, 01 Jan 2027 06:21:31 GMT",
@@ -1894,19 +1907,30 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Iranian movie wins best film award at India’s BRICS Focus Festival 2026",
-    "link": "https://en.irna.ir/news/86363725/Iranian-movie-wins-best-film-award-at-India-s-BRICS-Focus-Festival",
-    "pub_date": "Wed, 30 Dec 2026 12:41:37 GMT",
-    "description": "Shahr-e Kord, IRNA – The Wolf’s Fur, written and directed by Iranian filmmaker Fereydoun Najafi, has won the best film award at the first BRICS Focus Film Festival 2026 in India. <img src=\"https://img9.irna.ir/d/r2/2026/12/30/4/173334311.jpg\" alt=\"Iranian movie wins best film award at India’s BRICS Focus Festival 2026\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/30/4/173334311.jpg",
+    "title": "From Havana: Cuba on edge amid fears of another US attack",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+    "pub_date": "Fri, 01 Jan 2027 08:12:45 +0000",
+    "description": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "India_Pakistan"
-    ]
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Iran to host foreign ministers of five nations for regional security talks",
+    "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+    "pub_date": "Fri, 01 Jan 2027 08:07:19 +0000",
+    "description": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
   },
   {
     "source": "Al Jazeera",
@@ -2229,32 +2253,6 @@
       "US_Canada_Trade",
       "Trump_Economy"
     ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
-    "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-    "pub_date": "Fri, 01 Jan 2027 00:16:17 +0000",
-    "description": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Danes brave icy North Sea for New Year’s Eve swim",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-    "pub_date": "Fri, 01 Jan 2027 00:06:57 +0000",
-    "description": "Thousands gathered in Sondervig on Denmark&#039;s west coast for an annual New Year&#039;s Eve swim in the icy North Sea.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
