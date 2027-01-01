@@ -1512,6 +1512,21 @@
   {
     "source": "IRNA (이란 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Israel kills 18 Palestinians on New Year’s Day",
+    "link": "https://en.irna.ir/news/86365375/Israel-kills-18-Palestinians-on-New-Year-s-Day",
+    "pub_date": "Fri, 01 Jan 2027 16:17:04 GMT",
+    "description": "Tehran, IRNA — Israeli attacks on the Gaza Strip on Friday, the first day of the New Year, killed at least 18 Palestinians, including seven members of a single family, the Palestinian Information Center announced. <img src=\"https://img9.irna.ir/d/r2/2027/01/01/4/173338001.jpg\" alt=\"Israel kills 18 Palestinians on New Year’s Day\">",
+    "media_url": "https://img9.irna.ir/d/r2/2027/01/01/4/173338001.jpg",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "IRNA (이란 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "IRGC chief: Enemy counting on undermining social, economic resilience",
     "link": "https://en.irna.ir/news/86365336/IRGC-chief-Enemy-counting-on-undermining-social-economic-resilience",
     "pub_date": "Fri, 01 Jan 2027 14:27:27 GMT",
@@ -1891,17 +1906,60 @@
     "matched_issues": []
   },
   {
-    "source": "IRNA (이란 국영 통신사)",
+    "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Aref calls for self-sufficiency in cybersecurity equipment",
-    "link": "https://en.irna.ir/news/86364037/Aref-calls-for-self-sufficiency-in-cybersecurity-equipment",
-    "pub_date": "Wed, 30 Dec 2026 16:34:50 GMT",
-    "description": "Tehran, IRNA – Iran should pursue self-sufficiency in cybersecurity equipment and restrict imports of such products to strengthen its defenses against cyber threats, says First Vice President Mohammad Reza Aref. <img src=\"https://img9.irna.ir/d/r2/2026/12/30/4/173335673.jpg\" alt=\"Aref calls for self-sufficiency in cybersecurity equipment\">",
-    "media_url": "https://img9.irna.ir/d/r2/2026/12/30/4/173335673.jpg",
+    "title": "Chinese astronauts ring in 2027 from orbit",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+    "pub_date": "Fri, 01 Jan 2027 16:30:47 +0000",
+    "description": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+    "media_url": "",
     "pdf_url": "",
     "alt_text": "",
-    "has_media": true,
+    "has_media": false,
     "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+    "link": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+    "pub_date": "Fri, 01 Jan 2027 16:00:13 +0000",
+    "description": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "US_Canada_Trade"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+    "link": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+    "pub_date": "Fri, 01 Jan 2027 15:48:31 +0000",
+    "description": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Kashmiri man mourns 28 family members killed in avalanche",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+    "pub_date": "Fri, 01 Jan 2027 15:42:13 +0000",
+    "description": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "India_Pakistan"
+    ]
   },
   {
     "source": "Al Jazeera",
@@ -2020,7 +2078,7 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
+    "title": "UK labour law reforms go ahead, but ‘zero-hours’ contracts remain – for now",
     "link": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
     "pub_date": "Fri, 01 Jan 2027 13:46:44 +0000",
     "description": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
@@ -2199,61 +2257,6 @@
     "matched_issues": [
       "Sudan_Conflict"
     ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Ukraine reports six civilians killed during new year truce with Russia",
-    "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-    "pub_date": "Fri, 01 Jan 2027 10:43:59 +0000",
-    "description": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Ukraine_War",
-      "EU_Russia"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
-    "link": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
-    "pub_date": "Fri, 01 Jan 2027 10:37:01 +0000",
-    "description": "Cuba has stressed that the US should respect Havana&#039;s sovereignty and international law.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-    "link": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
-    "pub_date": "Fri, 01 Jan 2027 10:31:00 +0000",
-    "description": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "New Year protests erupt in Berlin over house evictions",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
-    "pub_date": "Fri, 01 Jan 2027 09:57:56 +0000",
-    "description": "Protests erupted in Berlin, Germany on New Year&#039;s Eve over the eviction of people from a long-running squatter site.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
   },
   {
     "source": "영국 FCDO (외교·영연방·개발부)",
@@ -2664,6 +2667,21 @@
   {
     "source": "Agência Brasil (브라질 국영 통신사)",
     "source_type": "state_media_news",
+    "title": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/janeiro-tera-chuvas-acima-da-media-no-nordeste-e-em-areas-do-sudeste",
+    "pub_date": "Fri, 01 Jan 2027 12:30:00 -0300",
+    "description": "A previsão do Instituto Nacional de Meteorologia (Inmet) para janeiro de 2027 indica chuvas acima da média na região Nordeste, em áreas do Sudeste e nos estados de Tocantins, Goiás, Mato Grosso do Sul e Minas Gerais. Na região Sul, as precipitações devem ocorrer de forma irregular, enquanto no Norte são esperados volumes abaixo da média. As temperaturas devem superar 2 °C acima da média, principalmente nas regiões Norte e Nordeste. Chuvas Notícias relacionadas: Tempo seco aumenta alertas de baix <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1714013&o=rss\" alt=\"Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste\">",
+    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1714013&o=rss",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": true,
+    "matched_issues": [
+      "Brazil_Politics"
+    ]
+  },
+  {
+    "source": "Agência Brasil (브라질 국영 통신사)",
+    "source_type": "state_media_news",
     "title": "Cartões de crédito terão novas regras a partir de janeiro",
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
     "pub_date": "Fri, 01 Jan 2027 12:01:00 -0300",
@@ -2795,21 +2813,6 @@
     "matched_issues": [
       "Brazil_Politics",
       "Baltic_Security"
-    ]
-  },
-  {
-    "source": "Agência Brasil (브라질 국영 통신사)",
-    "source_type": "state_media_news",
-    "title": "Mega-Sena da Virada sorteia hoje prêmio de R$ 1 bilhão",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-da-virada-sorteia-hoje-premio-de-r-1-bilhao",
-    "pub_date": "Fri, 01 Jan 2027 07:12:00 -0300",
-    "description": "O sorteio da Mega-Sena da Virada será realizado nesta sexta-feira (1º), às 11h, no Espaço da Sorte, em São Paulo. A transmissão ao vivo poderá ser acompanhada pelo canal da Caixa no Youtube e pelo perfil das Loterias Caixa no Facebook . Notícias relacionadas: Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão. Mega da Virada: Caixa anuncia que prêmio deve superar R$ 1 bilhão. O prêmio estimado para este ano voltará a alcançar R$ 1 bilhão , semelhante ao valor do prêmio da Mega <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713883&o=rss\" alt=\"Mega-Sena da Virada sorteia hoje prêmio de R$ 1 bilhão\">",
-    "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713883&o=rss",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": true,
-    "matched_issues": [
-      "Brazil_Politics"
     ]
   },
   {
