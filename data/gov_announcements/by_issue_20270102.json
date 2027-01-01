@@ -214,21 +214,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
-      "pub_date": "Fri, 01 Jan 2027 13:54:17 +0000",
-      "description": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "영국 FCDO (외교·영연방·개발부)",
       "source_type": "official_statement",
       "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
@@ -479,22 +464,6 @@
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
-        "Trump_Economy"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-      "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-      "pub_date": "Fri, 01 Jan 2027 14:16:47 +0000",
-      "description": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada&#039;s struggling car plants.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Canada_Trade",
         "Trump_Economy"
       ]
     },
@@ -1469,22 +1438,6 @@
       "matched_issues": [
         "US_Canada_Trade"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-      "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-      "pub_date": "Fri, 01 Jan 2027 14:16:47 +0000",
-      "description": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada&#039;s struggling car plants.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Canada_Trade",
-        "Trump_Economy"
-      ]
     }
   ],
   "Brazil_Politics": [
@@ -1499,6 +1452,21 @@
       "pdf_url": "",
       "alt_text": "",
       "has_media": false,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza",
+      "pub_date": "Fri, 01 Jan 2027 17:37:00 -0300",
+      "description": "Mais de 1 milhão de pessoas se reuniram no Aterro da Praia de Iracema, em Fortaleza, para celebrar a chegada de 2027. A noite da virada (31) e a madrugada desta quinta-feira (1º) foram marcadas pela diversidade musical, com apresentações de artistas locais, como Marcos Lessa, e de nomes consagrados, como Martinho da Vila, Mart’nália, Diogo Nogueira, Luísa Sonza e Natazinho. Martinho e sua filha, Mart'nália, foram uma das primeiras atrações do dia 31 a embalar o público com sucessos da carreira d <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1714058&o=rss\" alt=\"Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1714058&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
       "matched_issues": [
         "Brazil_Politics"
       ]
@@ -1631,21 +1599,6 @@
       "pub_date": "Fri, 01 Jan 2027 14:23:00 -0300",
       "description": "O dia ainda estava fresco quando garis da companhia de limpeza urbana da cidade do Rio de Janeiro começaram, por volta das 6h desta sexta-feira (1º), a recolher o lixo da Praia de Copacabana. O local recebeu mais de 2 milhões de pessoas para festa de réveillon na noite de quinta-feira (31), que se estendeu na madrugada. A megaoperação especial de limpeza na cidade removeu 1.623 toneladas de resíduos nos pontos que receberam festejos pela chegada de 2027, sendo 753 toneladas somente em Copacabana <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1714018&o=rss\" alt=\"Limpeza da orla carioca após Ano Novo é feita em tempo recorde\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1714018&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-queda-de-energia-durante-ondas-de-calor-traz-riscos-a-saude",
-      "pub_date": "Fri, 01 Jan 2027 14:14:00 -0300",
-      "description": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabastecimento de água sobre a saúde da população. O impacto na infraestrutura urbana e no funcionamento dos serviços públicos, com base em dados do município do Rio de Janeiro, também são analisados. Segundo o estudo, a média diária de unidades consumidoras afetadas por interrupções de energia elétrica na capital fluminense pas <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1714017&o=rss\" alt=\"Fiocruz: queda de energia durante ondas de calor traz riscos à saúde\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1714017&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
