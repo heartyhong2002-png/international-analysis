@@ -124,42 +124,12 @@
       ]
     },
     {
-      "source": "IRNA (이란 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Iranians hold nationwide 9th of Dey rallies to mark historic day of national unity",
-      "link": "https://en.irna.ir/news/86363625/Iranians-hold-nationwide-9th-of-Dey-rallies-to-mark-historic",
-      "pub_date": "Wed, 30 Dec 2026 12:22:35 GMT",
-      "description": "Tehran, IRNA – Ceremonies marking the 9th of Dey, the anniversary of nationwide rallies in support of the Islamic Republic in 2009, have been held across Iran, with the main gathering taking place at Tehran’s Palestine Square. <img src=\"https://img9.irna.ir/d/r2/2026/12/30/4/173334707.jpg\" alt=\"Iranians hold nationwide 9th of Dey rallies to mark historic day of national unity\">",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/30/4/173334707.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
       "title": "Gaza families live in dire conditions as world ushers in New Year",
       "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
       "pub_date": "Fri, 01 Jan 2027 02:45:44 +0000",
       "description": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-      "link": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 19:25:01 +0000",
-      "description": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -401,21 +371,6 @@
       "matched_issues": [
         "Japan_Korea"
       ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Cities across the world are welcoming 2027",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 20:14:31 +0000",
-      "description": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Japan_Korea"
-      ]
     }
   ],
   "Trump_Economy": [
@@ -612,18 +567,34 @@
       ]
     },
     {
-      "source": "IRNA (이란 국영 통신사)",
+      "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Iran’s land-border trade sees significant growth: Minister",
-      "link": "https://en.irna.ir/news/86363811/Iran-s-land-border-trade-sees-significant-growth-Minister",
-      "pub_date": "Wed, 30 Dec 2026 12:37:56 GMT",
-      "description": "Tehran, IRNA – Minister of Industry, Mining and Trade, Mohammad Atabak, says trade through the country’s land borders has increased significantly, indicating a recovery in both exports and imports after the war and sanctions. <img src=\"https://img9.irna.ir/d/r2/2026/12/30/4/173335217.jpg\" alt=\"Iran’s land-border trade sees significant growth: Minister\">",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/30/4/173335217.jpg",
+      "title": "Putin hails war effort as Russians wish for peace",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+      "pub_date": "Fri, 01 Jan 2027 06:01:15 +0000",
+      "description": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+      "media_url": "",
       "pdf_url": "",
       "alt_text": "",
-      "has_media": true,
+      "has_media": false,
       "matched_issues": [
-        "US_Mexico_Migration",
+        "Ukraine_War",
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+      "pub_date": "Fri, 01 Jan 2027 05:54:42 +0000",
+      "description": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia&#039;s invasion.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
         "EU_Russia"
       ]
     }
@@ -809,21 +780,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Gurez avalanche in Kashmir region reported days after it struck",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 20:28:53 +0000",
-      "description": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "India_Pakistan"
-      ]
-    },
-    {
       "source": "독일 외교부 (Auswärtiges Amt)",
       "source_type": "official_statement",
       "title": "Gemeinsame Erklärung Deutschlands, Frankreichs, Italiens und des Vereinigten Königreichs sowie Ägyptens, Pakistans, Saudi-Arabiens und der Türkei über das Treffen der Außenminister in Berlin am 18. Dezember 2026",
@@ -884,22 +840,6 @@
       "alt_text": "",
       "has_media": false,
       "matched_issues": [
-        "Sudan_Conflict"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Could the war in Sudan spread beyond its borders?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 19:24:50 +0000",
-      "description": "Tensions between Khartoum and Addis Ababa are surging.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
         "Sudan_Conflict"
       ]
     },
@@ -1443,22 +1383,6 @@
       ]
     },
     {
-      "source": "IRNA (이란 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Iran’s land-border trade sees significant growth: Minister",
-      "link": "https://en.irna.ir/news/86363811/Iran-s-land-border-trade-sees-significant-growth-Minister",
-      "pub_date": "Wed, 30 Dec 2026 12:37:56 GMT",
-      "description": "Tehran, IRNA – Minister of Industry, Mining and Trade, Mohammad Atabak, says trade through the country’s land borders has increased significantly, indicating a recovery in both exports and imports after the war and sanctions. <img src=\"https://img9.irna.ir/d/r2/2026/12/30/4/173335217.jpg\" alt=\"Iran’s land-border trade sees significant growth: Minister\">",
-      "media_url": "https://img9.irna.ir/d/r2/2026/12/30/4/173335217.jpg",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "EU_Russia"
-      ]
-    },
-    {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
       "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
@@ -1472,22 +1396,6 @@
       "matched_issues": [
         "US_Mexico_Migration",
         "India_Pakistan"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Could the war in Sudan spread beyond its borders?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-      "pub_date": "Thu, 31 Dec 2026 19:24:50 +0000",
-      "description": "Tensions between Khartoum and Addis Ababa are surging.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Mexico_Migration",
-        "Sudan_Conflict"
       ]
     },
     {
@@ -1779,6 +1687,38 @@
     }
   ],
   "Ukraine_War": [
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Putin hails war effort as Russians wish for peace",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+      "pub_date": "Fri, 01 Jan 2027 06:01:15 +0000",
+      "description": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
+        "EU_Russia"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+      "pub_date": "Fri, 01 Jan 2027 05:54:42 +0000",
+      "description": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia&#039;s invasion.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Ukraine_War",
+        "EU_Russia"
+      ]
+    },
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
