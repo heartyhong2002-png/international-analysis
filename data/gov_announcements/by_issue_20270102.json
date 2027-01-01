@@ -125,6 +125,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "pub_date": "Fri, 01 Jan 2027 19:23:44 +0000",
+      "description": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
       "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
       "pub_date": "Fri, 01 Jan 2027 17:06:40 +0000",
@@ -190,21 +205,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
       "pub_date": "Fri, 01 Jan 2027 13:54:17 +0000",
       "description": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-      "pub_date": "Fri, 01 Jan 2027 12:54:02 +0000",
-      "description": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1009,6 +1009,21 @@
       "matched_issues": [
         "Venezuela_Crisis"
       ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
+      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+      "pub_date": "Fri, 01 Jan 2027 19:15:02 +0000",
+      "description": "Maria Corina Machado is seeking to pressure the country&#039;s interim government to commit to a presidential vote.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Venezuela_Crisis"
+      ]
     }
   ],
   "Congo_Minerals": [
@@ -1459,6 +1474,36 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
+      "title": "Paulista reúne milhares com queima de fogos de 16 minutos",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/paulista-reune-milhares-com-queima-de-fogos-de-16-minutos",
+      "pub_date": "Fri, 01 Jan 2027 16:22:00 -0300",
+      "description": "A festa de réveillon na cidade de São Paulo reuniu uma multidão em 14 horas de evento. Milhares de pessoas acompanharam a queima de fogos na Virada Paulista, na Avenida Paulista, que contou também com apresentações musicais de vários estilos. O cantor Péricles puxou a contagem regressiva. A prefeitura também instalou telões para quem não conseguiu ficar perto do palco onde se apresentaram Baby do Brasil, Alcione, Joelma e Lauana Prado, por exemplo . Foram nove atrações musicais e 16 minutos de q <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1714048&o=rss\" alt=\"Paulista reúne milhares com queima de fogos de 16 minutos\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1714048&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
+      "title": "Após alta hospitalar, Vorcaro passa Ano Novo na Papudinha",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2027-01/apos-alta-hospitalar-vorcaro-passa-ano-novo-na-papudinha",
+      "pub_date": "Fri, 01 Jan 2027 16:02:00 -0300",
+      "description": "O ex-banqueiro Daniel Vorcaro já retornou à Papudinha, em Brasília, onde está preso desde março por envolvimento nas fraudes financeiras do Banco Master. Daniel Vorcaro recebeu alta hospitalar nesta quinta-feira (31) e vai seguir com os tratamentos clínicos na prisão. Segundo o Hospital DF Star, o ex-banqueiro também aguarda o resultado de uma biopsia. Notícias relacionadas: GDF cria estatal para administrar reestruturação do BRB. PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vo <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1714022&o=rss\" alt=\"Após alta hospitalar, Vorcaro passa Ano Novo na Papudinha\">",
+      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1714022&o=rss",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": true,
+      "matched_issues": [
+        "Brazil_Politics"
+      ]
+    },
+    {
+      "source": "Agência Brasil (브라질 국영 통신사)",
+      "source_type": "state_media_news",
       "title": "Presidente do Santos afirma que contrato de Diógenes será cumprido",
       "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/presidente-do-santos-afirma-que-contrato-de-diogenes-sera-cumprido",
       "pub_date": "Fri, 01 Jan 2027 15:18:00 -0300",
@@ -1504,10 +1549,10 @@
     {
       "source": "Agência Brasil (브라질 국영 통신사)",
       "source_type": "state_media_news",
-      "title": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-alerta-para-riscos-de-queda-de-energia-durante-ondas-de-calor",
+      "title": "Fiocruz: queda de energia durante ondas de calor traz riscos à saúde",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-queda-de-energia-durante-ondas-de-calor-traz-riscos-a-saude",
       "pub_date": "Fri, 01 Jan 2027 14:14:00 -0300",
-      "description": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabastecimento de água sobre a saúde da população. O impacto na infraestrutura urbana e no funcionamento dos serviços públicos, com base em dados do município do Rio de Janeiro, também são analisados. Segundo o estudo, a média diária de unidades consumidoras afetadas por interrupções de energia elétrica na capital fluminense pas <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1714017&o=rss\" alt=\"Fiocruz alerta para riscos de queda de energia durante ondas de calor\">",
+      "description": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabastecimento de água sobre a saúde da população. O impacto na infraestrutura urbana e no funcionamento dos serviços públicos, com base em dados do município do Rio de Janeiro, também são analisados. Segundo o estudo, a média diária de unidades consumidoras afetadas por interrupções de energia elétrica na capital fluminense pas <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1714017&o=rss\" alt=\"Fiocruz: queda de energia durante ondas de calor traz riscos à saúde\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1714017&o=rss",
       "pdf_url": "",
       "alt_text": "",
@@ -1537,7 +1582,7 @@
       "title": "Rio inicia 2027 com 40 mil casas sem energia e temperatura  de 40ºC",
       "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/rio-inicia-2027-com-40-mil-casas-sem-energia-e-temperatura-de-40oc",
       "pub_date": "Fri, 01 Jan 2027 13:00:00 -0300",
-      "description": "A intermitência no fornecimento de energia elétrica do Rio de Janeiro, que começou antes mesmo do Natal, permanece afetando famílias em bairros de toda a cidade. N esta sexta-feira (1º), o primeiro dia de 2027, 39,8 mil clientes permaneciam sem luz, alguns por mais de 48h, inclusive em regiões turísticas da zona sul. De acordo com o Mapa de Ocorrências da concessionária Light, mais de 130 bairros estavam sem eletricidade nesta manhã . Muitos, a mais de dois dias, como Copacabana, Ipanema e Gávea <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1714014&o=rss\" alt=\"Rio inicia 2027 com 40 mil casas sem energia e temperatura  de 40ºC\">",
+      "description": "A intermitência no fornecimento de energia elétrica do Rio de Janeiro, que começou antes mesmo do Natal, permanece afetando famílias em bairros de toda a cidade. N esta sexta-feira (1º), o primeiro dia de 2027, 39,8 mil clientes permaneciam sem luz, alguns por mais de 48h, inclusive em regiões turísticas da zona sul. De acordo com o Mapa de Ocorrências da concessionária Light, mais de 130 bairros estavam sem eletricidade nesta manhã . Muitos, há mais de dois dias, como Copacabana, Ipanema e Gáve <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1714014&o=rss\" alt=\"Rio inicia 2027 com 40 mil casas sem energia e temperatura  de 40ºC\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1714014&o=rss",
       "pdf_url": "",
       "alt_text": "",
@@ -1569,36 +1614,6 @@
       "pub_date": "Fri, 01 Jan 2027 12:01:00 -0300",
       "description": "As instituições financeiras terão novas obrigações para acompanhar o uso do crédito rotativo do cartão a partir desta sexta-feira, 1º de janeiro. A mudança está prevista em resolução publicada pelo Banco Central (BC) em novembro . A medida integra um pacote do BC para conter o superendividamento das famílias . A iniciativa faz parte da Agenda BC, que busca fortalecer a segurança do sistema financeiro, estimular a concessão responsável de crédito e ampliar a proteção dos consumidores. Notícias re <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713670&o=rss\" alt=\"Cartões de crédito terão novas regras a partir de janeiro\">",
       "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713670&o=rss",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
-      "pub_date": "Fri, 01 Jan 2027 12:00:00 -0300",
-      "description": "A posse para o quarto mandato do presidente Luiz Inácio Lula da Silva, em Brasília, se aproxima. Pela primeira vez, a cerimônia cívico-popular será realizada em 5 de janeiro, e não no 1º dia do ano, em razão de mudanças na Constituição aprovadas em 2021. A Secretaria de Estado de Segurança Pública do Distrito Federal espera que cerca de 1 milhão de pessoas se reúnam na capital ao longo dos dias de programação, entre o réveillon e a data da cerimônia oficial. O cálculo é que o público alcance de  <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1714001&o=rss\" alt=\"31/12/2026 - Brasília - Mais de 2 mil quilômetros pedalando por um propósito. João Marcelo Pereira dos Santos (chapéu) e Pedro Figueiredo saíram de Porto Alegre (RS) de bicicleta rumo a Brasília (DF) \">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1714001&o=rss",
-      "pdf_url": "",
-      "alt_text": "31/12/2026 - Brasília - Mais de 2 mil quilômetros pedalando por um propósito. João Marcelo Pereira dos Santos (chapéu) e Pedro Figueiredo saíram de Porto Alegre (RS) de bicicleta rumo a Brasília (DF) ",
-      "has_media": true,
-      "matched_issues": [
-        "Brazil_Politics"
-      ]
-    },
-    {
-      "source": "Agência Brasil (브라질 국영 통신사)",
-      "source_type": "state_media_news",
-      "title": "Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla",
-      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/reveillon-no-rio-de-janeiro-reune-5-milhoes-de-pessoas-em-orla",
-      "pub_date": "Fri, 01 Jan 2027 11:57:00 -0300",
-      "description": "A maior festa de réveillon do mundo, registrada no Guinness World Records (TM), reuniu 2,6 milhões de pessoas na Praia de Copacabana , segundo balanço divulgado pela prefeitura da cidade do Rio de Janeiro, nesta sexta-feira (1º). A festa na cidade, que contou com a tradicional queima de fogos, além de shows em 13 palcos espalhados pela orla, reuniu, ao todo, 5 milhões de pessoas festejando a chegada de 2027. Notícias relacionadas: Confira os números sorteados na Mega da Virada . Salário mínimo d <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1714011&o=rss\" alt=\"Réveillon no Rio de Janeiro reúne 5 milhões de pessoas em orla\">",
-      "media_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1714011&o=rss",
       "pdf_url": "",
       "alt_text": "",
       "has_media": true,
