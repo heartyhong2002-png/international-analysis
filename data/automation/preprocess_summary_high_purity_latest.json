@@ -1,111 +1,113 @@
 {
   "schema_version": "preprocess_summary_v1.2_nlp_structured",
-  "generated_at": "2027-01-01T03:08:38.658741+00:00",
+  "generated_at": "2027-01-02T02:54:41.277285+00:00",
   "purity_mode": "high",
   "alert_level_set": false,
   "verification_state_default": "UNVERIFIED",
   "input_counts": {
-    "total_raw": 1312,
-    "FAST": 448,
-    "CONTEXT": 723,
-    "OPINION": 141,
+    "total_raw": 1317,
+    "FAST": 445,
+    "CONTEXT": 728,
+    "OPINION": 144,
     "BASELINE_SENSORS": 18
   },
   "output_counts": {
-    "canonical_clusters": 91,
-    "rejected_noise": 1048,
-    "tier_1_corroborated": 30,
+    "canonical_clusters": 96,
+    "rejected_noise": 1025,
+    "tier_1_corroborated": 35,
     "tier_2_verified_entity": 61,
-    "multi_source_clusters": 18,
+    "multi_source_clusters": 23,
     "cross_lingual_clusters": 2,
-    "clusters_with_visual_media": 38,
-    "total_media_attachments": 69
+    "clusters_with_visual_media": 40,
+    "total_media_attachments": 72
   },
   "tier_distribution": {
-    "TIER_1_CORROBORATED": 30,
+    "TIER_1_CORROBORATED": 35,
     "TIER_2_VERIFIED_ENTITY": 61
   },
   "reject_reason_breakdown": {
-    "high_purity_missing_hard_entity": 1002,
-    "visual_meme_or_clickbait_noise": 2,
-    "diplomatic_protocol_noise": 3,
+    "high_purity_missing_hard_entity": 975,
+    "visual_meme_or_clickbait_noise": 1,
+    "diplomatic_protocol_noise": 2,
     "retrospective_or_non_current_noise": 3,
-    "entertainment_sports_noise": 17,
+    "entertainment_sports_noise": 15,
     "empty_title": 2,
+    "ad_or_soft_section": 6,
     "noise_outweighs_geo": 1,
-    "high_purity_social_threshold_unmet": 18
+    "high_purity_social_threshold_unmet": 20
   },
   "chokepoint_distribution": {
-    "CHOKEPOINT_HORMUZ": 9,
+    "CHOKEPOINT_HORMUZ": 10,
     "CHOKEPOINT_BAB_EL_MANDEB": 6,
     "CHOKEPOINT_MALACCA": 4,
     "CHOKEPOINT_BOSPHORUS": 4,
     "CHOKEPOINT_PANAMA": 7,
-    "CHOKEPOINT_TAIWAN_STRAIT": 8
+    "CHOKEPOINT_TAIWAN_STRAIT": 11
   },
   "supply_chain_distribution": {
-    "CRUDE_OIL": 19,
-    "NATURAL_GAS_LNG": 3,
-    "SEMICONDUCTOR": 55,
-    "RARE_EARTHS": 5,
+    "CRUDE_OIL": 20,
+    "NATURAL_GAS_LNG": 2,
+    "SEMICONDUCTOR": 53,
+    "RARE_EARTHS": 6,
     "BATTERY_MINERALS": 2,
     "GRAIN_FOOD": 1
   },
   "event_type_distribution": {
-    "MILITARY_CONFLICT": 5,
-    "SANCTIONS_EXPORT_CONTROL": 19,
+    "MILITARY_CONFLICT": 10,
+    "SANCTIONS_EXPORT_CONTROL": 22,
     "ELECTION_GOVERNMENT": 14,
-    "INFRA_LOGISTICS_DISRUPTION": 4,
-    "PROTEST_STRIKE": 2
+    "INFRA_LOGISTICS_DISRUPTION": 7,
+    "PROTEST_STRIKE": 1
   },
   "hotspot_distribution": {
-    "MIDDLE_EAST": 18,
-    "EAST_ASIA": 37,
+    "MIDDLE_EAST": 19,
     "NORTH_AMERICA": 21,
-    "EASTERN_EUROPE": 5,
-    "WESTERN_EUROPE": 4,
+    "EAST_ASIA": 36,
+    "EASTERN_EUROPE": 7,
+    "WESTERN_EUROPE": 3,
     "LATIN_AMERICA": 7
   },
   "language_distribution": {
-    "en": 67,
-    "zh": 16,
-    "pt": 3,
+    "en": 69,
+    "zh": 17,
+    "pt": 1,
+    "ru": 4,
     "es": 2,
-    "ru": 1,
+    "ja": 1,
     "ar": 1,
-    "ja": 1
+    "fa": 1
   },
   "cross_lingual_cluster_count": 2,
   "threat_severity_distribution": {
-    "CRITICAL_DISRUPTION": 5,
+    "MONITORING_DEESCALATION": 3,
+    "HIGH_REGULATORY_DISRUPTION": 24,
     "HIGH_DISRUPTION": 9,
-    "HIGH_REGULATORY_DISRUPTION": 20,
-    "MONITORING": 50,
-    "ELEVATED_TENSION": 6,
-    "MONITORING_DEESCALATION": 1
+    "CRITICAL_DISRUPTION": 3,
+    "MONITORING": 52,
+    "ELEVATED_TENSION": 5
   },
   "actor_distribution": {
     "IRAN_MILITARY_OR_GOV": 11,
-    "US_GOV_OR_MILITARY": 19,
-    "CHINA_PLA_OR_GOV": 9,
-    "SEMICONDUCTOR_CHIPMAKER": 13,
-    "UNKNOWN_OR_UNSPECIFIED": 16,
+    "US_GOV_OR_MILITARY": 22,
+    "CHINA_PLA_OR_GOV": 12,
+    "SEMICONDUCTOR_CHIPMAKER": 12,
+    "UNKNOWN_OR_UNSPECIFIED": 17,
+    "TAIWAN_AUTHORITY": 11,
     "ENERGY_OR_MULTILATERAL_ORG": 1,
     "ALLIED_GOV_OR_MINISTRY": 1,
-    "TAIWAN_AUTHORITY": 12,
     "HOUTHI_YEMEN": 2,
-    "BRAZIL_GOV_OR_ENERGY": 1,
     "RUSSIA_MILITARY_OR_GOV": 1,
+    "BRAZIL_GOV_OR_ENERGY": 1,
     "THINK_TANK_OR_RESEARCH": 5
   },
   "visual_modality_distribution": {
     "FIELD_PHOTO_VIDEO": 1,
-    "OFFICIAL_DOCUMENT_PDF": 1
+    "OFFICIAL_DOCUMENT_PDF": 2
   },
   "media_attachment_type_distribution": {
-    "image": 30,
-    "external_card": 37,
     "video": 1,
-    "document_pdf": 1
+    "external_card": 39,
+    "image": 30,
+    "document_pdf": 2
   }
 }
