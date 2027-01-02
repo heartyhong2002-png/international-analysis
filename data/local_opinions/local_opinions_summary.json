@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-03T01:42:20.204561",
-  "total_count": 70,
+  "generated_at": "2027-01-03T02:47:10.587299",
+  "total_count": 79,
   "by_platform": {
     "PTT_Military": 4,
-    "PTT_Gossiping": 2,
-    "Bluesky_Social": 14,
+    "PTT_Gossiping": 10,
+    "Bluesky_Social": 15,
     "GoogleNews_TW": 10,
     "GoogleNews_RU": 10,
     "GoogleNews_BR": 10,
@@ -12,8 +12,8 @@
     "Telegram_@rybar": 10
   },
   "by_region": {
-    "TW": 16,
-    "GLOBAL": 14,
+    "TW": 24,
+    "GLOBAL": 15,
     "RU": 20,
     "BR": 10,
     "ME": 10
@@ -28,7 +28,7 @@
       "published_at": "2027-01-03",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-03 01:42:20"
+      "collected_at": "2027-01-03 02:47:10"
     },
     {
       "source_platform": "PTT_Military",
@@ -39,7 +39,7 @@
       "published_at": "2027-01-03",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-03 01:42:20"
+      "collected_at": "2027-01-03 02:47:10"
     },
     {
       "source_platform": "PTT_Military",
@@ -50,7 +50,7 @@
       "published_at": "2027-01-03",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-03 01:42:20"
+      "collected_at": "2027-01-03 02:47:10"
     },
     {
       "source_platform": "PTT_Military",
@@ -61,7 +61,7 @@
       "published_at": "2027-01-03",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-03 01:42:20"
+      "collected_at": "2027-01-03 02:47:10"
     },
     {
       "source_platform": "PTT_Gossiping",
@@ -72,7 +72,7 @@
       "published_at": "2027-01-03",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-03 01:42:20"
+      "collected_at": "2027-01-03 02:47:10"
     },
     {
       "source_platform": "PTT_Gossiping",
@@ -83,73 +83,73 @@
       "published_at": "2027-01-03",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-03 01:42:20"
+      "collected_at": "2027-01-03 02:47:10"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "Taiwan seeking to expand European ties: academic 00:03  The government is assessing European countries’ positions on Taiwan and seeking to leverage its technological and semiconductor strengths to exp",
-      "url": "https://bsky.app/profile/taipei-times.pbs.idv.tw.ap.brid.gy/post/3n653nyf6saf2",
-      "author": "@taipei-times.pbs.idv.tw.ap.brid.gy",
-      "published_at": "2027-01-02",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-03 01:42:20"
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "Re: [問卦] 為什麼貓纜嗆中國客的又是台女？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798908192.A.5ED.html",
+      "author": "PTT_User",
+      "published_at": "2027-01-03",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-03 02:47:10"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark - www.reuters.com/world/china/...",
-      "url": "https://bsky.app/profile/architecturenerd.bsky.social/post/3n64yzqlucc2e",
-      "author": "@architecturenerd.bsky.social",
-      "published_at": "2027-01-02",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-03 01:42:20"
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 台灣的福袋怎麼覺得不划算?",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798908260.A.2C9.html",
+      "author": "PTT_User",
+      "published_at": "2027-01-03",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-03 02:47:10"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "Republican voters are not reliable allies to anyone. They're not even loyal US citizens. Their top priority is bigotry and hatred. They DGAF about America, let alone Taiwan.  www.taipeitimes.com/News/",
-      "url": "https://bsky.app/profile/jonesmurphy.mastodon.social.ap.brid.gy/post/3n64yhumofan2",
-      "author": "@jonesmurphy.mastodon.social.ap.brid.gy",
-      "published_at": "2027-01-02",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-03 01:42:20"
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "Re: [問卦] 50嵐 紅茶拿鐵 漲到80元了？？？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798908540.A.F01.html",
+      "author": "PTT_User",
+      "published_at": "2027-01-03",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-03 02:47:10"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark - www.reuters.com/world/china/...",
-      "url": "https://bsky.app/profile/amisharma64.bsky.social/post/3n64pftocqk2x",
-      "author": "@amisharma64.bsky.social",
-      "published_at": "2027-01-02",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-03 01:42:20"
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "Re: [問卦] 台灣的福袋怎麼覺得不划算?",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798909016.A.EE3.html",
+      "author": "PTT_User",
+      "published_at": "2027-01-03",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-03 02:47:10"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "That literally has nothing to do with the point of the post.  Since you raised it though I'll answer.  Most of the chips come from semiconductor companies in Taiwan, Europe and especially in America.",
-      "url": "https://bsky.app/profile/ottawaeats.bsky.social/post/3n63nyvojak2r",
-      "author": "@ottawaeats.bsky.social",
-      "published_at": "2027-01-02",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-03 01:42:20"
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "Re: [問卦] 現在很少看到燒仙草？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798909036.A.53C.html",
+      "author": "PTT_User",
+      "published_at": "2027-01-03",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-03 02:47:10"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "Regenerative Interdiction in the Red Sea  Western naval forces have intercepted Houthi missiles, drones, and smuggling vessels in the Red Sea, yet the threat persists because the system regenerates th",
-      "url": "https://bsky.app/profile/subteron.bsky.social/post/3n64mvtjz5s22",
-      "author": "@subteron.bsky.social",
-      "published_at": "2027-01-02",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Houthi Red Sea)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-03 01:42:20"
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 學國標舞是不是很容易認識不同女生?",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798909320.A.5DA.html",
+      "author": "PTT_User",
+      "published_at": "2027-01-03",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-03 02:47:10"
     }
   ]
 }
