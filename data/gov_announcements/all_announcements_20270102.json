@@ -1908,6 +1908,47 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
+    "title": "California hit by flash floods on New Year’s Day",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+    "pub_date": "Sat, 02 Jan 2027 01:07:09 +0000",
+    "description": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Uganda’s Mount Elgon families fight to keep their land",
+    "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+    "pub_date": "Sat, 02 Jan 2027 00:55:24 +0000",
+    "description": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": []
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
+    "title": "Explosions reported in Tel Aviv and Jerusalem",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+    "pub_date": "Sat, 02 Jan 2027 00:24:43 +0000",
+    "description": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+    "media_url": "",
+    "pdf_url": "",
+    "alt_text": "",
+    "has_media": false,
+    "matched_issues": [
+      "Israel_Palestine"
+    ]
+  },
+  {
+    "source": "Al Jazeera",
+    "source_type": "state_media_news",
     "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
     "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
     "pub_date": "Sat, 02 Jan 2027 00:00:00 +0000",
@@ -1969,10 +2010,10 @@
   {
     "source": "Al Jazeera",
     "source_type": "state_media_news",
-    "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+    "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
     "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
     "pub_date": "Fri, 01 Jan 2027 23:14:56 +0000",
-    "description": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+    "description": "US President Donald Trump says &#039;the long wait is over&#039; as explosions are heard in Iran, Jerusalem and Tel Aviv.",
     "media_url": "",
     "pdf_url": "",
     "alt_text": "",
@@ -2213,49 +2254,6 @@
     "has_media": false,
     "matched_issues": [
       "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Israeli tanks advance in southern Syria on first day of 2027",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
-    "pub_date": "Fri, 01 Jan 2027 16:47:45 +0000",
-    "description": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "Israel_Palestine"
-    ]
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Chinese astronauts ring in 2027 from orbit",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
-    "pub_date": "Fri, 01 Jan 2027 16:30:47 +0000",
-    "description": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": []
-  },
-  {
-    "source": "Al Jazeera",
-    "source_type": "state_media_news",
-    "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-    "link": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
-    "pub_date": "Fri, 01 Jan 2027 16:00:13 +0000",
-    "description": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
-    "media_url": "",
-    "pdf_url": "",
-    "alt_text": "",
-    "has_media": false,
-    "matched_issues": [
-      "US_Canada_Trade"
     ]
   },
   {

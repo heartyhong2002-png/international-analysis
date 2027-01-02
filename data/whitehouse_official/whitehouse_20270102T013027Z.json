@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "source": "whitehouse_official",
+  "collected_at": "2027-01-02T01:30:27.839233+00:00",
+  "query": {
+    "days": 7,
+    "limit": 50,
+    "include_sitemap": false
+  },
+  "receipt": {
+    "source_id": "whitehouse_official",
+    "rss_url": "https://www.whitehouse.gov/releases/feed/",
+    "sitemap_url": null,
+    "observed_at": "2027-01-02T01:30:27.839233+00:00",
+    "status": "SUCCESS",
+    "access_method": "official_rss",
+    "errors": [],
+    "rss_row_count": 5,
+    "sitemap_discovery_count": 0,
+    "content_downloaded": false
+  },
+  "records": [
+    {
+      "source_id": "whitehouse_releases_rss",
+      "source_type": "official_statement",
+      "publisher": "The White House",
+      "country": "US",
+      "source_url": "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/",
+      "published_at": "2027-01-01T17:47:47+00:00",
+      "observed_at": "2027-01-02T01:30:27.839233+00:00",
+      "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
+      "summary": "<p>A&#160;new national poll&#160;finds broad bipartisan support for President Donald J. Trump&#8217;s efforts to stop the communist Cuban regime from developing offensive weapons that threaten the American homeland. The poll found: The findings underscore the importance of President Trump&#8217;s decisive leadership in confronting threats in our own hemisphere. The United States will not sit idly by [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/\">ICYMI: New Poll Shows Overwhelming Support for President Trump&#8217;s Strike to Stop Communist Cuba&#8217;s Weapons Threat</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
+      "document_type": "Releases",
+      "guid": "https://www.whitehouse.gov/?p=59528",
+      "raw_ref": "rss_latest.xml",
+      "parse_status": "SUCCESS",
+      "license_access_note": "Official public White House RSS; retain source URL and respect robots.txt."
+    },
+    {
+      "source_id": "whitehouse_releases_rss",
+      "source_type": "official_statement",
+      "publisher": "The White House",
+      "country": "US",
+      "source_url": "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/",
+      "published_at": "2026-12-31T20:00:31+00:00",
+      "observed_at": "2027-01-02T01:30:27.839233+00:00",
+      "title": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores",
+      "summary": "<p>Democrats are siding with a communist regime and state sponsor of terrorism that jails dissidents, harbors terrorists, and gives our adversaries a foothold 90 miles from the American homeland. After President Donald J. Trump took decisive action to safeguard national security and neutralize Cuba’s drone program, Democrats rushed to defend a ruthless dictatorship over the [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/\">Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
+      "document_type": "Releases",
+      "guid": "https://www.whitehouse.gov/?p=59489",
+      "raw_ref": "rss_latest.xml",
+      "parse_status": "SUCCESS",
+      "license_access_note": "Official public White House RSS; retain source URL and respect robots.txt."
+    },
+    {
+      "source_id": "whitehouse_releases_rss",
+      "source_type": "official_statement",
+      "publisher": "The White House",
+      "country": "US",
+      "source_url": "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/",
+      "published_at": "2026-12-30T04:30:00+00:00",
+      "observed_at": "2027-01-02T01:30:27.839233+00:00",
+      "title": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
+      "summary": "<p>Tonight, President Donald J. Trump convened the leaders of the Shield of the Americas, where partners across the hemisphere voiced strong support for his decisive precision strikes that destroyed the Communist Cuban regime’s offensive drone and missile program just 90 miles from American shores. Leaders condemned the murderous dictatorship, demanded a free Cuba, and applauded [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/\">Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
+      "document_type": "Releases",
+      "guid": "https://www.whitehouse.gov/?p=59433",
+      "raw_ref": "rss_latest.xml",
+      "parse_status": "SUCCESS",
+      "license_access_note": "Official public White House RSS; retain source URL and respect robots.txt."
+    },
+    {
+      "source_id": "whitehouse_releases_rss",
+      "source_type": "official_statement",
+      "publisher": "The White House",
+      "country": "US",
+      "source_url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/",
+      "published_at": "2026-12-29T16:33:44+00:00",
+      "observed_at": "2027-01-02T01:30:27.839233+00:00",
+      "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland",
+      "summary": "<p>On December 28, at President Donald J. Trump’s direction, the U.S. military and U.S. Southern Command carried out precision strikes that destroyed the communist Cuban regime’s offensive drone and missile program — a direct threat just 90 miles from America’s shores. President Trump declared the strikes a complete success, putting the regime on notice that [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/\">What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
+      "document_type": "Releases",
+      "guid": "https://www.whitehouse.gov/?p=59407",
+      "raw_ref": "rss_latest.xml",
+      "parse_status": "SUCCESS",
+      "license_access_note": "Official public White House RSS; retain source URL and respect robots.txt."
+    },
+    {
+      "source_id": "whitehouse_releases_rss",
+      "source_type": "official_statement",
+      "publisher": "The White House",
+      "country": "US",
+      "source_url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/",
+      "published_at": "2026-12-28T17:19:17+00:00",
+      "observed_at": "2027-01-02T01:30:27.839233+00:00",
+      "title": "President Trump Delivers for Our Nation’s Heroes by Signing the Historic Take Care of America’s Veterans Act",
+      "summary": "<p>Today, President Donald J. Trump signed the Major Richard Star Take Care of America’s Veterans Act, delivering the most significant expansion of veterans’ health care since President Trump’s first term when he signed the VA MISSION Act. This landmark legislation advances President Trump’s historic transformation of veterans’ services, building on the progress of his first term and reaffirming [&#8230;]</p>\n<p>The post <a href=\"https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/\">President Trump Delivers for Our Nation’s Heroes by Signing the Historic Take Care of America’s Veterans Act</a> appeared first on <a href=\"https://www.whitehouse.gov\">The White House</a>.</p>",
+      "document_type": "Releases",
+      "guid": "https://www.whitehouse.gov/?p=59371",
+      "raw_ref": "rss_latest.xml",
+      "parse_status": "SUCCESS",
+      "license_access_note": "Official public White House RSS; retain source URL and respect robots.txt."
+    }
+  ],
+  "raw": {
+    "rss_sha256": "0617dedecc463fa5d6673d9ce44def3842f7f084baf4954e64aecfb846a3aea5",
+    "raw_ref": "rss_latest.xml"
+  }
+}

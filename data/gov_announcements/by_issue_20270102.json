@@ -125,6 +125,21 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "pub_date": "Sat, 02 Jan 2027 00:24:43 +0000",
+      "description": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+      "media_url": "",
+      "pdf_url": "",
+      "alt_text": "",
+      "has_media": false,
+      "matched_issues": [
+        "Israel_Palestine"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "source_type": "state_media_news",
       "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
       "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
       "pub_date": "Sat, 02 Jan 2027 00:00:00 +0000",
@@ -155,10 +170,10 @@
     {
       "source": "Al Jazeera",
       "source_type": "state_media_news",
-      "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+      "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
       "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
       "pub_date": "Fri, 01 Jan 2027 23:14:56 +0000",
-      "description": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+      "description": "US President Donald Trump says &#039;the long wait is over&#039; as explosions are heard in Iran, Jerusalem and Tel Aviv.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -204,21 +219,6 @@
       "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
       "pub_date": "Fri, 01 Jan 2027 17:06:40 +0000",
       "description": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "Israel_Palestine"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Israeli tanks advance in southern Syria on first day of 2027",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
-      "pub_date": "Fri, 01 Jan 2027 16:47:45 +0000",
-      "description": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
@@ -1430,21 +1430,6 @@
       "link": "https://www.state.gov/releases/office-of-the-spokesman/2025/11/secretary-rubios-travel-to-the-g7-foreign-ministers-meeting-in-canada/",
       "pub_date": "Mon, 10 Nov 2025 13:13:42 +0000",
       "description": "Thomas &quot;Tommy&quot; Pigott, Principal Deputy Spokesperson Secretary Rubio’s Travel to the G7 Foreign Ministers’ Meeting in Canada Press Statement November 10, 2025 Secretary of State Marco Rubio will travel to the Niagara Region in Ontario, Canada from November 11 to 12 to attend the G7 Foreign Ministers’ Meeting. Secretary Rubio will advance U.S. interests in peace and security, strategic cooperation, and global stability. Discussions will focus on advancing President Trump’s peace initiat",
-      "media_url": "",
-      "pdf_url": "",
-      "alt_text": "",
-      "has_media": false,
-      "matched_issues": [
-        "US_Canada_Trade"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "source_type": "state_media_news",
-      "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-      "link": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
-      "pub_date": "Fri, 01 Jan 2027 16:00:13 +0000",
-      "description": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
       "media_url": "",
       "pdf_url": "",
       "alt_text": "",
