@@ -3,10 +3,10 @@
   "source_id": "bluesky_public_search",
   "signal_class": "online_information_environment_signal",
   "multimodal_zero_byte_mode": true,
-  "observed_at": "2027-01-02T13:25:39.028963+00:00",
-  "total_unique_posts": 66,
-  "posts_with_images_or_video": 17,
-  "posts_with_external_cards": 45,
+  "observed_at": "2027-01-02T14:30:16.627544+00:00",
+  "total_unique_posts": 59,
+  "posts_with_images_or_video": 16,
+  "posts_with_external_cards": 40,
   "queries_executed": 11,
   "alert_level_set": false,
   "verification_state_set": false,
@@ -28,10 +28,9 @@
     },
     {
       "query": "Taiwan Strait semiconductor TSMC",
-      "http_status": 200,
-      "parse_status": "SUCCESS",
-      "items_fetched": 7,
-      "media_items_fetched": 6
+      "http_status": 500,
+      "parse_status": "HTTP_ERROR",
+      "items_fetched": 0
     },
     {
       "query": "Panama Canal shipping drought",
