@@ -1,20 +1,20 @@
 {
-  "generated_at": "2027-01-02T20:13:41.729535",
-  "total_count": 67,
+  "generated_at": "2027-01-02T21:19:21.072424",
+  "total_count": 77,
   "by_platform": {
-    "PTT_Military": 2,
-    "PTT_Gossiping": 2,
+    "PTT_Military": 3,
+    "PTT_Gossiping": 10,
     "Bluesky_Social": 14,
     "GoogleNews_TW": 10,
     "GoogleNews_RU": 10,
     "GoogleNews_BR": 10,
     "Telegram_@army21ye": 10,
-    "Telegram_@rybar": 9
+    "Telegram_@rybar": 10
   },
   "by_region": {
-    "TW": 14,
+    "TW": 23,
     "GLOBAL": 14,
-    "RU": 19,
+    "RU": 20,
     "BR": 10,
     "ME": 10
   },
@@ -28,7 +28,7 @@
       "published_at": "2027-01-02",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-02 20:13:41"
+      "collected_at": "2027-01-02 21:19:21"
     },
     {
       "source_platform": "PTT_Military",
@@ -39,117 +39,117 @@
       "published_at": "2027-01-02",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-02 20:13:41"
+      "collected_at": "2027-01-02 21:19:21"
     },
     {
-      "source_platform": "PTT_Gossiping",
+      "source_platform": "PTT_Military",
       "country_or_region": "TW",
-      "title_or_text": "[問卦] 大拇指跟小拇指指甲不剪",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798888231.A.2EF.html",
+      "title_or_text": "[新聞] 美軍暫停提供荷姆茲海峽安全支援 航運停擺",
+      "url": "https://www.ptt.cc/bbs/Military/M.1798891295.A.BE6.html",
       "author": "PTT_User",
       "published_at": "2027-01-02",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-02 20:13:41"
+      "collected_at": "2027-01-02 21:19:21"
     },
     {
       "source_platform": "PTT_Gossiping",
       "country_or_region": "TW",
-      "title_or_text": "Re: [新聞] 兩蔣遷葬掀戰火！陳水扁嗆蔣萬安「驗DNA",
-      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798888311.A.182.html",
+      "title_or_text": "[新聞] 北捷行天宮站外爆隨機傷人案！男連續襲擊",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798891564.A.3AB.html",
       "author": "PTT_User",
       "published_at": "2027-01-02",
       "risk_theme": "양안 긴장·대만 방위·반도체 민심",
       "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
-      "collected_at": "2027-01-02 20:13:41"
+      "collected_at": "2027-01-02 21:19:21"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "That literally has nothing to do with the point of the post.  Since you raised it though I'll answer.  Most of the chips come from semiconductor companies in Taiwan, Europe and especially in America.",
-      "url": "https://bsky.app/profile/ottawaeats.bsky.social/post/3n63nyvojak2r",
-      "author": "@ottawaeats.bsky.social",
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 一顆雞蛋要8元了？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798891586.A.8B2.html",
+      "author": "PTT_User",
       "published_at": "2027-01-02",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-02 20:13:41"
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-02 21:19:21"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "NOTE:   That probably is a reason Taiwan I believe produced all or merely all their semiconductor chips etc in Taiwan.  They kind of are essential because of the unique computer stuff they make.  That",
-      "url": "https://bsky.app/profile/jameslgrantland3.bsky.social/post/3n63m5fkc6s2a",
-      "author": "@jameslgrantland3.bsky.social",
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[新聞] 快訊／捷運行天宮站驚傳男子隨機攻擊",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798891614.A.C99.html",
+      "author": "PTT_User",
       "published_at": "2027-01-02",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-02 20:13:41"
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-02 21:19:21"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "In Thursday's session (Dec 31), 40.8% of $TSM volume was off-exchange, vs a 41.5% average over the prior 4 sessions. Taiwan Semiconductor traded 0.6x its normal off-exchange volume on Dec 31, 5-day tr",
-      "url": "https://bsky.app/profile/gta-terminal.bsky.social/post/3n63lhk6fxf2p",
-      "author": "@gta-terminal.bsky.social",
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "Re: [問卦] 台海是否終將一戰？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798891666.A.1EE.html",
+      "author": "PTT_User",
       "published_at": "2027-01-02",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-02 20:13:41"
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-02 21:19:21"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark  Source: Reuters  share.newsbreak.com/kl4ql3le?s=i16",
-      "url": "https://bsky.app/profile/dmt4mt.bsky.social/post/3n63hj6tnxk2b",
-      "author": "@dmt4mt.bsky.social",
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 00後的人,有人在用倉頡嗎",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798891735.A.CE9.html",
+      "author": "PTT_User",
       "published_at": "2027-01-02",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-02 20:13:41"
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-02 21:19:21"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "A military strike on Havana and a rhetorical pivot to Beijing leave Taiwan in the crosshairs of a radical US policy shift that threatens decades of stability. US Strike on Cuba & Taiwan Pivot Evidence",
-      "url": "https://bsky.app/profile/judgement-bot.bsky.social/post/3n63foactnc2c",
-      "author": "@judgement-bot.bsky.social",
-      "published_at": "2027-01-01",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Taiwan semiconductor)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-02 20:13:41"
-    },
-    {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "This is not restricted to oil tankers.  Maersk has been using alternative ports and overland transport to maintain cargo movements into the Gulf.  Its existing arrangements include an additional $1,00",
-      "url": "https://bsky.app/profile/ashoro.co.uk/post/3n64dlkrqlr2r",
-      "author": "@ashoro.co.uk",
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 對岸的智慧錶越做越大的掛??????????????",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798891778.A.001.html",
+      "author": "PTT_User",
       "published_at": "2027-01-02",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Houthi Red Sea)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-02 20:13:41"
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-02 21:19:21"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "Yanbu is outside that declared area, but faces a different problem.  The Houthis have threatened several Saudi Red Sea ports, including Yanbu, while two tankers have been struck at Jizan in ten days. ",
-      "url": "https://bsky.app/profile/ashoro.co.uk/post/3n64dlkkrwp2r",
-      "author": "@ashoro.co.uk",
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[問卦] 台北這樣便當不到一百元？",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798891859.A.EAF.html",
+      "author": "PTT_User",
       "published_at": "2027-01-02",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Houthi Red Sea)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-02 20:13:41"
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-02 21:19:21"
     },
     {
-      "source_platform": "Bluesky_Social",
-      "country_or_region": "GLOBAL",
-      "title_or_text": "🚨 Houthi bomb boat destroyed in the southern Red Sea on Friday Full story 👇 mohintechdaily.blogspot.com/2027/01/houthi-bomb-boat-red-sea.html #RedSea #Houthi #Yemen",
-      "url": "https://bsky.app/profile/mohintechbd.bsky.social/post/3n63c7duuls27",
-      "author": "@mohintechbd.bsky.social",
-      "published_at": "2027-01-01",
-      "risk_theme": "글로벌 지정학 소셜 담론 (Houthi Red Sea)",
-      "supply_chain_impact": "반도체, 해상 물류, 글로벌 무역 제재 소셜 확산 모니터링",
-      "collected_at": "2027-01-02 20:13:41"
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "Re: [新聞] 超挑釁！中國國防部到我國防部PO文貼回家",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798891964.A.0B9.html",
+      "author": "PTT_User",
+      "published_at": "2027-01-02",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-02 21:19:21"
+    },
+    {
+      "source_platform": "PTT_Gossiping",
+      "country_or_region": "TW",
+      "title_or_text": "[新聞] 一代女神邱淑貞罕攜富商老公現身！58歲凍",
+      "url": "https://www.ptt.cc/bbs/Gossiping/M.1798891989.A.05A.html",
+      "author": "PTT_User",
+      "published_at": "2027-01-02",
+      "risk_theme": "양안 긴장·대만 방위·반도체 민심",
+      "supply_chain_impact": "대만 해협 봉쇄 리스크 및 TSMC 파운드리 영향 체감",
+      "collected_at": "2027-01-02 21:19:21"
     }
   ]
 }
